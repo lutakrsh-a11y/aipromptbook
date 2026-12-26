@@ -73,6 +73,7 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
           <input id="newFolderName" placeholder="New folder name (e.g., Client Pitch)" maxlength="36" style="height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);min-width:220px" />
           <button class="btn-primary btn-sm" id="createFolderBtn" type="button" style="height:40px">+ Create Folder</button>
+          ${items.length ? `<button class="btn-secondary btn-sm" id="expFolderMdBtn" type="button" style="height:40px">Export "${esc(activeFolder)}" (.md)</button>` : ''}
           ${activeFolder !== 'Favorites' ? `<button class="btn-secondary btn-sm" id="delFolderBtn" type="button" style="height:40px">Delete "${esc(activeFolder)}"</button>` : ''}
         </div>
         <div class="folder-tabs">
@@ -131,6 +132,22 @@
     });
     document.getElementById('delFolderBtn')?.addEventListener('click', () => {
       if (PBStore.deleteFolder(activeFolder)) { activeFolder = 'Favorites'; toast('Folder deleted.'); render(); }
+    });
+    document.getElementById('expFolderMdBtn')?.addEventListener('click', () => {
+      const fItems = (PBStore.getFolders()[activeFolder] || []).map(s => map[s]).filter(Boolean);
+      const md = [
+        `# ${activeFolder} — Promptsbook Collection`,
+        `> Exported from https://aipromptbook.store/library/`,
+        ``,
+        ...fItems.map((p, i) => `## ${i + 1}. ${p.t} (${p.m})\n${p.d}\n\nLink: https://aipromptbook.store/prompt/${p.s}/\n`),
+      ].join('\n');
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `promptsbook-${activeFolder.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.md`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 300);
+      toast(`Exported ${fItems.length} prompts as Markdown!`);
     });
     document.getElementById('expLibBtn')?.addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(PBStore.exportAll(), null, 2)], { type: 'application/json' });

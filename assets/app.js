@@ -185,9 +185,12 @@
     const box = document.getElementById('cmdResults');
     if (!box) return;
     const data = await loadIndex();
-    const term = q.trim().toLowerCase();
-    const matches = term
-      ? data.filter(p => (p.t + ' ' + p.d + ' ' + p.c + ' ' + p.m + ' ' + (p.g || '')).toLowerCase().includes(term)).slice(0, 14)
+    const terms = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const matches = terms.length
+      ? data.filter(p => {
+          const hay = (p.t + ' ' + p.d + ' ' + p.c + ' ' + p.cn + ' ' + p.m + ' ' + (p.g || '')).toLowerCase();
+          return terms.every(tk => hay.includes(tk));
+        }).slice(0, 14)
       : data.slice(0, 10);
     if (!matches.length) {
       box.innerHTML = `<div style="padding:20px;text-align:center;color:var(--muted);font-size:14px">No featured prompt matched “${esc(q)}”. <a href="/vault/?q=${encodeURIComponent(q)}" style="color:var(--plum);font-weight:600">Search the 1,800+ Prompt Vault →</a></div>`;
@@ -289,7 +292,7 @@
     function renderExplore(reset = false) {
       if (reset) showLimit = 48;
       loadIndex().then(data => {
-        const q = (qInput?.value || '').trim().toLowerCase();
+        const qTerms = (qInput?.value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
         const cat = cSelect?.value || '';
         const model = mSelect?.value || '';
         const origin = oSelect?.value || '';
@@ -301,7 +304,10 @@
           if (model && p.m !== model) return false;
           if (origin && p.o !== origin) return false;
           if (onlySaved && !saved.includes(p.s)) return false;
-          if (q && !(p.t + ' ' + p.d + ' ' + p.cn + ' ' + p.m + ' ' + (p.g || '')).toLowerCase().includes(q)) return false;
+          if (qTerms.length) {
+            const hay = (p.t + ' ' + p.d + ' ' + p.cn + ' ' + p.m + ' ' + (p.g || '')).toLowerCase();
+            if (!qTerms.every(tk => hay.includes(tk))) return false;
+          }
           return true;
         });
 
