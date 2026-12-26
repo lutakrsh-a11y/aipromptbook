@@ -42,7 +42,6 @@ for (const f of htmlFiles) {
   else {
     const t = tMatch[1];
     if (titles.has(t) && rel !== '404.html') {
-      // Allow only slight duplication if community prompts share titles
       console.warn(`⚠️  Duplicate title: "${t}" (${titles.get(t)} & ${rel})`);
     } else {
       titles.set(t, rel);

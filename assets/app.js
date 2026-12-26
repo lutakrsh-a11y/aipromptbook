@@ -277,7 +277,7 @@
           <article class="prompt-card">
             <div class="card-art accent-${esc(p.a)}">
               <span class="art-model">${esc(p.m)}</span>
-              <span class="pill ${p.o === 'original' ? 'orig' : 'community'}">${p.o === 'original' ? 'Pro Original' : 'Open Source'}</span>
+              <span class="pill ${p.o === 'original' ? 'orig' : 'community'}">${p.o === 'original' ? 'Pro Full' : (p.dp ? 'Deep Prompt' : 'Ready')}</span>
             </div>
             <div class="card-body">
               <div class="card-top">
@@ -287,7 +287,7 @@
               <h3 class="card-title"><a href="/prompt/${esc(p.s)}/">${esc(p.t)}</a></h3>
               <p class="card-desc">${esc(p.d)}</p>
               <div class="card-foot">
-                <span class="card-meta">${esc(p.df || 'Beginner')}</span>
+                <span class="card-meta">${esc(p.df || 'Beginner')} · ${p.dp ? 'Full brief' : 'Quick'}</span>
                 <div class="card-btns">
                   <a class="btn-secondary btn-sm" href="/prompt/${esc(p.s)}/">Use prompt →</a>
                 </div>
@@ -338,18 +338,18 @@
       });
       const slice = filtered.slice(0, vLimit);
       if (vCount) vCount.textContent = `Showing ${slice.length} of ${filtered.length} open-source vault prompts`;
-      vaultGrid.innerHTML = slice.map(p => `
+      vaultGrid.innerHTML = slice.map((p, idx) => `
         <article class="prompt-card">
           <div class="card-body">
             <div class="card-top">
               <span class="pill model">${esc(p.model)}</span>
-              <span class="pill">${esc(p.cat.replace(/-/g, ' '))}</span>
+              <span class="pill ${p.deep ? 'orig' : ''}">${p.deep ? 'Deep Full' : esc(p.cat.replace(/-/g, ' '))}</span>
             </div>
             <h3 class="card-title">${esc(p.title)}</h3>
-            <pre class="spotlight-code" style="max-height:135px;margin-top:8px;font-size:12px">${esc(p.text)}</pre>
+            <pre class="spotlight-code" id="vp_${idx}" style="max-height:148px;margin-top:8px;font-size:12px">${esc(p.text)}</pre>
             <div class="card-foot">
-              <a class="card-meta" href="${esc(p.sourceUrl)}" target="_blank" rel="noopener nofollow">${esc(p.source)}</a>
-              <button class="btn-primary btn-sm" data-copy-raw="${esc(p.text)}">Copy</button>
+              <span class="card-meta">${esc(p.cat.replace(/-/g, ' '))} · ${esc(p.license || 'Open')}</span>
+              <button class="btn-primary btn-sm" type="button" data-copy-prompt="vp_${idx}">Copy full</button>
             </div>
           </div>
         </article>

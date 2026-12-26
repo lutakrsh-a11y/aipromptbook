@@ -1,13 +1,13 @@
 # Promptsbook — 2,350+ Free, Curated AI Prompts
 
 [![Live Site](https://img.shields.io/badge/Live-aipromptbook.store-4b245f?style=flat-square)](https://aipromptbook.store)
-[![Prompts](https://img.shields.io/badge/Prompts-2%2C351%2B-1b7f55?style=flat-square)](https://aipromptbook.store/explore/)
-[![Build](https://img.shields.io/badge/SSG-Zero%20Dependencies-blue?style=flat-square)](#quickstart)
-[![License](https://img.shields.io/badge/Content-CC0%20%26%20MIT%20Credits-informational?style=flat-square)](https://aipromptbook.store/sources/)
+[![Prompts](https://img.shields.io/badge/Prompts-4%2C009%2B-1b7f55?style=flat-square)](https://aipromptbook.store/explore/)
+[![Deep Briefs](https://img.shields.io/badge/Deep%20Full%20Briefs-2%2C478%2B-7b57d6?style=flat-square)](https://aipromptbook.store/explore/)
+[![SEO Pages](https://img.shields.io/badge/Sitemap%20URLs-1%2C271-blue?style=flat-square)](https://aipromptbook.store/sitemap.xml)
 
 A fast, clean, SEO-first static AI prompt library powering **[aipromptbook.store](https://aipromptbook.store)**.
 
-No logins, no popups, no paywalls — just **502 curated, Google-indexable prompt pages** + **1,849 extra searchable open-source Vault prompts** (**2,351+ total**), complete with an interactive `[placeholder]` live filler, one-click Copy, and direct launch links for ChatGPT, Claude, Perplexity, and Gemini.
+No logins, no popups, no paywalls — **1,233 curated, Google-indexable prompt pages** + **2,776 extra searchable Vault prompts** (**4,009+ total**, including **2,478+ DEEP full-length structured prompts** with Role, Goal, Target Audience, Rules, Output Format, and Verification criteria!).
 
 ![Promptsbook Social Preview](assets/og-image.png)
 

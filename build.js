@@ -42,6 +42,7 @@ for (const cat of categories) {
 
 const origCount = prompts.filter(p => p.origin === 'original').length;
 const commCount = prompts.length - origCount;
+const deepCount = prompts.filter(p => (p.text || '').length >= 900).length + vault.filter(v => v.deep).length;
 const grandTotal = prompts.length + vault.length;
 
 function esc(s = '') {
@@ -236,10 +237,11 @@ function layout({
 }
 
 function promptCardHtml(p) {
+  const isDeep = (p.text || '').length >= 900;
   return `<article class="prompt-card">
   <div class="card-art accent-${esc(p.accent)}">
     <span class="art-model">${esc(p.model)}</span>
-    <span class="pill ${p.origin === 'original' ? 'orig' : 'community'}">${p.origin === 'original' ? 'Pro Original' : 'Open Source'}</span>
+    <span class="pill ${p.origin === 'original' ? 'orig' : 'community'}">${p.origin === 'original' ? 'Pro Full' : (isDeep ? 'Deep Prompt' : 'Ready')}</span>
   </div>
   <div class="card-body">
     <div class="card-top">
@@ -249,7 +251,7 @@ function promptCardHtml(p) {
     <h3 class="card-title"><a href="/prompt/${esc(p.slug)}/">${esc(p.title)}</a></h3>
     <p class="card-desc">${esc(p.desc)}</p>
     <div class="card-foot">
-      <span class="card-meta">${esc(p.difficulty || 'Beginner')} · ${esc(p.author || 'Promptsbook')}</span>
+      <span class="card-meta">${esc(p.difficulty || 'Beginner')} · ${isDeep ? 'Full brief' : 'Quick'}</span>
       <div class="card-btns">
         <a class="btn-secondary btn-sm" href="/prompt/${esc(p.slug)}/">Use prompt →</a>
       </div>
@@ -304,9 +306,9 @@ const homeBody = `
         <button class="btn-primary" type="submit">Search prompts →</button>
       </form>
       <div class="hero-stats">
-        <div class="stat"><strong>${prompts.length}</strong><span>Curated SEO Prompts</span></div>
-        <div class="stat"><strong>${vault.length.toLocaleString()}+</strong><span>Open-Source Vault</span></div>
-        <div class="stat"><strong>${categories.length}</strong><span>Categories</span></div>
+        <div class="stat"><strong>${grandTotal.toLocaleString()}+</strong><span>Total AI Prompts</span></div>
+        <div class="stat"><strong>${deepCount.toLocaleString()}+</strong><span>Full Deep Briefs</span></div>
+        <div class="stat"><strong>${prompts.length.toLocaleString()}</strong><span>SEO Prompt Pages</span></div>
         <div class="stat"><strong>100% Free</strong><span>No Sign-Up Needed</span></div>
       </div>
     </div>
@@ -432,7 +434,7 @@ const homeBody = `
 `;
 
 writePage('index.html', layout({
-  title: 'Promptsbook — 2,350+ Free AI Prompts for ChatGPT, Claude, Gemini & Midjourney',
+  title: `Promptsbook — ${grandTotal.toLocaleString()}+ Free AI Prompts for ChatGPT, Claude, Gemini & Midjourney`,
   description: `Discover, customize with live variables, and copy ${grandTotal.toLocaleString()}+ tested AI prompts across 12 categories for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.`,
   canonicalPath: '/',
   body: homeBody,
@@ -516,7 +518,7 @@ const vaultBody = `
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Open-Source Vault</span></nav>
     <span class="kicker">Bonus Search Index</span>
     <h1>The ${vault.length.toLocaleString()}+ Open-Source Prompt Vault</h1>
-    <p>Instantly search and copy additional vetted, family-safe community prompts sourced from CC0-1.0 and MIT GitHub libraries. Proper open-source credits are linked on every card and on our <a href="/sources/" style="color:var(--plum);font-weight:600">Sources page</a>.</p>
+    <p>Search and copy additional vetted, family-safe community prompts hosted directly on Promptsbook. Full license credits are maintained on our <a href="/sources/" style="color:var(--plum);font-weight:600">Sources page</a>.</p>
   </div>
 </section>
 <section class="section">
@@ -631,8 +633,17 @@ for (const t of tools) {
   addUrl(`/tool/${t.slug}/`, '0.85', 'weekly');
 }
 
-// 6) 502 Individual Prompt SEO Pages
+// 6) Individual Prompt SEO Pages (guarantee 100% unique <title> tags!)
+const usedTitles = new Set();
 for (const p of prompts) {
+  let seoPromptTitle = `${p.title} — ${p.model} Prompt`;
+  if (usedTitles.has(seoPromptTitle.toLowerCase())) {
+    seoPromptTitle = `${p.title} (${p.catShort}) — ${p.model} Prompt`;
+  }
+  if (usedTitles.has(seoPromptTitle.toLowerCase())) {
+    seoPromptTitle = `${p.title} (${p.slug.split('-').pop().toUpperCase()}) — ${p.model} Prompt`;
+  }
+  usedTitles.add(seoPromptTitle.toLowerCase());
   const related = prompts
     .filter(x => x.cat === p.cat && x.slug !== p.slug)
     .slice(0, 6);
@@ -685,8 +696,8 @@ for (const p of prompts) {
         ${p.tip ? `<div class="tip-callout"><strong>Pro Usage Tip</strong>${esc(p.tip)}</div>` : ''}
 
         ${!isOriginal && p.source ? `
-          <div class="source-callout">
-            Source attribution: Curated from <a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--plum);font-weight:600">${esc(p.source)}</a> under the <strong>${esc(p.license || 'Open Source')}</strong> license. Filtered and formatted by Promptsbook for clarity and safety.
+          <div class="source-callout" style="font-size:12px;padding:9px 14px;opacity:.85">
+            License: <strong>${esc(p.license || 'Open Source')}</strong> · Hosted on Promptsbook · <a href="/sources/" style="color:var(--muted)">Attribution &amp; credits</a>
           </div>
         ` : ''}
 
@@ -741,7 +752,7 @@ for (const p of prompts) {
   </section>`;
 
   writePage(`prompt/${p.slug}/index.html`, layout({
-    title: `${p.title} — ${p.model} Prompt`,
+    title: seoPromptTitle,
     description: `${p.desc} Copy-ready ${p.model} prompt for ${p.catName} with customizable placeholders.`,
     canonicalPath: `/prompt/${p.slug}/`,
     nav: 'explore',
@@ -912,16 +923,18 @@ writePage('sources/index.html', layout({
     <div class="container prose">
       <h2>Libraries integrated into Promptsbook</h2>
       <ul>
-        <li><strong><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener">f/prompts.chat</a></strong> (f.k.a. Awesome ChatGPT Prompts) — 181k+ stars. Prompt data dedicated to the public domain under <strong>CC0-1.0</strong>.</li>
-        <li><strong><a href="https://github.com/AgriciDaniel/claude-prompts" target="_blank" rel="noopener">AgriciDaniel/claude-prompts</a></strong> — 2,500+ curated image, video, and text prompts under the <strong>MIT License</strong>.</li>
-        <li><strong><a href="https://github.com/SoraEase/sora-prompt" target="_blank" rel="noopener">SoraEase/sora-prompt</a></strong> — Cinematic Sora text-to-video examples under <strong>CC0-1.0</strong>.</li>
+        <li><strong><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener">f/prompts.chat</a></strong> — <strong>CC0-1.0</strong> Public Domain.</li>
+        <li><strong><a href="https://github.com/aj-geddes/useful-ai-prompts" target="_blank" rel="noopener">aj-geddes/useful-ai-prompts</a></strong> — Full XML/Role structured prompts under the <strong>MIT License</strong>.</li>
+        <li><strong><a href="https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection" target="_blank" rel="noopener">AICMO/AiCMO-Marketing-Prompt-Collection</a></strong> — Full agency marketing playbooks under <strong>Apache-2.0</strong>.</li>
+        <li><strong><a href="https://github.com/AgriciDaniel/claude-prompts" target="_blank" rel="noopener">AgriciDaniel/claude-prompts</a></strong> — Visual, design, and video prompts under the <strong>MIT License</strong>.</li>
+        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts" target="_blank" rel="noopener">YouMind-OpenLab/awesome-nano-banana-pro-prompts</a></strong> — Gemini image prompts under <strong>CC BY 4.0</strong>.</li>
+        <li><strong><a href="https://github.com/SoraEase/sora-prompt" target="_blank" rel="noopener">SoraEase/sora-prompt</a></strong> — Cinematic Sora text-to-video prompts under <strong>CC0-1.0</strong>.</li>
       </ul>
-      <h2>More awesome GitHub prompt repositories worth exploring</h2>
+      <h2>Further reading &amp; open references</h2>
       <ul>
-        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts" target="_blank" rel="noopener">YouMind-OpenLab/awesome-nano-banana-pro-prompts</a></strong> — 10,000+ Gemini image prompts (CC BY 4.0).</li>
-        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-gpt-image-2" target="_blank" rel="noopener">YouMind-OpenLab/awesome-gpt-image-2</a></strong> — 2,000+ GPT Image prompts.</li>
-        <li><strong><a href="https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection" target="_blank" rel="noopener">AICMO/AiCMO-Marketing-Prompt-Collection</a></strong> — Full marketing prompt suite (Apache-2.0).</li>
-        <li><strong><a href="https://github.com/0xeb/TheBigPromptLibrary" target="_blank" rel="noopener">0xeb/TheBigPromptLibrary</a></strong> — Large open prompt &amp; instruction library (MIT).</li>
+        <li><strong><a href="https://github.com/promptslab/awesome-prompt-engineering" target="_blank" rel="noopener">promptslab/awesome-prompt-engineering</a></strong> — Curated prompt-engineering papers, tools, and guides.</li>
+        <li><strong><a href="https://github.com/DepressionCenter/AI-prompt-database" target="_blank" rel="noopener">DepressionCenter/AI-prompt-database</a></strong> — Real-world academic examples from the University of Michigan (GPL-3.0).</li>
+        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-gpt-image-2" target="_blank" rel="noopener">YouMind-OpenLab/awesome-gpt-image-2</a></strong> — GPT Image prompt gallery.</li>
       </ul>
       <h2>How we curate</h2>
       <p>Before any external prompt appears in Promptsbook, our pipeline removes duplicates, excludes NSFW or unsafe/jailbreak material, filters non-English fragments, normalizes placeholder syntax to <code>[bracketed fields]</code>, and preserves credit links back to the upstream repository.</p>
@@ -1076,6 +1089,7 @@ const compactIndex = prompts.map(p => ({
   m: p.model,
   a: p.accent,
   o: p.origin,
+  dp: (p.text || '').length >= 900 ? 1 : 0,
   df: p.difficulty || 'Beginner',
   g: (p.tags || []).join(' '),
 }));
