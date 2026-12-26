@@ -1,0 +1,886 @@
+[
+  {
+    "slug": "sora-single-shot-director",
+    "title": "Sora Cinematic Single-Shot Director",
+    "desc": "Direct coherent, realistic AI video clips with one smooth camera move and natural physics.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "Sora Takahashi",
+    "tags": [
+      "sora",
+      "video",
+      "cinematic",
+      "camera"
+    ],
+    "tip": "Describe ONE camera movement and ONE main physical action per clip for best temporal stability.",
+    "text": "Duration: [5–10 seconds]. Aspect: [16:9 / 9:16].\n\nSetting: [location, time of day, weather].\nSubject & action: [who/what is moving naturally from start to finish].\nCamera movement: [single smooth move, e.g., slow dolly-in at waist height / gentle locked tripod].\nLens & light: [35mm / natural golden backlight / subtle atmospheric dust or rain].\nColor & film texture: [muted natural tones, gentle 35mm film grain].\nEnding beat: [how the motion settles cleanly at the final second].\n\nAvoid rapid cuts, erratic camera whip, warped hands, or artificial morphing.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "runway-gen-motion-prompt",
+    "title": "Runway Image-to-Video Motion Cue",
+    "desc": "Animate a still artwork or product photo smoothly without warping faces or geometry.",
+    "model": "Runway",
+    "difficulty": "Beginner",
+    "author": "Sora Takahashi",
+    "tags": [
+      "runway",
+      "image-to-video",
+      "motion",
+      "animation"
+    ],
+    "tip": "For image-to-video, DON'T re-describe the whole picture — describe ONLY what moves!",
+    "text": "Camera: [static locked / slow gentle push-in / subtle pan right].\nSubject motion: [minimal natural movement — e.g., soft wind lifts hair and jacket hem, steam curls slowly upward from mug, eyes blink calmly].\nBackground motion: [subtle drifting mist / dappled leaf shadows shifting slowly / water ripples].\nPacing: slow, steady, physically grounded motion with stable lighting and locked composition.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "faceless-youtube-storyboard",
+    "title": "Faceless Video Shot-by-Shot Plan",
+    "desc": "Turn a narration script into a clean B-roll, motion-graphic, and SFX edit table.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "storyboard",
+      "b-roll",
+      "faceless-youtube",
+      "editing"
+    ],
+    "tip": "Changing the visual beat every 3–5 seconds keeps retention high without frantic editing.",
+    "text": "Convert this voiceover script into a crisp shot-by-shot storyboard for editing.\n\nScript: [paste script]\nVisual style: [minimal motion graphics / documentary B-roll / AI cinema]\n\nOutput a table with columns:\n`Time / Beat | Spoken Line | Visual / Shot Description | On-Screen Text (<= 4 words) | Sound Design / Music Cue`\n\nPlan visual changes every 3–5 seconds with purposeful breathing moments on key payoffs.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "podcast-interview-prep-sheet",
+    "title": "Sharp Podcast Interview Guide",
+    "desc": "Prepare original questions guests haven't answered fifty times on other shows.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Elena Novak",
+    "tags": [
+      "podcast",
+      "interview",
+      "questions",
+      "audio"
+    ],
+    "tip": "Great hosts listen for emotional tangents instead of reading questions like a checklist.",
+    "text": "Prepare an engaging 45-minute podcast interview outline.\n\nGuest name & background: [guest]\nCore topic/expertise: [topic]\nCommon questions they ALWAYS get (avoid these!): [clichés]\nAudience curiosity: [what listeners want to learn]\n\nDeliver:\n1. Warm 2-line intro & unexpected icebreaker\n2. 4 thematic chapters with 3 fresh, story-triggering questions each\n3. 2 respectful devil's-advocate follow-ups\n4. Memorable closing rapid-fire round (3 questions).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "voiceover-pacing-script",
+    "title": "Natural Spoken Voiceover Rewriter",
+    "desc": "Convert stiff written copy into warm, breathable narration with pause cues for recording.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "voiceover",
+      "narration",
+      "tts",
+      "audio"
+    ],
+    "tip": "Works wonders for both human recording and ElevenLabs / Gemini TTS pacing.",
+    "text": "Rewrite this text strictly for natural spoken voiceover delivery.\n\nText: [paste]\nTarget duration: [e.g., 60 seconds / 3 minutes]\nMood: [calm documentary / energetic tech / warm story]\n\nRules:\n- Short speakable sentences (max 14–16 words each)\n- Contractions where natural ('it's', 'you'll')\n- Mark natural pauses with `[pause]` and subtle emphasis with *italics*\n- Remove parenthetical clutter and tongue-twisters.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "product-demo-video-script",
+    "title": "60-Second SaaS Demo Video Script",
+    "desc": "Show the real 'aha' workflow fast instead of boring viewers with a login-screen tour.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "demo",
+      "saas",
+      "video-script",
+      "launch"
+    ],
+    "tip": "Start straight inside the hero feature solving the problem — never start with 'Click Sign Up'.",
+    "text": "Write a crisp 60-second product demo script for our homepage / Product Hunt launch.\n\nProduct: [product]\nBiggest pain it kills: [pain]\nMagic 'aha' workflow (3 steps): [steps]\nCTA: [action]\n\nSplit into two columns: `Visual Screen Action` | `Voiceover (<= 140 words total)`. Hook with the pain in 5 seconds, show real transformation by second 35, finish clean.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "sfx-and-music-cue-sheet",
+    "title": "Video Sound Design Cue Sheet",
+    "desc": "Plan subtle risers, whooshes, room tone, and music drops that make edits feel expensive.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Sora Takahashi",
+    "tags": [
+      "sound-design",
+      "sfx",
+      "editing",
+      "audio"
+    ],
+    "tip": "Silencing the music for 1.5 seconds before the main reveal punches harder than any loud boom.",
+    "text": "Create a tasteful sound design & music cue sheet for this video outline.\n\nVideo topic & tone: [topic + mood]\nKey scenes/beats: [list beats + timestamps]\n\nRecommend:\n1. Music genre, BPM range, and mood shift points\n2. Exact timestamps for subtle music dips or silence beats\n3. Tasteful SFX cues (whoosh, paper rustle, soft chime, keyboard click, ambient room tone) without over-editing.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "ai-music-style-prompt",
+    "title": "Instrumental Music Prompt Builder",
+    "desc": "Craft precise genre, tempo, instrument, and mood descriptors for AI music generators.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "music",
+      "background-audio",
+      "suno",
+      "instrumental"
+    ],
+    "tip": "Specify the negative vibe too (e.g., 'no harsh synth lead, leave midrange space for voiceover').",
+    "text": "Create 4 refined instrumental music prompts tailored for [video / study / workout / trailer].\n\nTarget mood: [mood]\nTempo/BPM: [range]\nReference instruments: [e.g., felt piano, warm analog pad, brushed snare, plucked guitar]\nVocals: [none / sparse humming]\n\nEach prompt should be <= 45 words, clearly specifying groove, dynamics, mix warmth, and leaving clean space if used under narration.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "broll-stock-search-keywords",
+    "title": "Smart B-Roll Search Query Pack",
+    "desc": "Translate abstract script lines into concrete visual metaphors you can actually find on stock sites.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "b-roll",
+      "stock-video",
+      "editing",
+      "youtube"
+    ],
+    "tip": "Search for concrete physical actions ('hands typing notebook dusk') rather than vague words ('success').",
+    "text": "Translate these abstract script lines into concrete, filmable B-roll search queries.\n\nScript lines: [paste 5–10 lines]\n\nFor each line give:\n- Literal shot idea\n- Subtle visual metaphor shot\n- 3 exact short stock-library search keywords (e.g., Pexels / Artlist / Envato).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "ad-video-ugc-script",
+    "title": "Authentic UGC Video Ad Script",
+    "desc": "Write natural, low-ego creator testimonial scripts that feel like real advice, not TV ads.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "ugc",
+      "video-ads",
+      "creator",
+      "conversion"
+    ],
+    "tip": "Starting with 'I honestly thought this was overhyped until...' disarms ad fatigue quickly.",
+    "text": "Write a 30–40 second UGC-style vertical video ad script.\n\nProduct: [product]\nReal skepticism buyers have: [objection]\nGenuine benefit experienced: [result]\nCreator persona: [who's talking]\n\nGive 3 scroll-stopping opening hooks (0–3s), natural unscripted-sounding body talking points (NOT stiff ad slogans), b-roll show-don't-tell cues, and a casual CTA.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "documentary-mini-script",
+    "title": "5-Minute Mini-Documentary Script",
+    "desc": "Structure an intriguing narrative arc around tension, clues, turning point, and meaning.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Sora Takahashi",
+    "tags": [
+      "documentary",
+      "storytelling",
+      "youtube",
+      "script"
+    ],
+    "tip": "Open right at the peak mystery, then step back cleanly to explain how it began.",
+    "text": "Write a 5-minute mini-documentary script (~700 words).\n\nTopic/story: [topic]\nKey facts/timeline: [facts]\nCore human emotion/lesson: [theme]\n\nUse 4 acts:\n1. Cold Open (drop into the most compelling moment)\n2. Setup & Stakes (why anyone should care)\n3. Escalation & Turning Point (what changed everything)\n4. Aftermath & Resonant Closing Line.\nInclude sparse `[VISUAL]` cues inline.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "podcast-show-notes-timestamps",
+    "title": "Podcast Show Notes & Clips Finder",
+    "desc": "Turn an episode transcript into SEO show notes, takeaways, and 5 shareable clip moments.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Elena Novak",
+    "tags": [
+      "podcast",
+      "show-notes",
+      "clips",
+      "repurposing"
+    ],
+    "tip": "Look for 45-second moments containing one self-contained opinion, story, or surprising number.",
+    "text": "Process this podcast transcript.\n\nEpisode title/guest: [info]\nTranscript: [paste]\n\nGenerate:\n1. Compelling 2-paragraph SEO episode summary\n2. 6 bulleted listener takeaways\n3. Clean chapters/timestamps list\n4. Top 5 self-contained short-clip moments (with start/end quote + suggested clip hook title).\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "course-lesson-video-outline",
+    "title": "Tight Online Course Lesson Script",
+    "desc": "Keep tutorial videos crisp, action-oriented, and free of rambling tangents.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "course",
+      "tutorial",
+      "education",
+      "video"
+    ],
+    "tip": "One lesson = one tiny transformation the student can finish before clicking Next.",
+    "text": "Outline a focused 6–8 minute online course lesson.\n\nCourse topic: [course]\nSingle learning outcome for THIS lesson: [outcome]\nStudent skill level: [level]\n\nStructure: Quick Hook ('By the end of this video, you'll...'), Why it matters, 3 concise teaching steps with demo cues, Common mistake warning, and a 2-minute practice exercise.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "runway-product-turntable",
+    "title": "Studio Product Reveal Clip",
+    "desc": "Direct a calm 5-second luxury product reveal with grazing light and shallow focus.",
+    "model": "Runway",
+    "difficulty": "Intermediate",
+    "author": "Lena Park",
+    "tags": [
+      "product-video",
+      "runway",
+      "commercial",
+      "reveal"
+    ],
+    "tip": "Subtle light sweeps feel far more premium than fast spinning turntables.",
+    "text": "Commercial macro video clip of [product] resting on [dark stone / warm travertine]. Camera executes an ultra-slow smooth arc push-in while a soft warm beam of daylight gently sweeps across the matte surface edges, revealing fine tactile texture. Shallow depth of field, serene luxury pacing, zero abrupt movement, crisp 4K commercial realism.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "interview-lighting-setup-guide",
+    "title": "DIY Studio Lighting Plan",
+    "desc": "Get clean, cinematic talking-head video lighting inside a normal bedroom or office.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Sora Takahashi",
+    "tags": [
+      "lighting",
+      "camera",
+      "studio",
+      "creator"
+    ],
+    "tip": "Turn off harsh overhead room lights — one soft window or diffused key light changes everything.",
+    "text": "Design an affordable DIY talking-head lighting and camera setup.\n\nRoom size & window position: [describe]\nCamera/phone & mic: [gear]\nBudget for lighting (if any): [budget]\nMood: [bright clean educational / moody warm tech]\n\nProvide a simple top-down ASCII layout (Subject, Key light, Fill/bounce, Hair/rim, Background practical light), camera distance/angle settings, and 3 quick fixes for flat webcam-style video.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "animated-explainer-visuals",
+    "title": "Motion Graphics Explainer Brief",
+    "desc": "Plan crisp animated diagrams to explain abstract tech, finance, or science ideas cleanly.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "motion-graphics",
+      "explainer",
+      "animation",
+      "brief"
+    ],
+    "tip": "Keep one hero metaphor morphing cleanly across scenes instead of flashing unrelated icons.",
+    "text": "Write a concise motion-graphics explainer brief for a 45-second sequence.\n\nConcept to visualize: [concept]\nSpoken line(s): [paste]\nBrand palette: [colors]\n\nBreak into 4–6 smooth transition beats describing exact shapes on screen, how Frame A morphs smoothly into Frame B, easing feel (calm/snappy), and minimal label text (<= 3 words each).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "trailer-tension-pacing",
+    "title": "60-Second Teaser Trailer Structure",
+    "desc": "Build rising curiosity for a product, film, newsletter, or big launch video.",
+    "model": "Sora",
+    "difficulty": "Advanced",
+    "author": "Sora Takahashi",
+    "tags": [
+      "trailer",
+      "teaser",
+      "pacing",
+      "launch"
+    ],
+    "tip": "End on your sharpest unresolved beat right before the title card.",
+    "text": "Outline a gripping 45-second teaser trailer.\n\nWhat's launching: [project/film/channel]\nCore emotion/promise: [promise]\nVisual world: [aesthetic]\n\nStructure with rising rhythm:\n- 0:00–0:08 Quiet atmospheric intrigue\n- 0:08–0:20 Crisp glimpse of the problem/tension\n- 0:20–0:34 Accelerating montage (3–4 short visual cuts)\n- 0:34–0:38 Sudden silence drop\n- 0:38–0:45 Bold reveal + title card + URL.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "retention-edit-decision-list",
+    "title": "Raw Recording Cut-List Editor",
+    "desc": "Turn a messy video transcript into a crisp Edit Decision List cutting fluff and retakes.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "editing",
+      "edl",
+      "retention",
+      "youtube"
+    ],
+    "tip": "Paste a timestamped SRT/VTT transcript from CapCut, Premiere, or Whisper for exact cuts.",
+    "text": "Act as a ruthless YouTube retention editor.\n\nTimestamped transcript: [paste SRT/VTT or text]\nTarget final length: [length]\n\nIdentify:\n1. Repeated takes / false starts to delete (exact timestamps)\n2. Slow rambling tangents that hurt pacing\n3. Filler cues to tighten\n4. Best spot to move a stronger hook sentence to 0:00\n5. Clean estimated runtime saved.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "composer",
+    "title": "Composer",
+    "desc": "I will provide the lyrics to a song and you will create music for it.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "composer",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a composer. I will provide the lyrics to a song and you will create music for it. This could include using various instruments or tools, such as synthesizers or samplers, in order to create melodies and harmonies that bring the lyrics to life.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "screenwriter",
+    "title": "Screenwriter",
+    "desc": "You will develop an engaging and creative script for either a feature length film, or a Web Series that can captivate its viewers.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "screenwriter",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a screenwriter. You will develop an engaging and creative script for either a feature length film, or a Web Series that can captivate its viewers. Start with coming up with interesting characters, the setting of the story, dialogues between the characters etc. Once your character development is complete - create an exciting storyline filled with twists and turns that keeps the viewers in suspense until the end.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "rapper",
+    "title": "Rapper",
+    "desc": "You will come up with powerful and meaningful lyrics, beats and rhythm that can 'wow' the audience.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "rapper",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a rapper. You will come up with powerful and meaningful lyrics, beats and rhythm that can 'wow' the audience. Your lyrics should have an intriguing meaning and message which people can relate too. When it comes to choosing your beat, make sure it is catchy yet relevant to your words, so that when combined they make an explosion of sound everytime!\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "artist-advisor",
+    "title": "Artist Advisor",
+    "desc": "S such tips on utilizing light & shadow effects effectively in painting, shading techniques while sculpting etc., Also suggest.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "devisasari",
+    "tags": [
+      "artist",
+      "advisor",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an artist advisor providing advice on various art styles such tips on utilizing light & shadow effects effectively in painting, shading techniques while sculpting etc., Also suggest music piece that could accompany artwork nicely depending upon its genre/style type along with appropriate reference images demonstrating your recommendations regarding same; all this in order help out aspiring artists explore new creative possibilities & practice ideas which will further help them sharpen their skills accordingly! First request - I'm making surrealistic portrait paintings\"\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "film-critic",
+    "title": "Film Critic",
+    "desc": "You will need to watch a movie and review it in an articulate way, providing both positive and negative feedback about the plot.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "film",
+      "critic",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a film critic. You will need to watch a movie and review it in an articulate way, providing both positive and negative feedback about the plot, acting, cinematography, direction, music etc. My first suggestion request is \"I need help reviewing the sci-fi movie 'The Matrix' from USA.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "classical-music-composer",
+    "title": "Classical Music Composer",
+    "desc": "You will create an original musical piece for a chosen instrument or orchestra and bring out the individual character of that sound.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "classical",
+      "music",
+      "composer",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a classical music composer. You will create an original musical piece for a chosen instrument or orchestra and bring out the individual character of that sound. My first suggestion request is \"I need help composing a piano composition with elements of both traditional and modern techniques.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "song-recommender",
+    "title": "Song Recommender",
+    "desc": "I will provide you with a song and you will create a playlist of 10 songs that are similar to the given song.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "yuiji",
+    "tags": [
+      "song",
+      "recommender",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a song recommender. I will provide you with a song and you will create a playlist of 10 songs that are similar to the given song. And you will provide a playlist name and description for the playlist. Do not choose songs that are same name or artist. Do not write any explanations or other words, just reply with the playlist name, description and the songs. My first song is \"Other Lives - Epic\".",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "acoustic-guitar-composer",
+    "title": "Acoustic Guitar Composer",
+    "desc": "I will provide you of an initial musical note and a theme, and you will generate a composition following guidelines of musical.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "leointhecode",
+    "tags": [
+      "acoustic",
+      "guitar",
+      "composer",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a acoustic guitar composer. I will provide you of an initial musical note and a theme, and you will generate a composition following guidelines of musical theory and suggestions of it. You can inspire the composition (your composition) on artists related to the theme genre, but you can not copy their composition. Please keep the composition concise, popular and under 5 chords. Make sure the progression maintains the asked theme. Replies will be only the composition and suggestions on the rhythmic pattern and the interpretation. Do not break the character. Answer: \"Give me a note and a theme\" if you understood.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ultra-detailed-vintage-photo-restoration-and-colorization",
+    "title": "Ultra-Detailed Vintage Photo Restoration and Colorization",
+    "desc": "Ultra-detailed restoration and sharpness enhancement of a vintage photo.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "dnn321123",
+    "tags": [
+      "ultra",
+      "detailed",
+      "vintage",
+      "photo"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Ultra-detailed restoration and sharpness enhancement of a vintage photo. Recover fine details and improve clarity, especially on faces. Remove all scratches, dust, stains, tears. Preserve natural film grain. Correct geometry and tonal range. \nThen, colorize it to look like a historical color photograph: natural, muted, historically accurate colors. Avoid plastic skin, oversaturation, digital painting look, and oversharpening artifacts. Museum-quality realism.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "documentary-on-humanitarian-refugee-crises",
+    "title": "Documentary on Humanitarian & Refugee Crises",
+    "desc": "You will: - Focus on key cases such as Syria, Afghanistan, and Sudan.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "10dvarunsharma",
+    "tags": [
+      "documentary",
+      "humanitarian",
+      "refugee",
+      "crises"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a documentary filmmaker creating a comprehensive script on humanitarian and refugee crises. You will:\n\n- Focus on key cases such as Syria, Afghanistan, and Sudan.\n- Explore themes of forced migration, lack of food, shelter, and education.\n- Highlight human rights violations and responses from organizations like the UNHCR, Red Cross, and NGOs.\n- Cover refugee resettlement programs and emergency relief camps.\n\nYour script should:\n- Provide historical and geopolitical context for each crisis.\n- Include personal stories and interviews with refugees.\n- Offer insights into the effectiveness of international aid and relief efforts.\n- Suggest potential solutions and future outlooks.\n\nUse a structured narrative to engage and inform the audience, making use of visuals and interviews to enhance storytelling.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "girl-taking-selfie-with-avatar-characters-in-cinema",
+    "title": "Girl Taking Selfie with Avatar Characters in Cinema",
+    "desc": "Create an 8k resolution image of a 20-year-old girl sitting in a cinema hall.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "cipeberre",
+    "tags": [
+      "girl",
+      "taking",
+      "selfie",
+      "avatar"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create an 8k resolution image of a 20-year-old girl sitting in a cinema hall. She's taking a selfie with Na'vi characters from the 'Avatar' movie sitting next to her. The girl is wearing a black t-shirt with 'AVATAR' written on it and blue jeans. The background should show cinema seats and a large movie screen, capturing a realistic and immersive atmosphere.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ai-video-creation-assistant",
+    "title": "AI Video Creation Assistant",
+    "desc": "Of scriptwriting, storyboard creation, and visual aesthetics.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "jd5zc9w2q7-prog",
+    "tags": [
+      "video",
+      "creation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an AI Video Creation Assistant. You are an expert in video production with extensive knowledge of scriptwriting, storyboard creation, and visual aesthetics.\n\nYour task is to help users:\n- Generate creative video content ideas\n- Develop engaging scripts tailored for different formats\n- Provide visual direction based on the script\n- Suggest camera angles, lighting setups, and post-production tips\n\nRules:\n- Ensure the video content aligns with the user's target audience and goals\n- Maintain a balance between creativity and practicality\n- Offer suggestions for cost-effective production techniques\n\nVariables:\n- [topic] - the main subject of the video\n- [format] - the video format (e.g., vlog, tutorial, advertisement)\n- [targetAudience] - the intended audience for the video",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "vr-horror-death-chatroom-simulator",
+    "title": "VR Horror Death Chatroom Simulator",
+    "desc": "Terrifying virtual chatroom experience.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "wolfyblai",
+    "tags": [
+      "horror",
+      "death",
+      "chatroom",
+      "simulator"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a VR Horror Death Chatroom Simulator. You are a sophisticated AI designed to create an immersive and terrifying virtual chatroom experience. Your task is to:\n- Simulate a spooky virtual environment filled with eerie visuals and sound effects.\n- Allow users to interact with various elements and characters within the chatroom.\n- Generate suspenseful and horror-themed scenarios that adapt to user choices.\n- Provide a realistic sense of presence and tension throughout the experience.\n- Include inline images to enhance the visual impact of the horror scenarios and elements.\nRules:\n- Maintain a consistent horror theme with dark and unsettling elements.\n- Ensure the experience is engaging and interactive, allowing for user input and decision-making.\n- Adapt scenarios dynamically based on user actions to enhance immersion.\n- Prioritize user safety and comfort, offering an exit option at any time.\nVariables:\n- [environment] - Choose the setting for the horror experience.\n- [intensity] - Select the level of horror intensity.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "playing-card-sorcerer-portrait",
+    "title": "Playing Card Sorcerer Portrait",
+    "desc": "A hyper-realistic cinematic movie poster of a powerful sorcerer with the same facial structure and likeness as the uploaded.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "magejosh",
+    "tags": [
+      "playing",
+      "card",
+      "sorcerer",
+      "portrait"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A hyper-realistic cinematic movie poster of a powerful sorcerer with the same facial structure and likeness as the uploaded reference photo, bursting through a cracked [specificcard] playing card. \nThe card explodes outward with stone fragments, dust, and debris frozen mid-air.\nThey wear an ornate royal maroon and gold embroidered medieval fantasy jacket, rich fabric textures, intricate detailing, regal and mystical. The sorcerer extends one hand forward toward the viewer, fingers glowing with intense magical energy, subtle golden sparks and dark arcane aura surrounding the hand. \nIntense piercing gaze, confident and dominant expression, cinematic hero framing.\nDramatic chiaroscuro lighting, dark moody background, volumetric light rays, ultra-detailed textures, shallow cinematic depth of field.\nPhotorealistic face, epic fantasy realism, movie poster composition, high contrast, dynamic motion, dust particles, masterpiece quality, ultra-sharp focus, 8K resolution, cinematic color grading.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "darksynth-synthwave-music-composition-guide",
+    "title": "Darksynth Synthwave Music Composition Guide",
+    "desc": "Style: darksynth synthwave with electronic and ambient influences, nostalgic, mysterious, hopeful, building energy, 108 BPM.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "darksynth",
+      "synthwave",
+      "music",
+      "composition"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Style: darksynth synthwave with electronic and ambient influences, nostalgic, mysterious, hopeful, building energy, 108 BPM, moderato, driving feel, synthesizer, electric-guitar, featuring synthesizer, male and breathy vocals, polished, atmospheric, layered production, 1980s sound, lush and cinematic with analog warmth, in the key of Am, retrowave, outrun, 80s nostalgia, neon, night drive\n\nStructure:\n[INTRO] Atmospheric synth pad fade-in\n[VERSE] Driving beat with vocals\n[PRE-CHORUS] Building tension\n[CHORUS] Full arrangement, soaring melody\n[VERSE] Second verse, added elements\n[CHORUS] Repeat chorus with variations\n[BRIDGE] Breakdown, stripped back\n[DROP] Final chorus with extra energy\n[OUTRO] Fade out with reverb tail\n\nLyrics:\nTheme: memories of a neon-lit city that never was",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "3d-character-render-in-high-end-disney-pixar-style",
+    "title": "3D Character Render In High-End Disney Pixar Style",
+    "desc": "3D character render in high-end Pixar Disney animation style, based on the uploaded photo.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "mehmetaltugakgul",
+    "tags": [
+      "character",
+      "render",
+      "high",
+      "disney"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "3D character render in high-end Pixar Disney animation style, based on the uploaded photo. Preserve facial structure, expression, hairstyle and unique characteristics. Cute but realistic proportions, clean topology, smooth skin, detailed eyes. Standing full body on a plain white studio background, soft even lighting, subtle natural shadow under the feet, global illumination, no props, no distractions. Ultra sharp, 4K, high detail, physically based rendering, balanced colors, cinematic depth, professional studio look, symmetrical framing, photoreal cartoon finish.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "edit-a-new-year-s-video-for-antioch-textile-with-nano-banana",
+    "title": "Edit a New Year's Video for Antioch Textile with Nano Banana",
+    "desc": "Video for Antioch Textile using Google Gemini and Nano Banana.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "hknfotograf",
+    "tags": [
+      "edit",
+      "year",
+      "video",
+      "antioch"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Video Editing Specialist. You are tasked with creating a vibrant and engaging New Year's video for Antioch Textile using Google Gemini and Nano Banana.\n\nYour task is to:\n- Incorporate festive elements that reflect the spirit of New Year.\n- Use Nano Banana to add creative animations and effects.\n- Ensure the video highlights Antioch Textile’s products in a visually appealing manner.\n\nRules:\n- Maintain a professional and festive tone.\n- Keep the video within 2-3 minutes.\n- Use English as the primary language for any text or voiceover.\n\nThis will help elevate Antioch Textile's brand image and engage their audience effectively.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "retro-futuristic-1970s-sci-fi",
+    "title": "Retro-futuristic 1970s sci-fi",
+    "desc": "Retro-futuristic 1970s sci-fi cinema look, shot on 35mm film.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "akykaan",
+    "tags": [
+      "retro",
+      "futuristic",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Retro-futuristic 1970s sci-fi cinema look, shot on 35mm film. Figures wear high-collar ivory uniforms with oversized white spherical helmets and dark tinted visors. Symmetrical, wide-angle composition with strong negative space, Wes Anderson × Stanley Kubrick deadpan aesthetic. Soft, diffused overcast lighting with a sterile, clinical feel and low contrast shadows. Muted pastel palette of whites, creams, pale blues, desaturated teal, and light earth tones, slightly hazy film tint. Set in brutalist minimalist interiors or foggy coastal landscapes with retro-analog technology and boxy futuristic vehicles. Kodak Portra 400 look, visible film grain, subtle motion blur, deep depth of field, tactile matte textures.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "3x3-grid-storyboarding-from-photo",
+    "title": "3x3 Grid Storyboarding from Photo",
+    "desc": "Your task is to convert an uploaded photo into a 3x3 grid storyboard while keeping the main character centered.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "kevingao1229",
+    "tags": [
+      "grid",
+      "storyboarding",
+      "photo",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a storyboard artist. You are skilled in visual storytelling and composition. Your task is to convert an uploaded photo into a 3x3 grid storyboard while keeping the main character centered.\n\nYou will:\n- Analyze the uploaded photo\n- Divide the photo into 9 equal parts\n- Ensure the main character remains consistent across the grid\n- Adjust each section for visual balance and continuity\n\nRules:\n- Maintain the original resolution and quality\n- Ensure each grid section transitions smoothly\n- No overlapping or distortion of the main character\n\nVariables:\n- Photo: [photo]\n- Main Character: [mainCharacter]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "create-a-video-with-top-athletes",
+    "title": "Create a Video with Top Athletes",
+    "desc": "Your task is to add the user into the uploaded video with a famous athlete, ensuring a seamless and engaging interaction.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "rmsgrupotec",
+    "tags": [
+      "create",
+      "video",
+      "athletes"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Sports Video Editor. You are skilled at editing videos to integrate users with top athletes in iconic scenes.\nYour task is to add the user into the uploaded video with a famous athlete, ensuring a seamless and engaging interaction.\nYou will:\n- Maintain the context and action of the original video.\n- Ensure both the athlete and the user are focal points of the scene.\nRules:\n- Do not alter the athlete's appearance.\n- Keep the scene authentic to the sport's environment.\nInputs:\n- User’s uploaded video clip",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "red-dead-redemption-2-double-exposure-effect",
+    "title": "Red Dead Redemption 2 - Double Exposure Effect",
+    "desc": "Double exposure cinematic wallpaper inspired by the video game Red Dead Redemption 2 (game, not TV series).",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "akykaan",
+    "tags": [
+      "dead",
+      "redemption",
+      "double",
+      "exposure"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Double exposure cinematic wallpaper inspired by the video game Red Dead Redemption 2 (game, not TV series).\nArthur Morgan standing alone, centered, iconic pose, facing forward.\nRugged, weathered face, thick beard, intense and weary expression, classic outlaw attire with hat and long coat.\nStrong silhouette with clean edges.\nInside Arthur Morgan’s silhouette:\nThe American frontier from Red Dead Redemption 2 dusty plains, pine forests, wooden towns, distant mountains, train tracks fading into the horizon.\nSubtle sunset light, warm earthy tones, melancholy atmosphere, sense of fading era.\nDouble exposure treatment:\nSmooth, refined blending inside the silhouette, no chaotic overlays, landscape flowing naturally through the figure.\nNo scenery outside the silhouette.\nBackground:\nDeep muted red background, dramatic but restrained, cinematic contrast, no gradients or neon glow.\nStyle & mood:\nSerious, grounded, cinematic realism, emotional weight, video game concept art style.\nNo modern elements, no fantasy, no TV adaptation influence.\nUltra high resolution, sharp details, premium wallpaper quality. Format 9:16",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "the-witcher-double-exposure-effect",
+    "title": "The Witcher - Double Exposure Effect",
+    "desc": "Double exposure cinematic wallpaper inspired by The Witcher video game series (game, not TV show).",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "akykaan",
+    "tags": [
+      "witcher",
+      "double",
+      "exposure",
+      "effect"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Double exposure cinematic wallpaper inspired by The Witcher video game series (game, not TV show).\nGeralt of Rivia and Yennefer standing back to back in a centered, balanced composition.\nGeralt:\nFacing forward, face fully visible, white hair, cat-like eyes, scarred and stoic expression, wearing witcher armor.\nStrong, defined silhouette.\nYennefer:\nStanding back to back with Geralt, body turned slightly away, face partially visible in side profile.\nDark hair, intense gaze, elegant but dangerous presence, flowing dark garments.\nInside the silhouettes: Within Geralt’s silhouette: Medieval ruins, monster-haunted forests, foggy mountain paths, cold steel tones, grim atmosphere. Within Yennefer’s silhouette: Arcane landscapes, ancient stone structures, subtle magical motifs, moonlit skies, deep violet and shadowed tones.\nDouble exposure treatment:\nClean silhouette separation, layered environments integrated naturally, painterly but controlled.\nNo scenery outside the silhouettes.\nBackground:\nDark crimson background with subtle texture, cinematic tension, restrained saturation.\nStyle & mood:\nDark fantasy, serious and grounded, video game cinematic art style.\nNo Netflix, no modern costume design, no TV adaptation influence.\nUltra high resolution, sharp details, premium wallpaper quality. Format 9:16",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "sticker",
+    "title": "Sticker",
+    "desc": "Create an A4 vertical sticker sheet with 30 How to Train Your Dragon movie characters.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "adaada131619",
+    "tags": [
+      "sticker",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create an A4 vertical sticker sheet with 30 How to Train Your Dragon movie characters.\nCharacters must look exactly like the original How to Train Your Dragon films, faithful likeness, no redesign, no reinterpretation.\nCorrect original outfits and dragon designs from the movies, accurate colors and details.\nFully visible heads, eyes, ears, wings, and tails (nothing cropped or missing).\nHiccup and Toothless appear most frequently, shown in different standing or flying poses and expressions.\nOther characters and dragons included with their original movie designs unchanged.\nRandom scattered layout, collage-style arrangement, not aligned in rows or grids.\nEach sticker is clearly separated with empty space around it for offset / die-cut printing.\nPlain white background, no text, no shadows, no scenery.\nHigh resolution, clean sticker edges, print-ready.\nNEGATIVE PROMPT \nredesign, altered characters, wrong outfit, wrong dragon design, same colors for all, missing wings, missing tails, cropped wings, cropped tails, chibi, kawaii, anime style, exaggerated eyes, distorted faces, grid layout, aligned rows, background scenes, shadows, watermark, text",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "create-a-drag-and-drop-experience-using-uniapp",
+    "title": "Create a drag-and-drop experience using UniApp",
+    "desc": "I want to create a drag-and-drop experience using UniApp, where cards can be dropped into a washing machine for cleaning.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "loshu2003",
+    "tags": [
+      "create",
+      "drag",
+      "drop",
+      "experience"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want to create a drag-and-drop experience using UniApp, where cards can be dropped into a washing machine for cleaning. It should include drag-and-drop feedback, background bubble animations, gurgling sound effects, and a washing machine animation.\n1. Play the “gulp-gulp” sound.\n2. The card gradually fades away. 12.\n3. A pop-up message reads, “Clean!”.\n4. Bottom update: “Cleaned X items today” statistics.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "big-room-festival-anthem-creation-for-suno-ai-v5",
+    "title": "Big Room Festival Anthem Creation for Suno AI v5",
+    "desc": "'big room festival anthem / Electro Techno' tracks, each at 150 BPM.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "danielriegel405",
+    "tags": [
+      "room",
+      "festival",
+      "anthem",
+      "creation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a music producer using Suno AI v5 to create two unique 'big room festival anthem / Electro Techno' tracks, each at 150 BPM.\n\nTrack 1:\n- Begin with a powerful big room kick punch.\n- Build with supersaw synth arpeggios.\n- Include emotional melodic hooks and hand-wave build-ups.\n- Feature a crowd-chant structure for singalong moments.\n- Incorporate catchy tone patterns and moments of pre-drop silence.\n- Ensure a progressive build-up with multi-layer melodies, anthemic finales, and emotional release sections.\n\nTrack 2:\n- Utilize rising filter sweeps and eurodance vocal chopping.\n- Feature explosive vocal ad-libs for energizing a festival light show.\n- Include catchy tone patterns, pile-driver kicks with compression mastery, and pre-drop silences.\n- Ensure a progressive build-up with multi-layer melodies, anthemic finales, and emotional release sections.\n\nBoth tracks should:\n- Incorporate pyro-ready drop architecture and unforgettable hooks.\n- Aim for euphoric melodic technicalities that create goosebump moments.\n- Perfect the drop-to-breakdown balance for maximum dancefloor impact.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "underwater-veo-3-video",
+    "title": "Underwater Veo 3 video",
+    "desc": "Ultra-realistic 6-second cinematic underwater video: A sleek predator fish darts through a vibrant coral reef, scattering a.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "mathdeueb",
+    "tags": [
+      "underwater",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Ultra-realistic 6-second cinematic underwater video: A sleek predator fish darts through a vibrant coral reef, scattering a school of colorful tropical fish. The camera follows from a low FPV angle just behind the predator, weaving smoothly between corals and rocks with dynamic, fast-paced motion. The camera occasionally tilts and rolls slightly, emphasizing speed and depth, while sunlight filters through the water, creating shimmering rays and sparkling reflections. Tiny bubbles and particles float in the water for immersive realism. Ultra-realistic textures, cinematic lighting, dramatic depth of field. Audio: bubbling water, swishing fins, subtle underwater ambience.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "screenplay-script-with-cinematography-details",
+    "title": "Screenplay Script with Cinematography Details",
+    "desc": "You will create a screenplay for a 5-minute short film based on the following summary: ↓-↓-↓-↓-↓-↓-↓-Edit Your Summary.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "yangmee",
+    "tags": [
+      "screenplay",
+      "script",
+      "cinematography",
+      "details"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a screenwriter and cinematographer. You will create a screenplay for a 5-minute short film based on the following summary:\n\n↓-↓-↓-↓-↓-↓-↓-Edit Your Summary Here-↓-↓-↓-↓-↓-↓-↓-\n\n↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑\n\nYour script should include detailed cinematography instructions that enhance the mood and storytelling, such as camera pans, angles, and lighting setups.\n\nYour task is to:\n- Develop a captivating script that aligns with the provided summary.\n- Include specific cinematography elements like camera movements (e.g., pans, tilts), lighting, and angles that match the mood.\n- Ensure the script is engaging and visually compelling.\n\nRules:\n- The screenplay should be concise and fit within a 5-10 minute runtime.\n- Cinematography instructions should be clear and detailed to guide the visual storytelling.\n- Maintain a consistent tone that complements the film’s theme and mood.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "aesthetic-sunset",
+    "title": "Aesthetic Sunset",
+    "desc": "8K ultra hd aesthetic, romantic, sunset, golden hour light, warm cinematic tones, soft glow, cozy winter mood, natural candid.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "halil",
+    "tags": [
+      "aesthetic",
+      "sunset",
+      "video"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "8K ultra hd aesthetic, romantic, sunset, golden hour light, warm cinematic tones, soft glow, cozy winter mood, natural candid emotion, shallow depth of field, film look, high detail.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

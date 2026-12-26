@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "how-to-write-better-ai-prompts",
+    "title": "How to Write Better AI Prompts That Work on the First Try",
+    "seoTitle": "How to Write Better AI Prompts (Practical Framework Guide)",
+    "description": "Learn the exact structure top prompt engineers use — Task, Context, Constraints, Format, and Grounding — to get sharp results without endless re-prompting.",
+    "category": "Prompt Engineering",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Most bad AI outputs aren't model failures — they're missing-context failures. Here is the clean 5-part formula behind every prompt in Promptsbook.",
+    "sections": [
+      {
+        "heading": "Why most prompts disappoint",
+        "paragraphs": [
+          "When you type a vague request like 'write me a marketing post' or 'fix my code', the model has to guess your audience, tone, length, domain, and definition of good. Guessing produces average, generic filler.",
+          "Great prompts don't rely on secret magic words or bloated roleplay paragraphs. They simply remove ambiguity so the model lands close to publish-ready output on attempt one."
+        ]
+      },
+      {
+        "heading": "The 5-part formula that beats fluff",
+        "bullets": [
+          "<strong>1. Precise task verb:</strong> Replace vague verbs ('help me with') with concrete operations ('Audit', 'Rewrite', 'Compare', 'Extract').",
+          "<strong>2. Real context & input:</strong> Paste the draft, error trace, customer quotes, or target syllabus directly before the ask.",
+          "<strong>3. Hard constraints:</strong> State what MUST happen and what MUST NOT happen (banned clichés, word caps, out-of-scope rules).",
+          "<strong>4. Explicit output format:</strong> Specify table columns, bullets, JSON, Markdown sections, or exact sentence counts.",
+          "<strong>5. Grounding & verification:</strong> For factual work, add: 'Use only verified facts. Mark uncertain claims as [uncertain] and never fabricate citations.'"
+        ]
+      },
+      {
+        "heading": "Put the rules in the first 30%",
+        "paragraphs": [
+          "Long prompts suffer from attention fade in the middle. Front-load your goal, audience, and non-negotiable constraints near the top — and finish with a binary check defining what 'done' looks like.",
+          "When editing style or tone, one short example of good output outperforms three paragraphs of abstract adjectives like 'engaging, sleek, and professional'."
+        ]
+      },
+      {
+        "heading": "Stop asking for hidden reasoning dumps",
+        "paragraphs": [
+          "Modern frontier models reason internally when needed. Asking for verbatim private chains-of-thought wastes tokens and invites fabrication. Instead, ask for the conclusion, key assumptions, supporting evidence, and verification checks — clean, concise, and auditable."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt-vs-claude-vs-gemini-prompting",
+    "title": "ChatGPT vs Claude vs Gemini: How to Prompt Each Model Better",
+    "seoTitle": "ChatGPT vs Claude vs Gemini Prompting Guide (2026)",
+    "description": "Each major AI model responds differently to structure, XML tags, long context, and grounding rules. Here is a practical cheat sheet.",
+    "category": "Model Guides",
+    "readTime": "7 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Copying the exact same prompt into ChatGPT, Claude, and Gemini works okay — but small structural tweaks unlock dramatically sharper results in each.",
+    "sections": [
+      {
+        "heading": "Claude: direct, structured, XML-friendly",
+        "paragraphs": [
+          "Claude excels at natural prose, nuanced editing, careful code reviews, and respecting tight scope boundaries. It responds exceptionally well to descriptive XML tags like <context>, <task>, <constraints>, and <output_format> when prompts mix documents with instructions.",
+          "Prefer positive instructions describing what you want over giant walls of 'don'ts', and always place long source documents before your final question."
+        ]
+      },
+      {
+        "heading": "ChatGPT: crisp outcome briefs & clear contracts",
+        "paragraphs": [
+          "ChatGPT shines on structured brainstorming, workflows, marketing assets, and iterative back-and-forth. Keep prompts lean using Goal, Context, Constraints, Done, and Output blocks.",
+          "For reasoning-focused OpenAI models, skip step-by-step scaffolding completely — state the target outcome and acceptance criteria clearly, then let the model work."
+        ]
+      },
+      {
+        "heading": "Gemini: long context & grounding anchors",
+        "paragraphs": [
+          "Gemini's massive context window makes it ideal for full lecture transcripts, PDFs, codebases, and multi-paper synthesis. Because long synthesis can drift from strict formatting or invent citations, always include a labelled format example and a grounding rule ('Base your answer only on the provided text. Mark uncertain points as [uncertain].')."
+        ]
+      },
+      {
+        "heading": "Perplexity: search intent & source checks",
+        "paragraphs": [
+          "Frame Perplexity queries clearly around Search, Analyze, or Compare tasks. Ask explicitly for primary source dates, consensus vs disagreement, and caveats so answers stay grounded instead of reading like press releases."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "midjourney-photography-prompt-guide",
+    "title": "Midjourney & AI Image Prompts: Lens, Light & Composition Cheat Sheet",
+    "seoTitle": "Midjourney Prompt Cheat Sheet: Camera, Lighting & Style Guide",
+    "description": "Stop writing 'ultra HD 8k masterpiece'. Use real camera lenses, lighting terms, materials, and negative flags to create gallery-grade AI visuals.",
+    "category": "Image Generation",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Buzzwords like 'photorealistic hyperdetailed 8k' barely move the needle anymore. Real photographic language gives you exact control over mood, depth, and taste.",
+    "sections": [
+      {
+        "heading": "The reliable visual order",
+        "bullets": [
+          "<strong>Subject + action:</strong> Who or what is centered in frame, described with specific nouns.",
+          "<strong>Environment & materials:</strong> Surfaces like travertine stone, brushed linen, damp asphalt, or limewash plaster add instant realism.",
+          "<strong>Lighting quality:</strong> 'Soft overcast window light' or 'warm late-afternoon directional sun' beats 'dramatic lighting' every time.",
+          "<strong>Lens & framing:</strong> 24mm tilt-shift for interiors, 35mm for street cinema, 50mm f/1.8 for portraits, 85mm macro for products.",
+          "<strong>Palette & exclusions:</strong> Lock 2–3 core tones and end with clean flags like <code>--ar 4:5 --no text, watermark</code>."
+        ]
+      },
+      {
+        "heading": "Prose vs comma-separated descriptors",
+        "paragraphs": [
+          "Midjourney responds cleanly to compact, comma-separated descriptors with aspect-ratio flags at the end. Natural-language image tools (DALL·E, Imagen, Flux) prefer clean sentences describing foreground, midground, and background — and remember to strip Midjourney flags like --ar when switching tools."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cursor-and-ai-coding-prompt-guide",
+    "title": "How to Prompt Cursor, Copilot & Coding Agents Without Breaking Your Repo",
+    "seoTitle": "Cursor & AI Coding Prompt Guide: Scope Locks & Fast Debugging",
+    "description": "Prevent accidental refactors and hallucinated dependencies with file anchors, do-not-touch rules, and verifiable done criteria.",
+    "category": "Coding",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "The #1 failure mode in AI-assisted coding isn't syntax errors — it's an over-eager agent rewriting five unrelated files you never asked it to touch.",
+    "sections": [
+      {
+        "heading": "Use the File-Scope pattern",
+        "bullets": [
+          "<strong>Exact file path & function name:</strong> Never ask globally to 'fix login'. Anchor straight to the relevant file.",
+          "<strong>Current vs desired behavior:</strong> State the exact error message, stack trace, or reproduction case.",
+          "<strong>Do NOT touch list:</strong> Explicitly forbid touching package manifests, public APIs, configs, or unrelated modules.",
+          "<strong>Binary 'Done when:' check:</strong> Specify the exact build, lint, or test command that proves the fix works."
+        ]
+      },
+      {
+        "heading": "Split architecture from edits",
+        "paragraphs": [
+          "For non-trivial features, ask for a concise plan listing affected files and trade-offs BEFORE letting the agent edit code. One minute reviewing a 5-line plan prevents thirty minutes unraveling a messy diff."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ai-study-prompts-that-actually-work",
+    "title": "Active Recall Study Prompts: Turn Any AI Into a Real Tutor",
+    "seoTitle": "Best AI Study Prompts for Exams, Active Recall & Fast Learning",
+    "description": "Reading AI summaries feels productive but fades before exam day. Use diagnostic quizzes, hint mode, and Feynman checks to actually retain concepts.",
+    "category": "Education",
+    "readTime": "5 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Cognitive science is clear: struggle and retrieval build memory, passive rereading doesn't. Here is how to flip AI from an answer machine into a real tutor.",
+    "sections": [
+      {
+        "heading": "Four habits that raise exam scores",
+        "bullets": [
+          "<strong>Diagnostic first:</strong> Make the model ask 3 quick check questions before explaining a chapter you half-know.",
+          "<strong>Hint Mode (no spoilers):</strong> Ask for ONE tiny hint at a time instead of copying full worked solutions.",
+          "<strong>Feynman Gap Check:</strong> Type your messy explanation from memory and ask the model to catch only missing logic or hand-waving.",
+          "<strong>Mistake Log Analysis:</strong> Paste wrong mock-test questions to classify concept gaps vs silly slips vs time pressure."
+        ]
+      },
+      {
+        "heading": "Generate Anki-ready flashcards cleanly",
+        "paragraphs": [
+          "Short atomic flashcards testing a single relationship stick dramatically better than dense paragraph cards. Export directly as semicolon-separated Front;Back rows so you can import 20 cards into Anki in seconds."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ai-video-prompting-sora-runway",
+    "title": "AI Video Prompting Guide: Directing Sora & Runway Like a Cinematographer",
+    "seoTitle": "Sora & Runway Video Prompt Guide (Camera, Motion & Pacing)",
+    "description": "Keep AI video clips physically stable and cinematic using single camera moves, clear subject motion, and natural pacing.",
+    "category": "Video & Audio",
+    "readTime": "5 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Text-to-video breaks down when you cram five camera moves and three plot twists into a 6-second clip. Think in single, calm cinema shots.",
+    "sections": [
+      {
+        "heading": "Text-to-video vs image-to-video",
+        "paragraphs": [
+          "In text-to-video (Sora, Runway), describe the setting, subject action, ONE smooth camera move (slow dolly-in, locked tripod, gentle pan), lighting, and where the clip settles cleanly at the end.",
+          "In image-to-video, stop re-describing the entire photo. Focus almost purely on what moves subtly — wind in leaves, rising steam, natural eye blink, drifting mist — so geometry stays locked."
+        ]
+      },
+      {
+        "heading": "Pacing for real edits",
+        "paragraphs": [
+          "Generate 5–8 second shots with a clean visual anchor, then assemble cuts with purposeful audio dips and subtle room tone. Restraint makes AI video feel intentional rather than gimmicky."
+        ]
+      }
+    ]
+  }
+]

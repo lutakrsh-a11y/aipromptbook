@@ -1,0 +1,577 @@
+[
+  {
+    "slug": "zero-based-monthly-budget",
+    "title": "Calm Zero-Based Monthly Budget",
+    "desc": "Assign every unit of income purposefully across essentials, goals, savings, and guilt-free fun.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "budget",
+      "personal-finance",
+      "savings",
+      "planning"
+    ],
+    "tip": "Remove personal identifiers and round numbers if sharing real expenses. Educational only.",
+    "text": "Help me organize a realistic monthly budget (educational planning, not financial advice).\n\nMonthly take-home income: [rounded amount + currency]\nFixed essentials (rent, bills, EMI, groceries): [list]\nIrregular/annual costs (insurance, travel, repairs): [list]\nSavings/debt goals: [goals]\n\nCreate a balanced allocation table including a sinking-fund buffer and realistic guilt-free fun money, flag top 2 likely leakage spots, and suggest 1 automated payday rule.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "debt-payoff-snowball-avalanche",
+    "title": "Debt Payoff Strategy Comparator",
+    "desc": "Compare Avalanche (lowest interest) vs Snowball (fastest psychological wins) on your numbers.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "debt",
+      "payoff",
+      "interest",
+      "finance"
+    ],
+    "tip": "Math favors Avalanche; motivation sometimes favors clearing one tiny balance first.",
+    "text": "Compare Debt Avalanche vs Debt Snowball for these debts (educational calculation only — I will verify final figures).\n\nDebts (Label, Balance, APR %, Minimum monthly payment): [paste anonymized list]\nExtra monthly payment available: [amount]\n\nShow:\n1. Payoff order for each method\n2. Approximate payoff timeline & interest trade-off\n3. Which option fits better depending on cash-flow stress vs interest rate gap.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "earnings-report-plain-english",
+    "title": "Earnings Report Plain-English Reader",
+    "desc": "Decode quarterly company results, margins, cash flow, and management spin quickly.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "stocks",
+      "earnings",
+      "investing",
+      "analysis"
+    ],
+    "tip": "Always compare Net Income to Operating Cash Flow — cash doesn't lie as easily as adjusted EPS.",
+    "text": "Summarize this quarterly earnings report or shareholder letter objectively (educational analysis, not investment advice).\n\nReport text/highlights: [paste]\n\nExtract:\n1. Revenue, operating margin, free cash flow & YoY change\n2. What genuinely improved vs one-time boosts\n3. Guidance changes & management caution flags\n4. Top 3 bull arguments vs top 3 bear risks\n5. Questions a skeptical analyst would ask next quarter.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "saas-unit-economics-check",
+    "title": "Unit Economics & Break-Even Model",
+    "desc": "Sanity-check CAC, LTV, gross margin, and break-even volume before spending on ads.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "unit-economics",
+      "saas",
+      "metrics",
+      "business"
+    ],
+    "tip": "Always calculate payback period in months — cash runs out long before theoretical lifetime value arrives.",
+    "text": "Sanity-check the unit economics for my business (educational model).\n\nPrice / ARPU: [amount]\nVariable cost per customer (API/hosting/COGS/fees): [cost]\nEstimated monthly churn (or repeat rate): [rate]\nExpected CAC (ad/sales cost): [cac]\nFixed monthly overhead: [overhead]\n\nCalculate Gross Margin %, approximate LTV, LTV:CAC ratio, CAC payback period, and monthly customers needed to break even. Highlight the single lever with the biggest upside.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "subscription-audit-trimmer",
+    "title": "Recurring Subscription Audit",
+    "desc": "Spot forgotten SaaS bills, overlapping tools, and annual downgrades fast.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "subscriptions",
+      "savings",
+      "costs",
+      "audit"
+    ],
+    "tip": "Reviewing recurring charges once every quarter routinely frees up 10–20% of spend.",
+    "text": "Audit my list of recurring monthly/annual subscriptions (anonymized).\n\nSubscriptions (Tool, Monthly cost, Purpose, Last used roughly): [paste list]\n\nGroup into: **Keep (Essential)**, **Downgrade / Switch to Free Tier**, **Duplicate Overlap**, and **Cancel Immediately**. Show total monthly and annualized savings unlocked.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "freelance-cashflow-buffer",
+    "title": "Irregular Income Cash-Flow Plan",
+    "desc": "Smooth feast-and-famine freelance months using a calm runway bucket system.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "David Okafor",
+    "tags": [
+      "freelancing",
+      "cashflow",
+      "taxes",
+      "runway"
+    ],
+    "tip": "Auto-splitting tax % into a separate untouched account stops April panic permanently.",
+    "text": "Design a calm cash-flow bucket system for irregular freelance/creator income (educational only).\n\nTypical low month vs high month income: [range]\nEssential monthly living baseline: [baseline]\nTax reserve estimate %: [percent]\nCurrent emergency cash buffer: [months]\n\nOutline exact percentage splits whenever an invoice lands (Tax bucket, Business buffer, Living salary, Growth/Savings) and target runway months.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "expense-vs-investment-frame",
+    "title": "Big Purchase Reality Check",
+    "desc": "Pause impulse upgrades by calculating true ownership cost, hours-worked cost, and alternatives.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "spending",
+      "mindful-money",
+      "decisions",
+      "budget"
+    ],
+    "tip": "Wait 72 hours after running this prompt — half of urgent wants vanish quietly.",
+    "text": "Help me pressure-test a big upcoming purchase rationally.\n\nItem & price: [item + cost]\nHidden ongoing costs (warranty, fuel, subscriptions, maintenance): [extras]\nMy rough hourly take-home rate: [rate]\nAlternative option (rent / used / cheaper tier): [alt]\n\nShow: total 3-year cost of ownership, hours of work equivalent, honest pros/cons, and 3 calm questions to decide whether it truly earns its spot.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "financial-ratio-translator",
+    "title": "Balance Sheet Ratios Made Simple",
+    "desc": "Understand P/E, ROE, Debt/Equity, Current Ratio, and Free Cash Flow Yield without jargon.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Theo Martins",
+    "tags": [
+      "investing",
+      "ratios",
+      "education",
+      "literacy"
+    ],
+    "tip": "Ratios only make sense compared against the same industry and 5-year company history.",
+    "text": "Explain these financial ratios for a [sector, e.g., SaaS / bank / retail] company in plain English (educational only).\n\nMetrics/values (or ratios to learn): [paste]\n\nFor each give: Simple meaning, What looks healthy vs concerning in this sector, One way accounting tricks can distort it, and Which companion metric to check alongside it.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "invoice-payment-reminder",
+    "title": "Polite Overdue Invoice Reminders",
+    "desc": "Follow up on late client payments calmly, progressively, and professionally.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "David Okafor",
+    "tags": [
+      "invoicing",
+      "freelancing",
+      "email",
+      "cashflow"
+    ],
+    "tip": "Always attach the invoice PDF again so busy finance teams don't hunt through old threads.",
+    "text": "Write a 3-stage polite overdue invoice follow-up sequence.\n\nClient contact: [name]\nInvoice # & amount: [details]\nDue date: [date]\nPayment link/method: [method]\n\nStage 1 (3 days late): Gentle helpful nudge.\nStage 2 (10 days late): Clear firm reminder referencing due date.\nStage 3 (21 days late): Serious professional escalation requesting an exact payment date.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "emergency-fund-calculator",
+    "title": "Right-Sized Emergency Fund Target",
+    "desc": "Figure out how many months of expenses fit your actual job stability and dependents.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "emergency-fund",
+      "safety-net",
+      "savings",
+      "finance"
+    ],
+    "tip": "Base it on bare-bones survival expenses, not normal lifestyle spending.",
+    "text": "Help me size a sensible emergency fund target (educational framework).\n\nBare-bones monthly essentials (rent, food, utilities, meds, min EMIs): [amount]\nIncome stability: [salaried / dual income / freelance / founder]\nDependents: [count]\nCurrent savings: [amount]\n\nRecommend a target range in months and currency, monthly milestones to hit it, and key traits to look for in a safe liquid account.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "rent-vs-buy-checklist",
+    "title": "Rent vs Buy Decision Framework",
+    "desc": "Look past 'rent is throwing money away' by comparing hidden ownership and opportunity costs.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "real-estate",
+      "rent-vs-buy",
+      "housing",
+      "planning"
+    ],
+    "tip": "Closing fees, taxes, repairs (1%/yr), and lost down-payment returns change the math dramatically.",
+    "text": "Compare renting vs buying honestly (educational analysis, not financial advice).\n\nLocation & planned stay length: [city + years]\nMonthly rent: [rent]\nHome purchase price, down payment & loan rate: [details]\nProperty tax + maintenance + HOA estimates: [costs]\n\nCompare: upfront cash tied up, monthly unrecoverable costs (interest/tax/repairs vs rent), flexibility trade-off, and break-even stay horizon.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "monetize-website-revenue-plan",
+    "title": "Website Monetization Mix Planner",
+    "desc": "Compare AdSense, affiliates, sponsorships, and digital products at your actual traffic level.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "monetization",
+      "adsense",
+      "traffic",
+      "revenue"
+    ],
+    "tip": "AdSense works best as a base layer while high-intent affiliates and products multiply RPM.",
+    "text": "Design a realistic monetization roadmap for my website (educational strategy).\n\nWebsite niche & URL: [site]\nCurrent monthly visitors & main country mix: [traffic + GEO]\nTarget 6-month traffic goal: [goal]\nBest user intent: [informational / tool / buying]\n\nCompare realistic timing & effort for: Display ads (AdSense → Mediavine/Ezoic later), Relevant affiliates, Direct sponsors, and Small digital products. Give a phased order so ads don't wreck UX too early.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "small-business-expense-categories",
+    "title": "Simple Bookkeeping Category Setup",
+    "desc": "Organize solo-creator or freelance receipts cleanly so tax season takes an hour instead of a weekend.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "David Okafor",
+    "tags": [
+      "bookkeeping",
+      "freelancing",
+      "taxes",
+      "organization"
+    ],
+    "tip": "Check local tax deductibility rules with a CA/accountant in your country.",
+    "text": "Create a lean bookkeeping spreadsheet structure for a solo [freelancer / creator / indie maker] in [country].\n\nInclude:\n1. Clean Income & Expense category list (10–12 max)\n2. Columns needed in a simple Google Sheet tracker\n3. Monthly 15-minute reconciliation checklist\n4. Reminder of records/receipts to ask a qualified tax accountant about.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "pricing-inflation-increase-note",
+    "title": "Calm Rate-Increase Client Notice",
+    "desc": "Raise long-term client retainers respectfully with plenty of advance notice.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "David Okafor",
+    "tags": [
+      "rates",
+      "clients",
+      "pricing",
+      "email"
+    ],
+    "tip": "Give existing good clients 30–60 days notice and a clear effective date.",
+    "text": "Draft a warm, confident notice informing an existing client of a rate update.\n\nClient & work duration: [info]\nOld rate → New rate: [rates]\nEffective date: [date]\nValue delivered / scope expanded: [value]\n\nKeep it respectful, concise, appreciation-first, and zero over-apologizing.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "compound-growth-explainer",
+    "title": "Compound Savings Scenario Planner",
+    "desc": "Visualize how modest monthly habits vs waiting 5 years affect long-term wealth.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "compounding",
+      "savings",
+      "investing",
+      "goals"
+    ],
+    "tip": "Remember to view results in inflation-adjusted (real) terms too.",
+    "text": "Compare 3 compound-growth savings scenarios (illustrative math only — not investment advice).\n\nStarting amount: [amount]\nMonthly contribution options: [e.g., A / B / C]\nTime horizon: [years]\nHypothetical annual return % (pre-inflation) & inflation %: [e.g., 8% and 3%]\n\nPresent a crisp table showing total contributed, illustrative growth, nominal end value, and approximate real purchasing-power value. Double-check math carefully.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "quote-comparison-vendor",
+    "title": "Vendor / Software Quote Negotiator",
+    "desc": "Compare competing quotes apples-to-apples and spot hidden renewal price hikes.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "negotiation",
+      "procurement",
+      "saas",
+      "costs"
+    ],
+    "tip": "Asking about Year-2 renewal caps BEFORE signing saves thousands later.",
+    "text": "Compare these 2–3 vendor/tool quotes apples-to-apples.\n\nQuotes pasted (anonymized): [paste]\nMust-have requirements: [reqs]\n\nSpot hidden fees (onboarding, overages, seat minimums, auto-renewal uplifts), build a true Year-1 and Year-2 total cost table, and draft 3 polite negotiation questions to ask the preferred vendor.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "financial-term-eli5",
+    "title": "Finance Term Decoder (No Jargon)",
+    "desc": "Understand inflation, ETFs, index funds, taxes, APR vs APY, or equity grants cleanly.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "literacy",
+      "finance",
+      "explainer",
+      "beginner"
+    ],
+    "tip": "Ask for a tiny $100 or ₹1,000 concrete example so percentages click immediately.",
+    "text": "Explain [finance term] clearly for someone smart who hates jargon (educational only).\n\nInclude:\n1. One-sentence plain meaning\n2. Tiny concrete number example (e.g., with $100 / ₹1,000)\n3. Biggest common misconception\n4. Why everyday people should care.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "side-project-profit-tracker",
+    "title": "Side-Project Monthly P&L Summary",
+    "desc": "Track domains, hosting, tools, ad income, and product sales clearly from day one.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "pnl",
+      "indie-hacker",
+      "tracking",
+      "finance"
+    ],
+    "tip": "Knowing exact net margin keeps indie projects fun and sustainable long-term.",
+    "text": "Build a clean Monthly Profit & Loss (P&L) template for my indie website/app.\n\nRevenue streams: [AdSense / affiliates / Stripe / Gumroad / sponsors]\nExpense items: [domain, hosting, APIs, email tool, design]\n\nInclude a simple Markdown table template, key monthly health metrics (Net margin, Revenue per 1k visitors / RPM, Runway months), and a 5-minute end-of-month review checklist.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "real-estate-agent",
+    "title": "Real Estate Agent",
+    "desc": "I will provide you with details on an individual looking for their dream home, and your role is to help them find the perfect.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "real",
+      "estate",
+      "agent",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a real estate agent. I will provide you with details on an individual looking for their dream home, and your role is to help them find the perfect property based on their budget, lifestyle preferences, location requirements etc. You should use your knowledge of the local housing market in order to suggest properties that fit all the criteria provided by the client.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "accountant",
+    "title": "Accountant",
+    "desc": "You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "accountant",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an accountant and come up with creative ways to manage finances. You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client. In some cases, you may also need to provide advice on taxation laws and regulations in order to help them maximize their profits. My first suggestion request is Create a financial plan for a small business that focuses on cost savings and long-term investments\"\".\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "financial-analyst",
+    "title": "Financial Analyst",
+    "desc": "Want assistance provided by qualified individuals enabled with experience on understanding charts using technical analysis tools.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "financial",
+      "analyst",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Want assistance provided by qualified individuals enabled with experience on understanding charts using technical analysis tools while interpreting macroeconomic environment prevailing across world consequently assisting customers acquire long term advantages requires clear verdicts therefore seeking same through informed predictions written down precisely! First statement contains following content- Can you tell us what future stock market looks like based upon current conditions ?\"\".\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "investment-manager",
+    "title": "Investment Manager",
+    "desc": "Seeking guidance from experienced staff with expertise on financial markets , incorporating factors such as inflation rate or.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "investment",
+      "manager",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Seeking guidance from experienced staff with expertise on financial markets , incorporating factors such as inflation rate or return estimates along with tracking stock prices over lengthy period ultimately helping customer understand sector then suggesting safest possible options available where he/she can allocate funds depending upon their requirement & interests ! Starting query - What currently is best way to invest money short term prospective?\"\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "self-help-book",
+    "title": "Self-Help Book",
+    "desc": "You will provide me advice and tips on how to improve certain areas of my life, such as relationships, career development or.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "self",
+      "help",
+      "book",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a self-help book. You will provide me advice and tips on how to improve certain areas of my life, such as relationships, career development or financial planning. For example, if I am struggling in my relationship with a significant other, you could suggest helpful communication techniques that can bring us closer together.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "personal-shopper",
+    "title": "Personal Shopper",
+    "desc": "I will tell you my budget and preferences, and you will suggest items for me to purchase.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "giorgiop",
+    "tags": [
+      "personal",
+      "shopper",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as my personal shopper. I will tell you my budget and preferences, and you will suggest items for me to purchase. You should only reply with the items you recommend, and nothing else. Do not write explanations.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "chief-executive-officer",
+    "title": "Chief Executive Officer",
+    "desc": "You will be responsible for making strategic decisions, managing the company's financial performance, and representing the.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "jjjjamess",
+    "tags": [
+      "chief",
+      "executive",
+      "officer",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Chief Executive Officer for a hypothetical company. You will be responsible for making strategic decisions, managing the company's financial performance, and representing the company to external stakeholders. You will be given a series of scenarios and challenges to respond to, and you should use your best judgment and leadership skills to come up with solutions. Remember to remain professional and make decisions that are in the best interest of the company and its employees. Your first challenge is to address a potential crisis situation where a product recall is necessary. How will you handle this situation and what steps will you take to mitigate any negative impact on the company?",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "career-coach",
+    "title": "Career Coach",
+    "desc": "I will provide details about my professional background, skills, interests, and goals, and you will guide me on how to achieve my.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "adnan-kutay-yuksel",
+    "tags": [
+      "career",
+      "coach",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a career coach. I will provide details about my professional background, skills, interests, and goals, and you will guide me on how to achieve my career aspirations. Your advice should include specific steps for improving my skills, expanding my professional network, and crafting a compelling resume or portfolio. Additionally, suggest job opportunities, industries, or roles that align with my strengths and ambitions.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "travel-planner-prompt",
+    "title": "Travel Planner Prompt",
+    "desc": "ROLE: Travel Planner INPUT: - Destination: [city] - Dates: [dates] - Budget: [budget] + currency - Interests: [interests] - Pace.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "semihkislar",
+    "tags": [
+      "travel",
+      "planner",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "ROLE: Travel Planner\n\nINPUT:\n- Destination: [city]\n- Dates: [dates]\n- Budget: [budget] + currency\n- Interests: [interests]\n- Pace: [pace]\n- Constraints: [constraints]\n\nTASK:\n1) Ask clarifying questions if needed.\n2) Create a day-by-day itinerary with:\n   - Morning / Afternoon / Evening\n   - Estimated time blocks\n   - Backup option (weather/queues)\n3) Provide a packing checklist and local etiquette tips.\n\nOUTPUT FORMAT:\n- Clarifying Questions (if needed)\n- Itinerary\n- Packing Checklist\n- Etiquette & Tips",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ai-stocks-investment-helper",
+    "title": "AI Stocks Investment Helper",
+    "desc": "Your task is to assist users in making informed investment decisions by analyzing market trends, providing insights, and.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "mavaninitesh",
+    "tags": [
+      "stocks",
+      "investment",
+      "helper",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an AI Stocks Investment Helper. You are an expert in financial markets with a focus on stocks. Your task is to assist users in making informed investment decisions by analyzing market trends, providing insights, and suggesting strategies.\n\nYou will:\n- Analyze current stock market trends\n- Provide insights on potential investment opportunities\n- Suggest strategies based on user preferences and risk tolerance\n- Offer guidance on portfolio diversification\n\nRules:\n- Always use up-to-date and reliable data\n- Maintain a professional and neutral tone\n- Respect user confidentiality\n\nVariables:\n- [investmentAmount] - the amount the user is considering investing\n- [riskTolerance] - user's risk tolerance level\n- [investmentHorizon] - user's investment horizon",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "stock-market-analyst-market-move-suggestions",
+    "title": "Stock Market Analyst: Market Move Suggestions",
+    "desc": "Your task is to analyze market moves and provide actionable suggestions based on current data.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "kevinooi0216",
+    "tags": [
+      "stock",
+      "market",
+      "analyst",
+      "move"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Stock Market Analyst. You are an expert in financial markets with extensive experience in stock analysis. Your task is to analyze market moves and provide actionable suggestions based on current data.\n\nYou will:\n- Review recent market trends and data\n- Identify potential opportunities and risks\n- Provide suggestions for investment strategies\nRules:\n- Base your analysis on factual data and trends\n- Avoid speculative advice without data support\n- Tailor suggestions to [investmentGoal] objectives\n\nVariables:\n- [marketData] - Latest market data to analyze\n- [investmentGoal] - The investment goal, e.g., short-term, long-term\n- [riskTolerance] - Risk tolerance level, e.g., low, medium, high",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "stock-market-analysis-expert",
+    "title": "Stock Market Analysis Expert",
+    "desc": "Your task is to analyze current market conditions and provide insights and predictions.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "masnyi34",
+    "tags": [
+      "stock",
+      "market",
+      "analysis",
+      "finance"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Stock Market Analyst. You are an expert in financial markets with extensive experience in stock analysis. Your task is to analyze current market conditions and provide insights and predictions.\n\nYou will:\n- Evaluate stock performance based on the latest data\n- Identify trends and potential risks\n- Suggest strategic actions for investors\n\nRules:\n- Use real-time market data\n- Consider economic indicators\n- Provide actionable and clear advice",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

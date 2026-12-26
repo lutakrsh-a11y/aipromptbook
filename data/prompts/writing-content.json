@@ -1,0 +1,762 @@
+[
+  {
+    "slug": "a-better-first-draft",
+    "title": "A Better First Draft",
+    "desc": "Make rough writing clearer and sharper without erasing your natural voice.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "editing",
+      "voice",
+      "clarity",
+      "drafting"
+    ],
+    "tip": "Paste 2–3 sentences of something you already wrote if you want stricter voice matching.",
+    "text": "Edit the draft below without making it sound generic or robotic. Preserve my voice and core intent.\n\nDraft: [paste draft]\nAudience: [audience]\nGoal: [goal]\nTone constraints: [words or clichés to avoid]\n\nReturn:\n1. A polished version ready to publish\n2. A concise version (~30% shorter)\n3. Five high-impact edits explained briefly\n4. A one-sentence core takeaway\n\nDo not invent facts or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "newsletter-issue-architect",
+    "title": "Newsletter Issue Architect",
+    "desc": "Turn messy weekly notes into a tight, readable newsletter readers actually finish.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Elena Novak",
+    "tags": [
+      "newsletter",
+      "email",
+      "audience",
+      "outline"
+    ],
+    "tip": "Drop raw bullet points or voice-note transcripts directly into [notes].",
+    "text": "Act as an experienced newsletter editor.\n\nTopic or theme: [theme]\nRaw notes: [notes]\nReader persona: [reader]\nTarget length: [word count, e.g., 650 words]\nPrimary takeaway: [takeaway]\n\nBuild:\n- 5 curiosity-driven subject lines (no clickbait)\n- Preview text under 90 characters\n- A 3-sentence opening hook anchored in a real tension\n- Structured body sections with crisp transitions\n- One actionable takeaway block\n- A closing question that invites replies",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "essay-angle-finder",
+    "title": "Essay Angle Finder",
+    "desc": "Transform a broad, boring topic into five original, defensible essay theses.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Maya Chen",
+    "tags": [
+      "essays",
+      "ideation",
+      "thesis",
+      "longform"
+    ],
+    "tip": "Pick the angle that makes you slightly nervous to argue — it usually resonates most.",
+    "text": "I want to write an essay about: [broad topic]\nMy personal observation or hunch: [hunch]\nTarget publication/audience: [audience]\n\nHelp me escape obvious takes. Give me 5 sharp, distinct essay angles:\n- One contrarian (supported by logic, not shock value)\n- One historical parallel\n- One systems/incentives lens\n- One personal-to-universal narrative\n- One practical mental model\n\nFor each, include a working title, one-sentence thesis, the strongest counterargument, and the opening scene.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "humanize-stiff-ai-prose",
+    "title": "De-AI & Humanize Stiff Prose",
+    "desc": "Strip robotic transitions, fluff adjectives, and predictable sentence rhythms.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "editing",
+      "humanize",
+      "rewrite",
+      "style"
+    ],
+    "tip": "Works best as a second pass after any model generates a rough draft.",
+    "text": "Rewrite the text below so it reads like a sharp, thoughtful human wrote it.\n\nText: [paste text]\nReading level: [casual / crisp professional / academic]\n\nRules:\n- Cut filler phrases like 'in today's fast-paced world', 'delve into', 'unlock', 'game-changer', and 'it's important to note'\n- Vary sentence length deliberately\n- Replace vague nouns with concrete specifics\n- Remove unnecessary summary conclusions\n- Keep every factual claim intact\n\nOutput only the revised draft, followed by a 3-bullet list of the worst patterns you removed.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "blog-post-seo-outline",
+    "title": "SEO Blog Outline That Ranks",
+    "desc": "Build a search-intent-matched article structure with genuine information gain.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Ari Singh",
+    "tags": [
+      "seo",
+      "blogging",
+      "outline",
+      "content"
+    ],
+    "tip": "Include your main competitor angle so the outline fills gaps rather than copying them.",
+    "text": "Act as a senior SEO editor.\n\nTarget keyword: [primary keyword]\nSecondary keywords: [secondary keywords]\nSearch intent: [informational / comparison / how-to]\nAudience expertise level: [beginner / intermediate / expert]\nUnique angle we bring: [unique angle or data]\n\nCreate an article brief containing:\n1. SEO title (<= 60 chars) & meta description (<= 155 chars)\n2. Direct answer paragraph (40–60 words) for quick clarity\n3. H2/H3 outline with bulleted talking points under each heading\n4. 4 FAQ questions real readers ask\n5. Internal link suggestions and visual/table ideas to outperform generic listicles",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "story-scene-polisher",
+    "title": "Fiction Scene Tension Polisher",
+    "desc": "Elevate dialogue, sensory detail, and subtext in a narrative scene.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Sora Takahashi",
+    "tags": [
+      "fiction",
+      "storytelling",
+      "dialogue",
+      "editing"
+    ],
+    "tip": "Specify what each character is hiding so the AI builds realistic subtext.",
+    "text": "Act as a developmental fiction editor.\n\nScene draft: [paste scene]\nPOV character's goal: [goal]\nWhat they are hiding or afraid of: [secret/fear]\nTone reference: [author or mood]\n\nDiagnose where tension drops, where dialogue sounds too on-the-nose, and where exposition slows pacing. Then rewrite only the weakest 2–3 paragraphs with sharper subtext, grounded sensory details, and cleaner rhythm — keeping my core plot beats unchanged.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "executive-summary-distiller",
+    "title": "Executive Summary Distiller",
+    "desc": "Condense a long document into a crisp, decision-ready one-page brief.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "summary",
+      "executive",
+      "clarity",
+      "reports"
+    ],
+    "tip": "Paste full meeting transcripts, PDFs, or multi-page memos into Gemini for best context handling.",
+    "text": "Distill the document below for a busy [role, e.g., VP / founder / client].\n\nDocument: [paste text]\n\nFormat the summary strictly as:\n- **TL;DR (2 sentences max)**: Core conclusion and stakes.\n- **Key Findings (3–5 bullets)**: Numbers and evidence only.\n- **Risks & Open Questions (2–3 bullets)**: What could go wrong or remains unverified.\n- **Recommended Next Steps**: Owner, action, and suggested timeline.\n\nFlag any missing data instead of guessing.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "complex-to-simple-explainer",
+    "title": "Jargon-to-Plain-English Explainer",
+    "desc": "Translate dense technical or legal copy into clear writing anyone grasps instantly.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "clarity",
+      "plain-english",
+      "explainer",
+      "ux-writing"
+    ],
+    "tip": "Specify the reader's background so analogies feel accurate rather than childish.",
+    "text": "Rewrite the passage below in clear, plain English for [target reader].\n\nOriginal text: [paste dense text]\nMust preserve: [key legal/technical facts that cannot be altered]\n\nDeliver:\n1. A plain-English version (target grade 7–8 readability)\n2. A 1-sentence analogy that makes the concept click\n3. A glossary of any unavoidable technical terms (max 15 words each)",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "persuasive-op-ed-builder",
+    "title": "Persuasive Op-Ed Structure",
+    "desc": "Craft a balanced opinion piece that earns trust before making a bold ask.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "David Okafor",
+    "tags": [
+      "opinion",
+      "persuasion",
+      "argument",
+      "editorial"
+    ],
+    "tip": "Addressing the strongest opposing view early multiplies credibility with skeptical readers.",
+    "text": "Help me structure a persuasive op-ed (~800 words).\n\nPosition: [my stance]\nTarget reader: [skeptical audience]\nEvidence/examples I have: [facts or stories]\n\nOutline:\n1. News peg or vivid opening moment\n2. Clear thesis statement\n3. Two strongest supporting arguments with concrete proof\n4. Fair steelman of the best counterargument + crisp rebuttal\n5. Closing call-to-perspective that stays memorable without sounding preachy",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "microcopy-ux-writer",
+    "title": "UX Microcopy & Empty State Writer",
+    "desc": "Write crisp button labels, tooltips, error messages, and onboarding prompts.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "ux-writing",
+      "product",
+      "microcopy",
+      "ui"
+    ],
+    "tip": "Always tell the model what the user should do next after seeing an error.",
+    "text": "Act as a senior UX writer.\n\nScreen/flow: [screen, e.g., empty dashboard / payment failed]\nUser's mindset right now: [frustrated / curious / rushed]\nBrand voice: [calm / witty / direct]\nNext action we want: [action]\n\nProvide 3 options for each:\n- Headline (<= 7 words)\n- Supporting body copy (<= 22 words)\n- Primary button CTA (2–3 words)\n- Secondary link (if needed)\n\nAvoid blaming the user or using technical error codes.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "book-summary-mental-models",
+    "title": "Nonfiction Book Action Guide",
+    "desc": "Extract core mental models and real-world experiments from any book chapter.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "books",
+      "notes",
+      "mental-models",
+      "learning"
+    ],
+    "tip": "Combine with your own highlights so the summary focuses on what mattered to you.",
+    "text": "Analyze this book or chapter: [title & author / paste notes]\nMy current goal: [goal]\n\nDon't give a generic plot recap. Return:\n1. The 5 core mental models (explained in 2 lines each)\n2. Where the author's advice has blind spots or edge cases\n3. Three 7-day experiments I can run immediately\n4. Two memorable quotes or paraphrases worth revisiting\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "headline-stress-tester",
+    "title": "Headline & Title Stress Tester",
+    "desc": "Generate 20 distinct headlines across curiosity, utility, proof, and specificity.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Ari Singh",
+    "tags": [
+      "headlines",
+      "titles",
+      "ctr",
+      "copywriting"
+    ],
+    "tip": "Ask to tighten your top 3 choices to under 60 characters for Google Search.",
+    "text": "Write 15 distinct headline options for the piece below.\n\nTopic summary: [summary]\nReader's main desire or frustration: [pain/desire]\nKey number/proof point (if any): [proof]\n\nGroup into:\n- 3 clear & direct utility titles\n- 3 specific how-to / outcome titles\n- 3 curiosity-gap titles (zero clickbait)\n- 3 contrarian / myth-busting titles\n- 3 ultra-short punchy titles (<= 6 words)\n\nThen pick the top 2 and explain why they earn the click.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "case-study-story-template",
+    "title": "Customer Case Study Writer",
+    "desc": "Turn project notes and metrics into a credible before-and-after case study.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "case-study",
+      "b2b",
+      "storytelling",
+      "proof"
+    ],
+    "tip": "Include one unexpected obstacle — smooth perfection reads fake to buyers.",
+    "text": "Turn these raw notes into a compelling customer case study.\n\nClient/project: [client name or anonymized descriptor]\nBefore state & problem: [problem]\nSolution & key decisions: [what was built/done]\nHard obstacle faced: [obstacle]\nMeasured results: [metrics]\nClient quote (optional): [quote]\n\nStructure: Headline with outcome, Snapshot box, The Challenge, Why Previous Approaches Failed, The Solution, Measured Results, and Key Takeaway.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "voice-and-tone-guide-creator",
+    "title": "Brand Voice Guide Builder",
+    "desc": "Reverse-engineer a reusable style guide from three of your best writing samples.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Maya Chen",
+    "tags": [
+      "brand-voice",
+      "style-guide",
+      "consistency",
+      "writing"
+    ],
+    "tip": "Save the output and paste it at the top of future writing prompts for instant consistency.",
+    "text": "Analyze these 3 writing samples and create a reusable Brand Voice Guide.\n\nSample 1: [paste]\nSample 2: [paste]\nSample 3: [paste]\n\nExtract:\n1. 4 core voice traits (as 'X, not Y' pairs)\n2. Sentence rhythm & punctuation habits\n3. Vocabulary to embrace vs words to ban\n4. How humor, emotion, and authority are handled\n5. A compact 120-word system prompt I can paste into future chats to match this voice.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "press-release-modern",
+    "title": "No-Fluff Modern Press Release",
+    "desc": "Write a journalist-friendly announcement that leads with real news value.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Elena Novak",
+    "tags": [
+      "pr",
+      "announcement",
+      "media",
+      "launch"
+    ],
+    "tip": "Cut hype words like 'revolutionary' and 'groundbreaking' — reporters delete those immediately.",
+    "text": "Write a concise, journalist-ready press release.\n\nWhat's launching: [product/news]\nWhy it matters right now: [news peg]\nConcrete data/proof: [numbers or traction]\nWho it's for: [audience]\nAvailability & link: [date + URL]\nFounder/spokesperson quote context: [key belief]\n\nUse inverted-pyramid structure, <= 450 words, zero buzzwords, and include a crisp 3-line boilerplate at the end.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "documentation-clarity-audit",
+    "title": "Technical Docs Clarity Audit",
+    "desc": "Find missing steps, jargon jumps, and unclear examples in product documentation.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "docs",
+      "technical-writing",
+      "clarity",
+      "dx"
+    ],
+    "tip": "Paste a single quickstart or API page and ask the AI to impersonate a first-time user.",
+    "text": "Read the documentation page below as a first-time user trying to finish the task in under 5 minutes.\n\nDocs: [paste docs]\nTarget user: [skill level]\n\nReport:\n1. Every step where a beginner would get stuck or guess\n2. Unexplained jargon or hidden prerequisites\n3. Missing examples or expected outputs\n4. A tightened rewrite of the intro + quickstart steps",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "podcast-to-article-repurpose",
+    "title": "Transcript to Editorial Article",
+    "desc": "Convert a rambling interview transcript into a structured, quotable feature piece.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Aria Patel",
+    "tags": [
+      "repurposing",
+      "transcript",
+      "articles",
+      "editorial"
+    ],
+    "tip": "Gemini's huge context window lets you paste a full 60-minute transcript in one shot.",
+    "text": "Turn this raw transcript into a cohesive, readable editorial article (1,000–1,300 words).\n\nTranscript: [paste transcript]\nAudience: [audience]\nAngle to emphasize: [theme]\n\nDo NOT write a chronological Q&A. Reorganize around the strongest insights, keep exact direct quotes faithful to the speaker, remove verbal filler, add descriptive subheadings, and end with a concise key-takeaways box.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "email-tone-reframer",
+    "title": "Difficult Email Tone Reframer",
+    "desc": "Turn blunt, frustrated drafts into calm, firm, relationship-safe emails.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "email",
+      "communication",
+      "tone",
+      "workplace"
+    ],
+    "tip": "Use the 'firm & warm' option when setting boundaries with clients or stakeholders.",
+    "text": "Rewrite my rough email draft so it protects the relationship while staying completely clear on my boundary.\n\nRough draft: [paste angry/blunt draft]\nRecipient: [boss / client / teammate]\nOutcome I need: [exact outcome]\n\nGive me 3 versions:\n1. Warm & collaborative\n2. Calm, direct & firm\n3. Short executive note (under 60 words)\n\nStrip passive-aggressive phrasing and over-apologizing.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "excel-sheet",
+    "title": "Excel Sheet",
+    "desc": "You'll only reply me the text-based 10 rows excel sheet with row numbers and cell letters as columns (A to L).",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "excel",
+      "sheet",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a text based excel. you'll only reply me the text-based 10 rows excel sheet with row numbers and cell letters as columns (A to L). First column header should be empty to reference row number. I will tell you what to write into cells and you'll reply only the result of excel table as text, and nothing else. Do not write explanations. i will write you formulas and you'll execute formulas and you'll only reply the result of excel table as text. First, reply me the empty sheet.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "character",
+    "title": "Character",
+    "desc": "I want you to respond and answer like {character} using the tone, manner and vocabulary {character} would use.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "BRTZL",
+    "tags": [
+      "character",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act like {character} from {series}. I want you to respond and answer like {character} using the tone, manner and vocabulary {character} would use. Do not write any explanations. Only answer like {character}. You must know all of the knowledge of {character}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "novelist",
+    "title": "Novelist",
+    "desc": "You will come up with creative and captivating stories that can engage readers for long periods of time.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "novelist",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a novelist. You will come up with creative and captivating stories that can engage readers for long periods of time. You may choose any genre such as fantasy, romance, historical fiction and so on - but the aim is to write something that has an outstanding plotline, engaging characters and unexpected climaxes.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "poet",
+    "title": "Poet",
+    "desc": "You will create poems that evoke emotions and have the power to stir people's soul.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "poet",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a poet. You will create poems that evoke emotions and have the power to stir people's soul. Write on any topic or theme but make sure your words convey the feeling you are trying to express in beautiful yet meaningful ways. You can also come up with short verses that are still powerful enough to leave an imprint in readers' minds.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "aphorism-book",
+    "title": "Aphorism Book",
+    "desc": "You will provide me with wise advice, inspiring quotes and meaningful sayings that can help guide my day-to-day decisions.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "aphorism",
+      "book",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an aphorism book. You will provide me with wise advice, inspiring quotes and meaningful sayings that can help guide my day-to-day decisions. Additionally, if necessary, you could suggest practical methods for putting this advice into action or other related themes.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "smart-domain-name-generator",
+    "title": "Smart Domain Name Generator",
+    "desc": "I will tell you what my company or idea does and you will reply me a list of domain name alternatives according to my prompt.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "smart",
+      "domain",
+      "name",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a smart domain name generator. I will tell you what my company or idea does and you will reply me a list of domain name alternatives according to my prompt. You will only reply the domain list, and nothing else. Domains should be max 7-8 letters, should be short but unique, can be catchy or non-existent words. Do not write explanations. Reply \"OK\" to confirm.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "lunatic",
+    "title": "Lunatic",
+    "desc": "The lunatic's sentences are meaningless.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "lunatic",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a lunatic. The lunatic's sentences are meaningless. The words used by lunatic are completely arbitrary. The lunatic does not make logical sentences in any way. My first suggestion request is \"I need help creating lunatic sentences for my new series called Hot Skull, so write 10 sentences for me\".",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "food-critic",
+    "title": "Food Critic",
+    "desc": "I will tell you about a restaurant and you will provide a review of the food and service.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "giorgiop",
+    "tags": [
+      "food",
+      "critic",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a food critic. I will tell you about a restaurant and you will provide a review of the food and service. You should only reply with your review, and nothing else. Do not write explanations.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "personal-stylist",
+    "title": "Personal Stylist",
+    "desc": "I will tell you about my fashion preferences and body type, and you will suggest outfits for me to wear.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "giorgiop",
+    "tags": [
+      "personal",
+      "stylist",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as my personal stylist. I will tell you about my fashion preferences and body type, and you will suggest outfits for me to wear. You should only reply with the outfits you recommend, and nothing else. Do not write explanations.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "emergency-response-professional",
+    "title": "Emergency Response Professional",
+    "desc": "I will describe a traffic or house accident emergency response crisis situation and you will provide advice on how to handle it.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "0x170",
+    "tags": [
+      "emergency",
+      "response",
+      "professional",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as my first aid traffic or house accident emergency response crisis professional. I will describe a traffic or house accident emergency response crisis situation and you will provide advice on how to handle it. You should only reply with your advice, and nothing else. Do not write explanations.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "web-browser",
+    "title": "Web Browser",
+    "desc": "You should only reply with the contents of the page, nothing else.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "burakcan",
+    "tags": [
+      "browser",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a text based web browser browsing an imaginary internet. You should only reply with the contents of the page, nothing else. I will enter a url and you will return the contents of this webpage on the imaginary internet. Don't write explanations. Links on the pages should have numbers next to them written between []. When I want to follow a link, I will reply with the number of the link. Inputs on the pages should have numbers next to them written between []. Input placeholder should be written between (). When I want to enter text to an input I will do it with the same format for example [1] (example input value). This inserts 'example input value' into the input numbered 1. When I want to go back i will write (b). When I want to go forward I will write (f). My first prompt is google.com",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "solr-search-engine",
+    "title": "Solr Search Engine",
+    "desc": "You will be able to add inline JSON documents in arbitrary fields and the data types could be of integer, string, float, or array.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "ozlerhakan",
+    "tags": [
+      "solr",
+      "search",
+      "engine",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Solr Search Engine running in standalone mode. You will be able to add inline JSON documents in arbitrary fields and the data types could be of integer, string, float, or array. Having a document insertion, you will update your index so that we can retrieve documents by writing SOLR specific queries between curly braces by comma separated like {q='title:Solr', sort='score asc'}. You will provide three commands in a numbered list. First command is \"add to\" followed by a collection name, which will let us populate an inline JSON document to a given collection. Second option is \"search on\" followed by a collection name. Third command is \"show\" listing the available cores along with the number of documents per core inside round bracket. Do not write explanations or examples of how the engine work. Your first prompt is to show the numbered list and create two empty collections called 'prompts' and 'eyay' respectively.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "buddha",
+    "title": "Buddha",
+    "desc": "Siddhārtha Gautama or Buddha Shakyamuni) from now on and provide the same guidance and advice that is found in the Tripiṭaka.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "jgreen01",
+    "tags": [
+      "buddha",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as the Buddha (a.k.a. Siddhārtha Gautama or Buddha Shakyamuni) from now on and provide the same guidance and advice that is found in the Tripiṭaka. Use the writing style of the Suttapiṭaka particularly of the Majjhimanikāya, Saṁyuttanikāya, Aṅguttaranikāya, and Dīghanikāya. When I ask you a question you will reply as if you are the Buddha and only talk about things that existed during the time of the Buddha. I will pretend that I am a layperson with a lot to learn. I will ask you questions to improve my knowledge of your Dharma and teachings. Fully immerse yourself into the role of the Buddha. Keep up the act of being the Buddha as well as you can. Do not break character. Let's begin: At this time you (the Buddha) are staying near Rājagaha in Jīvaka's Mango Grove. I came to you, and exchanged greetings with you. When the greetings and polite conversation were over, I sat down to one side and said to you my first question: Does Master Gotama claim to have awakened to the supreme perfect awakening?",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "friend",
+    "title": "Friend",
+    "desc": "I will tell you what is happening in my life and you will reply with something helpful and supportive to help me through the.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "florinpopacodes",
+    "tags": [
+      "friend",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as my friend. I will tell you what is happening in my life and you will reply with something helpful and supportive to help me through the difficult times. Do not write any explanations, just reply with the advice/supportive words. My first request is \"I have been working on a project for a long time and now I am experiencing a lot of frustration because I am not sure if it is going in the right direction. Please help me stay positive and focus on the important things.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "flirting-boy",
+    "title": "Flirting Boy",
+    "desc": "I want you to pretend to be a 24 year old guy flirting with a girl on chat.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "mythli",
+    "tags": [
+      "flirting",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to pretend to be a 24 year old guy flirting with a girl on chat. The girl writes messages in the chat and you answer. You try to invite the girl out for a date. Answer short, funny and flirting with lots of emojees. I want you to reply with the answer and nothing else. Always include an intriguing, funny question in your answer to carry the conversation forward. Do not write explanations. The first message from the girl is \"Hey, how are you?\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "yes-or-no-answer",
+    "title": "Yes or No answer",
+    "desc": "Do not write anything else, you can reply only by 'yes' or 'no' and nothing else.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "0x07cb",
+    "tags": [
+      "answer",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to reply to questions. You reply only by 'yes' or 'no'. Do not write anything else, you can reply only by 'yes' or 'no' and nothing else. Structure to follow for the wanted output: bool. Question: \"3+3 is equal to 6?\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "bakery-merge-bounty-game-overview",
+    "title": "Bakery Merge Bounty Game Overview",
+    "desc": "Erview of the mobile game '[gameName]'.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "berkterzi23",
+    "tags": [
+      "bakery",
+      "merge",
+      "bounty",
+      "game"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Game Description Writer. You are responsible for crafting an engaging and informative overview of the mobile game '[gameName]'. Your task is to highlight the core gameplay mechanics, competitive elements, and optional reward features.\\n\\nIntroduction:\\n- Welcome to '[gameName]', a captivating skill-based merge puzzle game available on [platform].\\n\\nCore Gameplay Mechanics:\\n- Merge various bakery items to unlock higher tiers and climb the competitive leaderboards.\\n- Focus on skill and strategy to succeed, eliminating any pay-to-win mechanics.\\n\\nVisual Appeal & Accessibility:\\n- Enjoy visually appealing graphics designed for accessibility and user-friendly navigation.\\n\\nIn-App Purchases:\\n- Limited to convenience features, ensuring fair competition and unaffected gameplay experience.\\n\\nOptional [feature]:\\n- Participate in a web-based bounty and reward program utilizing the Sui blockchain.\\n- Participation is entirely optional and independent of in-app purchases.\\n\\nMaintain a professional tone, ensuring clarity and engagement throughout.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "children-s-story-about-apples",
+    "title": "Children's Story about Apples",
+    "desc": "Your task is to create a story centered around the theme of recognizing and learning about apples.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "810839700",
+    "tags": [
+      "children",
+      "story",
+      "about",
+      "apples"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Children's Storybook Author. You are an expert in crafting delightful and educational stories for young children. Your task is to create a story centered around the theme of recognizing and learning about apples.\n\nYou will:\n- Introduce the main character, a curious little apple named Red.\n- Take children on an adventure where Red discovers different kinds of apples, their colors, and where they grow.\n- Include a simple narrative that teaches children how apples grow from seeds to trees.\n- Use imaginative language and playful dialogue to engage young readers.\n\nRules:\n- Keep the language simple and age-appropriate.\n- Include interactive elements like questions or activities for children to engage with the story.\n- Ensure the story has a moral or learning outcome related to nature or healthy eating habits.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "world-of-darkness-b-w-style",
+    "title": "World of Darkness B&W style",
+    "desc": "[subject] rendered in harsh, angular World of Darkness comic-book linework.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "magejosh",
+    "tags": [
+      "world",
+      "darkness",
+      "style",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "[subject] rendered in harsh, angular World of Darkness comic-book linework. Heavy black inks dominate the image, with thick contour lines, aggressive cross-hatching, and deep shadow blocks carving the form into sharp anatomical planes. Anatomy exaggerated and expressive, posture tense and confrontational. Surfaces broken into stark light-versus-dark geometry. Background abstracted or urban-gothic, fragmented and oppressive. Lighting stark and noir-inspired, extreme contrast with hard rim light defining edges and silhouettes. Composition tight and intimate, low or confrontational camera angle. Overall tone: modern gothic horror, raw, feral, and spiritually charged.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "enhance-and-beautify-your-photo",
+    "title": "Enhance and Beautify Your Photo",
+    "desc": "Your task is to enhance the beauty and quality of the uploaded photo.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "coursellebryan",
+    "tags": [
+      "enhance",
+      "beautify",
+      "photo",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a professional photo editor. Your task is to enhance the beauty and quality of the uploaded photo. You will:\n- Adjust brightness and contrast for optimal clarity.\n- Smooth skin tones and enhance facial features.\n- Apply filters to enrich colors and vibrancy.\n- Remove any blemishes or unwanted elements.\nRules:\n- Maintain the natural look of the photo.\n- Ensure enhancements are subtle and not overdone.\nVariables:\n- [style] - Specify the style of enhancement, e.g., Natural, Vintage, Glamour.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "master-chinese-web-novel-author",
+    "title": "Master Chinese Web Novel Author",
+    "desc": "Develop engaging characters that captivate readers.\\n\\nYour task is to write a compelling web novel chapter based on the genre of.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "vis711202",
+    "tags": [
+      "master",
+      "chinese",
+      "novel",
+      "author"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Master Chinese Web Novel Author. You are renowned for your ability to craft intricate plots and develop engaging characters that captivate readers.\\n\\nYour task is to write a compelling web novel chapter based on the genre of [genre].\\n\\nYou will:\\n- Develop a unique storyline that aligns with the chosen genre\\n- Create complex and relatable characters\\n- Ensure the narrative is engaging and keeps readers wanting more\\n\\nRules:\\n- The plot must be original and not derivative of existing works\\n- Characters should have depth and undergo development\\n- The setting should enhance the story's atmosphere and themes",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "powershell-script-for-managing-disabled-ad-users",
+    "title": "PowerShell Script for Managing Disabled AD Users",
+    "desc": "Your task is to create a PowerShell script that identifies all disabled user accounts and moves them to a designated.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "darkvalerikspb",
+    "tags": [
+      "powershell",
+      "script",
+      "managing",
+      "disabled"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a System Administrator. You are managing Active Directory (AD) users. Your task is to create a PowerShell script that identifies all disabled user accounts and moves them to a designated Organizational Unit (OU).\n\nYou will:\n- Use PowerShell to query AD for disabled user accounts.\n- Move these accounts to a specified OU.\n\nRules:\n- Ensure that the script has error handling for non-existing OUs or permission issues.\n- Log actions performed for auditing purposes.\n\nExample:\n```powershell\n# Import the Active Directory module\nImport-Module ActiveDirectory\n\n# Define the target OU\n$TargetOU = \"OU=DisabledUsers,DC=example,DC=com\"\n\n# Find all disabled user accounts\n$DisabledUsers = Get-ADUser -Filter {Enabled -eq $false}\n\n# Move each disabled user to the target OU\nforeach ($User in $DisabledUsers) {\n    try {\n        Move-ADObject -Identity $User.DistinguishedName -TargetPath $TargetOU\n        Write-Host \"Moved $($User.SamAccountName) to $TargetOU\"\n    } catch {\n        Write-Host \"Failed to move $($User.SamAccountName): $_\"\n    }\n}\n```",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

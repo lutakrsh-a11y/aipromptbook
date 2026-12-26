@@ -1,0 +1,27 @@
+{
+  "siteName": "Promptsbook",
+  "domain": "aipromptbook.store",
+  "baseUrl": "https://aipromptbook.store",
+  "tagline": "Good prompts are a form of leverage.",
+  "description": "Discover, customize, and copy 216+ tested AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, and Cursor. Free, structured, and ready to use.",
+  "contactEmail": "hello@aipromptbook.store",
+  "githubRepo": "https://github.com/lutakrsh-a11y/aipromptbook",
+  "socialHandle": "@promptsbook",
+  "foundedYear": 2026,
+  "monetization": {
+    "adsensePublisherId": "",
+    "adsenseSlots": {
+      "inFeed": "",
+      "articleTop": "",
+      "articleBottom": "",
+      "sidebar": ""
+    },
+    "showPlaceholderNotice": false
+  },
+  "analytics": {
+    "gaMeasurementId": "",
+    "gscVerification": "",
+    "bingVerification": "",
+    "indexNowKey": "apb2026promptsbookindexnow"
+  }
+}

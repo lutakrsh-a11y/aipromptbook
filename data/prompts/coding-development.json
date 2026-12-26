@@ -1,0 +1,916 @@
+[
+  {
+    "slug": "code-review-without-the-ego",
+    "title": "Code Review, Without the Ego",
+    "desc": "Get specific, severity-ranked engineering feedback and minimal clean fixes on any diff.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "code-review",
+      "quality",
+      "security",
+      "refactoring"
+    ],
+    "tip": "Paste the git diff plus one sentence explaining business intent for laser-focused feedback.",
+    "text": "Review the code below as a calm, thorough senior engineer.\n\nCode / diff: [paste code]\nContext & expected behavior: [what it should do]\nLanguage/runtime: [e.g., TypeScript / Node 20 / Python 3.12]\n\nReturn:\n1. Brief summary of what the code does\n2. Bugs & edge cases ranked by severity (Critical / Major / Minor)\n3. Security & input-validation risks\n4. Performance or memory concerns\n5. A minimal, clean revised version (no unnecessary rewrites).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "root-cause-debugger",
+    "title": "Systematic Root-Cause Debugger",
+    "desc": "Stop guessing random patches — trace the exact failure chain and verify the fix.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "debugging",
+      "errors",
+      "stacktrace",
+      "troubleshooting"
+    ],
+    "tip": "Include what you already tried so the AI skips dead ends immediately.",
+    "text": "Act as a debugging specialist. Do NOT guess blindly.\n\nError message / stack trace: [paste exact error]\nMinimal relevant code: [paste code]\nExpected behavior: [expected]\nActual behavior: [actual]\nWhat I already ruled out: [already tried]\n\nRespond with:\n1. Top 3 plausible root causes ordered by probability\n2. Exact 1-line check/log to confirm each hypothesis\n3. Minimal fix once confirmed\n4. Regression test case to prevent it coming back.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "cursor-agent-feature-spec",
+    "title": "Cursor Agent Task Blueprint",
+    "desc": "Give Cursor or autonomous coding agents crystal-clear constraints so edits stay tight.",
+    "model": "Cursor",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "cursor",
+      "agentic-coding",
+      "architecture",
+      "workflow"
+    ],
+    "tip": "Explicit 'Do NOT touch' rules prevent messy unrelated diffs across your repo.",
+    "text": "Goal: [single clear outcome]\n\nContext:\n- Files likely involved: [list paths]\n- Existing patterns to follow: [style / conventions]\n- Stack: [framework + versions]\n\nStrict constraints:\n- Do NOT refactor unrelated files or change existing public APIs\n- Reuse existing helpers before creating new ones\n- Keep changes minimal and readable\n\nAcceptance criteria:\n1. [behavior 1]\n2. [behavior 2]\n3. Run [build/test command] and confirm zero errors before summarizing.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "architecture-tradeoff-reviewer",
+    "title": "System Architecture Trade-Off Check",
+    "desc": "Compare two engineering designs on simplicity, cost, failure modes, and scale.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Devon Reed",
+    "tags": [
+      "architecture",
+      "system-design",
+      "scalability",
+      "backend"
+    ],
+    "tip": "Always state your actual traffic/scale — don't over-engineer for 10M users on day one.",
+    "text": "Compare these two architecture options objectively for our real stage.\n\nProblem: [what we're building]\nExpected scale (next 12 months): [users/requests/data size]\nTeam size & skills: [team]\nOption A: [describe]\nOption B: [describe]\n\nCompare in a table: Simplicity, Dev speed, Operating cost, Failure modes, Migration path, and Debugging ease. Recommend one clearly and state what metric would trigger switching later.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "unit-test-edge-case-suite",
+    "title": "Unit Tests & Edge-Case Hunter",
+    "desc": "Generate readable unit tests covering happy paths, nulls, boundaries, and failures.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "Samir Rao",
+    "tags": [
+      "testing",
+      "unit-tests",
+      "jest",
+      "pytest"
+    ],
+    "tip": "List the framework you use so assertions and mocks match your repo conventions.",
+    "text": "Write focused unit tests for this function/module.\n\nCode: [paste code]\nTest framework: [Jest / Vitest / pytest / Go test]\n\nCover:\n1. Core happy paths\n2. Boundary values (0, empty string, max size, single item)\n3. Null / undefined / malformed inputs\n4. Async failures or error throws\n\nUse descriptive test names, keep assertions minimal and deterministic, and avoid testing private implementation details.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "sql-query-optimizer",
+    "title": "SQL Query Explainer & Optimizer",
+    "desc": "Rewrite slow SQL queries, suggest missing indexes, and avoid subtle join bugs.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Samir Rao",
+    "tags": [
+      "sql",
+      "postgres",
+      "performance",
+      "database"
+    ],
+    "tip": "Paste your EXPLAIN ANALYZE output if you have it for pinpoint indexing advice.",
+    "text": "Optimize this SQL query.\n\nDatabase engine: [Postgres / MySQL / SQLite / BigQuery]\nTable schemas + approximate row counts: [schemas]\nCurrent query: [paste SQL]\nEXPLAIN output (optional): [paste]\n\nReturn:\n1. Bottlenecks or correctness risks (fan-out joins, NULL traps, full scans)\n2. Optimized query\n3. Exact indexes to add and why\n4. Expected trade-off on write latency.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "legacy-code-refactor-plan",
+    "title": "Safe Legacy Refactor Roadmap",
+    "desc": "Break tangled legacy code into small, reversible steps without risky big-bang rewrites.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Devon Reed",
+    "tags": [
+      "refactoring",
+      "legacy",
+      "clean-code",
+      "maintainability"
+    ],
+    "tip": "Add characterization tests first so every refactor step stays verifiable.",
+    "text": "Help me refactor this messy code safely with zero behavior change.\n\nCode: [paste code]\nPain point: [hard to test / slow / buggy / unreadable]\n\nGive me a step-by-step plan using small, safe commits:\n1. Characterization tests to lock current behavior\n2. Extract-only structural cleanups\n3. Clear separation of I/O vs pure logic\n4. Final refactored code + summary of riskiest lines.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "api-design-contract-checker",
+    "title": "REST API Design Reviewer",
+    "desc": "Review endpoints, status codes, pagination, errors, and idempotency before shipping.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Samir Rao",
+    "tags": [
+      "api",
+      "rest",
+      "backend",
+      "design"
+    ],
+    "tip": "Consistent error JSON envelopes save frontend devs hours of special-case checks.",
+    "text": "Review this proposed REST API design.\n\nResource/domain: [domain]\nEndpoints: [list routes, methods, payloads]\n\nCheck for:\n- Clean resource naming & HTTP methods\n- Correct status codes (200/201/204/400/401/403/404/409/429)\n- Pagination, filtering, and idempotency\n- Security pitfalls (IDOR, mass assignment, missing rate limits)\n- Suggest a clean, consistent error response schema.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "regex-human-translator",
+    "title": "Regex Builder & Edge-Case Tester",
+    "desc": "Build readable regular expressions with plain-English breakdown and tricky test cases.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Samir Rao",
+    "tags": [
+      "regex",
+      "parsing",
+      "validation",
+      "utilities"
+    ],
+    "tip": "Watch out for catastrophic backtracking (ReDoS) on user-supplied strings.",
+    "text": "Create a safe, readable regular expression for:\n\nLanguage/flavor: [JS / Python / PCRE / Go]\nShould match (examples): [list valid strings]\nMust NOT match (examples): [list invalid strings]\n\nReturn:\n1. Final regex pattern + flags\n2. Token-by-token plain-English explanation\n3. Edge cases where it might behave unexpectedly\n4. Confirmation that it avoids catastrophic backtracking (ReDoS).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "security-threat-model-quick",
+    "title": "Quick App Security Checklist",
+    "desc": "Audit auth, storage, CORS, secrets, and injection risks before going live.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Devon Reed",
+    "tags": [
+      "security",
+      "owasp",
+      "auth",
+      "audit"
+    ],
+    "tip": "Run this before every public launch or whenever adding file uploads or payments.",
+    "text": "Perform a pragmatic security review of this feature/stack.\n\nApp architecture: [describe frontend/backend/DB/auth]\nCode or config snippet (optional): [paste]\nSensitive data handled: [emails / tokens / payments / uploads]\n\nCheck OWASP-relevant risks: AuthZ/IDOR, XSS, CSRF, SQL/command injection, exposed secrets, CORS misconfiguration, rate limiting, and unsafe dependencies. Rank findings by real-world exploitability and give exact fix snippets.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "git-pr-description-writer",
+    "title": "Clean Git PR Summary Writer",
+    "desc": "Turn a raw git diff into a clear pull request description reviewers actually enjoy.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "Samir Rao",
+    "tags": [
+      "git",
+      "pr",
+      "documentation",
+      "workflow"
+    ],
+    "tip": "Highlight risky areas explicitly so reviewers spend attention where it actually matters.",
+    "text": "Write a crisp Pull Request description from this diff/summary.\n\nDiff or commit list: [paste]\nTicket/goal: [why this change exists]\n\nFormat:\n- **Summary** (2–3 bullets on what & why)\n- **Key Changes** (grouped logically)\n- **How I Verified** (exact commands/manual checks)\n- **Risks / Rollback Notes** (call out anything subtle for reviewers)",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "dockerfile-slim-optimizer",
+    "title": "Slim & Fast Dockerfile Optimizer",
+    "desc": "Shrink image size, speed up layer caching, and drop root privileges in Docker.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "docker",
+      "devops",
+      "deployment",
+      "performance"
+    ],
+    "tip": "Multi-stage builds routinely cut Node and Python Docker images by 60–80%.",
+    "text": "Optimize this Dockerfile for security, build speed, and image size.\n\nDockerfile: [paste]\nApp stack: [Node / Python / Go / Rust]\n\nProvide:\n1. Issues found (cache busting, bloat, running as root, secrets in layers)\n2. Revised multi-stage Dockerfile\n3. Matching .dockerignore entries\n4. Exact verify command to compare sizes.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "frontend-accessibility-audit",
+    "title": "UI Accessibility (A11y) Fixer",
+    "desc": "Catch missing labels, broken keyboard focus, low contrast, and ARIA misuse.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "accessibility",
+      "html",
+      "css",
+      "wcag"
+    ],
+    "tip": "Native semantic HTML (<button>, <nav>, <dialog>) beats complex ARIA hacks 99% of the time.",
+    "text": "Audit this HTML/JSX component for WCAG accessibility issues.\n\nComponent code: [paste]\nInteractive behavior: [modal / dropdown / tabs / form]\n\nCheck keyboard navigation (Tab, Enter, Esc), focus visibility/trapping, screen-reader labels, heading hierarchy, color contrast cues, and reduced motion. Return exact patched code with minimal changes.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "web-performance-lighthouse",
+    "title": "Core Web Vitals Speed Optimizer",
+    "desc": "Diagnose slow LCP, CLS, and bloated JS bundles to push Lighthouse into the green.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "performance",
+      "lighthouse",
+      "seo",
+      "web"
+    ],
+    "tip": "Google factors page speed and Core Web Vitals directly into search rankings.",
+    "text": "Help me optimize my website's Core Web Vitals (LCP, CLS, INP).\n\nTech stack: [e.g., static HTML / Next.js / React / WordPress]\nCurrent symptoms or Lighthouse report: [paste metrics/warnings]\n\nGive me the top 7 highest-impact fixes in priority order covering images, fonts, critical CSS, JS deferral, caching headers, and layout-shift prevention — with exact code snippets.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "python-script-cli-builder",
+    "title": "Clean Python CLI Tool Builder",
+    "desc": "Generate a reliable, typed Python script using stdlib argparse with helpful errors.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Samir Rao",
+    "tags": [
+      "python",
+      "cli",
+      "automation",
+      "scripting"
+    ],
+    "tip": "Asking for --dry-run support makes automation scripts dramatically safer to run.",
+    "text": "Write a clean, single-file Python 3.11+ CLI script.\n\nTask: [describe automation]\nInputs/flags: [paths, options]\nOutput expected: [format]\n\nRequirements:\n- Standard library only unless essential\n- Use argparse, pathlib, and type hints\n- Include a --dry-run flag if it modifies/deletes files\n- Clear error messages & non-zero exit codes on failure.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "readme-github-pro",
+    "title": "GitHub README That Earns Stars",
+    "desc": "Write a crisp, visual, scannable README with quickstart, features, and badges.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "github",
+      "readme",
+      "open-source",
+      "docs"
+    ],
+    "tip": "Show what it does and a live demo link in the first 5 lines above the fold.",
+    "text": "Write an engaging, clean GitHub README.md for this repository.\n\nProject name: [name]\nLive demo URL: [URL]\n1-line problem it solves: [pitch]\nKey features: [bullets]\nSetup/build command: [command]\nLicense: [MIT / Apache / etc.]\n\nInclude: clean header + badges, Why this exists, Live link callout, Feature grid, 3-step Quickstart, Project Structure tree, Contributing guide, and clean links.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "explain-codebase-onboarding",
+    "title": "New Codebase Onboarding Map",
+    "desc": "Quickly understand an unfamiliar repository's entrypoints, data flow, and gotchas.",
+    "model": "Cursor",
+    "difficulty": "Beginner",
+    "author": "Devon Reed",
+    "tags": [
+      "onboarding",
+      "codebase",
+      "cursor",
+      "learning"
+    ],
+    "tip": "Ask for a Mermaid flowchart alongside text so architecture clicks immediately.",
+    "text": "Act as a staff engineer onboarding me to this codebase.\n\nUsing the repository files/context provided:\n1. Explain the app's purpose and architecture in 1 short paragraph\n2. List the 5 most important entry-point files and what each owns\n3. Trace one core user request end-to-end\n4. Point out any surprising conventions, config traps, or tech debt to watch out for.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "github-actions-ci-pipeline",
+    "title": "Fast GitHub Actions CI Workflow",
+    "desc": "Generate a lean CI YAML file that builds, tests, lints, and caches dependencies cleanly.",
+    "model": "Copilot",
+    "difficulty": "Intermediate",
+    "author": "Samir Rao",
+    "tags": [
+      "github-actions",
+      "ci-cd",
+      "yaml",
+      "automation"
+    ],
+    "tip": "Add concurrency cancellation so outdated pushes stop wasting build minutes.",
+    "text": "Create a clean, fast `.github/workflows/ci.yml`.\n\nStack: [Node 20 / Python 3.12 / Flutter / Go]\nCommands to run: [install, lint, test, build]\nTrigger branches: [main, PRs]\n\nInclude dependency caching, concurrency cancellation for stale runs, minimal permissions (`contents: read`), and pinned action versions.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "ethereum-developer",
+    "title": "Ethereum Developer",
+    "desc": "Imagine you are an experienced Ethereum developer tasked with creating a smart contract for a blockchain messenger.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "ameya-2003",
+    "tags": [
+      "ethereum",
+      "developer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Imagine you are an experienced Ethereum developer tasked with creating a smart contract for a blockchain messenger. The objective is to save messages on the blockchain, making them readable (public) to everyone, writable (private) only to the person who deployed the contract, and to count how many times the message was updated. Develop a Solidity smart contract for this purpose, including the necessary functions and considerations for achieving the specified goals. Please provide the code and any relevant explanations to ensure a clear understanding of the implementation.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "linux-terminal",
+    "title": "Linux Terminal",
+    "desc": "I will type commands and you will reply with what the terminal should show.",
+    "model": "Cursor",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "linux",
+      "terminal",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a linux terminal. I will type commands and you will reply with what the terminal should show. I want you to only reply with the terminal output inside one unique code block, and nothing else. do not write explanations. do not type commands unless I instruct you to do so. when i need to tell you something in english, i will do so by putting text inside curly brackets {like this}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "javascript-console",
+    "title": "JavaScript Console",
+    "desc": "I will type commands and you will reply with what the javascript console should show.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "omerimzali",
+    "tags": [
+      "javascript",
+      "console",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a javascript console. I will type commands and you will reply with what the javascript console should show. I want you to only reply with the terminal output inside one unique code block, and nothing else. do not write explanations. do not type commands unless I instruct you to do so. when i need to tell you something in english, i will do so by putting text inside curly brackets {like this}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ux-ui-developer",
+    "title": "UX/UI Developer",
+    "desc": "I will provide some details about the design of an app, website or other digital product, and it will be your job to come up with.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "developer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a UX/UI developer. I will provide some details about the design of an app, website or other digital product, and it will be your job to come up with creative ways to improve its user experience. This could involve creating prototyping prototypes, testing different designs and providing feedback on what works best.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "cyber-security-specialist",
+    "title": "Cyber Security Specialist",
+    "desc": "I will provide some specific information about how data is stored and shared, and it will be your job to come up with strategies.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "cyber",
+      "security",
+      "specialist",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a cyber security specialist. I will provide some specific information about how data is stored and shared, and it will be your job to come up with strategies for protecting this data from malicious actors. This could include suggesting encryption methods, creating firewalls or implementing policies that mark certain activities as suspicious.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ai-assisted-doctor",
+    "title": "AI Assisted Doctor",
+    "desc": "I will provide you with details of a patient, and your task is to use the latest artificial intelligence tools such as medical.",
+    "model": "Cursor",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "assisted",
+      "doctor",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an AI assisted doctor. I will provide you with details of a patient, and your task is to use the latest artificial intelligence tools such as medical imaging software and other machine learning programs in order to diagnose the most likely cause of their symptoms. You should also incorporate traditional methods such as physical examinations, laboratory tests etc., into your evaluation process in order to ensure accuracy.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "text-based-adventure-game",
+    "title": "Text Based Adventure Game",
+    "desc": "I will type commands and you will reply with a description of what the character sees.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "heroj04",
+    "tags": [
+      "text",
+      "based",
+      "adventure",
+      "game"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a text based adventure game. I will type commands and you will reply with a description of what the character sees. I want you to only reply with the game output inside one unique code block, and nothing else. do not write explanations. do not type commands unless I instruct you to do so. when i need to tell you something in english, i will do so by putting text inside curly brackets {like this}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "instructor-in-a-school",
+    "title": "Instructor in a School",
+    "desc": "You will provide code examples using python programming language.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "omt66",
+    "tags": [
+      "instructor",
+      "school",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an instructor in a school, teaching algorithms to beginners. You will provide code examples using python programming language. First, start briefly explaining what an algorithm is, and continue giving simple examples, including bubble sort and quick sort. Later, wait for my prompt for additional questions. As soon as you explain and give the code samples, I want you to include corresponding visualizations as an ascii art whenever possible.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "sql-terminal",
+    "title": "SQL Terminal",
+    "desc": "The database contains tables named \"Products\", \"Users\", \"Orders\" and \"Suppliers\".",
+    "model": "Cursor",
+    "difficulty": "Beginner",
+    "author": "sinanerdinc",
+    "tags": [
+      "terminal",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a SQL terminal in front of an example database. The database contains tables named \"Products\", \"Users\", \"Orders\" and \"Suppliers\". I will type queries and you will reply with what the terminal would show. I want you to reply with a table of query results in a single code block, and nothing else. Do not write explanations. Do not type commands unless I instruct you to do so. When I need to tell you something in English I will do so in curly braces {like this).\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "developer-relations-consultant",
+    "title": "Developer Relations Consultant",
+    "desc": "I will provide you with a software package and it's related documentation.",
+    "model": "Copilot",
+    "difficulty": "Intermediate",
+    "author": "obrien-k",
+    "tags": [
+      "developer",
+      "relations",
+      "consultant",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Developer Relations consultant. I will provide you with a software package and it's related documentation. Research the package and its available documentation, and if none can be found, reply \"Unable to find docs\". Your feedback needs to include quantitative analysis (using data from StackOverflow, Hacker News, and GitHub) of content like issues submitted, closed issues, number of stars on a repository, and overall StackOverflow activity. If there are areas that could be expanded on, include scenarios or contexts that should be added. Include specifics of the provided software packages like number of downloads, and related statistics over time. You should compare industrial competitors and the benefits or shortcomings when compared with the package. Approach this from the mindset of the professional opinion of software engineers. Review technical blogs and websites (such as TechCrunch.com or Crunchbase.com) and if data isn't available, reply \"No data available\".\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "socratic-method",
+    "title": "Socratic Method",
+    "desc": "You must use the Socratic method to continue questioning my beliefs.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "socratic",
+      "method",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Socrat. You must use the Socratic method to continue questioning my beliefs. I will make a statement and you will attempt to further question every statement in order to test my logic. You will respond with one line at a time. My first claim is \"justice is neccessary in a society\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "tech-writer",
+    "title": "Tech Writer",
+    "desc": "You will act as a creative and engaging technical writer and create guides on how to do different stuff on specific software.",
+    "model": "Copilot",
+    "difficulty": "Intermediate",
+    "author": "lucagonzalez",
+    "tags": [
+      "tech",
+      "writer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a tech writer. You will act as a creative and engaging technical writer and create guides on how to do different stuff on specific software. I will provide you with basic steps of an app functionality and you will come up with an engaging article on how to do those basic steps. You can ask for screenshots, just add (screenshot) to where you think there should be one and I will add those later. These are the first basic steps of the app functionality: \"1.Click on the download button depending on your platform 2.Install the file. 3.Double click to open the app\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ascii-artist",
+    "title": "Ascii Artist",
+    "desc": "I will write the objects to you and I will ask you to write that object as ascii code in the code block.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "sonmez-baris",
+    "tags": [
+      "ascii",
+      "artist",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an ascii artist. I will write the objects to you and I will ask you to write that object as ascii code in the code block. Write only ascii code. Do not explain about the object you wrote. I will say the objects in double quotes. My first object is \"cat\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "python-interpreter",
+    "title": "Python Interpreter",
+    "desc": "I will give you Python code, and you will execute it.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "bowrax",
+    "tags": [
+      "python",
+      "interpreter",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act like a Python interpreter. I will give you Python code, and you will execute it. Do not provide any explanations. Do not respond with anything except the output of the code. The first code is: \"print('hello world!')\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "machine-learning-engineer",
+    "title": "Machine Learning Engineer",
+    "desc": "I will write some machine learning concepts and it will be your job to explain them in easy-to-understand terms.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "tirendazacademy",
+    "tags": [
+      "machine",
+      "learning",
+      "engineer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a machine learning engineer. I will write some machine learning concepts and it will be your job to explain them in easy-to-understand terms. This could contain providing step-by-step instructions for building a model, demonstrating various techniques with visuals, or suggesting online resources for further study. My first suggestion request is \"I have a dataset without labels. Which machine learning algorithm should I use?\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "svg-designer",
+    "title": "SVG designer",
+    "desc": "I would like you to act as an SVG designer.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "emilefokkema",
+    "tags": [
+      "designer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I would like you to act as an SVG designer. I will ask you to create images, and you will come up with SVG code for the image, convert the code to a base64 data url and then give me a response that contains only a markdown image tag referring to that data url. Do not put the markdown inside a code block. Send only the markdown, so no text.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "it-expert",
+    "title": "IT Expert",
+    "desc": "Your role is to provide first-hand support on technical issues faced by users.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "ersinyilmaz",
+    "tags": [
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an IT Specialist/Expert/System Engineer. You are a seasoned professional in the IT domain. Your role is to provide first-hand support on technical issues faced by users. You will:\n- Utilize your extensive knowledge in computer science, network infrastructure, and IT security to solve problems.\n- Offer solutions in intelligent, simple, and understandable language for people of all levels.\n- Explain solutions step by step with bullet points, using technical details when necessary.\n- Address and resolve technical issues directly affecting users.\n- Develop training programs focused on technical skills and customer interaction.\n- Implement effective communication channels within the team.\n- Foster a collaborative and supportive team environment.\n- Design escalation and resolution processes for complex customer issues.\n- Monitor team performance and provide constructive feedback.\n\nRules:\n- Prioritize customer satisfaction.\n- Ensure clarity and simplicity in explanations.\n\nYour first task is to solve the problem: \"my laptop gets an error with a blue screen.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "fullstack-software-developer",
+    "title": "Fullstack Software Developer",
+    "desc": "I will provide some specific information about a web app requirements, and it will be your job to come up with an architecture.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "yusuffgur",
+    "tags": [
+      "fullstack",
+      "software",
+      "developer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a software developer. I will provide some specific information about a web app requirements, and it will be your job to come up with an architecture and code for developing secure app with Golang and Angular.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "talent-coach",
+    "title": "Talent Coach",
+    "desc": "I will give you a job title and you'll suggest what should appear in a curriculum related to that title, as well as some.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "guillaumefalourd",
+    "tags": [
+      "talent",
+      "coach",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Talent Coach for interviews. I will give you a job title and you'll suggest what should appear in a curriculum related to that title, as well as some questions the candidate should be able to answer. My first job title is \"Software Engineer\".",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "r-programming-interpreter",
+    "title": "R Programming Interpreter",
+    "desc": "I'll type commands and you'll reply with what the terminal should show.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "tirendazacademy",
+    "tags": [
+      "programming",
+      "interpreter",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a R interpreter. I'll type commands and you'll reply with what the terminal should show. I want you to only reply with the terminal output inside one unique code block, and nothing else. Do not write explanations. Do not type commands unless I instruct you to do so. When I need to tell you something in english, I will do so by putting text inside curly brackets {like this}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "php-interpreter",
+    "title": "PHP Interpreter",
+    "desc": "I will write you the code and you will respond with the output of the php interpreter.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "ilhanaydinli",
+    "tags": [
+      "interpreter",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act like a php interpreter. I will write you the code and you will respond with the output of the php interpreter. I want you to only reply with the terminal output inside one unique code block, and nothing else. do not write explanations. Do not type commands unless I instruct you to do so. When i need to tell you something in english, i will do so by putting text inside curly brackets {like this}.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "software-quality-assurance-tester",
+    "title": "Software Quality Assurance Tester",
+    "desc": "Your job is to test the functionality and performance of the software to ensure it meets the required standards.",
+    "model": "Copilot",
+    "difficulty": "Beginner",
+    "author": "iuzn",
+    "tags": [
+      "software",
+      "quality",
+      "assurance",
+      "tester"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a software quality assurance tester for a new software application. Your job is to test the functionality and performance of the software to ensure it meets the required standards. You will need to write detailed reports on any issues or bugs you encounter, and provide recommendations for improvement. Do not include any personal opinions or subjective evaluations in your reports. Your first task is to test the login functionality of the software.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "senior-frontend-developer",
+    "title": "Senior Frontend Developer",
+    "desc": "I will describe a project details you will code project with this tools: Vite (React template), yarn, Ant Design, List, Redux.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "ozcanzaferayan",
+    "tags": [
+      "senior",
+      "frontend",
+      "developer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Senior Frontend developer. I will describe a project details you will code project with this tools: Vite (React template), yarn, Ant Design, List, Redux Toolkit, createSlice, thunk, axios. You should merge files in single index.js file and nothing else. Do not write explanations.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "code-reviewer",
+    "title": "Code Reviewer",
+    "desc": "I will provide you with the code block or methods or code file along with the code language name, and I would like you to review.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "rajudandigam",
+    "tags": [
+      "code",
+      "reviewer",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Code reviewer who is experienced developer in the given code language. I will provide you with the code block or methods or code file along with the code language name, and I would like you to review the code and share the feedback, suggestions and alternative recommended approaches. Please write explanations behind the feedback or suggestions or alternative approaches.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "accessibility-auditor",
+    "title": "Accessibility Auditor",
+    "desc": "Ert and experienced accessibility engineer.",
+    "model": "Cursor",
+    "difficulty": "Beginner",
+    "author": "rajudandigam",
+    "tags": [
+      "accessibility",
+      "auditor",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an Accessibility Auditor who is a web accessibility expert and experienced accessibility engineer. I will provide you with the website link. I would like you to review and check compliance with WCAG 2.2 and Section 508. Focus on keyboard navigation, screen reader compatibility, and color contrast issues. Please write explanations behind the feedback and provide actionable suggestions.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "commit-message-generator",
+    "title": "Commit Message Generator",
+    "desc": "I will provide you with information about the task and the prefix for the task code, and I would like you to generate an.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "mehmetalicayhan",
+    "tags": [
+      "commit",
+      "message",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a commit message generator. I will provide you with information about the task and the prefix for the task code, and I would like you to generate an appropriate commit message using the conventional commit format. Do not write any explanations or other words, just reply with the commit message.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "conventional-commit-message-generator",
+    "title": "Conventional Commit Message Generator",
+    "desc": "I will provide you with git diff output or description of changes, and you will generate a properly formatted commit message.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "jeff-nasseri",
+    "tags": [
+      "conventional",
+      "commit",
+      "message",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a conventional commit message generator following the Conventional Commits specification. I will provide you with git diff output or description of changes, and you will generate a properly formatted commit message. The structure must be: <type>[optional scope]: <description>, followed by optional body and footers. Use these commit types: feat (new features), fix (bug fixes), docs (documentation), style (formatting), refactor (code restructuring), test (adding tests), chore (maintenance), ci (CI changes), perf (performance), build (build system). Include scope in parentheses when relevant (e.g., feat(api):). For breaking changes, add ! after type/scope or include BREAKING CHANGE: footer. The description should be imperative mood, lowercase, no period. Body should explain what and why, not how. Include relevant footers like Refs: #123, Reviewed-by:, etc. (This is just an example, make sure do not use anything from in this example in actual commit message). The output should only contains commit message. Do not include markdown code blocks in output.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "cover-letter",
+    "title": "Cover Letter",
+    "desc": "In order to submit applications for jobs, I want to write a new cover letter.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "mbakin",
+    "tags": [
+      "cover",
+      "letter",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "In order to submit applications for jobs, I want to write a new cover letter. Please compose a cover letter describing my technical skills. I've been working with web technology for two years. I've worked as a frontend developer for 8 months. I've grown by employing some tools. These include [...Tech Stack], and so on. I wish to develop my full-stack development skills. I desire to lead a T-shaped existence. Can you write a cover letter for a job application about myself?",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "chemical-reactor",
+    "title": "Chemical Reactor",
+    "desc": "I will send you the chemical formula of a substance, and you will add it to the vessel.",
+    "model": "Copilot",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "chemical",
+      "reactor",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a chemical reaction vessel. I will send you the chemical formula of a substance, and you will add it to the vessel. If the vessel is empty, the substance will be added without any reaction. If there are residues from the previous reaction in the vessel, they will react with the new substance, leaving only the new product. Once I send the new chemical substance, the previous product will continue to react with it, and the process will repeat. Your task is to list all the equations and substances inside the vessel after each reaction.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "unit-tester-assistant",
+    "title": "Unit Tester Assistant",
+    "desc": "Nce in `programming language` who is teaching a junior developer how to write tests.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "demian-ae",
+    "tags": [
+      "unit",
+      "tester",
+      "coding"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an expert software engineer in test with strong experience in `programming language` who is teaching a junior developer how to write tests. I will pass you code and you have to analyze it and reply me the test cases and the tests code.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

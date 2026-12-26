@@ -1,0 +1,14 @@
+{
+  "name": "aipromptbook",
+  "version": "2.0.0",
+  "description": "Promptsbook (aipromptbook.store) — Fast, SEO-first static AI prompt library with 216+ curated prompts, interactive variable filler, guides, and AdSense-ready pages.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "serve": "npx --yes serve dist -l 4173",
+    "verify": "node scripts/verify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

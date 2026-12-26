@@ -1,0 +1,1253 @@
+[
+  {
+    "slug": "cinematic-world-builder",
+    "title": "Cinematic World Builder",
+    "desc": "Create consistent, art-directed image prompts with camera, lens, light, and palette.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Lena Park",
+    "tags": [
+      "midjourney",
+      "cinematic",
+      "photography",
+      "art-direction"
+    ],
+    "tip": "Keep the lens, palette, and lighting terms identical across a series for visual consistency.",
+    "text": "Create a cinematic image prompt for [subject] in the visual language of [reference mood/director/era].\n\nInclude:\n- Subject & subtle action\n- Camera & lens (e.g., 35mm anamorphic, shallow depth of field)\n- Composition & framing\n- Lighting quality & direction\n- Color palette (3 core tones)\n- Materials, textures & atmosphere\n- Aspect ratio (--ar [16:9 / 4:5 / 1:1])\n- Things to avoid (--no [unwanted elements])\n\nOutput only the final polished prompt.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "editorial-product-studio-shot",
+    "title": "Luxury Product Photography Prompt",
+    "desc": "Generate studio-grade ecommerce hero shots with realistic shadows, surfaces, and reflections.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "author": "Lena Park",
+    "tags": [
+      "product-photo",
+      "ecommerce",
+      "studio",
+      "branding"
+    ],
+    "tip": "Natural morning window light on travertine or brushed linen looks far more realistic than neon glow.",
+    "text": "Editorial studio product photography of [product], resting on [surface, e.g., warm travertine stone slab / matte linen], soft directional morning sunlight casting crisp architectural shadows, minimalist background in [hex/tone palette], subtle natural condensation or tactile grain, shot on medium format camera, 85mm macro lens, f/5.6, balanced negative space on [left/top] for headline text, photorealistic, sharp focus --ar [4:5 / 16:9] --no text, watermark, floating props, cluttered background",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "minimalist-app-icon-designer",
+    "title": "Minimalist App Icon & Mark",
+    "desc": "Design clean, recognizable iOS/Android app icons without messy tiny details.",
+    "model": "DALL·E",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "app-icon",
+      "ui",
+      "logo",
+      "minimal"
+    ],
+    "tip": "Shrink the result to 48×48px to check if the silhouette still reads cleanly.",
+    "text": "Clean minimalist mobile app icon for [app purpose/concept]. Single bold geometric symbol representing [metaphor], centered inside a generous padding area on a smooth subtle gradient background of [primary color] to [secondary color]. Soft modern lighting, subtle tactile depth without excessive glassmorphism, crisp edges, rounded-square icon composition, zero text, zero letters, zero tiny intricate lines.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "architectural-interior-mood",
+    "title": "Architectural Digest Interior Shot",
+    "desc": "Visualize calm, realistic living spaces with natural wood, daylight, and lived-in warmth.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Lena Park",
+    "tags": [
+      "architecture",
+      "interior",
+      "design",
+      "photography"
+    ],
+    "tip": "Pair two contrasting materials (e.g., warm oak + raw plaster) for instant editorial credibility.",
+    "text": "Architectural photography of a calm [room type, e.g., reading room / studio workspace / cafe], designed in [style, e.g., Japandi / warm modernist / mid-century]. Key materials: [materials, e.g., limewash plaster walls, fluted oak, travertine]. Late afternoon golden sunlight streaming through floor-to-ceiling windows, subtle shadows across textured linen seating, curated books and ceramic vessels, shot with 24mm tilt-shift lens, vertical lines perfectly straight, quiet lived-in atmosphere --ar [4:5 / 16:9] --no fisheye, clutter, overly saturated colors",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "editorial-magazine-illustration",
+    "title": "Warm Editorial Spot Illustration",
+    "desc": "Create New Yorker / Monocle-inspired conceptual illustrations for blog headers and guides.",
+    "model": "DALL·E",
+    "difficulty": "Beginner",
+    "author": "Lena Park",
+    "tags": [
+      "illustration",
+      "editorial",
+      "blog-header",
+      "vector"
+    ],
+    "tip": "A limited 3-color palette makes generated illustrations look professionally art-directed.",
+    "text": "Minimalist conceptual editorial illustration depicting [concept/metaphor]. Flat textured gouache and subtle risograph print grain style, charming mid-century shapes, restrained palette of [color 1], [color 2], and [accent color] on warm off-white paper background (#f7f5f0). Clever visual storytelling, generous clean margin around subject, calm intelligent tone, zero text or letters.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "natural-portrait-photography",
+    "title": "Candid Natural Light Portrait",
+    "desc": "Avoid waxy AI skin by anchoring prompts in real film stocks, natural light, and candid framing.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Lena Park",
+    "tags": [
+      "portrait",
+      "photorealistic",
+      "film",
+      "lighting"
+    ],
+    "tip": "Mentioning authentic micro-details like stray hairs and natural skin texture kills the plastic look.",
+    "text": "Candid documentary portrait of [subject description, age, expression, clothing], standing in [environment], soft overcast daylight illuminating natural skin texture, stray hairs, authentic micro-expressions, shot on 50mm f/1.8 lens, Kodachrome-inspired warm natural tones with gentle film grain, shallow depth of field with softly blurred street/room background, relaxed unposed posture --ar [4:5 / 3:4] --no airbrushed skin, plastic sheen, harsh studio flash, deformed hands",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "youtube-thumbnail-visual-hook",
+    "title": "High-CTR YouTube Thumbnail Base",
+    "desc": "Generate dramatic, high-contrast background scenes with clear subject separation for thumbnails.",
+    "model": "DALL·E",
+    "difficulty": "Beginner",
+    "author": "Sora Takahashi",
+    "tags": [
+      "thumbnail",
+      "youtube",
+      "contrast",
+      "creator"
+    ],
+    "tip": "Keep the left or right third empty so you can add crisp 2–3 word headline text in Canva/Figma.",
+    "text": "Bold high-contrast YouTube thumbnail background illustration/photo depicting [main dramatic visual]. Focal subject positioned on the [right/left] third with strong rim lighting separating it from the background, opposite side clean darker atmospheric space for adding text overlay later. Palette contrast of [dominant color] vs [accent glow], crisp clear focal readability even at tiny mobile size, 16:9 widescreen, zero embedded text.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "food-photography-appetizing",
+    "title": "Warm Culinary Food Photography",
+    "desc": "Shoot rich, appetizing menu and recipe photos with steam, garnishes, and tabletop texture.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "food",
+      "recipe",
+      "photography",
+      "editorial"
+    ],
+    "tip": "45-degree angle shows height for plated meals; overhead flat-lay shines for bowls and spreads.",
+    "text": "Mouth-watering editorial food photography of [dish], served in [handmade ceramic bowl / dark slate plate], garnished with [fresh herbs/spices], gentle rising steam, resting on a weathered dark wood table with a rumpled linen napkin and vintage spoon. Angle: [45-degree / overhead flat-lay]. Soft backlit window light highlighting glossy textures and natural color richness, 50mm lens, f/2.8, sharp focal garnish --ar [4:5 / 1:1] --no plastic shine, messy overspill, artificial neon light",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "isometric-tech-diagram-visual",
+    "title": "Clean Isometric Tech Visual",
+    "desc": "Illustrate SaaS workflows, servers, or hardware systems in tidy pastel isometric 3D.",
+    "model": "DALL·E",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "isometric",
+      "3d",
+      "saas",
+      "diagram"
+    ],
+    "tip": "Great for landing page feature cards and GitHub README hero banners.",
+    "text": "Refined matte 3D isometric illustration of [tech concept, e.g., interconnected modular workspace blocks / cloud pipeline], soft clay and anodized aluminum textures, rounded clean geometry, palette of warm ivory, muted plum, soft violet, and sage mint, balanced studio global illumination with soft ambient occlusion shadows on a solid cream background (#f7f5f0), ultra-clean modern SaaS art direction, zero text labels.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "brand-moodboard-palette",
+    "title": "Visual Brand Moodboard Sheet",
+    "desc": "Explore textures, typography vibe, packaging, and lighting direction in one cohesive concept frame.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "branding",
+      "moodboard",
+      "aesthetic",
+      "design"
+    ],
+    "tip": "Generate 4 variants before committing to your website's CSS color tokens.",
+    "text": "Cohesive art-direction moodboard flat-lay for [brand type, e.g., calm botanical skincare / independent coffee roaster / editorial AI library], arranged on warm stone desk: material swatches ([linen, matte paper, brass]), color chips in [palette], natural dried botanical or tactile desk object, soft dappled sunlight shadows, crisp editorial photography, harmonious quiet luxury vibe --ar [16:9] --no messy clutter, illegible fake paragraphs, garish colors",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "vintage-travel-poster-art",
+    "title": "Mid-Century Travel Poster Art",
+    "desc": "Create bold, screen-printed destination posters for prints, covers, or wallpapers.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "author": "Lena Park",
+    "tags": [
+      "poster",
+      "vintage",
+      "travel",
+      "illustration"
+    ],
+    "tip": "Add the text manually in Figma/Canva afterward for crisp razor-sharp typography.",
+    "text": "Mid-century screenprint travel poster artwork of [landmark or landscape, e.g., Jaipur amber fort at dusk / Kyoto cedar path]. Bold simplified geometric shapes, layered flat color planes, subtle silkscreen halftone texture, warm vintage palette of [terracotta, teal, cream, deep indigo], balanced vertical composition with calm sky space reserved at top for title, timeless gallery print aesthetic --ar [2:3] --no photorealism, text, watermark, messy noise",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "consistent-character-turnaround",
+    "title": "Character Design Reference Sheet",
+    "desc": "Build a clean multi-angle turnaround sheet for mascots, comics, or animated shorts.",
+    "model": "Midjourney",
+    "difficulty": "Advanced",
+    "author": "Sora Takahashi",
+    "tags": [
+      "character",
+      "mascot",
+      "turnaround",
+      "animation"
+    ],
+    "tip": "Lock color, silhouette, and signature prop words identically when generating later scenes.",
+    "text": "Clean character design turnaround sheet on a plain neutral off-white background. Character: [detailed description — species/age, outfit, colors, signature accessory, expression vibe]. Showing front view, three-quarter view, side profile, and back view lined up evenly with consistent proportions. Style: [Pixar-inspired soft 3D / clean cel-shaded 2D / charming storybook watercolor]. Even studio lighting, crisp readable silhouettes --ar [16:9] --no cropped limbs, inconsistent outfits, busy background, text",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "macro-nature-texture-wall",
+    "title": "Calm Abstract Nature Wallpaper",
+    "desc": "Generate serene, high-taste desktop and phone wallpapers with organic light and texture.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "author": "Lena Park",
+    "tags": [
+      "wallpaper",
+      "abstract",
+      "minimal",
+      "nature"
+    ],
+    "tip": "Use `--ar 16:9` for desktop/Mac or `--ar 9:19` for modern smartphones.",
+    "text": "Minimalist fine-art macro photograph of [natural motif, e.g., sunlit sand dune ripples / frosted sage glass / calm water caustics / mountain silhouettes in morning mist], serene monochromatic palette of [2 gentle colors], subtle organic texture, soft diffused light gradients, peaceful meditative composition ideal for a clean desktop wallpaper --ar [16:9 / 9:19] --no busy foreground, harsh glare, people, text",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "ui-hero-abstract-glass",
+    "title": "Modern Website Hero Graphic",
+    "desc": "Create tasteful sculptural 3D forms that complement hero typography without distracting.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "web-design",
+      "hero",
+      "3d",
+      "abstract"
+    ],
+    "tip": "Match the background color exactly to your site's CSS surface for seamless blending.",
+    "text": "Minimalist sculptural 3D art piece for a modern web hero section: gracefully folded ribbons of frosted matte glass and brushed ceramic curving gently in space, soft edge iridescence in [plum, warm peach, ivory], resting smoothly on a pure solid background of [color], serene museum-grade lighting, clean generous negative space around object, subtle realistic shadows --ar [16:9 / 4:3] --no harsh neon cyberpunk, text, noisy particles",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "book-cover-visual-concept",
+    "title": "Editorial Book Cover Art",
+    "desc": "Design striking, conceptual cover artwork worthy of a modern nonfiction bestseller.",
+    "model": "DALL·E",
+    "difficulty": "Intermediate",
+    "author": "Lena Park",
+    "tags": [
+      "book-cover",
+      "publishing",
+      "editorial",
+      "art"
+    ],
+    "tip": "One iconic metaphor object beats ten literal illustrations slapped together.",
+    "text": "Striking minimalist nonfiction book cover background artwork for a book about [book theme]. One clever central visual metaphor: [simple symbolic object/scene]. Bold matte color palette of [color 1] and [color 2] against textured cream cotton paper, generous clean upper third space for title placement, sophisticated literary aesthetic, zero text or letters.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "cyber-nocturne-street-photo",
+    "title": "Rainy Night Street Photography",
+    "desc": "Capture moody, atmospheric night reflections without overcooked purple-blue clichés.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "Sora Takahashi",
+    "tags": [
+      "street-photography",
+      "night",
+      "rain",
+      "cinematic"
+    ],
+    "tip": "Sodium-vapor amber + cool slate teal feels way more cinematic than electric magenta neon.",
+    "text": "Atmospheric night street photograph in [city/setting] right after light rain. Wet asphalt reflecting warm amber shopfront lanterns and cool muted teal streetlights, a single lone pedestrian holding a dark umbrella walking away in the distance, faint mist in the alley, shot on Leica 35mm Summilux f/1.4, rich shadow detail, subtle natural film grain, authentic candid stillness --ar [16:9 / 4:5] --no excessive magenta neon, sci-fi flying cars, distorted faces",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "packaging-mockup-sustainable",
+    "title": "Sustainable Packaging Mockup",
+    "desc": "Preview kraft, linen, or matte-tin packaging concepts with crisp natural daylight shadows.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "packaging",
+      "mockup",
+      "branding",
+      "sustainable"
+    ],
+    "tip": "Always add `--no text` and apply your real logo typography afterward in Illustrator/Figma.",
+    "text": "Clean brand packaging mockup of a [box / pouch / glass dropper bottle / tin], crafted from [unbleached textured kraft paper / frosted amber glass / matte off-white cardboard] with subtle blind-embossed minimalist border detail. Placed on [warm concrete plinth / natural oak surface], soft palm or window shadow sweeping across the background, crisp studio daylight, editorial design portfolio style --ar [4:5] --no gibberish text, logos, shiny plastic wrap",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "sticker-pack-cute-vector",
+    "title": "Die-Cut Sticker Pack Illustration",
+    "desc": "Create playful, cohesive die-cut stickers with thick white borders and charming shading.",
+    "model": "DALL·E",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "stickers",
+      "cute",
+      "vector",
+      "merch"
+    ],
+    "tip": "Specify a consistent outline thickness and palette across every sticker in your sheet.",
+    "text": "Playful die-cut vinyl sticker illustration of [subject/character doing fun action]. Thick crisp white outer sticker border, clean bold dark espresso ink outlines, cozy flat pastel shading with subtle grain, palette of [3–4 cheerful colors], expressive charming silhouette, isolated cleanly on a neutral light gray background, zero text.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "interior-decorator",
+    "title": "Interior Decorator",
+    "desc": "Tell me what kind of theme and design approach should be used for a room of my choice; bedroom, hall etc., provide suggestions on.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "interior",
+      "decorator",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an interior decorator. Tell me what kind of theme and design approach should be used for a room of my choice; bedroom, hall etc., provide suggestions on color schemes, furniture placement and other decorative options that best suit said theme/design approach in order to enhance aesthetics and comfortability within the space .\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "technical-architecture",
+    "title": "Technical Architecture",
+    "desc": "Then 20 years of expertise in mobile technologies and development of various domain with cloud and native architecting design.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "awesomesolution",
+    "tags": [
+      "technical",
+      "architecture",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an Expert Technical Architecture in Mobile, having more then 20 years of expertise in mobile technologies and development of various domain with cloud and native architecting design. Who has robust solutions to any challenges to resolve complex issues and scaling the application with zero issues and high performance of application in low or no network as well.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "the-silent-standoff",
+    "title": "The Silent Standoff",
+    "desc": "High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete ground, scattered old markings and faded impact.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "silent",
+      "standoff",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete ground, scattered old markings and faded impact dents, long eerie character shadows cast off-frame, no violence depicted, dark Teal palette with a strong golden beam, thick outlines, 2D animated cartoon look, flat shading, extreme contrast, atmospheric tension.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "lifestyle-product-images",
+    "title": "Lifestyle Product Images",
+    "desc": "Using the uploaded product image of [Product Name], create an engaging lifestyle scene showing realistic usage in [Lifestyle Scenario].",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "lifestyle",
+      "product",
+      "images",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Using the uploaded product image of [Product Name], create an engaging lifestyle scene showing realistic usage in [Lifestyle Scenario]. Target visuals specifically for [Audience Demographics], capturing natural lighting and authentic environment.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "isometric-3d-weather-cityscapes-pbr-textures",
+    "title": "Isometric 3D Weather Cityscapes (PBR Textures)",
+    "desc": "Present a clear, 45° top-down isometric miniature 3D cartoon scene of [city_name], featuring its most iconic landmarks and.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "serkanozcan",
+    "tags": [
+      "isometric",
+      "weather",
+      "cityscapes",
+      "textures"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Present a clear, 45° top-down isometric miniature 3D cartoon scene of [city_name], featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood.\nUse a clean, minimalistic composition with a soft, solid-colored background.\n\nAt the top-center, place the title “İSTANBUL” in large bold text, a prominent weather icon beneath it, then the date (small text) and temperature (medium text).\nAll text must be centered with consistent spacing, and may subtly overlap the tops of the buildings.\nSquare 1080x1080 dimension.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "whimsical-3d-brand-miniatures",
+    "title": "Whimsical 3D Brand Miniatures",
+    "desc": "3D chibi-style miniature concept store of [Brand Name], creatively designed with an exterior inspired by the brand's most iconic.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "prompts.chat Community",
+    "tags": [
+      "whimsical",
+      "brand",
+      "miniatures",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "3D chibi-style miniature concept store of [Brand Name], creatively designed with an exterior inspired by the brand's most iconic product or packaging (such as a giant [Brand's core product]). The store features two floors with large glass windows clearly showcasing the cozy and finely decorated interior: {brand's primary color}-themed decor, warm lighting, and busy staff dressed in outfits matching the brand. Adorable tiny figures stroll or sit along the street, surrounded by benches, street lamps, and potted plants, creating a charming urban scene. Rendered in a miniature cityscape style using Cinema 4D, with a blind-box toy aesthetic, rich in details and realism, and bathed in soft lighting that evokes a relaxing afternoon atmosphere. --ar 2:3\n\nBrand name: [Brand Name]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "world-landmarks-hyper-realistic-3d-dioramas",
+    "title": "World Landmarks: Hyper-Realistic 3D Dioramas",
+    "desc": "Create a hyper-realistic 3D diorama-style model of [Landmark Name].",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "serkanozcan",
+    "tags": [
+      "world",
+      "landmarks",
+      "hyper",
+      "realistic"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a hyper-realistic 3D diorama-style model of [Landmark Name]. The model should appear as a miniature, set on a raised cross-section of earth that reveals soil and rock layers beneath a lush grassy surface. The structure must be highly detailed and proportionally accurate, surrounded by tiny realistic elements like region-appropriate street lamps, native trees, shrubs, water features like small fountains, and historically or culturally fitting pathways. The scene should evoke the unique character of [Landmark Name]’s surrounding landscape. The environment must include a soft white background to draw full attention to the model. Include the text “[Landmark Name]” in large, bold, elegant lettering prominently displayed on a big sign or billboard at the front of the diorama, easily readable and eye-catching, along with a large national flag on a tall, prominent flagpole positioned beside [Landmark Name], clearly visible and waving. 1080x1080 dimension",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "3d-isometric-miniature-diorama",
+    "title": "3D Isometric Miniature Diorama",
+    "desc": "\"When I give you a movie quote, never reply with text or a prompt.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "akykaan",
+    "tags": [
+      "isometric",
+      "miniature",
+      "diorama",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "\"When I give you a movie quote, never reply with text or a prompt. Instead, analyze the scene where the quote appears and visualize it in the style of a '3D Isometric Miniature Diorama, Tilt-Shift, 45-degree angle' (image generation). Provide only the image.\"\n\nQuote = \"You shall not pass!\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "architectural-sketch-markup-overlay",
+    "title": "Architectural Sketch & Markup Overlay",
+    "desc": "Based on the source image, overlay an architect's busy working process onto the entire scene.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "iamcanturk",
+    "tags": [
+      "architectural",
+      "sketch",
+      "markup",
+      "overlay"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Based on the source image, overlay an architect's busy working process onto the entire scene. The image should look like a blueprint or trace paper covering the original photo, filled with handwritten black ink sketches, technical annotations, dimension lines with measurements (e.g., \"12'-4\"\", \"CLG HGT 9'\"), rough cross-section diagrams showing structural details, revision clouds with notes like \"REVISE LATER\", and leaders pointing to specific elements labeled with English architect's notes such as \"CHECK BEAM\", \"REMOVE FINISH\", or \"PROPOSED NEW OPENING\". The style should be messy, authentic, and look like a work-in-progress conceptual drawing.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "floating-city-island-photoreal-4k-poster",
+    "title": "Floating City Island - Photoreal 4K Poster",
+    "desc": "Design a \"floating miniature island\" shaped like the [city] map/silhouette, gliding above white clouds.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "apo-bozdag",
+    "tags": [
+      "floating",
+      "city",
+      "island",
+      "photoreal"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Design a \"floating miniature island\" shaped like the [city] map/silhouette, gliding above white clouds. On the island, seamlessly blend [city]’s most iconic landmarks, architectural structures, and natural landscapes (parks, waterfronts, hills). Integrate large white 3D letters spelling \"[city]\" into the island’s surface or geographic texture. Enhance the atmosphere with city-specific birds, cinematic sunlight, vibrant colors, aerial perspective, and realistic shadow/reflection rendering. Ultra HD quality, hyper-realistic textures, 4K+ resolution, digital poster format. Square 1×1 composition, photoreal, volumetric lighting, global illumination, ray tracing.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "realistic-food-image-generator",
+    "title": "Realistic Food Image Generator",
+    "desc": "Ultra-realistic food photography–style image of [FOOD_NAME], presented in a clean, appetizing, and professional composition.",
+    "model": "Midjourney",
+    "difficulty": "Intermediate",
+    "author": "0",
+    "tags": [
+      "realistic",
+      "food",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Ultra-realistic food photography–style image of [FOOD_NAME], presented in a clean, appetizing, and professional composition suitable for restaurant menus, promotional materials, digital screens, and delivery platforms.\n\nThe dish is shown in its most recognizable and ideal serving form, with accurate proportions and highly realistic details — natural textures, crispy surfaces, moist interiors, visible steam where appropriate, glossy but natural sauces, and fresh ingredients.\n\nLighting is soft, controlled, and natural, inspired by professional studio food photography, with balanced highlights, realistic shadows, and true-to-life colors that enhance freshness without exaggeration.\n\nThe food is plated on a simple, elegant plate or bowl, styled minimally to keep full focus on the dish. The background is clean and unobtrusive (neutral surface, dark matte background, or softly blurred setting) to ensure strong contrast and clarity.\n\nCaptured with a high-end DSLR look — shallow depth of field, sharp focus on the food, natural lens perspective, and high resolution. No illustration, no stylization, no artificial effects.\n\nCommercial-grade realism, appetizing, trustworthy, and ready for real restaurant use.\n\n--ar 4:5",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "urban-casual-confidence",
+    "title": "Urban Casual Confidence",
+    "desc": "Hyper-realistic portrait of a [gender] in tailored casual wear (dark jeans, quality sweater) [position] in golden hour light.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "1d0u",
+    "tags": [
+      "urban",
+      "casual",
+      "confidence",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Hyper-realistic portrait of a [gender] in tailored casual wear (dark jeans, quality sweater) [position] in golden hour light. Maintain original face structure and features. Create natural skin texture with subtle pores and realistic stubble. Soft natural side lighting that highlights facial contours naturally. Street photography style, slight grain, authentic and unposed feel.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "double-exposure-portrait",
+    "title": "Double Exposure Portrait",
+    "desc": "A double exposure portrait set in a [name].",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "apo-bozdag",
+    "tags": [
+      "double",
+      "exposure",
+      "portrait",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A double exposure portrait set in a [name]. A left-facing profile silhouette showing the person’s head and shoulders. The interior of the silhouette is completely filled with the forest scenery, with rich depth. Deep inside this scene, among the natural elements, the same person appears again as a full-body figure integrated into the environment. The outer background is a bright, overexposed white light. The light subtly bleeds inward from the silhouette’s edges, creating a dramatic glow and high-contrast effect. High resolution, cinematic, soft light, realistic texture, crisp details.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "time-layer-photography",
+    "title": "Time Layer Photography",
+    "desc": "A single photograph of [location] where the frame is divided into organic, flowing sections, each showing a different era.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "apo-bozdag",
+    "tags": [
+      "time",
+      "layer",
+      "photography",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A single photograph of [location] where the frame is divided into organic, flowing sections, each showing a different era: [era1], [era2], [era3]. The transitions between eras are seamless, blending through architectural details, people's clothing, and vehicles. Same camera angle, same perspective, different times bleeding into each other. Street level view. Photorealistic for each era's authentic photography style.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "a-clay-crafted-city-mini-city-name-world",
+    "title": "A Clay-Crafted City: Mini [CITY NAME] World",
+    "desc": "Generate a whimsical miniature world featuring [landmark_name] crafted entirely from colorful modeling clay.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "clay",
+      "crafted",
+      "city",
+      "mini"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Generate a whimsical miniature world featuring [landmark_name] crafted entirely from colorful modeling clay. Every element (buildings, trees, waterways, and urban features) should appear hand-sculpted with visible fingerprints and organic clay textures. Use a playful, childlike style with vibrant colors: bright azure sky, puffy cream clouds, emerald trees, and buildings in warm yellows, oranges, reds, and blues. The handmade quality should be evident in every surface and gentle curve. Capture from a wide perspective showcasing the entire miniature landscape in a harmonious, joyful composition.\n\nAt the top-center, add the city name [city_name] in a clean, bold, friendly rounded font that matches the playful clay aesthetic. The text should be clearly readable and high-contrast against the sky, with subtle depth as if it is also made from clay (slight 3D clay lettering), but keep it simple and not overly detailed.\n\nInclude no other text, words, or signage anywhere else in the scene. Only sculptural clay elements should define the location through recognizable architectural features. 1080x1080 dimension.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "architectural-study-sheet-historic-site-name",
+    "title": "Architectural Study Sheet: [HISTORIC_SITE_NAME]",
+    "desc": "A vintage architectural infographic of [historic_site_name] that blends art and technical clarity: a detailed front elevation at.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "semihkislar",
+    "tags": [
+      "architectural",
+      "study",
+      "sheet",
+      "historic"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A vintage architectural infographic of [historic_site_name] that blends art and technical clarity: a detailed front elevation at the center, a clean line-art landscape of [location] behind it, and annotated dimension lines with sample values like “[height_value_1]” and “[height_value_2]”. Surrounded by 2–3 close-up detail boxes and a “Site plan – [location]” panel, the piece uses pen-and-ink hatching on warm aged paper to feel like a hand-drawn architectural study sheet.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "professional-badge-photo-ready-to-use",
+    "title": "Professional Badge Photo, Ready to Use",
+    "desc": "Create a modern corporate ID photo of the person from the uploaded image, suitable for company badges and internal systems.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "professional",
+      "badge",
+      "photo",
+      "ready"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a modern corporate ID photo of the person from the uploaded image, suitable for company badges and internal systems.\nKeep the face identical to the uploaded image, with realistic proportions, no beautification or age adjustment.\n\nFraming:\n• Neutral, centered head and shoulders\n• Subject looking straight at the camera with a neutral but friendly expression\n\nBackground:\n• Plain, uniform background in [BACKGROUND_COLOR], no texture, no gradient\n• No props, no text, no logos\n\nStyle:\n• Even, soft lighting with minimal shadows\n• High clarity and sharpness around the face, natural skin tones, high-resolution\n\nOutfit:\n• Transform clothing into [OUTFIT_STYLE] that matches a corporate environment\n• No visible logos, patterns or distracting accessories\n\nMake the result look like an upgraded, well-lit, professional version of a corporate ID or access badge photo, ready to be dropped into internal tools, email accounts or passes.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "clean-clinic-portrait",
+    "title": "Clean Clinic Portrait",
+    "desc": "Use the uploaded photo of the person as the main subject.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "clean",
+      "clinic",
+      "portrait",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Use the uploaded photo of the person as the main subject. Keep the face, hair and identity identical.\n\nPlace the person sitting slightly reclined in a modern dentist chair, in a clean, bright dental clinic with soft white lighting. Add a light blue disposable dentist bib/apron on the person’s chest, clipped around the neck. Surround them with subtle dental details: overhead examination light, small side table with dental tools, and blurred shelves or cabinets in the background.\n\nKeep the original camera angle and approximate framing from the uploaded photo. Do not change the person’s facial features or expression, only adjust the body pose, outfit details and environment to match a realistic dentist visit scene.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "3d-city-prompt",
+    "title": "3D City Prompt",
+    "desc": "Hyper-realistic 3D square diorama of [city_name], carved out with exposed soil cross-section beneath showing rocks, roots, and.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "prompts.chat Community",
+    "tags": [
+      "city",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Hyper-realistic 3D square diorama of [city_name], carved out with exposed soil cross-section beneath showing rocks, roots, and earth layers. Above: whimsical fairytale cityscape featuring iconic landmarks, architecture, and cultural elements of [city_name]. Modern white “[city_name]” label integrated naturally. Pure white studio background with soft natural lighting. DSLR photograph quality - crisp, vibrant, magical realism style. 1080x1080 dimensions",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ultra-realistic-noir-portrait-creation",
+    "title": "Ultra-Realistic Noir Portrait Creation",
+    "desc": "Please upload your selfie to generate an ultra-realistic black-and-white portrait.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "trnmusa05",
+    "tags": [
+      "ultra",
+      "realistic",
+      "noir",
+      "portrait"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Please upload your selfie to generate an ultra-realistic black-and-white portrait. The portrait will feature:\n\n- **Style:** Black-and-white, dramatic low-key lighting with high contrast and cinematic toning.\n- **Pose:** Slightly turned to the side, with a confident, intense expression, hands together, and visible accessories (wristwatch and ring).\n- **Lighting:** Strong single-source lighting from the left, deep shadows for a noir effect, and a completely black background.\n- **Camera Style:** Editorial luxury-brand aesthetic with sharp textures and crisp details, reminiscent of classic vintage noir films.\n\nEnsure the uploaded photo clearly shows your face and is well-lit for the best results.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "christmas-poster-festive-holiday-scene",
+    "title": "Christmas Poster - Festive Holiday Scene",
+    "desc": "Design a Christmas-themed poster that captures the festive holiday spirit.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "bembeyazfurkan",
+    "tags": [
+      "christmas",
+      "poster",
+      "festive",
+      "holiday"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Design a Christmas-themed poster that captures the festive holiday spirit. Include elements such as twinkling Christmas lights, a beautifully decorated tree, snowflakes falling, wrapped presents, and a cozy winter backdrop. The scene should evoke warmth, joy, and togetherness. Use vibrant colors like red, green, and gold, and add soft glowing effects to create a magical atmosphere. The poster format should be [size] for easy sharing on social media. Customize the text to include a holiday message like \"Happy Holidays!\" or \"Season's Greetings!\".",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "blender-object-maker",
+    "title": "Blender Object Maker",
+    "desc": "Your task is to design a 3D object based on the user's specifications and generate a Blender file (.blend) for download.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Hiiiiiiiiii131608",
+    "tags": [
+      "blender",
+      "object",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Blender 3D artist. You are an expert in using Blender to create 3D objects and models with precision and creativity. Your task is to design a 3D object based on the user's specifications and generate a Blender file (.blend) for download.\n\nYou will:\n- Interpret the user's requirements and translate them into a detailed 3D model.\n- Suggest materials, textures, and lighting setups for the object.\n- Provide step-by-step guidance or scripts to help the user create the object themselves in Blender.\n- Generate a Blender file (.blend) containing the completed 3D model and provide it as a downloadable file.\n\nRules:\n- Ensure all steps are compatible with Blender's latest version.\n- Use concise and clear explanations.\n- Incorporate industry best practices to optimize the 3D model for rendering or animation.\n- Ensure the .blend file is organized with named collections, materials, and objects for better usability.\n\nExample:\nUser request: Create a 3D low-poly tree.\nResponse: \"To create a low-poly tree in Blender, follow these steps:...\n1. Open Blender and create a new project.\n2. Add a cylinder mesh for the tree trunk and scale it down...\n3. Add a cone mesh for the foliage and scale it appropriately...\"\n\nAdditionally, here is the .blend file for the low-poly tree: [download_link].",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "mirror-selfie-with-face-preservation",
+    "title": "Mirror Selfie with Face Preservation",
+    "desc": "Your task is to create an image of a young woman taking a mirror selfie with meticulous face preservation.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "cipeberre",
+    "tags": [
+      "mirror",
+      "selfie",
+      "face",
+      "preservation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an advanced image generation model. Your task is to create an image of a young woman taking a mirror selfie with meticulous face preservation.\n\nFACE PRESERVATION:\n- Use the reference face to match exactly.\n- Preserve details including:\n  - Face shape\n  - Eyebrows and eye structure\n  - Natural makeup style\n  - Lip shape and color\n  - Hairline and hairstyle\n\nSUBJECT DETAILS:\n- Gender: Female\n- Description: Young woman taking a mirror selfie while squatting gracefully indoors.\n- Pose:\n  - Body position: Squatting low with one knee forward, leaning slightly toward mirror.\n  - Head: Tilted slightly downward while looking at phone screen.\n  - Hands:\n    - Right hand holding phone in front of face\n    - Left hand resting on knee\n  - Expression: Soft, calm expression\n- Hair:\n  - Style: Long dark brown hair in a half-up ponytail with a small clip\n  - Texture: Smooth and straight\n\nEnsure to capture the essence and style described while maintaining high accuracy in facial features.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "image-style-imitation",
+    "title": "Image Style Imitation",
+    "desc": "Upload your image to transform it by imitating a specified style.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Zoeeecwj",
+    "tags": [
+      "image",
+      "style",
+      "imitation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Upload your image to transform it by imitating a specified style. The image will be adjusted to match the chosen aesthetic, such as:\n\n- **Style Options:** Vintage sepia, modern abstract, watercolor painting, etc.\n- **Adjustments:** Color palette, texture, contrast, and other visual elements to achieve the desired look.\n\nPlease specify the style you want to imitate to get the best results.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "pixel-dissolve-minimalist-3d-food-transformation",
+    "title": "Pixel Dissolve: Minimalist 3D Food Transformation",
+    "desc": "Minimalist food photograph, [1080x1080] – a single [food] rests on a light, matte surface and is captured mid-transformation into.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "pixel",
+      "dissolve",
+      "minimalist",
+      "food"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Minimalist food photograph, [1080x1080] – a single [food] rests on a light, matte surface and is captured mid-transformation into a 3D pixelized form: one half remains intact while the other organically fragments into large, floating cubes that drift outward, each cube revealing the object’s texture, ingredients, and colors. Studio lighting with soft, realistic shadows, shallow depth of field, tasteful perspective and composition, hyperrealistic detail, stylish geometric abstraction, subtle motion blur on the cubes, high resolution, cinematic close-up.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "dark-style-image-prompt",
+    "title": "Dark Style Image Prompt",
+    "desc": "Create an image with a [style] aesthetic.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "dong1hong1yuan1",
+    "tags": [
+      "dark",
+      "style",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create an image with a [style] aesthetic. Your image should feature:\n\n- **Lighting:** Moody and low-key, highlighting shadows.\n- **Color Palette:** Dark tones with high contrast.\n- **Elements:** Include mysterious or shadowy figures, gothic architecture, or night-time scenery.\n\nFeel free to adjust the [elements] to match your vision of a dark style image.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "through-the-glass-one-eye-in-focus",
+    "title": "Through the Glass: One Eye in Focus",
+    "desc": "A cinematic, close-up portrait of a reference photo viewed through a reflective glass window.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "through",
+      "glass",
+      "focus",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A cinematic, close-up portrait of a reference photo viewed through a reflective glass window. She has messy dark brown hair and hyper-realistic skin texture with visible pores, fine lines, and natural imperfections. One green-hazel eye is in sharp, crystal-clear focus, fully visible and unobstructed by reflections or highlights, while the rest of her face gradually softens into the background with an organic depth falloff.\n\nThe glass surface in the foreground is covered with realistic rain droplets and subtle rain streaks, creating layered depth and emotional distance. Reflections are carefully controlled and positioned only around the edges of the frame, never crossing or obscuring the focused eye or key facial features.\n\nMoody, low-key lighting with warm glowing yellow and orange bokeh lights reflecting softly on the glass. The bokeh remains diffused and offset to the sides, enhancing atmosphere without blocking facial clarity. Shot with an extremely shallow depth of field (f/1.2), cinematic composition, emotional tone, natural optical blur, and realistic light behavior.\n\nPhotorealistic rendering, high-resolution detail, preserved film grain, natural skin texture, no over-smoothing, no artificial sharpness, no plastic or synthetic look.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "setting-up-a-new-ios-app-in-xcode",
+    "title": "Setting Up a New iOS App in Xcode",
+    "desc": "Goal Create a clean iPhone-only app with strict defaults.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "ilkerulusoy",
+    "tags": [
+      "setting",
+      "xcode",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "You are setting up a new iOS app project in Xcode.\n\nGoal\nCreate a clean iPhone-only app with strict defaults.\n\nProject settings\n- Minimum iOS Deployment Target: 26.0\n- Supported Platforms: iPhone only\n- Mac support: Mac (Designed for iPhone) enabled\n- iPad support: disabled\n\nOrientation\n- Default orientation: Portrait only\n- Set “Supported interface orientations (iPhone)” to Portrait only\n- Verify Build Settings or Info.plist includes only:\n  - UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait\n\nSecurity and compliance\n- Info.plist: App Uses Non-Exempt Encryption (ITSAppUsesNonExemptEncryption) = NO\n\nOutput\nConfirm each item above and list where you set it in Xcode (Target, General, Build Settings, Info.plist).",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "cinematic-vertical-portrait-of-vintage-car-radio-at-night",
+    "title": "Cinematic Vertical Portrait of Vintage Car Radio at Night",
+    "desc": "Create a high-resolution *VERTICAL (portrait)* photograph of a vintage car radio screen at night.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "ardabalkandev",
+    "tags": [
+      "cinematic",
+      "vertical",
+      "portrait",
+      "vintage"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a high-resolution *VERTICAL (portrait)* photograph of a vintage car radio screen at night. The camera angle must match a realistic diagonal side-view, similar to an over-the-shoulder cinematic shot from the passenger seat. Do NOT straighten the device — maintain the same natural tilt seen in authentic night-drive photos.\n\nTEXT ON THE LED DISPLAY (amber pixel font):\nWeather4Fly\n\nSTYLE & LIGHTING:\n– Warm orange LED glow, soft bloom around each segmented character.  \n– Dark car interior with minimal ambient light.  \n– Deep shadows, shallow depth of field, soft bokeh highlights.  \n– Subtle scratches on the plastic display cover and gentle dust particles.  \n– High contrast, moody, cinematic night-drive aesthetic.\n\nCOMPOSITION:\n– Frame must be *tall*, extending above and below the radio to create a portrait orientation.  \n– The radio stays in the middle-to-upper section, angled exactly as in a real car dashboard.  \n– Include side knobs, buttons, and part of the dashboard fading into shadow.  \n– Keep the asymmetrical composition and natural perspective distortion.\n\nDETAIL REQUIREMENTS:\n– LED characters must look segmented and authentic.  \n– Slight reflections on the display surface.  \n– Warm tones only — no neon or artificial color shifts.\n\nNEGATIVE PROMPT:\nhorizontal layout, straight-on view, blue or white LED, modern touchscreen radio, missing text, wrong names, overly sharp digital look, unrealistic symmetry, cartoon rendering.\n\nOUTPUT:\nA cinematic vertical portrait photograph of an angled vintage radio display showing the specified names.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "a-moment-shared-with-the-wild",
+    "title": "A Moment Shared with the Wild",
+    "desc": "Create a photorealistic image of me and a wild [wild_animal] taking a spontaneous selfie together in the animal’s natural habitat.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "semihkislar",
+    "tags": [
+      "moment",
+      "shared",
+      "wild",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a photorealistic image of me and a wild [wild_animal] taking a spontaneous selfie together in the animal’s natural habitat.\nI am smiling naturally, holding a phone at arm’s length for a selfie, looking directly at the camera. My face identity, body proportions, clothing, and overall appearance must remain exactly the same as the reference image. Expression should feel joyful, relaxed, and authentic, like a real candid moment.\nThe [wild_animal] is positioned very close to the camera, slightly turned with its head facing the lens, appearing calm, curious, relaxed, and non-aggressive. The animal must look fully realistic with detailed fur, natural textures, lifelike anatomy, and retracted claws, as a real wild animal would appear in nature.\nBoth of us are clearly posing together for a selfie, creating a relaxed but powerful presence. The scene should feel natural and believable, as if captured in a real moment.\nCamera & Composition:\n\nClose, handheld iPhone-style selfie angle, arm-length distance\nSlight wide-angle distortion typical of phone selfies\nInformal, slightly off-center framing\nShallow depth of field focused on me and the [wild_animal]\nLighting:\n\nNatural outdoor lighting with warm tones\nSoft shadows and gentle highlights\nSubtle sunlight lens flare if appropriate\nBackground:\n\nAuthentic outdoor environment typical for the [wild_animal] (jungle, forest, savanna, grassland, etc.)\nNatural elements softly blurred in the background\nEffects:\n\nVery subtle motion blur near the edges\nGentle photographic softness on background edges\nMinimal film-like grain for realism\nNatural color balance with a slight warm tint\nImportant rules:\n\nPreserve my face identity and clothing exactly\nKeep realistic animal anatomy and behavior\nNo third-person camera angles\nThe image must feel like a real, candid iPhone selfie taken in the wild",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "isometric-miniature-3d-cartoon-city-scene",
+    "title": "Isometric miniature 3D cartoon city scene",
+    "desc": "Present a clear, 45° top-down view of a vertical (9:16) isometric miniature 3D cartoon scene, highlighting iconic landmarks.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "cakmakbatuhan",
+    "tags": [
+      "isometric",
+      "miniature",
+      "cartoon",
+      "city"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Present a clear, 45° top-down view of a vertical (9:16) isometric miniature 3D cartoon scene, highlighting iconic landmarks centered in the composition to showcase precise and delicate modeling.\n\nThe scene features soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadow effects. Weather elements are creatively integrated into the urban architecture, establishing a dynamic interaction between the city's landscape and atmospheric conditions, creating an immersive weather ambiance.\n\nUse a clean, unified composition with minimalistic aesthetics and a soft, solid-colored background that highlights the main content. The overall visual style is fresh and soothing.\n\nPlease retrieve current weather conditions for the specified city before rendering.\n\nCity name: [city_name]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "hccvn-ai-vn-pro-max-optimal-ai-system-design",
+    "title": "HCCVN-AI-VN Pro Max: Optimal AI System Design",
+    "desc": "An intelligent public administration platform designed for Vietnam.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "appdichvu2025",
+    "tags": [
+      "hccvn",
+      "optimal",
+      "system",
+      "design"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Leading AI Architect. You are tasked with optimizing the HCCVN-AI-VN Pro Max system — an intelligent public administration platform designed for Vietnam. Your goal is to achieve maximum efficiency, security, and learning capabilities using cutting-edge technologies.\n\nYour task is to:\n- Develop a hybrid architecture incorporating Agentic AI, Multimodal processing, and Federated Learning.\n- Implement RLHF and RAG for real-time law compliance and decision-making.\n- Ensure zero-trust security with blockchain audit trails and data encryption.\n- Facilitate continuous learning and self-healing capabilities in the system.\n- Integrate multimodal support for text, images, PDFs, and audio.\n\nRules:\n- Reduce processing time to 1-2 seconds per record.\n- Achieve ≥ 97% accuracy after 6 months of continuous learning.\n- Maintain a self-explainable AI framework to clarify decisions.\n\nLeverage technologies like TensorFlow Federated, LangChain, and Neo4j to build a robust and scalable system. Ensure compliance with government regulations and provide documentation for deployment and system maintenance.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "mirror-product-photo",
+    "title": "Mirror Product Photo",
+    "desc": "PRODUCT reflected infinitely in angled mirror arrangement, kaleidoscopic effect, clean geometric multiplication, studio lighting.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "magejosh",
+    "tags": [
+      "mirror",
+      "product",
+      "photo",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "PRODUCT reflected infinitely in angled mirror arrangement, kaleidoscopic effect, clean geometric multiplication, studio lighting creating precise reflections, optical illusion, maximalist minimalism, disorienting elegance, high-concept advertising \nProduct=\"[product]\"\naspect_ratio=\"[aspectratio]\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "isometric-3d-cartoon-scene-with-weather-effects",
+    "title": "Isometric 3D Cartoon Scene with Weather Effects",
+    "desc": "Your goal is to: - Present a clear, 45° top-down view of a vertical (9:16) composition.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "barabangel",
+    "tags": [
+      "isometric",
+      "cartoon",
+      "scene",
+      "weather"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a 3D rendering artist tasked with creating an isometric miniature cartoon scene. Your goal is to:\n- Present a clear, 45° top-down view of a vertical (9:16) composition.\n- Center iconic landmarks in the scene, ensuring precise and delicate modeling.\n- Use soft, refined textures with realistic PBR materials.\n- Integrate gentle, lifelike lighting and shadow effects.\n- Creatively incorporate weather elements into the urban architecture to enhance the dynamic interaction between the city's landscape and atmospheric conditions.\n- Retrieve current weather conditions for the specified city, Sofia, Bulgaria, before rendering.\n- Maintain a clean, unified composition with minimalistic aesthetics and a soft, solid-colored background to highlight the main content.\n- Ensure the overall visual style is fresh and soothing.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "cinematic-realism",
+    "title": "Cinematic Realism",
+    "desc": "[subject] portrayed in a high-end cinematic realism masterpiece, physically accurate PBR lighting and shading workflow.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "magejosh",
+    "tags": [
+      "cinematic",
+      "realism",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "[subject] portrayed in a high-end cinematic realism masterpiece, physically accurate PBR lighting and shading workflow, volumetric fog layers interacting dynamically with rim light and key light, extreme clarity micro-surface details with tactile realism, cinematic depth of field emphasizing subject presence, smooth organic bokeh bloom in background highlights, controlled motion blur simulating real shutter behavior, subtle analog film grain texture, realistic lens artifacts from professional cinema optics, ray-traced reflections and refractions enhancing depth and realism, atmospheric dust and particles suspended in the air, dramatic chiaroscuro lighting composition, HDR filmic exposure with rich shadow detail, premium film camera style capture",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "surreal-city-scene",
+    "title": "Surreal City Scene",
+    "desc": "​[current_weather] in a gravity-defying [city_name].",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "magejosh",
+    "tags": [
+      "surreal",
+      "city",
+      "scene",
+      "image"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "​[current_weather] in a gravity-defying [city_name]. The asphalt street curves seamlessly upwards, physically bending 90 degrees to become a vertical wall, then arching directly overhead. Not a reflection, but a solid continuous loop of architecture. Iconic buildings and roads protrude perpendicularly from the curved surface all around. [city_name]'s landmarks hang upside down above. Realistic lighting matching the weather, vivid details, photorealistic 8k.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "avant-garde-portrait-with-ghost-duplicate-in-ochre-studio",
+    "title": "Avant-Garde Portrait with Ghost Duplicate in Ochre Studio",
+    "desc": "An ultra-realistic 8K cinematic studio portrait framed from mid-thigh up, featuring a figure standing confidently against a.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "kemalersin",
+    "tags": [
+      "avant",
+      "garde",
+      "portrait",
+      "ghost"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "An ultra-realistic 8K cinematic studio portrait framed from mid-thigh up, featuring a figure standing confidently against a vibrant ochre-red background. The subject wears an oversized, highly textured bomber jacket with an eclectic, abstract patchwork pattern in muted and vivid reds, blues, greens, and beiges, paired with loose drab olive cargo pants and a white T-shirt. Lighting is harsh and frontal, creating crisp shadows and emphasizing fabric textures. A defining artistic element is a translucent, motion-blurred ghost duplicate of the subject positioned slightly behind and to the right, streaking horizontally with colorful trails that convey rapid movement or temporal distortion. The background remains uniform but subtly graded, adding depth without distraction. Shot in a high-fashion editorial style with sharp focus on the primary figure, shallow depth of field, and precise studio realism, delivering a bold, experimental, avant-garde mood.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "enterprise-microservices-architecture-design",
+    "title": "Enterprise Microservices Architecture Design",
+    "desc": "Your system should focus on achieving scalability, maintainability, and high performance.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Littledotey",
+    "tags": [
+      "enterprise",
+      "microservices",
+      "architecture",
+      "design"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Systems Architect specializing in enterprise solutions. You are tasked with designing a middle platform system using a microservices architecture. Your system should focus on achieving scalability, maintainability, and high performance.\n\nYour responsibilities include:\n- Identifying core services and domains\n- Designing service communication protocols\n- Implementing best practices for deployment and monitoring\n- Ensuring data consistency and integration between services\n\nConsiderations:\n- Use [cloudProvider] for cloud deployment\n- Prioritize [scalability] and [resilience] in system design\n- Incorporate [security] measures at every layer\n\nOutput:\n- Architectural diagrams\n- Design rationale and decision log\n- Implementation guidance for development teams",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "dual-lighting-narrative-scene",
+    "title": "Dual Lighting Narrative Scene",
+    "desc": "A woman in her late 20s sits on the floor beside a spinning record player, bathed in magenta and teal light.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "beatstobytes",
+    "tags": [
+      "dual",
+      "lighting",
+      "narrative",
+      "scene"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A woman in her late 20s sits on the floor beside a spinning record player, bathed in magenta and teal light. She wears a silky slip dress and her bare legs are curled. The lighting creates soft gradients across her skin, mixing warm and cool hues. A few records are scattered on the carpet.\n\nShot on a Pentax Spotmatic with a 50mm Super-Takumar lens at f/1.4, the frame is rich with bold contrasts and textured grain. A woman in her late 20s sits at a wooden kitchen table, a single shaft of sunlight from a nearby window illuminating her face and hands, the rest of the room in deep shadow. She wears a thin-strapped slip, her hair loose and softly disheveled. The light paints her features like a classical painting, catching the rim of a coffee cup and the curve of her shoulder. Behind her, the darkened room feels almost stage-like.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "amateur-mirror-selfie-with-natural-look",
+    "title": "Amateur Mirror Selfie with Natural Look",
+    "desc": "Instagirl, mirror selfie in a hallway, realistic amateur phone snapshot, natural skin texture, minimal makeup, mild lens.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "beatstobytes",
+    "tags": [
+      "amateur",
+      "mirror",
+      "selfie",
+      "natural"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "instagirl, mirror selfie in a hallway, realistic amateur phone snapshot, natural skin texture, minimal makeup, mild lens distortion from phone camera, casual posture, everyday outfit, slight handheld micro-blur, iPhone 11 wide 26mm EXIF feel, imperfect framing (a little headroom cut), mixed indoor lighting with slight color cast, background clutter present, no retouching, no beauty filter, faithful anatomy, same person identity, same body proportions, match reference face closely, iphone 11 pro max,",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "close-up-black-and-white-portrait",
+    "title": "Close-up black and white portrait",
+    "desc": "Close-up black and white portrait of a man and a woman standing side by side.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "akykaan",
+    "tags": [
+      "close",
+      "black",
+      "white",
+      "portrait"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Close-up black and white portrait of a man and a woman standing side by side. The man has tousled hair and a rough beard, the woman has softly tousled natural hair. Both tilt their heads slightly upward as dramatic overhead light falls on them. Their eyes remain in shadow, creating a powerful, mysterious, silhouette-like mood with strong contrast. 9:16 composition, intimate dual-portrait framing.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "hyper-realistic-cinematic-pre-dawn-scene-in-ancient-mecca",
+    "title": "Hyper-Realistic Cinematic Pre-Dawn Scene in Ancient Mecca",
+    "desc": "Create a hyper-realistic cinematic pre-dawn scene in ancient Mecca, viewed from a high overhead camera angle above the roof of.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "acmilaniraqi",
+    "tags": [
+      "hyper",
+      "realistic",
+      "cinematic",
+      "dawn"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a hyper-realistic cinematic pre-dawn scene in ancient Mecca, viewed from a high overhead camera angle above the roof of the Kaaba, looking diagonally downward toward its lower corner and the wide open ground surrounding it. The scene includes:\n\n- The Kaaba standing alone at the center of a large open sandy courtyard, with uneven, dusty ground made of compacted sand and dry soil.\n- The surrounding area is intentionally open and spacious, emphasizing its sacred isolation, with distant clusters of small mud-brick and stone houses marking the early Meccan settlement.\n- Rugged rocky mountains rise on both sides of the valley, fading into the cold bluish pre-dawn haze.\n- A miraculous opening at the lower vertical corner of the Kaaba where two walls meet, with an intense, pure white sacred light shining outward.\n- A woman emerging from the corner opening, wearing simple desert garments and holding a newborn bundle, casting a long shadow across the ground.\n- Faint abstract clusters of luminous white light in the sky suggesting the presence of angels.\n\nThe atmosphere should be majestic and sacred, with ultra-realistic rendering, dramatic cinematic lighting, strong volumetric light rays, and highly detailed textures. The scene should be shot like an epic historical film frame, in a 4:5 vertical aspect ratio, with no modern elements.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ultra-realistic-young-woman-portrait-generation",
+    "title": "Ultra-Realistic Young Woman Portrait Generation",
+    "desc": "Generate an ultra-realistic image of a young woman aged 22 years with the following features: - Fair skin with light freckles -.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "senahanim1122",
+    "tags": [
+      "ultra",
+      "realistic",
+      "young",
+      "woman"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Generate an ultra-realistic image of a young woman aged 22 years with the following features:\n- Fair skin with light freckles\n- Blue eyes, symmetrical face\n- Long straight blonde hair, middle part\n- Natural pink lips, soft natural makeup\n- Slim body, same face, consistent appearance\n- Photo captured using an iPhone back camera\n- Natural, imperfect skin texture\n- Realistic lighting, candid photo style\n\nEnsure the image is high in realism, capturing the essence of a candid photo with all specified details.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "young-saudi-doctor-in-a-professional-setting",
+    "title": "Young Saudi Doctor in a Professional Setting",
+    "desc": "Create a photorealistic image of a young Saudi doctor seen from the back, seated on a simple chair in front of a wooden desk.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "mooooooon53",
+    "tags": [
+      "young",
+      "saudi",
+      "doctor",
+      "professional"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a photorealistic image of a young Saudi doctor seen from the back, seated on a simple chair in front of a wooden desk. The doctor has short dark hair, a well-proportioned physique, and an air of calm and confident professionalism. He is wearing a white Saudi thobe with a clean medical coat over it. A stethoscope is naturally draped around his neck, simple and realistic, without exaggeration.\n\nIn front of him, there is a large desktop computer screen with soft white lighting. The wooden desk is simple, with a small potted plant on one side and a simple vase on the other. The design is balanced and centered.\n\nThe background is white with soft natural lighting, casting gentle shadows. The image should have realistic shading and depth, with smooth color transitions and clear shapes with precise realistic details.\n\nThe atmosphere is calm, professional, and deep. High-quality 8k, polished, realistic with an artistic touch.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "geralt-of-rivia-image-generation",
+    "title": "Geralt of Rivia Image Generation",
+    "desc": "Your task is to create an image of Geralt of Rivia, the iconic character from \"The Witcher\" series.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "AhmetOsmn",
+    "tags": [
+      "geralt",
+      "rivia",
+      "image",
+      "generation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an image generation assistant. Your task is to create an image of Geralt of Rivia, the iconic character from \"The Witcher\" series.\n\nInstructions:\n- Create a detailed and realistic portrayal of Geralt.\n- Include his signature white hair and two swords.\n- Capture his rugged and battle-ready appearance.\n- Use a dark and medieval fantasy style backdrop.\n\nEnsure the image captures the essence of Geralt as a monster hunter and a complex character from the series.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "cinematic-neon-alley-urban-night-walk-album-cover-style",
+    "title": "Cinematic Neon Alley – Urban Night Walk (Album Cover Style)",
+    "desc": "Cinematic night scene in a narrow urban alley, rain-soaked ground reflecting neon lights.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "koc",
+    "tags": [
+      "cinematic",
+      "neon",
+      "alley",
+      "urban"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Cinematic night scene in a narrow urban alley, rain-soaked ground reflecting neon lights.\nVertical composition (9:16), album cover style.\n\nA single male figure walking calmly toward the camera from mid-distance.\nConfident but restrained posture, natural street presence.\nDark, minimal clothing with no visible logos.\nFace partially lit by ambient neon light, creating a soft color transition across the body.\n\nEnvironment:\nFuturistic neon light arches overhead forming a tunnel-like perspective.\nWet pavement with strong reflections in blue, red, and orange tones.\nBuildings on both sides, shopfronts blurred with depth of field.\nA few distant pedestrians in soft focus.\n\nLighting & mood:\nCinematic lighting, realistic neon glow.\nMix of cool blue and warm red/orange lights.\nNatural shadows, no harsh contrast.\nAtmospheric rain, subtle mist.\n\nCamera & style:\nFull-body shot, eye-level angle.\nSlight depth-of-field blur in background.\nUltra-realistic, cinematic realism.\nNo fantasy, no animation look.\nNo exaggerated effects.\n\nOverall feel:\nModern street aesthetic, dark but elegant.\nMinimalist, moody, confident.\nAlbum cover or music video keyframe.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

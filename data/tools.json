@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "maker": "OpenAI",
+    "color": "#10a37f",
+    "launchUrl": "https://chatgpt.com/?q=",
+    "seoTitle": "Best ChatGPT Prompts (2026) — Free Copy-Paste Library",
+    "description": "Curated, high-leverage ChatGPT prompts for writing, coding, marketing, studying, productivity, and business strategy."
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "maker": "Anthropic",
+    "color": "#d97757",
+    "launchUrl": "https://claude.ai/new?q=",
+    "seoTitle": "Best Claude Prompts (2026) — Writing, Coding & Strategy",
+    "description": "Thoughtful, nuance-preserving prompts crafted for Claude's strong reasoning, natural prose, and code review abilities."
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "maker": "Google",
+    "color": "#4285f4",
+    "launchUrl": "https://gemini.google.com/app",
+    "seoTitle": "Best Gemini Prompts (2026) — Study, Research & Multimodal",
+    "description": "High-impact prompts tailored for Google Gemini's long-context synthesis, adaptive tutoring, and Workspace workflows."
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "maker": "Midjourney",
+    "color": "#8f6ee8",
+    "launchUrl": "https://www.midjourney.com/",
+    "seoTitle": "Best Midjourney Prompts (2026) — Photography, Design & Art",
+    "description": "Art-directed Midjourney prompts with camera, lens, lighting, palette, composition, and style guidance."
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "maker": "Perplexity AI",
+    "color": "#20808d",
+    "launchUrl": "https://www.perplexity.ai/search?q=",
+    "seoTitle": "Best Perplexity Prompts (2026) — Deep Research & Sourcing",
+    "description": "Search-grounded research prompts built to extract citations, verify claims, and synthesize competing viewpoints."
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "maker": "Anysphere",
+    "color": "#171719",
+    "launchUrl": "https://www.cursor.com/",
+    "seoTitle": "Best Cursor AI Prompts (2026) — Refactoring & Shipping Faster",
+    "description": "Repo-aware engineering prompts designed for Cursor agentic editing, debugging, tests, and architecture reviews."
+  },
+  {
+    "slug": "dalle",
+    "name": "DALL·E",
+    "maker": "OpenAI",
+    "color": "#6b5ce7",
+    "launchUrl": "https://chatgpt.com/",
+    "seoTitle": "Best DALL·E Prompts (2026) — Illustrations, Branding & Icons",
+    "description": "Natural-language visual prompts for clean editorial illustrations, social graphics, icons, and product mockups."
+  },
+  {
+    "slug": "copilot",
+    "name": "Copilot",
+    "maker": "Microsoft / GitHub",
+    "color": "#2563eb",
+    "launchUrl": "https://github.com/features/copilot",
+    "seoTitle": "Best Copilot Prompts (2026) — Code, Docs & Workflow Speed",
+    "description": "Concise developer prompts for GitHub Copilot Chat covering tests, refactors, PR summaries, and SQL optimization."
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "maker": "Runway",
+    "color": "#3d2c8d",
+    "launchUrl": "https://app.runwayml.com/",
+    "seoTitle": "Best Runway AI Video Prompts (2026) — Camera & Motion Control",
+    "description": "Cinematic text-to-video prompts specifying framing, single camera motion, lighting shifts, and natural pacing."
+  },
+  {
+    "slug": "sora",
+    "name": "Sora",
+    "maker": "OpenAI",
+    "color": "#5b3b75",
+    "launchUrl": "https://sora.com/",
+    "seoTitle": "Best Sora Video Prompts (2026) — Cinematic Scenes & Storyboards",
+    "description": "Detailed shot-list prompts crafted for coherent physics, atmosphere, transitions, and narrative storytelling in Sora."
+  }
+]

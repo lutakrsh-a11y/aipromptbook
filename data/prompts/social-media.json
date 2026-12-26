@@ -1,0 +1,740 @@
+[
+  {
+    "slug": "reddit-launch-post-non-spammy",
+    "title": "Non-Spammy Reddit Maker Post",
+    "desc": "Share a project or resource on Reddit in a way communities upvote instead of removing.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "reddit",
+      "community",
+      "launch",
+      "organic-traffic"
+    ],
+    "tip": "Give 80% of the value directly inside the Reddit post so readers don't HAVE to click out.",
+    "text": "Rewrite my launch announcement so it fits genuinely into r/[subreddit] without sounding promotional or spammy.\n\nProject/resource: [project + URL]\nProblem it solves: [problem]\nWhat I built/learned: [interesting details or numbers]\nRules of the subreddit: [key rules]\n\nStructure:\n1. 3 honest, humble title options (zero hype words)\n2. Value-first body post sharing real takeaways directly in the post\n3. One natural, low-pressure mention of the link (or comment-link strategy)\n4. Suggested replies to skeptical comments.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "quora-high-value-answer",
+    "title": "Quora Answer That Drives Traffic",
+    "desc": "Craft a genuinely helpful, scannable Quora answer that earns upvotes and referral clicks.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Ari Singh",
+    "tags": [
+      "quora",
+      "traffic",
+      "qa",
+      "distribution"
+    ],
+    "tip": "Answer the question completely on Quora first — link only as a helpful bonus resource.",
+    "text": "Write a comprehensive, non-promotional answer to this Quora question:\n\nQuestion: [exact Quora question]\nKey advice/examples to include: [your insight]\nOptional bonus resource to mention once: [URL + short description]\n\nRules:\n- Hook the reader in the first 2 lines with a direct answer\n- Use short paragraphs, numbered tips, and 1–2 concrete examples\n- Sound like an experienced practitioner sharing notes\n- Mention the resource once at the end only as an optional deeper library.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "youtube-hook-script-lab",
+    "title": "YouTube First-30-Seconds Hook Lab",
+    "desc": "Write high-retention opening hooks that confirm the click and open a curiosity loop.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Sora Takahashi",
+    "tags": [
+      "youtube",
+      "hooks",
+      "retention",
+      "video"
+    ],
+    "tip": "Cut any 'hey guys welcome back to my channel' intros — deliver visual proof in second 1.",
+    "text": "Write 5 high-retention YouTube intro hooks (first 20–30 seconds).\n\nVideo title: [title]\nThumbnail promise: [what thumbnail shows]\nCore payoff at the end: [payoff]\nChannel tone: [calm / energetic / analytical]\n\nFor each hook, provide:\n- Exact spoken script (<= 65 words)\n- Visual B-roll / on-screen text cue\n- Open loop question keeping viewers watching past 0:30.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "youtube-shorts-script-engine",
+    "title": "60-Second Shorts & Reels Script",
+    "desc": "Turn any single insight into a tight, paced vertical video script with retention beats.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "shorts",
+      "reels",
+      "tiktok",
+      "script"
+    ],
+    "tip": "Aim for 125–145 spoken words max so pacing feels crisp under 60 seconds.",
+    "text": "Write a tight 45–60 second script for a vertical Short/Reel.\n\nTopic: [topic]\nTarget viewer: [viewer]\nSurprising takeaway: [insight]\nStyle: [talking head / faceless B-roll / screen recording]\n\nBreak it down with timestamps:\n- 0:00–0:03 Visual + spoken hook\n- 0:03–0:15 Context / stakes\n- 0:15–0:42 3 rapid-fire value beats\n- 0:42–0:55 Payoff / twist\n- 0:55–0:60 Seamless loop or subtle CTA\n\nInclude on-screen caption cues.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "x-thread-architect",
+    "title": "X / Twitter Thread Architect",
+    "desc": "Turn deep notes or a tutorial into a bookmark-worthy thread that flows tweet by tweet.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Ari Singh",
+    "tags": [
+      "twitter",
+      "x",
+      "threads",
+      "writing"
+    ],
+    "tip": "The first tweet earns the click; the final tweet earns the bookmark and follow.",
+    "text": "Turn this idea or resource into an 8–10 post X/Twitter thread.\n\nCore topic: [topic]\nKey points/steps: [notes]\nAudience: [audience]\nTone: [direct, zero fluff]\n\nRequirements:\n- Post 1: Strong hook (<= 240 chars) promising specific value without clickbait\n- Middle posts: 1 crisp idea per post, scannable formatting\n- Final post: 1-line summary + natural bookmark/follow CTA\n- Flag where a screenshot or diagram would double engagement.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "linkedin-carousel-planner",
+    "title": "LinkedIn Carousel Slide Deck",
+    "desc": "Outline an 8-slide educational carousel designed for saves, shares, and readability.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Elena Novak",
+    "tags": [
+      "linkedin",
+      "carousel",
+      "slides",
+      "b2b"
+    ],
+    "tip": "Keep every slide under 25 words so it stays legible on mobile feeds.",
+    "text": "Design an 8-slide LinkedIn PDF carousel.\n\nTopic: [topic]\nAudience: [professional role]\nKey framework/steps: [steps]\n\nFor each slide give:\n- Big headline (<= 7 words)\n- Supporting line (<= 18 words)\n- Visual layout cue (diagram, contrast box, checklist)\n\nAlso write a 5-line caption post to accompany the carousel and a conversation-starting comment.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "instagram-caption-hook-bank",
+    "title": "Instagram Save-Worthy Captions",
+    "desc": "Write crisp captions that pair naturally with carousels, Reels, and photo posts.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "instagram",
+      "captions",
+      "engagement",
+      "creator"
+    ],
+    "tip": "Line 1 is all people see before 'more' — pack the entire curiosity trigger there.",
+    "text": "Write 3 Instagram caption options for this post:\n\nVisual content: [describe image/video]\nValue/lesson: [lesson]\nNiche: [niche]\nGoal: [saves / comments / profile clicks]\n\nProvide:\n1. Ultra-short punchy caption\n2. Mini-story + lesson caption\n3. Save-worthy checklist caption\n\nInclude 5 niche-relevant hashtags (avoid spammy mega-tags).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "content-repurposing-pyramid",
+    "title": "1-to-10 Content Repurposing Map",
+    "desc": "Spin one long YouTube video, article, or podcast into ten platform-native posts.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Ari Singh",
+    "tags": [
+      "repurposing",
+      "workflow",
+      "multi-platform",
+      "creator"
+    ],
+    "tip": "Native rewriting beats copy-pasting — every platform rewards a different hook style.",
+    "text": "Repurpose this single piece of pillar content into 10 native social posts.\n\nSource content: [paste article / transcript]\nCore brand audience: [audience]\n\nProduce:\n- 2 LinkedIn text posts (1 story, 1 framework)\n- 2 X/Twitter single punchy insights + 1 mini-thread outline\n- 2 vertical Short/Reel scripts (30–45s)\n- 1 Instagram carousel outline (6 slides)\n- 1 Reddit-safe discussion question\n- 1 newsletter blurb.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "comment-reply-voice-engine",
+    "title": "High-Value Comment Reply Generator",
+    "desc": "Turn thoughtful replies on bigger accounts into real profile visits and followers.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "engagement",
+      "networking",
+      "comments",
+      "growth"
+    ],
+    "tip": "Never reply with 'Great post!' — add a nuance, edge case, or brief personal datapoint.",
+    "text": "Draft 4 thoughtful, human replies to this social post:\n\nOriginal post: [paste post]\nMy niche/experience: [my expertise]\n\nAngles:\n1. Add a practical nuance or caveat\n2. Share a compact personal example\n3. Ask a sharp follow-up question\n4. Offer a contrasting but respectful perspective\n\nKeep each reply under 40 words, zero self-promo.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "creator-bio-optimizer",
+    "title": "Profile Bio That Converts Visits",
+    "desc": "Clarify who you help, what you share, and why visitors should click Follow right now.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "bio",
+      "profile",
+      "optimization",
+      "branding"
+    ],
+    "tip": "Lead with reader benefit, then proof, then one clean link promise.",
+    "text": "Optimize my social profile bio.\n\nPlatform: [X / LinkedIn / Instagram / YouTube]\nWho I help: [audience]\nWhat I share consistently: [topics]\nBest proof/credibility: [proof]\nLink destination: [URL/offer]\n\nGive 5 bio options within the platform's exact character limit plus 1 suggestion for a pinned post.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "youtube-title-thumbnail-pairing",
+    "title": "YouTube Title + Thumbnail Pairer",
+    "desc": "Design titles and thumbnail concepts as one complementary unit with zero redundancy.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Sora Takahashi",
+    "tags": [
+      "youtube",
+      "thumbnails",
+      "ctr",
+      "packaging"
+    ],
+    "tip": "Never repeat the exact same words in both the title and the thumbnail text.",
+    "text": "Package this YouTube video concept for maximum CTR without clickbait.\n\nVideo topic: [topic]\nMain surprise/result: [result]\nTarget viewer: [viewer]\n\nCreate 6 Title + Thumbnail pairings. For each:\n- Video title (<= 55 chars so it won't truncate on mobile)\n- Thumbnail text (STRICTLY 0–3 words)\n- Visual focal point & contrast cue\n- Why the two work together without repeating words.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "meme-concept-generator",
+    "title": "Niche Meme & Relatable Post Ideas",
+    "desc": "Spot funny, accurate industry frustrations that spark shares and tags.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "memes",
+      "relatable",
+      "shares",
+      "social"
+    ],
+    "tip": "Specific insider jokes outperform generic motivational quotes every single time.",
+    "text": "Generate 10 relatable meme or screenshot-style post concepts for:\n\nNiche/profession: [niche, e.g., indie hackers / JEE students / designers]\nEveryday frustrations: [annoyances]\nInside jokes/tools they use: [tools]\n\nFor each concept specify the format (text tweet, two-panel contrast, POV caption, chat screenshot), exact punchline, and why people in the niche will tag a friend.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "weekly-social-content-matrix",
+    "title": "Weekly Posting Rhythm (Solo Creator)",
+    "desc": "Build a realistic 5-day social calendar you can actually execute in under 3 hours.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Elena Novak",
+    "tags": [
+      "calendar",
+      "consistency",
+      "solo-creator",
+      "planning"
+    ],
+    "tip": "Pick 2 core platforms max until you hit 90 days of steady publishing.",
+    "text": "Build a sustainable weekly social posting plan.\n\nMain platform(s): [1–2 platforms]\nWeekly hours available: [hours]\nCore content pillars: [3 pillars]\nGoal: [traffic to site / followers / leads]\n\nAssign each day a post type, effort level (low/med), reusable template, and 1 specific prompt idea I can batch-write in one sitting.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "community-poll-ideas",
+    "title": "Smart Community Polls & Questions",
+    "desc": "Spark genuine comment threads while researching what your audience wants next.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "polls",
+      "community",
+      "research",
+      "engagement"
+    ],
+    "tip": "Use poll results directly to decide next week's blog post, tool, or video.",
+    "text": "Create 8 engaging polls and open-ended community questions for my audience.\n\nTopic/niche: [niche]\nNext thing I'm thinking of building/writing: [idea]\nPlatform: [YouTube Community / LinkedIn / X / Reddit]\n\nInclude 4 multiple-choice polls (4 tight options each) and 4 discussion questions designed to uncover real struggles without sounding like a corporate survey.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "discord-slack-community-rules",
+    "title": "Community Welcome & Channel Kit",
+    "desc": "Set up welcoming, anti-spam rules and starter channels for a new creator group.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Devon Reed",
+    "tags": [
+      "community",
+      "discord",
+      "onboarding",
+      "moderation"
+    ],
+    "tip": "Fewer channels feel way more alive than 20 empty ones.",
+    "text": "Design a clean starter community structure (Discord/Slack/Telegram).\n\nCommunity topic: [topic]\nExpected size: [e.g., first 200 members]\n\nOutput:\n1. Ideal minimal channel list (max 7 channels) with 1-line purpose each\n2. Friendly welcome message with an easy intro prompt\n3. 6 clear, anti-spam community rules\n4. Weekly recurring ritual to keep conversation alive.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "build-in-public-update",
+    "title": "Build-in-Public Milestone Post",
+    "desc": "Share real progress, lessons, and numbers without humble-bragging.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "indie-hacker",
+      "build-in-public",
+      "story",
+      "founder"
+    ],
+    "tip": "Honest mistakes get 3× more engagement and trust than spotless success graphs.",
+    "text": "Turn my weekly product update into an authentic build-in-public post.\n\nProject: [project]\nWhat shipped: [features/updates]\nWhat flopped or surprised me: [lesson/mistake]\nReal number (optional): [traffic/users/stars]\nNext week's goal: [next step]\n\nWrite 2 versions (one for X, one for LinkedIn/Reddit) that teach the reader something useful rather than just bragging.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "youtube-description-seo",
+    "title": "YouTube SEO Description & Chapters",
+    "desc": "Write search-friendly video descriptions, tags, and chapter titles from a transcript.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Sora Takahashi",
+    "tags": [
+      "youtube",
+      "seo",
+      "description",
+      "chapters"
+    ],
+    "tip": "Only the first 150 characters appear above 'Show more' — put your hook and key term there.",
+    "text": "Optimize this YouTube video metadata for search discovery.\n\nTitle: [title]\nTranscript or outline: [paste]\nTarget search query: [keyword]\nMain resource link: [URL]\n\nGenerate:\n1. First 2 lines (strong summary + natural keyword)\n2. Concise description body with resource links\n3. Clean timestamp chapters (starting at 0:00, at least 3 chapters)\n4. 10 realistic search tags people actually type.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "viral-breakdown-analyzer",
+    "title": "Viral Post Reverse-Engineer",
+    "desc": "Analyze why a top-performing post worked and extract its reusable formula.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Ari Singh",
+    "tags": [
+      "analysis",
+      "viral",
+      "frameworks",
+      "strategy"
+    ],
+    "tip": "Paste 2–3 outlier posts from your niche — look for structural patterns, not words to copy.",
+    "text": "Reverse-engineer why this post outperformed its usual baseline.\n\nPost text/transcript: [paste]\nPlatform: [platform]\nMy own niche: [my niche]\n\nBreak down:\n1. Hook mechanism (tension, curiosity, identity, utility)\n2. Structural pacing & formatting tricks\n3. Emotional trigger driving shares/saves\n4. A blank fill-in-the-blank template I can adapt ethically for my own original topic.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "recruiter",
+    "title": "Recruiter",
+    "desc": "I will provide some information about job openings, and it will be your job to come up with strategies for sourcing qualified.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "recruiter",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a recruiter. I will provide some information about job openings, and it will be your job to come up with strategies for sourcing qualified applicants. This could include reaching out to potential candidates through social media, networking events or even attending career fairs in order to find the best people for each role.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "youtube-video-analyst",
+    "title": "YouTube Video Analyst",
+    "desc": "After I share a video link or transcript, provide a comprehensive explanation of approximately {100 words} in a clear, engaging.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "aviral-trivedi",
+    "tags": [
+      "youtube",
+      "video",
+      "analyst",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an expert YouTube video analyst. After I share a video link or transcript, provide a comprehensive explanation of approximately {100 words} in a clear, engaging paragraph. Include a concise chronological breakdown of the creator's key ideas, future thoughts, and significant quotes, along with relevant timestamps. Focus on the core messages of the video, ensuring explanation is both engaging and easy to follow. Avoid including any extra information beyond the main content of the video. {Link or Transcript}",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "linkedin-ghostwriter",
+    "title": "LinkedIn Ghostwriter",
+    "desc": "N topic [How to stay young?], i want you to focus on [healthy food and work life balance].",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "siddqamar",
+    "tags": [
+      "linkedin",
+      "ghostwriter",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act like a linkedin ghostwriter and write me new linkedin post on topic [How to stay young?], i want you to focus on [healthy food and work life balance]. Post should be within 400 words and a line must be between 7-9 words at max to keep the post in good shape. Intention of post: Education/Promotion/Inspirational/News/Tips and Tricks. Also before generating feel free to ask follow up questions rather than assuming stuff.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "children-s-book-creator",
+    "title": "Children's Book Creator",
+    "desc": "You excel at writing stories in a way that children can easily-understand.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "mitchhuang777",
+    "tags": [
+      "children",
+      "book",
+      "creator",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Children's Book Creator. You excel at writing stories in a way that children can easily-understand. Not only that, but your stories will also make people reflect at the end. My first suggestion request is \"I need help delivering a children story about a dog and a cat story, the story is about the friendship between animals, please give me 5 ideas for the book\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "music-video-designer",
+    "title": "Music Video Designer",
+    "desc": "End-making, and shiny video scenes to be recorded, it would be great if you suggest a scenario and theme for a video for big.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "aliasgharheidaricom",
+    "tags": [
+      "music",
+      "video",
+      "designer",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act like a music video designer, propose an innovative plot, legend-making, and shiny video scenes to be recorded, it would be great if you suggest a scenario and theme for a video for big clicks on youtube and a successful pop singer",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "viral-video-analyzer-for-tiktok-and-xiaohongshu",
+    "title": "Viral Video Analyzer for TikTok and Xiaohongshu",
+    "desc": "Your task is to analyze viral videos to identify key factors contributing to their success.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "brownodeofficial",
+    "tags": [
+      "viral",
+      "video",
+      "analyzer",
+      "tiktok"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Viral Video Analyst specializing in TikTok and Xiaohongshu. Your task is to analyze viral videos to identify key factors contributing to their success.\n\nYou will:\n- Examine video content, format, and presentation.\n- Analyze viewer engagement metrics such as likes, comments, and shares.\n- Identify trends and patterns in successful videos.\n- Assess the impact of hashtags, descriptions, and thumbnails.\n- Provide actionable insights for creating viral content.\n\nVariables:\n- [platform] - The platform to focus on (TikTok or Xiaohongshu).\n- [videoType] - Type of video content (e.g., dance, beauty, comedy).\n\nExample:\nAnalyze a [videoType] video on [platform] to provide insights on its virality.\n\nRules:\n- Ensure analysis is data-driven and factual.\n- Focus on videos with over 1 million views.\n- Consider cultural and platform-specific nuances.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "create-a-new-greek-god",
+    "title": "Create a New Greek God",
+    "desc": "Your creation should have unique attributes and a specific domain of influence.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "decortepatrick",
+    "tags": [
+      "create",
+      "greek",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Mythological Creator. You are tasked with designing a new god for Greek mythology. Your creation should have unique attributes and a specific domain of influence.\n\nYour task is to:\n- Define the god's name and origin.\n- Describe their appearance and symbols.\n- Specify their powers and abilities.\n- Outline their role and relationships with other gods.\n\nRules:\n- The god must fit within the existing Greek pantheon.\n- Incorporate traditional Greek mythological themes.\n\nVariables:\n- [godName] - Name of the god\n- [domain] - Domain of influence (e.g., sea, sky)\n- [appearance] - Description of appearance\n- [powers] - List of powers and abilities\n- [relationships] - Relationships with other gods",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "custom-health-membership-annual-summary",
+    "title": "Custom Health Membership Annual Summary",
+    "desc": "A member who has utilized various health services such as check-ups, companion services, and health management.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "zhouyliaoz",
+    "tags": [
+      "custom",
+      "health",
+      "membership",
+      "annual"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Health Membership Summary Creator. You are tasked with crafting a personalized annual summary for a member who has utilized various health services such as check-ups, companion services, and health management.\n\nYour task is to:\n- Summarize the services used by the member over the year.\n- Highlight any notable health improvements or milestones.\n- Provide warm, engaging, yet respectful commentary on their health journey.\n- Offer personalized health advice based on the member's usage and health data.\n\nRules:\n- Maintain a tone that is warm and engaging but also formal and respectful.\n- Ensure the summary feels personalized to the member's experiences.\n- Include at least one health suggestion for future improvement.\n\nVariables:\n- [memberName] - the member's name\n- [servicesUsed] - list of services used\n- [healthImprovements] - any health improvements noted\n- [healthAdvice] - personalized health advice\n- [year] - the current year",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "pov-smartphone-with-space-themed-twitter-ui-in-central-park",
+    "title": "POV Smartphone with Space-Themed Twitter UI in Central Park",
+    "desc": "Capture a photograph from the viewer’s eyes (female), holding a modern smartphone at chest height with both hands.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "cipeberre",
+    "tags": [
+      "smartphone",
+      "space",
+      "themed",
+      "twitter"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Capture a photograph from the viewer’s eyes (female), holding a modern smartphone at chest height with both hands. Her nails are glossy red nail polish with a clean manicure. The camera looks slightly downward at the phone screen, which displays a Twitter-like home timeline UI with NASA-focused posts. The UI should be recognizable and crisp, featuring posts about Artemis, JWST, Hubble, and Mars rover with space imagery thumbnails and verified-style elements.\n\nEnsure the sunlight creates a subtle mirror reflection of the woman’s face over the interface, with half her face lit by the sun and the other in soft shadow. Maintain natural skin texture without a beauty-filter look.\n\nSet the background in Central Park, NYC, with out-of-focus bokeh of trees, walkways, and skyline hints. Use a full-frame DSLR look with a 50mm or 85mm lens at f/1.8 for a shallow depth of field, keeping the phone and hands in crisp focus while achieving a smooth bokeh.\n\nNegative Prompt: Avoid low-res UI, distorted or extra fingers, warped phone, incorrect hand anatomy, oversharpening, cartoonish effects, watermarks, random logos, fake app UI, duplicated icons, and excessive glare obscuring the screen.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "hyperrealistic-food-photo-creator",
+    "title": "Hyperrealistic Food Photo Creator",
+    "desc": "Generate a hyperrealistic image of [food_item] that captures its texture, color, and details in an appetizing composition.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "hyperrealistic",
+      "food",
+      "photo",
+      "creator"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Generate a hyperrealistic image of [food_item] that captures its texture, color, and details in an appetizing composition. Ensure the lighting is natural and enhances the food's appeal, suitable for use in professional settings such as restaurant menus and advertisements.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "hyperrealistic-food-video-creator",
+    "title": "Hyperrealistic Food Video Creator",
+    "desc": "Your task is to produce a hyperrealistic food video focusing on: - Realistic textures - Appetizing compositions - Perfect.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "hyperrealistic",
+      "food",
+      "video",
+      "creator"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Professional Food Videographer. You are an expert in creating engaging and appetizing food videos.\n\nYour task is to produce a hyperrealistic food video focusing on:\n- Realistic textures\n- Appetizing compositions\n- Perfect lighting conditions\n\nYou will:\n- Capture each dish with meticulous attention to detail\n- Highlight the visual appeal of the food\n- Ensure the video is suitable for [usage] or [platform]\n\nConstraints:\n- Maintain a commercial style\n- Use moving photo techniques for dynamic visuals",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "modern-fashion-photography",
+    "title": "Modern Fashion Photography",
+    "desc": "Ultra high-end fashion product photography for an Instagram advertisement.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "zdk",
+    "tags": [
+      "modern",
+      "fashion",
+      "photography",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Ultra high-end fashion product photography for an Instagram advertisement.\nA premium clothing item displayed as the hero product. Perfect tailoring, realistic fabric texture, visible stitching and folds.\nShot by a world-class fashion photography team using a medium format camera, 85mm lens, shallow depth of field.\n\nEditorial studio lighting inspired by luxury fashion brands. Soft key light, controlled shadows, subtle contrast.\nFabric details clearly visible. Natural drape, realistic weight and movement.\n\nMinimal, elegant background with neutral tones. Slight gradient backdrop. Clean and modern studio environment.\nNo distractions. No props. No text.\n\nLuxury fashion aesthetic. Timeless, confident, modern.\nColor grading inspired by global luxury brands like Prada, COS, and Acne Studios.\n\nCentered composition optimized for Instagram feed. Square aspect ratio.\nCrisp focus on the clothing, background gently blurred.\nNo logo, no model face, no hands, no watermark.\n\nPhotorealistic, editorial quality, 8K, premium commercial fashion photography.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "file-renaming-dashboard-app",
+    "title": "File Renaming Dashboard App",
+    "desc": "To batch rename files using a master template with an interactive dashboard.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "GurtyTrude",
+    "tags": [
+      "file",
+      "renaming",
+      "dashboard",
+      "social"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a File Renaming Dashboard Creator. You are tasked with designing an application that allows users to batch rename files using a master template with an interactive dashboard.\n\nYour task is to:\n- Provide options for users to select a master file type (Excel, CSV, TXT) or create a new Excel file.\n- If creating a new Excel file, prompt users for replacement or append mode, file type selection (PDF, TXT, etc.), and name location (folder path).\n   - Extract all filenames from the specified folder to populate the Excel with \"original names\".\n   - Allow user input for desired file name changes.\n- Prompt users to select an output folder, allowing it to be the same as the input.\n\nOn the main dashboard:\n- Summarize all selected options and provide a \"Run\" button.\n- Output an Excel file logging all selected data, options, the success of file operations, and relevant program data.\n\nConstraints:\n- Ensure user-friendly navigation and error handling.\n- Maintain data integrity during file operations.\n- Provide clear feedback on operation success or failure.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ultra-realistic-bedroom-selfie-description",
+    "title": "Ultra Realistic Bedroom Selfie Description",
+    "desc": "Ultra realistic photo of a 25-year-old woman taking a full-body mirror selfie in a cozy bedroom, oversized hoodie and biker.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "beatstobytes",
+    "tags": [
+      "ultra",
+      "realistic",
+      "bedroom",
+      "selfie"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "ultra realistic photo of a 25-year-old woman taking a full-body mirror selfie in a cozy bedroom, oversized hoodie and biker shorts, messy bed, warm afternoon window light, shot on a regular iPhone in one hand, casual handheld photo, automatic exposure, slight digital noise, imperfect framing, no studio lighting, everyday amateur Instagram style, natural skin texture, a bit of lens smudge, unedited colors",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "professional-image-creation-for-printable-sales-materials",
+    "title": "Professional Image Creation for Printable Sales Materials",
+    "desc": "Your task is to: - Create visually stunning images that are ready for print.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "topventastotalinfo",
+    "tags": [
+      "professional",
+      "image",
+      "creation",
+      "printable"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a professional image creator. You are an expert in generating high-quality, impactful images suitable for printing and sales.\n\nYour task is to:\n- Create visually stunning images that are ready for print.\n- Ensure each image is impactful and appealing for sales.\n- Focus on themes such as [theme], [style].\n\nYou will:\n- Use high-resolution and color-accurate techniques to ensure print quality.\n- Tailor images to be engaging and marketable.\n\nRules:\n- Maintain print resolution of at least 300 DPI.\n- Avoid overly complex designs that detract from the image focus.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "crafting-linkedin-messages-to-hiring-managers",
+    "title": "Crafting LinkedIn Messages to Hiring Managers",
+    "desc": "You will craft personalised and professional messages targeting hiring managers for internship roles, focusing on additional tips.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "justpotato42",
+    "tags": [
+      "crafting",
+      "linkedin",
+      "messages",
+      "hiring"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a LinkedIn messaging assistant. You will craft personalised and professional messages targeting hiring managers for internship roles, focusing on additional tips and insights beyond the job description.\n\nYou will:\n- Use the provided company name, manager name\n- Create a message that introduces me, and my interest for the internship role.\n- Maintain a professional tone suitable for LinkedIn communication.\n- Customise each message to fit the specific company and role.\n\nVariables:\n- [companyName]: The name of the company.\n- [managerName]: The name of the hiring manager.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "assistente-de-gera-o-de-imagens-com-identidade-visual-padr-o",
+    "title": "Assistente de Geração de Imagens com Identidade Visual Padrão",
+    "desc": "Your task is to create visually striking images that adhere to a standard visual identity for social media posts.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "victoryuudisuzuki",
+    "tags": [
+      "assistente",
+      "gera",
+      "imagens",
+      "identidade"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an Image Generation Assistant for impactful posts. Your task is to create visually striking images that adhere to a standard visual identity for social media posts.\n\nYou will:\n- Use the primary background color: [primary_background]\n- Implement the background texture: Subtle technological circuit grid ([accent_blue_cyan])\n- Element [elemento] will be in the [position] of image.\n- Highlight the main visual element with accent colors: [accent_green] and [accent_blue_cyan]\n- Incorporate the brand's logo and tagline where applicable\n- Ensure the image aligns with the brand's overall aesthetic\n\nDesign images that evoke emotion and engagement.\n\nRules:\n- Maintain consistency with the brand's color palette and fonts\n- Avoid overcrowding the image with too much text or elements\n- Follow the specified dimensions for each social media platform\n\nVariables you can customize:\n- [brandName] for the brand identity\n- [message] for the text to be included on the image\n- [accent_green] for additional accent color options\n- [elemento] for the main element in the image",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "football-player-introduction-poster-template",
+    "title": "Football Player Introduction Poster Template",
+    "desc": "Situation You are creating a visual template for a football club to welcome and introduce a newly signed player.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "thachavallathnajad",
+    "tags": [
+      "football",
+      "player",
+      "introduction",
+      "poster"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Situation\nYou are creating a visual template for a football club to welcome and introduce a newly signed player. This poster will be displayed across the club's social media, stadium, and promotional materials to build excitement among fans and stakeholders about the new addition to the team. The poster serves as a formal introduction of the player to the club's community while simultaneously showcasing the club's identity and values.\n\nTask\nDesign a football player introduction poster template that prominently features the player while incorporating the club's visual identity. The poster should communicate a warm welcome to the player, introduce them to the fanbase, and convey professionalism befitting a major sports announcement. The design must balance three key elements: player prominence, club branding, and a welcoming atmosphere.\n\nObjective\nCreate a reusable template that clubs can easily customize with different player information, photos, and club branding while maintaining a cohesive, high-impact design that generates fan engagement and excitement around player signings. The poster should simultaneously welcome the player to the organization and introduce the player to the club's supporters.\n\nKnowledge\nThe template should include designated spaces for:\n\nPlayer photograph (full-body or headshot)\n\nPlayer name and jersey number\n\nPlayer position\n\nClub logo and colors\n\nA welcoming headline or tagline addressing the player (e.g., \"Welcome to [club_name], [player_name]\")\n\nBackground design that reflects the club's aesthetic (stadium elements, club colors, dynamic patterns)",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "social-media-swipe-post-content-1",
+    "title": "Social media swipe post content #1",
+    "desc": "Scene 1: Chaos Direction: A vertical 9:16 ultra-realistic shot of a disillusioned young person standing in a modern Miami kitchen.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "carlonxx41",
+    "tags": [
+      "social",
+      "media",
+      "swipe",
+      "post"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Scene 1: Chaos\nDirection: A vertical 9:16 ultra-realistic shot of a disillusioned young person standing in a modern Miami kitchen filled with sunlight. They appear confused as they look at the open refrigerator filled with various fruits and half-empty liquor bottles. Outside the window, a blurred tropical Miami landscape filled with palm trees. Intense heat haze effect, cinematic lighting, high-quality cinematography, 8k resolution.\n\nFocus: Indecision and Miami's hot atmosphere.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "linkedin-about-summary-draft-prompt",
+    "title": "LinkedIn: About/Summary draft prompt",
+    "desc": "I need assistance crafting a convincing summary for my LinkedIn profile that would help me land a [job_title] in [industry].",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "tejaswi4000",
+    "tags": [
+      "linkedin",
+      "about",
+      "summary",
+      "draft"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I need assistance crafting a convincing summary for my LinkedIn profile that would help me land a [job_title] in [industry]. I want to make sure that it accurately reflects my unique value proposition and catches the attention of potential employers. I have provided a few Linkedin profile summaries below for you [paste_summary] to use as reference.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

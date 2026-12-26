@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "writing-content",
+    "name": "Writing & Content",
+    "shortName": "Writing",
+    "symbol": "Aa",
+    "accent": "one",
+    "seoTitle": "Best AI Writing & Content Prompts (ChatGPT, Claude & Gemini)",
+    "description": "Structured prompts for blog posts, essays, editing, storytelling, newsletters, and voice-preserving rewrites.",
+    "intro": "Good writing prompts don't replace your voice — they sharpen it. Every prompt in this collection separates structure, tone, audience, and constraints so ChatGPT, Claude, and Gemini give you clear, human-sounding drafts instead of generic filler.",
+    "faqs": [
+      {
+        "q": "How do I stop AI writing from sounding generic?",
+        "a": "Include a concrete audience, forbidden clichés, a writing sample of your real tone, and ask for specific examples rather than broad generalizations."
+      },
+      {
+        "q": "Which AI model is best for long-form writing?",
+        "a": "Claude excels at natural prose and voice consistency, ChatGPT is great for structured outlines and iterative brainstorming, and Gemini handles research-heavy synthesis across long context windows."
+      }
+    ]
+  },
+  {
+    "slug": "marketing",
+    "name": "Marketing",
+    "shortName": "Marketing",
+    "symbol": "✦",
+    "accent": "three",
+    "seoTitle": "Best AI Marketing Prompts for SEO, Ads, Copywriting & Launches",
+    "description": "High-converting prompts for ad copy, landing pages, email sequences, SEO briefs, positioning, and product launches.",
+    "intro": "Marketing results depend on clarity, specificity, and real customer empathy. Use these tested prompt frameworks to audit landing pages, draft ad variants, map SEO clusters, and ship launch campaigns in a fraction of the usual time.",
+    "faqs": [
+      {
+        "q": "Can I use these marketing prompts for any industry?",
+        "a": "Yes. Fill in the bracketed product, audience, objection, and proof fields with your real customer language for tailored copy across SaaS, ecommerce, agencies, and local businesses."
+      },
+      {
+        "q": "How should I test AI-generated ad copy?",
+        "a": "Generate 3 to 5 angle variants targeting different buyer motivations (speed, proof, cost, emotion), then A/B test them against your current control headline."
+      }
+    ]
+  },
+  {
+    "slug": "social-media",
+    "name": "Social Media",
+    "shortName": "Social",
+    "symbol": "◌",
+    "accent": "two",
+    "seoTitle": "Viral Social Media AI Prompts for YouTube, X, Instagram & LinkedIn",
+    "description": "Scroll-stopping hooks, thread outlines, carousel scripts, Shorts ideas, and repurposing workflows for creators.",
+    "intro": "Consistency beats guesswork on social platforms. These prompts help creators turn one core idea into native hooks, LinkedIn carousels, X threads, YouTube scripts, and short-form video beats without repeating the same template every week.",
+    "faqs": [
+      {
+        "q": "How do I repurpose one blog post or video into multiple posts?",
+        "a": "Start with our content-repurposing prompts to extract standalone insights, contrarian takes, step-by-step lists, and personal story angles tailored to each platform."
+      },
+      {
+        "q": "Do these prompts work for Instagram Reels and YouTube Shorts?",
+        "a": "Yes — several prompts are specifically built around 3-second visual hooks, pacing beats, retention loops, and tight call-to-actions for vertical video."
+      }
+    ]
+  },
+  {
+    "slug": "business",
+    "name": "Business",
+    "shortName": "Business",
+    "symbol": "▥",
+    "accent": "two",
+    "seoTitle": "AI Prompts for Business Strategy, Founders, SOPs & Operations",
+    "description": "Practical frameworks for positioning, PRDs, competitor analysis, SOP documentation, pricing, and executive memos.",
+    "intro": "Founders and operators use prompts as a thinking partner that challenges assumptions before money is spent. These business prompts cover positioning, pricing, SOPs, customer discovery, board updates, and sharp decision memos.",
+    "faqs": [
+      {
+        "q": "What makes a good strategy prompt for founders?",
+        "a": "Always give the model your constraints (budget, team size, runway, target market) and ask it to steelman the strongest objection to its own recommendation."
+      },
+      {
+        "q": "Can I trust AI market research blindly?",
+        "a": "Never treat generated numbers as verified facts. Use these prompts to structure hypotheses, questions, and competitive frameworks, then verify figures against primary sources."
+      }
+    ]
+  },
+  {
+    "slug": "coding-development",
+    "name": "Coding & Development",
+    "shortName": "Coding",
+    "symbol": "</>",
+    "accent": "six",
+    "seoTitle": "Best AI Coding Prompts for Debugging, Code Review, Refactoring & Tests",
+    "description": "Senior-engineer prompts for architecture, debugging, code reviews, SQL, APIs, unit tests, and Cursor/Copilot workflows.",
+    "intro": "Great engineering prompts give the model context, invariants, error traces, and clear acceptance criteria. Use these prompts in Claude, ChatGPT, Cursor, or GitHub Copilot to debug faster, review PRs systematically, and write cleaner tests.",
+    "faqs": [
+      {
+        "q": "How do I get better debugging help from AI?",
+        "a": "Paste the exact error message, minimal reproducible snippet, expected vs actual behavior, and what you already ruled out. Avoid dumping unrelated files."
+      },
+      {
+        "q": "Which AI tool is best for software engineering prompts?",
+        "a": "Claude and Cursor are favorites for multi-file refactors and architecture reviews, while ChatGPT and Copilot shine for quick explanations, regex, SQL, and boilerplate."
+      }
+    ]
+  },
+  {
+    "slug": "education-study",
+    "name": "Education & Study",
+    "shortName": "Study",
+    "symbol": "✎",
+    "accent": "five",
+    "seoTitle": "Best AI Study Prompts for Exams, Active Recall, Tutoring & Notes",
+    "description": "Adaptive tutor prompts for students, exam prep, flashcards, Feynman explanations, math breakdowns, and essay coaching.",
+    "intro": "Passive summaries don't stick — active recall does. These study prompts turn Gemini, ChatGPT, and Claude into patient Socratic tutors that diagnose gaps, explain concepts clearly, quiz you under exam conditions, and build spaced-repetition schedules.",
+    "faqs": [
+      {
+        "q": "How should students use AI without hurting learning?",
+        "a": "Ask AI to quiz you, check your reasoning, and give hints instead of handing over final answers. Use diagnostic and Feynman prompts before exams."
+      },
+      {
+        "q": "Are these prompts good for competitive exams?",
+        "a": "Yes. Customize the syllabus, exam date, and difficulty level fields to generate targeted mock questions, error logs, and high-yield revision plans."
+      }
+    ]
+  },
+  {
+    "slug": "productivity",
+    "name": "Productivity",
+    "shortName": "Productivity",
+    "symbol": "◈",
+    "accent": "one",
+    "seoTitle": "AI Productivity Prompts for Planning, Decisions, Email & Focus",
+    "description": "Calm, structured prompts for weekly reviews, decision matrices, meeting notes, email triage, and habit systems.",
+    "intro": "Productivity isn't about doing more tasks — it's about making clearer choices. These prompts help you untangle messy priorities, run tighter meetings, draft crisp emails, and build sustainable weekly routines.",
+    "faqs": [
+      {
+        "q": "What is the best daily productivity prompt?",
+        "a": "Start with our Clear Thinking Coach or Daily Priority Triage prompt to pick your top three high-leverage outcomes and cut low-value busywork."
+      },
+      {
+        "q": "Can I save my favorite prompts in Promptsbook?",
+        "a": "Yes — click the Save button on any prompt card or detail page to bookmark it directly in your browser's local library with zero sign-up required."
+      }
+    ]
+  },
+  {
+    "slug": "image-generation",
+    "name": "Image Generation",
+    "shortName": "Images",
+    "symbol": "✧",
+    "accent": "four",
+    "seoTitle": "Best Midjourney & AI Image Prompts (Photography, Design & Art)",
+    "description": "Art-directed prompts for Midjourney, DALL·E, Flux, and Imagen covering photography, product shots, icons, and branding.",
+    "intro": "Specific visual vocabulary transforms average generations into gallery-grade imagery. Each prompt specifies subject, lens, lighting, palette, composition, materials, and negative cues so your Midjourney, Flux, or DALL·E outputs stay cohesive.",
+    "faqs": [
+      {
+        "q": "What are the most important parts of an image prompt?",
+        "a": "Subject, framing/composition, lighting quality, camera or medium style, color palette, environment texture, and aspect ratio matter far more than vague words like 'ultra hd'."
+      },
+      {
+        "q": "Do these prompts work with Flux and Imagen as well as Midjourney?",
+        "a": "Yes. Just remove Midjourney-specific flags like --ar or --stylize when pasting into natural-language image generators such as DALL·E, Imagen, or Flux."
+      }
+    ]
+  },
+  {
+    "slug": "video-audio",
+    "name": "Video & Audio",
+    "shortName": "Video & Audio",
+    "symbol": "▶",
+    "accent": "four",
+    "seoTitle": "AI Video & Audio Prompts for Sora, Runway, Podcasts & Scripts",
+    "description": "Prompts for cinematic video scenes, storyboards, podcast outlines, voiceovers, sound design, and B-roll planning.",
+    "intro": "Video and audio storytelling rely on pacing, movement, and sound cues. Use these prompts to direct AI video shots in Runway or Sora, structure engaging podcast interviews, write tight voiceovers, and plan shot-by-shot edits.",
+    "faqs": [
+      {
+        "q": "How do I describe camera movement for AI video tools?",
+        "a": "Keep one primary movement per shot (slow dolly-in, locked tripod, gentle pan, handheld tracking) and describe what changes inside the frame during the clip."
+      },
+      {
+        "q": "Can I use these prompts for faceless YouTube channels?",
+        "a": "Absolutely — we include narration scripts, visual B-roll shot lists, hook-to-payoff storyboards, and sound-design cue sheets built for solo creators."
+      }
+    ]
+  },
+  {
+    "slug": "research",
+    "name": "Research",
+    "shortName": "Research",
+    "symbol": "⌕",
+    "accent": "three",
+    "seoTitle": "Best AI Research Prompts for Perplexity, Deep Research & Synthesis",
+    "description": "Analytical prompts for literature reviews, fact-checking, steelmanning arguments, source verification, and synthesis.",
+    "intro": "Good research demands intellectual honesty. These prompts instruct Perplexity, Gemini Deep Research, Claude, and ChatGPT to separate verified evidence from speculation, surface counterarguments, cite primary sources, and flag uncertainty.",
+    "faqs": [
+      {
+        "q": "How can I reduce hallucinations during AI research?",
+        "a": "Use search-grounded tools like Perplexity, explicitly instruct the model to label uncertain claims, and request direct primary-source links you can verify manually."
+      },
+      {
+        "q": "What is a steelman prompt?",
+        "a": "A steelman prompt asks the model to present the strongest, fairest version of the opposing viewpoint before evaluating trade-offs — essential for objective decisions."
+      }
+    ]
+  },
+  {
+    "slug": "career-freelancing",
+    "name": "Career & Freelancing",
+    "shortName": "Career",
+    "symbol": "↗",
+    "accent": "five",
+    "seoTitle": "AI Prompts for Resumes, Interviews, Proposals & Freelancing",
+    "description": "Career-advancing prompts for ATS-friendly resumes, mock interviews, salary negotiation, cold outreach, and client proposals.",
+    "intro": "Stand out without sounding robotic. These career and freelancing prompts turn your real achievements into crisp resume bullets, tailored cover letters, persuasive project proposals, and confident interview answers.",
+    "faqs": [
+      {
+        "q": "Can recruiters spot AI-written resumes?",
+        "a": "They easily spot generic buzzwords. Our prompts force you to supply concrete metrics, scope, and results so every bullet reflects your actual experience."
+      },
+      {
+        "q": "How should freelancers price projects with AI?",
+        "a": "Use our scope-of-work and value-based pricing prompts to anchor proposals on business outcomes, define revision limits clearly, and prevent scope creep."
+      }
+    ]
+  },
+  {
+    "slug": "finance",
+    "name": "Finance",
+    "shortName": "Finance",
+    "symbol": "◒",
+    "accent": "six",
+    "seoTitle": "AI Prompts for Budgeting, Investing Analysis & Personal Finance",
+    "description": "Educational finance prompts for budgeting, cash-flow planning, financial statement literacy, debt payoff, and unit economics.",
+    "intro": "Clarity with money reduces stress. Use these educational prompts to analyze budgets, compare debt payoff strategies, read company earnings reports, model freelance cash flow, and ask sharper questions before speaking with a qualified advisor.",
+    "faqs": [
+      {
+        "q": "Is AI output considered financial advice?",
+        "a": "No. Prompts here are for educational analysis, organization, and scenario planning. Always double-check calculations and consult a licensed financial professional for major decisions."
+      },
+      {
+        "q": "Can I safely paste sensitive bank statements into AI tools?",
+        "a": "No — remove account numbers, personal identifiers, and tax IDs first, or replace real amounts with rounded percentages and synthetic figures."
+      }
+    ]
+  }
+]

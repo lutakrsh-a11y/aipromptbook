@@ -1,0 +1,45 @@
+name: Submit a Prompt
+description: Share a high-signal AI prompt to be featured on aipromptbook.store
+title: "[Prompt Submission] "
+labels: ["prompt-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Prompt Title
+      placeholder: e.g., Weekly Bug Triage Brief
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Writing & Content
+        - Marketing
+        - Social Media
+        - Business
+        - Coding & Development
+        - Education & Study
+        - Productivity
+        - Image Generation
+        - Video & Audio
+        - Research
+        - Career & Freelancing
+        - Finance
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Best AI Tool / Model
+      placeholder: ChatGPT, Claude, Gemini, Midjourney, Cursor, Perplexity, Sora
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt Text (use [brackets] for fillable placeholders)
+      render: text
+    validations:
+      required: true

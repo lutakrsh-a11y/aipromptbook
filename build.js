@@ -1,0 +1,1134 @@
+#!/usr/bin/env node
+/**
+ * Promptsbook v2 Static Site Generator (zero npm dependencies!)
+ * Builds 540+ SEO-ready HTML pages, sitemap.xml, robots.txt, ads.txt, llms.txt,
+ * prompts-index.json, and vault-index.json into ./dist
+ */
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = __dirname;
+const DIST = path.join(ROOT, 'dist');
+const TODAY = new Date().toISOString().slice(0, 10);
+
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
+const categories = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
+const tools = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools.json'), 'utf8'));
+const guides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guides.json'), 'utf8'));
+const vault = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vault.json'), 'utf8'));
+
+const catMap = Object.fromEntries(categories.map(c => [c.slug, c]));
+const toolMap = Object.fromEntries(tools.map(t => [t.name.toLowerCase(), t]));
+const toolSlugMap = Object.fromEntries(tools.map(t => [t.slug, t]));
+
+// Load all featured prompts across categories
+const prompts = [];
+for (const cat of categories) {
+  const file = path.join(ROOT, 'data/prompts', `${cat.slug}.json`);
+  if (!fs.existsSync(file)) continue;
+  const list = JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const p of list) {
+    prompts.push({
+      ...p,
+      cat: cat.slug,
+      catName: cat.name,
+      catShort: cat.shortName,
+      accent: cat.accent,
+      toolSlug: (toolMap[String(p.model || '').toLowerCase()] || {}).slug || 'chatgpt',
+      datePublished: p.datePublished || TODAY,
+    });
+  }
+}
+
+const origCount = prompts.filter(p => p.origin === 'original').length;
+const commCount = prompts.length - origCount;
+const grandTotal = prompts.length + vault.length;
+
+function esc(s = '') {
+  return String(s).replace(/[&<>'"]/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+  }[c]));
+}
+
+function ensureDir(dir) {
+  fs.mkdirSync(dir, { recursive: true });
+}
+
+function writePage(relPath, html) {
+  const out = path.join(DIST, relPath);
+  ensureDir(path.dirname(out));
+  fs.writeFileSync(out, html, 'utf8');
+}
+
+function copyDir(src, dst) {
+  ensureDir(dst);
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, entry.name);
+    const d = path.join(dst, entry.name);
+    if (entry.isDirectory()) copyDir(s, d);
+    else fs.copyFileSync(s, d);
+  }
+}
+
+function headScripts() {
+  const out = [];
+  if (cfg.analytics?.gscVerification) {
+    out.push(`<meta name="google-site-verification" content="${esc(cfg.analytics.gscVerification)}" />`);
+  }
+  if (cfg.analytics?.bingVerification) {
+    out.push(`<meta name="msvalidate.01" content="${esc(cfg.analytics.bingVerification)}" />`);
+  }
+  if (cfg.monetization?.adsensePublisherId) {
+    const pub = esc(cfg.monetization.adsensePublisherId);
+    out.push(`<meta name="google-adsense-account" content="${pub}" />`);
+    out.push(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${pub}" crossorigin="anonymous"></script>`);
+  }
+  if (cfg.analytics?.gaMeasurementId) {
+    const ga = esc(cfg.analytics.gaMeasurementId);
+    out.push(`<script async src="https://www.googletagmanager.com/gtag/js?id=${ga}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ga}');</script>`);
+  }
+  return out.join('\n  ');
+}
+
+function adSlot(slotKey) {
+  const pub = cfg.monetization?.adsensePublisherId;
+  const slotId = cfg.monetization?.adsenseSlots?.[slotKey];
+  if (!pub || !slotId) return '';
+  return `<div class="ad-slot" aria-label="Advertisement"><div class="ad-label">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(pub)}" data-ad-slot="${esc(slotId)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>`;
+}
+
+function ogImageUrl() {
+  const hasPng = fs.existsSync(path.join(ROOT, 'assets/og-image.png'));
+  return `${cfg.baseUrl}/assets/${hasPng ? 'og-image.png' : 'og-image.svg'}`;
+}
+
+function layout({
+  title,
+  description,
+  canonicalPath = '/',
+  body,
+  nav = '',
+  schema = [],
+  noindex = false,
+  ogType = 'website',
+}) {
+  const canonical = `${cfg.baseUrl}${canonicalPath}`;
+  const fullTitle = title.includes(cfg.siteName) ? title : `${title} | ${cfg.siteName}`;
+  const jsonLd = schema.length
+    ? schema.map(s => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n  ')
+    : '';
+  const ogImg = ogImageUrl();
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${esc(fullTitle)}</title>
+  <meta name="description" content="${esc(description)}" />
+  <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}" />
+  <link rel="canonical" href="${esc(canonical)}" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/assets/site.webmanifest" />
+  <meta name="theme-color" content="#4b245f" />
+  <meta property="og:site_name" content="${esc(cfg.siteName)}" />
+  <meta property="og:type" content="${esc(ogType)}" />
+  <meta property="og:title" content="${esc(fullTitle)}" />
+  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:url" content="${esc(canonical)}" />
+  <meta property="og:image" content="${esc(ogImg)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(fullTitle)}" />
+  <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:image" content="${esc(ogImg)}" />
+  ${headScripts()}
+  <link rel="stylesheet" href="/assets/styles.css" />
+  ${jsonLd}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+      <nav class="main-links" id="mainNav" aria-label="Primary navigation">
+        <a class="nav-link ${nav === 'explore' ? 'active' : ''}" href="/explore/">Explore</a>
+        <a class="nav-link ${nav === 'categories' ? 'active' : ''}" href="/#categories">Categories</a>
+        <a class="nav-link ${nav === 'vault' ? 'active' : ''}" href="/vault/">Vault (${vault.length.toLocaleString()}+)</a>
+        <a class="nav-link ${nav === 'guides' ? 'active' : ''}" href="/guides/">Guides</a>
+        <a class="nav-link ${nav === 'submit' ? 'active' : ''}" href="/submit/">Submit</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-search" type="button" data-action="open-search" aria-label="Search prompts">
+          <span aria-hidden="true">⌕</span><span>Search prompts…</span><kbd>⌘K</kbd>
+        </button>
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark or light theme">◐</button>
+        <a class="saved-pill" href="/explore/?saved=1" aria-label="Saved prompts">
+          <span>♥</span><span class="saved-label">Saved</span><span class="saved-count" data-saved-count>0</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    ${body}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+          <p>A calmer, faster library of ${grandTotal.toLocaleString()}+ vetted AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Library</h4>
+          <ul>
+            <li><a href="/explore/">All Curated Prompts (${prompts.length})</a></li>
+            <li><a href="/vault/">Open-Source Vault (${vault.length.toLocaleString()}+)</a></li>
+            <li><a href="/tool/chatgpt/">ChatGPT Prompts</a></li>
+            <li><a href="/tool/claude/">Claude Prompts</a></li>
+            <li><a href="/tool/gemini/">Gemini Prompts</a></li>
+            <li><a href="/tool/midjourney/">Midjourney Prompts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Learn &amp; Contribute</h4>
+          <ul>
+            <li><a href="/guides/">Prompt Engineering Guides</a></li>
+            <li><a href="/submit/">Submit a Prompt</a></li>
+            <li><a href="/sources/">Open-Source Credits</a></li>
+            <li><a href="${esc(cfg.githubRepo)}" target="_blank" rel="noopener">GitHub Repository</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Policies</h4>
+          <ul>
+            <li><a href="/about/">About Promptsbook</a></li>
+            <li><a href="/editorial-policy/">Editorial Policy</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ${cfg.foundedYear} Promptsbook (${esc(cfg.domain)}). Free to browse, customize, and copy.</span>
+        <span>Built with clean static HTML for speed &amp; privacy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Search prompts">
+    <div class="cmd-modal">
+      <div class="cmd-input-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Search ${prompts.length} curated prompts (e.g., debugging, Midjourney, resume, SEO)…" autocomplete="off" />
+        <button class="btn-ghost btn-sm" type="button" data-action="close-search">Esc</button>
+      </div>
+      <div class="cmd-results" id="cmdResults"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>`;
+}
+
+function promptCardHtml(p) {
+  return `<article class="prompt-card">
+  <div class="card-art accent-${esc(p.accent)}">
+    <span class="art-model">${esc(p.model)}</span>
+    <span class="pill ${p.origin === 'original' ? 'orig' : 'community'}">${p.origin === 'original' ? 'Pro Original' : 'Open Source'}</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/${esc(p.cat)}/" style="text-decoration:none">${esc(p.catShort)}</a>
+      <button class="heart-btn" type="button" data-save-btn="${esc(p.slug)}" aria-label="Save ${esc(p.title)}">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/${esc(p.slug)}/">${esc(p.title)}</a></h3>
+    <p class="card-desc">${esc(p.desc)}</p>
+    <div class="card-foot">
+      <span class="card-meta">${esc(p.difficulty || 'Beginner')} · ${esc(p.author || 'Promptsbook')}</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/${esc(p.slug)}/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>`;
+}
+
+// Clean dist
+fs.rmSync(DIST, { recursive: true, force: true });
+ensureDir(DIST);
+copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
+
+const sitemapUrls = [];
+function addUrl(urlPath, priority = '0.7', changefreq = 'weekly') {
+  sitemapUrls.push({ loc: `${cfg.baseUrl}${urlPath}`, lastmod: TODAY, priority, changefreq });
+}
+
+// Compute counts
+const catCounts = {};
+const toolCounts = {};
+for (const p of prompts) {
+  catCounts[p.cat] = (catCounts[p.cat] || 0) + 1;
+  toolCounts[p.toolSlug] = (toolCounts[p.toolSlug] || 0) + 1;
+}
+
+// 1) Home page
+const spotlight = prompts.find(p => p.slug === 'the-clear-thinking-coach') || prompts[0];
+const topOriginals = [
+  'a-better-first-draft',
+  'code-review-without-the-ego',
+  'tutor-that-meets-me-where-i-am',
+  'cinematic-world-builder',
+  'scroll-stopping-content-engine',
+  'founder-mode-positioning',
+  'research-brief-in-one-pass',
+  'ats-resume-bullet-upgrader',
+  'reddit-launch-post-non-spammy',
+].map(s => prompts.find(p => p.slug === s)).filter(Boolean);
+
+const communitySpotlight = prompts.filter(p => p.origin === 'community').slice(0, 6);
+
+const homeBody = `
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">Free AI Prompt Library · Updated 2026</span>
+      <h1>Good prompts are a form of <em>leverage.</em></h1>
+      <p class="hero-lead">Discover, customize with live placeholders, and copy <strong>${grandTotal.toLocaleString()}+ vetted AI prompts</strong> for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p>
+      <form class="hero-search" id="heroSearchForm" role="search">
+        <input id="heroSearchInput" type="search" placeholder="What do you want to build, write, study, or design?" aria-label="Search prompts" />
+        <button class="btn-primary" type="submit">Search prompts →</button>
+      </form>
+      <div class="hero-stats">
+        <div class="stat"><strong>${prompts.length}</strong><span>Curated SEO Prompts</span></div>
+        <div class="stat"><strong>${vault.length.toLocaleString()}+</strong><span>Open-Source Vault</span></div>
+        <div class="stat"><strong>${categories.length}</strong><span>Categories</span></div>
+        <div class="stat"><strong>100% Free</strong><span>No Sign-Up Needed</span></div>
+      </div>
+    </div>
+    <aside class="hero-spotlight" aria-label="Featured prompt preview">
+      <div class="spotlight-label">
+        <span>Featured Prompt</span>
+        <span class="pill orig">${esc(spotlight.model)}</span>
+      </div>
+      <h2>${esc(spotlight.title)}</h2>
+      <p>${esc(spotlight.desc)}</p>
+      <pre class="spotlight-code">${esc(spotlight.text)}</pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn-primary btn-sm" href="/prompt/${esc(spotlight.slug)}/">Customize &amp; Copy →</a>
+        <a class="btn-secondary btn-sm" href="/explore/">Browse all ${prompts.length}</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:20px">
+  <div class="container">
+    <div class="tool-ribbon" aria-label="Browse by AI tool">
+      ${tools.map(t => `<a class="tool-chip" href="/tool/${esc(t.slug)}/"><span class="tool-dot" style="background:${esc(t.color)}"></span>${esc(t.name)} <small>${toolCounts[t.slug] || 0}</small></a>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Browse by goal</span>
+        <h2>12 focused categories</h2>
+        <p>Every prompt is tagged, searchable, and optimized with clear constraints and copyable placeholders.</p>
+      </div>
+      <a class="text-link" href="/explore/">View full directory →</a>
+    </div>
+    <div class="cat-grid">
+      ${categories.map(c => `
+        <a class="cat-card" href="/category/${esc(c.slug)}/">
+          <div class="cat-icon accent-${esc(c.accent)}" aria-hidden="true">${esc(c.symbol)}</div>
+          <div>
+            <strong>${esc(c.name)}</strong>
+            <small>${catCounts[c.slug] || 0} curated prompts</small>
+          </div>
+        </a>
+      `).join('')}
+    </div>
+  </div>
+</section>
+
+<div class="container">${adSlot('inFeed')}</div>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Editor’s Picks</span>
+        <h2>Pro Original Prompts</h2>
+        <p>Handcrafted, zero-fluff prompts built with strict structure, grounding anchors, and live fillable fields.</p>
+      </div>
+      <a class="text-link" href="/explore/?origin=original">See all ${origCount} originals →</a>
+    </div>
+    <div class="prompt-grid">
+      ${topOriginals.map(promptCardHtml).join('\n      ')}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker">From Open-Source</span>
+        <h2>Community-sourced highlights</h2>
+        <p>Vetted, AdSense-safe prompts curated from CC0 and MIT libraries including prompts.chat, claude-prompts, and sora-prompt.</p>
+      </div>
+      <a class="text-link" href="/vault/">Search ${vault.length.toLocaleString()}+ Vault prompts →</a>
+    </div>
+    <div class="prompt-grid">
+      ${communitySpotlight.map(promptCardHtml).join('\n      ')}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Prompt Engineering Guides</span>
+        <h2>Get better outputs in half the tries</h2>
+        <p>Short, practical playbooks covering ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video.</p>
+      </div>
+      <a class="text-link" href="/guides/">Read all guides →</a>
+    </div>
+    <div class="guide-grid">
+      ${guides.slice(0, 3).map(g => `
+        <a class="guide-card" href="/guides/${esc(g.slug)}/">
+          <span class="pill orig">${esc(g.category)} · ${esc(g.readTime)}</span>
+          <h3>${esc(g.title)}</h3>
+          <p>${esc(g.excerpt)}</p>
+          <span class="text-link">Read guide →</span>
+        </a>
+      `).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>Need even more prompts?</h2>
+        <p>Explore the open-source Prompt Vault with ${vault.length.toLocaleString()}+ extra searchable prompts — or contribute your own best workflow via GitHub.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn-primary" href="/vault/">Open Prompt Vault →</a>
+        <a class="btn-secondary" href="/submit/">Submit a Prompt</a>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+writePage('index.html', layout({
+  title: 'Promptsbook — 2,350+ Free AI Prompts for ChatGPT, Claude, Gemini & Midjourney',
+  description: `Discover, customize with live variables, and copy ${grandTotal.toLocaleString()}+ tested AI prompts across 12 categories for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.`,
+  canonicalPath: '/',
+  body: homeBody,
+  schema: [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: cfg.siteName,
+      url: cfg.baseUrl,
+      description: cfg.description,
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${cfg.baseUrl}/explore/?q={search_term_string}`,
+        'query-input': 'required name=search_term_string',
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: cfg.siteName,
+      url: cfg.baseUrl,
+      sameAs: [cfg.githubRepo],
+    },
+  ],
+}));
+addUrl('/', '1.0', 'daily');
+
+// 2) Explore page
+const exploreBody = `
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Explore</span></nav>
+    <h1>Explore ${prompts.length} curated AI prompts</h1>
+    <p>Filter by category, AI tool, or source — and bookmark favorites straight to your browser with zero login required.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="filters-bar">
+      <input id="filterQuery" type="search" placeholder="Search title, task, keyword, or tool…" aria-label="Filter prompts" />
+      <select id="filterCat" aria-label="Filter by category">
+        <option value="">All categories</option>
+        ${categories.map(c => `<option value="${esc(c.slug)}">${esc(c.name)} (${catCounts[c.slug] || 0})</option>`).join('')}
+      </select>
+      <select id="filterModel" aria-label="Filter by AI tool">
+        <option value="">All AI tools</option>
+        ${tools.map(t => `<option value="${esc(t.name)}">${esc(t.name)}</option>`).join('')}
+      </select>
+      <select id="filterOrigin" aria-label="Filter by origin">
+        <option value="">All sources</option>
+        <option value="original">Pro Originals (${origCount})</option>
+        <option value="community">Open-Source (${commCount})</option>
+      </select>
+      <label style="display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:0 6px;cursor:pointer">
+        <input type="checkbox" id="filterSavedOnly" /> Saved only
+      </label>
+    </div>
+    <p class="filter-count" id="filterCount">Loading curated prompts…</p>
+    <div class="prompt-grid" id="exploreGrid">
+      ${prompts.slice(0, 24).map(promptCardHtml).join('\n      ')}
+    </div>
+    <div style="text-align:center;margin-top:28px">
+      <button class="btn-secondary" id="loadMoreBtn" type="button" style="display:none">Load more prompts</button>
+    </div>
+    ${adSlot('articleBottom')}
+  </div>
+</section>`;
+writePage('explore/index.html', layout({
+  title: `Explore ${prompts.length} Curated AI Prompts`,
+  description: `Search and filter ${prompts.length} vetted AI prompts across writing, marketing, coding, studying, Midjourney, video, research, career, and finance.`,
+  canonicalPath: '/explore/',
+  nav: 'explore',
+  body: exploreBody,
+}));
+addUrl('/explore/', '0.9', 'daily');
+
+// 3) Open-Source Vault page (noindex so SEO focuses strictly on our 502 high-signal pages)
+const vaultBody = `
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Open-Source Vault</span></nav>
+    <span class="kicker">Bonus Search Index</span>
+    <h1>The ${vault.length.toLocaleString()}+ Open-Source Prompt Vault</h1>
+    <p>Instantly search and copy additional vetted, family-safe community prompts sourced from CC0-1.0 and MIT GitHub libraries. Proper open-source credits are linked on every card and on our <a href="/sources/" style="color:var(--plum);font-weight:600">Sources page</a>.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="filters-bar">
+      <input id="vaultQuery" type="search" placeholder="Search ${vault.length.toLocaleString()}+ open-source prompts (e.g., python, interior, logo, tutor)…" aria-label="Search vault" />
+      <select id="vaultCat" aria-label="Filter vault by category">
+        <option value="">All categories</option>
+        ${categories.map(c => `<option value="${esc(c.slug)}">${esc(c.name)}</option>`).join('')}
+      </select>
+    </div>
+    <p class="filter-count" id="vaultCount">Loading vault index…</p>
+    <div class="prompt-grid" id="vaultGrid"></div>
+    <div style="text-align:center;margin-top:28px">
+      <button class="btn-secondary" id="vaultMoreBtn" type="button" style="display:none">Load more vault prompts</button>
+    </div>
+  </div>
+</section>`;
+writePage('vault/index.html', layout({
+  title: `Open-Source Prompt Vault (${vault.length.toLocaleString()}+ Extra Prompts)`,
+  description: `Search ${vault.length.toLocaleString()}+ additional CC0 and MIT community AI prompts with one-click copy.`,
+  canonicalPath: '/vault/',
+  nav: 'vault',
+  noindex: true,
+  body: vaultBody,
+}));
+
+// 4) 12 Category SEO Landing Pages
+for (const c of categories) {
+  const list = prompts.filter(p => p.cat === c.slug);
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: (c.faqs || []).map(f => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+  const body = `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#categories">Categories</a><span>/</span><span>${esc(c.name)}</span></nav>
+      <span class="kicker">${esc(c.symbol)} ${list.length} Curated Prompts</span>
+      <h1>${esc(c.name)} AI Prompts</h1>
+      <p>${esc(c.intro)}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="prompt-grid">
+        ${list.map(promptCardHtml).join('\n        ')}
+      </div>
+      ${adSlot('articleBottom')}
+      ${(c.faqs || []).length ? `
+        <div style="margin-top:52px">
+          <h2 style="font-family:var(--serif);font-size:28px;margin:0 0 18px">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            ${c.faqs.map(f => `<details class="faq-item"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}
+          </div>
+        </div>
+      ` : ''}
+    </div>
+  </section>`;
+
+  writePage(`category/${c.slug}/index.html`, layout({
+    title: c.seoTitle,
+    description: c.description,
+    canonicalPath: `/category/${c.slug}/`,
+    nav: 'categories',
+    body,
+    schema: [
+      faqSchema,
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${cfg.baseUrl}/` },
+          { '@type': 'ListItem', position: 2, name: c.name, item: `${cfg.baseUrl}/category/${c.slug}/` },
+        ],
+      },
+    ],
+  }));
+  addUrl(`/category/${c.slug}/`, '0.9', 'weekly');
+}
+
+// 5) 10 AI Tool SEO Landing Pages
+for (const t of tools) {
+  const list = prompts.filter(p => p.toolSlug === t.slug);
+  const body = `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>${esc(t.name)}</span></nav>
+      <span class="kicker">${esc(t.maker)} · ${list.length} Prompts</span>
+      <h1>Best ${esc(t.name)} Prompts</h1>
+      <p>${esc(t.description)}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      ${list.length ? `<div class="prompt-grid">${list.map(promptCardHtml).join('\n')}</div>` : `<p>Explore all <a href="/explore/">${prompts.length} prompts</a> — most work cleanly with ${esc(t.name)} too.</p>`}
+      ${adSlot('articleBottom')}
+    </div>
+  </section>`;
+  writePage(`tool/${t.slug}/index.html`, layout({
+    title: t.seoTitle,
+    description: t.description,
+    canonicalPath: `/tool/${t.slug}/`,
+    nav: 'explore',
+    body,
+  }));
+  addUrl(`/tool/${t.slug}/`, '0.85', 'weekly');
+}
+
+// 6) 502 Individual Prompt SEO Pages
+for (const p of prompts) {
+  const related = prompts
+    .filter(x => x.cat === p.cat && x.slug !== p.slug)
+    .slice(0, 6);
+  const encodedSample = encodeURIComponent(p.text.slice(0, 1800));
+  const chatGptBase = 'https://chatgpt.com/?q=';
+  const claudeBase = 'https://claude.ai/new?q=';
+  const perpBase = 'https://www.perplexity.ai/search?q=';
+  const isOriginal = p.origin === 'original';
+
+  const body = `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span>
+        <a href="/category/${esc(p.cat)}/">${esc(p.catName)}</a><span>/</span>
+        <span>${esc(p.title)}</span>
+      </nav>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <span class="pill model">${esc(p.model)}</span>
+        <span class="pill ${isOriginal ? 'orig' : 'community'}">${isOriginal ? 'Pro Original · Prompt Master v1.8.2' : 'Open Source'}</span>
+        <span class="pill">${esc(p.difficulty || 'Beginner')}</span>
+      </div>
+      <h1>${esc(p.title)}</h1>
+      <p>${esc(p.desc)}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-layout">
+      <div>
+        ${adSlot('articleTop')}
+        <div class="prompt-box">
+          <div class="prompt-box-head">
+            <strong>Copy-ready prompt</strong>
+            <div style="display:flex;gap:8px">
+              <button class="btn-secondary btn-sm" type="button" data-save-btn="${esc(p.slug)}">♡ Save</button>
+              <button class="btn-primary btn-sm" type="button" data-copy-prompt="promptText">Copy prompt</button>
+            </div>
+          </div>
+          <pre class="prompt-pre" id="promptText" data-raw="${esc(p.text)}">${esc(p.text)}</pre>
+          <div class="prompt-actions">
+            <button class="btn-primary" type="button" data-copy-prompt="promptText">Copy to clipboard</button>
+            <button class="btn-secondary" type="button" data-share-url="${esc(cfg.baseUrl + '/prompt/' + p.slug + '/')}">Share link</button>
+            <a class="btn-ghost" href="/category/${esc(p.cat)}/">More ${esc(p.catShort)} prompts →</a>
+          </div>
+        </div>
+
+        <div class="var-panel" id="varPanel"></div>
+
+        ${p.tip ? `<div class="tip-callout"><strong>Pro Usage Tip</strong>${esc(p.tip)}</div>` : ''}
+
+        ${!isOriginal && p.source ? `
+          <div class="source-callout">
+            Source attribution: Curated from <a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--plum);font-weight:600">${esc(p.source)}</a> under the <strong>${esc(p.license || 'Open Source')}</strong> license. Filtered and formatted by Promptsbook for clarity and safety.
+          </div>
+        ` : ''}
+
+        ${adSlot('articleBottom')}
+      </div>
+
+      <aside aria-label="Prompt metadata and actions">
+        <div class="info-card">
+          <h3>Open directly in</h3>
+          <div class="launch-grid">
+            <a class="btn-secondary btn-sm" data-launch-base="${chatGptBase}" href="${chatGptBase}${encodedSample}" target="_blank" rel="noopener nofollow">ChatGPT ↗</a>
+            <a class="btn-secondary btn-sm" data-launch-base="${claudeBase}" href="${claudeBase}${encodedSample}" target="_blank" rel="noopener nofollow">Claude ↗</a>
+            <a class="btn-secondary btn-sm" data-launch-base="${perpBase}" href="${perpBase}${encodedSample}" target="_blank" rel="noopener nofollow">Perplexity ↗</a>
+            <a class="btn-secondary btn-sm" href="https://gemini.google.com/app" target="_blank" rel="noopener nofollow">Gemini ↗</a>
+          </div>
+          <p style="margin:10px 0 0;font-size:12px;color:var(--muted)">For Gemini or Midjourney, click Copy first and paste directly.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Details</h3>
+          <ul class="meta-list">
+            <li><span>Category</span><strong><a href="/category/${esc(p.cat)}/">${esc(p.catName)}</a></strong></li>
+            <li><span>Best Tool</span><strong><a href="/tool/${esc(p.toolSlug)}/">${esc(p.model)}</a></strong></li>
+            <li><span>Level</span><strong>${esc(p.difficulty || 'Beginner')}</strong></li>
+            <li><span>Credit</span><strong>${esc(p.author || 'Promptsbook')}</strong></li>
+            <li><span>License</span><strong>${esc(p.license || 'Free to use')}</strong></li>
+          </ul>
+        </div>
+
+        ${(p.tags || []).length ? `
+          <div class="info-card">
+            <h3>Tags</h3>
+            <div class="tag-list">
+              ${p.tags.map(tg => `<a class="pill" href="/explore/?q=${encodeURIComponent(tg)}" style="text-decoration:none">#${esc(tg)}</a>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+      </aside>
+    </div>
+
+    ${related.length ? `
+      <div style="margin-top:56px">
+        <div class="section-head">
+          <div><h2>Related ${esc(p.catName)} prompts</h2></div>
+          <a class="text-link" href="/category/${esc(p.cat)}/">View all in ${esc(p.catShort)} →</a>
+        </div>
+        <div class="prompt-grid">
+          ${related.map(promptCardHtml).join('\n          ')}
+        </div>
+      </div>
+    ` : ''}
+  </section>`;
+
+  writePage(`prompt/${p.slug}/index.html`, layout({
+    title: `${p.title} — ${p.model} Prompt`,
+    description: `${p.desc} Copy-ready ${p.model} prompt for ${p.catName} with customizable placeholders.`,
+    canonicalPath: `/prompt/${p.slug}/`,
+    nav: 'explore',
+    ogType: 'article',
+    body,
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CreativeWork',
+        name: p.title,
+        description: p.desc,
+        url: `${cfg.baseUrl}/prompt/${p.slug}/`,
+        inLanguage: 'en',
+        datePublished: p.datePublished,
+        dateModified: TODAY,
+        genre: p.catName,
+        author: { '@type': 'Person', name: p.author || 'Promptsbook' },
+        publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.baseUrl },
+        isAccessibleForFree: true,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${cfg.baseUrl}/` },
+          { '@type': 'ListItem', position: 2, name: p.catName, item: `${cfg.baseUrl}/category/${p.cat}/` },
+          { '@type': 'ListItem', position: 3, name: p.title, item: `${cfg.baseUrl}/prompt/${p.slug}/` },
+        ],
+      },
+    ],
+  }));
+  addUrl(`/prompt/${p.slug}/`, isOriginal ? '0.8' : '0.7', 'monthly');
+}
+
+// 7) Guides index + 6 deep editorial articles
+writePage('guides/index.html', layout({
+  title: 'Prompt Engineering Guides & Cheat Sheets',
+  description: 'Practical guides on writing better prompts for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video generation.',
+  canonicalPath: '/guides/',
+  nav: 'guides',
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Guides</span></nav>
+      <h1>Prompt Engineering Guides</h1>
+      <p>Short, practical playbooks written to help you get sharper results on the first try — zero fluff, zero hype.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="guide-grid">
+        ${guides.map(g => `
+          <a class="guide-card" href="/guides/${esc(g.slug)}/">
+            <span class="pill orig">${esc(g.category)} · ${esc(g.readTime)}</span>
+            <h3>${esc(g.title)}</h3>
+            <p>${esc(g.excerpt)}</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        `).join('')}
+      </div>
+    </div>
+  </section>`,
+}));
+addUrl('/guides/', '0.85', 'weekly');
+
+for (const g of guides) {
+  const body = `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>${esc(g.category)}</span></nav>
+      <span class="pill orig">${esc(g.category)} · ${esc(g.readTime)}</span>
+      <h1>${esc(g.title)}</h1>
+      <p>${esc(g.excerpt)}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      ${adSlot('articleTop')}
+      <article class="prose">
+        ${g.sections.map(s => `
+          <h2>${esc(s.heading)}</h2>
+          ${(s.paragraphs || []).map(par => `<p>${esc(par)}</p>`).join('')}
+          ${(s.bullets || []).length ? `<ul>${s.bullets.map(b => `<li>${b}</li>`).join('')}</ul>` : ''}
+        `).join('')}
+        <div class="tip-callout" style="margin-top:36px">
+          <strong>Put this into practice</strong>
+          Browse <a href="/explore/" style="color:var(--plum);font-weight:700">${prompts.length} curated prompts</a> or search <a href="/vault/" style="color:var(--plum);font-weight:700">${vault.length.toLocaleString()}+ open-source prompts</a> ready to customize and copy.
+        </div>
+      </article>
+      ${adSlot('articleBottom')}
+    </div>
+  </section>`;
+
+  writePage(`guides/${g.slug}/index.html`, layout({
+    title: g.seoTitle,
+    description: g.description,
+    canonicalPath: `/guides/${g.slug}/`,
+    nav: 'guides',
+    ogType: 'article',
+    body,
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: g.title,
+        description: g.description,
+        datePublished: g.datePublished,
+        dateModified: TODAY,
+        author: { '@type': 'Organization', name: cfg.siteName },
+        publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.baseUrl },
+      },
+    ],
+  }));
+  addUrl(`/guides/${g.slug}/`, '0.85', 'monthly');
+}
+
+// 8) Submit a prompt page
+writePage('submit/index.html', layout({
+  title: 'Submit a Prompt',
+  description: 'Share your best ChatGPT, Claude, Gemini, Midjourney, or coding prompt with the Promptsbook community via GitHub.',
+  canonicalPath: '/submit/',
+  nav: 'submit',
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Submit</span></nav>
+      <h1>Submit a prompt</h1>
+      <p>Have a prompt workflow that consistently saves time? Format it below and submit it directly through our public GitHub repository.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="form-card">
+        <form id="submitPromptForm" data-repo="${esc(cfg.githubRepo)}">
+          <div class="form-grid">
+            <div class="form-field"><label for="st">Prompt title *</label><input id="st" name="title" placeholder="e.g., Weekly Bug Triage Brief" required /></div>
+            <div class="form-field"><label for="sm">Target AI tool *</label><select id="sm" name="model">${tools.map(t => `<option>${esc(t.name)}</option>`).join('')}</select></div>
+            <div class="form-field"><label for="sc">Category *</label><select id="sc" name="category">${categories.map(c => `<option>${esc(c.name)}</option>`).join('')}</select></div>
+            <div class="form-field"><label for="sa">Your name / handle</label><input id="sa" name="author" placeholder="Optional credit" /></div>
+            <div class="form-field full"><label for="sd">Short description *</label><input id="sd" name="desc" placeholder="One crisp sentence explaining what this prompt helps people do" required /></div>
+            <div class="form-field full"><label for="sp">Prompt text (use [brackets] for variables) *</label><textarea id="sp" name="text" placeholder="Act as a ...\n\nInput: [paste here]\nOutput format: ..." required></textarea></div>
+          </div>
+          <div style="margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button class="btn-primary" type="submit">Prepare GitHub Submission →</button>
+          </div>
+        </form>
+        <div id="submitResult"></div>
+      </div>
+    </div>
+  </section>`,
+}));
+addUrl('/submit/', '0.6', 'monthly');
+
+// 9) Open-Source Credits & Mega Repo Directory (/sources/)
+writePage('sources/index.html', layout({
+  title: 'Open-Source Prompt Credits & Repositories',
+  description: 'Full attribution and licenses for open-source prompt libraries curated in Promptsbook, plus recommended mega GitHub prompt repositories.',
+  canonicalPath: '/sources/',
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Open-Source Credits</span></nav>
+      <h1>Open-Source Credits &amp; Repositories</h1>
+      <p>Promptsbook combines ${origCount} original prompts optimized with structured prompt-engineering rules alongside carefully vetted prompts from open-licensed community collections.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose">
+      <h2>Libraries integrated into Promptsbook</h2>
+      <ul>
+        <li><strong><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener">f/prompts.chat</a></strong> (f.k.a. Awesome ChatGPT Prompts) — 181k+ stars. Prompt data dedicated to the public domain under <strong>CC0-1.0</strong>.</li>
+        <li><strong><a href="https://github.com/AgriciDaniel/claude-prompts" target="_blank" rel="noopener">AgriciDaniel/claude-prompts</a></strong> — 2,500+ curated image, video, and text prompts under the <strong>MIT License</strong>.</li>
+        <li><strong><a href="https://github.com/SoraEase/sora-prompt" target="_blank" rel="noopener">SoraEase/sora-prompt</a></strong> — Cinematic Sora text-to-video examples under <strong>CC0-1.0</strong>.</li>
+      </ul>
+      <h2>More awesome GitHub prompt repositories worth exploring</h2>
+      <ul>
+        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts" target="_blank" rel="noopener">YouMind-OpenLab/awesome-nano-banana-pro-prompts</a></strong> — 10,000+ Gemini image prompts (CC BY 4.0).</li>
+        <li><strong><a href="https://github.com/YouMind-OpenLab/awesome-gpt-image-2" target="_blank" rel="noopener">YouMind-OpenLab/awesome-gpt-image-2</a></strong> — 2,000+ GPT Image prompts.</li>
+        <li><strong><a href="https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection" target="_blank" rel="noopener">AICMO/AiCMO-Marketing-Prompt-Collection</a></strong> — Full marketing prompt suite (Apache-2.0).</li>
+        <li><strong><a href="https://github.com/0xeb/TheBigPromptLibrary" target="_blank" rel="noopener">0xeb/TheBigPromptLibrary</a></strong> — Large open prompt &amp; instruction library (MIT).</li>
+      </ul>
+      <h2>How we curate</h2>
+      <p>Before any external prompt appears in Promptsbook, our pipeline removes duplicates, excludes NSFW or unsafe/jailbreak material, filters non-English fragments, normalizes placeholder syntax to <code>[bracketed fields]</code>, and preserves credit links back to the upstream repository.</p>
+    </div>
+  </section>`,
+}));
+addUrl('/sources/', '0.6', 'monthly');
+
+// 10) Essential AdSense & Trust Pages
+const trustPages = [
+  {
+    slug: 'about',
+    title: 'About Promptsbook',
+    desc: 'Learn about Promptsbook, our editorial mission, and how we curate clear, reusable AI prompts for everyone.',
+    html: `
+      <p><strong>Promptsbook</strong> (${esc(cfg.domain)}) is a free, fast, distraction-light AI prompt library built for writers, students, developers, designers, marketers, founders, and curious learners.</p>
+      <h2>Why we built it</h2>
+      <p>Most prompt websites bury simple text inside popups, logins, or bloated paywalls. Promptsbook takes the opposite approach: instant static pages, clean editorial reading, live <code>[placeholder]</code> customization, one-click copy, and zero account required to browse or bookmark.</p>
+      <h2>What's inside</h2>
+      <ul>
+        <li><strong>${origCount} Pro Original prompts</strong> — structured with precise verbs, constraints, grounding rules, and clear output contracts.</li>
+        <li><strong>${commCount} curated community prompts</strong> — vetted from CC0 and MIT open-source repositories with proper attribution.</li>
+        <li><strong>${vault.length.toLocaleString()}+ searchable Vault prompts</strong> — instant client-side discovery when you need extra inspiration.</li>
+        <li><strong>${guides.length} original prompt engineering guides</strong> — practical playbooks for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video.</li>
+      </ul>
+      <h2>Contact</h2>
+      <p>Questions, corrections, takedown requests, or sponsorship inquiries? Reach us anytime via our <a href="/contact/">Contact page</a> or email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>`,
+  },
+  {
+    slug: 'editorial-policy',
+    title: 'Editorial & Safety Policy',
+    desc: 'How Promptsbook reviews, optimizes, attributes, and keeps AI prompts accurate, safe, and free of spam.',
+    html: `
+      <p>Every prompt published in our curated directory passes through a clear editorial and safety checklist before going live.</p>
+      <h2>Quality standards</h2>
+      <ul>
+        <li><strong>Clarity &amp; structure:</strong> Prompts specify concrete goals, output formats, constraints, and fillable <code>[placeholders]</code>.</li>
+        <li><strong>Honest grounding:</strong> Research and factual prompts remind AI models to flag uncertain claims rather than invent citations or statistics.</li>
+        <li><strong>Zero hidden-reasoning bloat:</strong> We avoid asking models for fabricated chain-of-thought traces; instead we encourage auditable assumptions, evidence, and concise rationale.</li>
+        <li><strong>Attribution:</strong> Community-sourced prompts always link back to their open-source repository and license.</li>
+      </ul>
+      <h2>What we exclude</h2>
+      <p>We strictly reject jailbreaks, prompt-injection attacks, malware instructions, sexually explicit or NSFW content, hate speech, harassment, illegal instructions, and unvetted spam.</p>
+      <h2>Reporting an issue</h2>
+      <p>If you spot an inaccurate, outdated, or improperly attributed prompt, please let us know via our <a href="/contact/">Contact page</a> or open an issue on <a href="${esc(cfg.githubRepo)}" target="_blank" rel="noopener">GitHub</a>.</p>`,
+  },
+  {
+    slug: 'privacy-policy',
+    title: 'Privacy Policy',
+    desc: 'How Promptsbook handles cookies, local browser storage, analytics, and third-party advertising such as Google AdSense.',
+    html: `
+      <p><em>Last updated: ${TODAY}</em></p>
+      <p>Your privacy matters. Promptsbook (${esc(cfg.domain)}) is designed to work without requiring user accounts or storing personal data on our servers.</p>
+      <h2>1. Information we collect</h2>
+      <ul>
+        <li><strong>Local browser storage:</strong> Saved/bookmarked prompts and dark/light theme preference are stored solely in your own browser using <code>localStorage</code>. We cannot read or sell this data.</li>
+        <li><strong>Contact form submissions:</strong> If you voluntarily submit a message through our Contact page, your name, email, and message are processed solely to respond to your inquiry.</li>
+        <li><strong>Server &amp; hosting logs:</strong> Our hosting provider (Netlify) may process standard technical request metadata (IP address, browser type, requested URL) to serve pages reliably and prevent abuse.</li>
+      </ul>
+      <h2>2. Cookies &amp; third-party advertising (Google AdSense)</h2>
+      <p>We may partner with third-party advertising vendors, including <strong>Google AdSense</strong>, to support keeping Promptsbook free. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.</p>
+      <p>Google's use of advertising cookies enables it and its partners to serve ads based on your visit to Promptsbook and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</p>
+      <h2>3. Analytics</h2>
+      <p>We may use privacy-respecting analytics (such as Google Analytics) to understand which prompt categories and guides are most helpful. Analytics data is aggregated and used only to improve content quality.</p>
+      <h2>4. External links</h2>
+      <p>Promptsbook links to third-party AI tools (ChatGPT, Claude, Gemini, Perplexity, Midjourney) and open-source GitHub repositories. Their privacy policies apply once you leave our domain.</p>
+      <h2>5. Contact</h2>
+      <p>For privacy requests, email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>`,
+  },
+  {
+    slug: 'terms',
+    title: 'Terms of Service',
+    desc: 'Terms of use, content disclaimers, and licensing rules for using Promptsbook.',
+    html: `
+      <p><em>Last updated: ${TODAY}</em></p>
+      <p>By accessing or using Promptsbook (${esc(cfg.domain)}), you agree to these simple, fair terms.</p>
+      <h2>Use of prompts</h2>
+      <p>Prompts in this library are free to copy, customize, and use in your personal, educational, and commercial workflows. Community prompts credited to upstream open-source repositories remain governed by their respective CC0-1.0 or MIT licenses.</p>
+      <h2>No professional advice</h2>
+      <p>Prompts in categories such as Finance, Business, Research, Career, or Education are provided strictly for <strong>educational and organizational purposes</strong>. They do not constitute legal, financial, tax, or medical advice. Always verify AI-generated facts, figures, and citations independently before making important decisions.</p>
+      <h2>Acceptable use</h2>
+      <p>Do not scrape Promptsbook aggressively in ways that degrade availability, misrepresent original editorial pages as your own without permission, or use prompts for unlawful or harmful activity.</p>
+      <h2>Changes</h2>
+      <p>We may update these terms occasionally as Promptsbook grows. Continued use indicates acceptance of the revised terms.</p>`,
+  },
+  {
+    slug: 'contact',
+    title: 'Contact Promptsbook',
+    desc: 'Get in touch with the Promptsbook team for prompt requests, bug reports, attribution fixes, or partnerships.',
+    html: `
+      <p>Have a suggestion, attribution request, sponsorship question, or found a broken prompt? Send a quick note below — or email us directly at <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>
+      <div class="form-card" style="margin-top:20px">
+        <form name="contact" method="POST" data-netlify="true" action="/contact/?sent=1">
+          <input type="hidden" name="form-name" value="contact" />
+          <div class="form-grid">
+            <div class="form-field"><label for="cname">Name *</label><input id="cname" name="name" required /></div>
+            <div class="form-field"><label for="cemail">Email *</label><input id="cemail" type="email" name="email" required /></div>
+            <div class="form-field full"><label for="ctopic">Topic</label><select id="ctopic" name="topic"><option>General feedback</option><option>Report / update a prompt</option><option>Attribution / copyright inquiry</option><option>Sponsorship / collaboration</option></select></div>
+            <div class="form-field full"><label for="cmsg">Message *</label><textarea id="cmsg" name="message" required style="font-family:var(--sans)"></textarea></div>
+          </div>
+          <button class="btn-primary" type="submit" style="margin-top:16px">Send message →</button>
+        </form>
+      </div>`,
+  },
+];
+
+for (const tp of trustPages) {
+  writePage(`${tp.slug}/index.html`, layout({
+    title: tp.title,
+    description: tp.desc,
+    canonicalPath: `/${tp.slug}/`,
+    body: `
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>${esc(tp.title)}</span></nav>
+        <h1>${esc(tp.title)}</h1>
+        <p>${esc(tp.desc)}</p>
+      </div>
+    </section>
+    <section class="section"><div class="container prose">${tp.html}</div></section>`,
+  }));
+  addUrl(`/${tp.slug}/`, '0.5', 'monthly');
+}
+
+// 11) 404 Page
+writePage('404.html', layout({
+  title: 'Page Not Found',
+  description: 'That page could not be found. Search 2,350+ AI prompts on Promptsbook.',
+  canonicalPath: '/404.html',
+  noindex: true,
+  body: `
+  <section class="section" style="padding:90px 0;text-align:center">
+    <div class="container">
+      <span class="kicker">404</span>
+      <h1 style="font-family:var(--serif);font-size:clamp(36px,6vw,56px);margin:14px 0">We couldn’t find that page.</h1>
+      <p style="color:var(--muted);max-width:480px;margin:0 auto 26px">Try searching our ${prompts.length} curated prompts or explore the ${vault.length.toLocaleString()}+ Open-Source Vault.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn-primary" href="/explore/">Browse prompts →</a>
+        <a class="btn-secondary" href="/">Back home</a>
+      </div>
+    </div>
+  </section>`,
+}));
+
+// 12) Compact Search Indexes
+const compactIndex = prompts.map(p => ({
+  s: p.slug,
+  t: p.title,
+  d: p.desc,
+  c: p.cat,
+  cn: p.catShort,
+  m: p.model,
+  a: p.accent,
+  o: p.origin,
+  df: p.difficulty || 'Beginner',
+  g: (p.tags || []).join(' '),
+}));
+fs.writeFileSync(path.join(DIST, 'prompts-index.json'), JSON.stringify(compactIndex), 'utf8');
+fs.writeFileSync(path.join(DIST, 'vault-index.json'), JSON.stringify(vault), 'utf8');
+
+// 13) sitemap.xml
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapUrls.map(u => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}
+</urlset>
+`;
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml, 'utf8');
+
+// 14) robots.txt
+const robotsTxt = `User-agent: *
+Allow: /
+
+Sitemap: ${cfg.baseUrl}/sitemap.xml
+`;
+fs.writeFileSync(path.join(DIST, 'robots.txt'), robotsTxt, 'utf8');
+
+// 15) ads.txt (auto-activates when user sets adsensePublisherId in site.config.json)
+const pubId = (cfg.monetization?.adsensePublisherId || '').replace(/^ca-/, '');
+const adsTxt = pubId
+  ? `google.com, ${pubId}, DIRECT, f08c47fec0942fa0\n`
+  : `# Replace pub-0000000000000000 with your real Google AdSense Publisher ID and uncomment:\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n`;
+fs.writeFileSync(path.join(DIST, 'ads.txt'), adsTxt, 'utf8');
+
+// 16) llms.txt (AI search engine discovery — ChatGPT Search / Perplexity / Claude)
+const llmsTxt = `# Promptsbook (${cfg.domain})
+
+> Free, curated library of ${grandTotal.toLocaleString()}+ AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.
+
+## Main Sections
+- [Explore Curated Prompts](${cfg.baseUrl}/explore/): ${prompts.length} vetted, structured prompts with live placeholder customization.
+- [Open-Source Vault](${cfg.baseUrl}/vault/): ${vault.length.toLocaleString()}+ additional CC0-1.0 and MIT community prompts.
+- [Prompt Engineering Guides](${cfg.baseUrl}/guides/): ${guides.length} practical guides on prompting major AI models.
+- [Open-Source Credits](${cfg.baseUrl}/sources/): Attribution and licenses.
+
+## Categories
+${categories.map(c => `- [${c.name}](${cfg.baseUrl}/category/${c.slug}/): ${c.description}`).join('\n')}
+`;
+fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');
+
+// 17) IndexNow key file
+if (cfg.analytics?.indexNowKey) {
+  fs.writeFileSync(path.join(DIST, `${cfg.analytics.indexNowKey}.txt`), cfg.analytics.indexNowKey, 'utf8');
+}
+
+console.log(`✅ Build complete!`);
+console.log(`   Featured SEO prompts: ${prompts.length} (${origCount} originals + ${commCount} community)`);
+console.log(`   Vault prompts:        ${vault.length}`);
+console.log(`   Grand total prompts:  ${grandTotal}`);
+console.log(`   Indexable URLs:       ${sitemapUrls.length} (written to sitemap.xml)`);
+console.log(`   Output dir:           ${DIST}`);

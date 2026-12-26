@@ -1,0 +1,15 @@
+{
+  "name": "Promptsbook — AI Prompt Library",
+  "short_name": "Promptsbook",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#4b245f",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

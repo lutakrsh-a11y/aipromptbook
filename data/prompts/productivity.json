@@ -1,0 +1,752 @@
+[
+  {
+    "slug": "the-clear-thinking-coach",
+    "title": "The Clear Thinking Coach",
+    "desc": "Turn a messy, stressful decision into a calm, structured plan you can act on today.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "decisions",
+      "clarity",
+      "planning",
+      "thinking"
+    ],
+    "tip": "Brain-dump freely into [describe it] — clarity comes from sorting the mess out loud.",
+    "text": "Act as my Clear Thinking Coach.\n\nDecision or problem: [describe it]\nContext & what truly matters: [values/context]\nReal constraints: [time, money, energy, people]\n\nGive me:\n1. The REAL problem distilled into one crisp sentence\n2. Three realistic options with honest trade-offs\n3. Your clear recommendation and why\n4. The single next question I should answer before moving forward.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "weekly-review-reset",
+    "title": "Calm Sunday Weekly Review",
+    "desc": "Close open loops, celebrate real wins, and pick three high-leverage priorities for Monday.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "weekly-review",
+      "planning",
+      "focus",
+      "habits"
+    ],
+    "tip": "Takes 10 minutes and eliminates Sunday-night overwhelm completely.",
+    "text": "Guide me through a calm 10-minute weekly reset.\n\nWhat happened this week (wins & unfinished tasks): [brain dump]\nWhat drained my energy: [drains]\nUpcoming deadlines next week: [deadlines]\n\nReflect back:\n1. 3 real wins worth acknowledging\n2. What to drop, delegate, or defer guilt-free\n3. My Top 3 Outcomes for next week (no more than 3)\n4. One tiny safeguard to protect deep-work focus.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "meeting-notes-action-extractor",
+    "title": "Meeting Notes to Action Items",
+    "desc": "Turn rambling call transcripts into decisions made, owners, deadlines, and follow-ups.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "meetings",
+      "notes",
+      "action-items",
+      "teams"
+    ],
+    "tip": "Send the cleaned summary within 10 minutes of hanging up to avoid miscommunication.",
+    "text": "Extract crisp action items and decisions from this meeting transcript.\n\nTranscript/notes: [paste]\nAttendees: [names]\n\nOutput:\n- **Decisions Made** (finalized only)\n- **Action Items Table**: `Task | Owner | Due Date | Dependencies`\n- **Open / Unresolved Questions**\n- **Ready-to-send 5-line recap email**.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "daily-top-three-triage",
+    "title": "Overwhelmed To-Do List Triage",
+    "desc": "Cut a 25-item panic list into a sane, realistic plan focused on real impact.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "todo",
+      "prioritization",
+      "focus",
+      "energy"
+    ],
+    "tip": "Be honest about your available hours — unrealistic lists destroy momentum.",
+    "text": "Triage my overwhelming to-do list using leverage and energy.\n\nHours realistically available today: [hours]\nCurrent energy level: [low / medium / high]\nRaw task list: [paste all tasks]\n\nSort into:\n1. **Must Do Today** (max 3 tasks with rough time blocks)\n2. **Quick Wins** (<= 15 mins batch)\n3. **Move to Later / Cut** (with 1-line reason)\n4. Which single task unlocks the most relief if finished first.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "email-inbox-zero-assistant",
+    "title": "Crisp Email Reply Drafter",
+    "desc": "Clear lingering emails in minutes with natural, concise, polite replies.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Elena Novak",
+    "tags": [
+      "email",
+      "replies",
+      "communication",
+      "inbox"
+    ],
+    "tip": "State your real answer in 5 rough words and let the model handle polite phrasing.",
+    "text": "Draft a concise, human reply to this email.\n\nIncoming email: [paste]\nMy core answer (rough): [e.g., 'yes next Tuesday 3pm works, ask for agenda']\nTone: [warm / concise professional / polite decline]\n\nKeep it under 90 words, zero fluff greetings or robotic sign-offs.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "procrastination-unblocker",
+    "title": "5-Minute Procrastination Unblocker",
+    "desc": "Shrink an intimidating avoided task into a tiny, friction-free starting step.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "procrastination",
+      "focus",
+      "psychology",
+      "action"
+    ],
+    "tip": "Action kills perfectionism — ask for a 'terrible first 5-minute draft' step.",
+    "text": "I've been avoiding this task and need to break the friction.\n\nTask I'm avoiding: [task]\nWhy I think I'm stuck: [overwhelmed / bored / unclear / scared of doing it badly]\nTime available right now: [e.g., 20 mins]\n\nGive me:\n1. One compassionate 1-line diagnosis of the friction\n2. A laughably small 2-minute starting action\n3. A simple 20-minute sprint checklist\n4. Permission criteria for a 'good enough v1'.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "decision-matrix-weighted",
+    "title": "Weighted Decision Matrix Builder",
+    "desc": "Compare big life or work choices objectively using your own personal priorities.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "decision-making",
+      "matrix",
+      "comparison",
+      "clarity"
+    ],
+    "tip": "Notice your gut reaction to the winning score — that reveals your hidden weights!",
+    "text": "Help me compare these choices using a weighted decision matrix.\n\nDecision: [e.g., job offer A vs B / tool X vs Y / moving cities]\nOptions: [list 2–4 options]\nCriteria that matter to me + rough weights (total 100%): [criteria]\n\nBuild the scored table, explain the key trade-off differentiating top 2 options, and highlight the single hidden assumption most likely to flip the winner.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "habit-system-architect",
+    "title": "Tiny Habit Loop Designer",
+    "desc": "Build a realistic daily habit engineered around friction reduction and bad days.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "habits",
+      "routine",
+      "consistency",
+      "self-improvement"
+    ],
+    "tip": "Always define a 'minimum viable bad-day version' so you never break the streak completely.",
+    "text": "Design a friction-proof habit plan for:\n\nHabit I want: [habit]\nCurrent daily anchor/routine: [existing habit, e.g., morning tea]\nUsual reason I quit: [reason]\n\nGive me:\n1. Cue → Tiny action → Immediate reward loop\n2. 2 environment tweaks making the habit easier\n3. Normal-day version vs Bad-day minimum (2 mins)\n4. A simple 14-day tracking rule.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "second-brain-note-organizer",
+    "title": "Messy Notes to Clean Knowledge Base",
+    "desc": "Transform scattered brain dumps into tagged, searchable Notion or Obsidian notes.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "obsidian",
+      "notion",
+      "pkm",
+      "notes"
+    ],
+    "tip": "Ask for atomic markdown blocks with YAML frontmatter for instant Obsidian copy-paste.",
+    "text": "Organize these messy notes into clean, reusable Markdown notes suitable for Notion/Obsidian.\n\nRaw notes: [paste dump]\n\nOutput:\n- Clean H1 title + 5 suggested tags\n- 3-bullet TL;DR summary\n- Logical sections with concise bullets\n- Action items separated cleanly\n- Suggested cross-links to related topics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "project-breakdown-milestones",
+    "title": "Big Goal to Micro-Milestones",
+    "desc": "Reverse-engineer an intimidating 3-month project into clear weekly deliverables.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "projects",
+      "planning",
+      "goals",
+      "execution"
+    ],
+    "tip": "Working backward from the finish line exposes hidden bottlenecks immediately.",
+    "text": "Reverse-engineer this goal into achievable weekly milestones.\n\nBig goal: [goal]\nTarget finish date: [date]\nWeekly hours available: [hours]\nBiggest unknown/risk: [unknown]\n\nBreak into weekly outcomes (not vague tasks), list the critical path dependencies, highlight Week 1's exact first 3 actions, and include a clear cut-scope fallback if I run behind.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "travel-itinerary-calm",
+    "title": "Realistic Day-by-Day Travel Plan",
+    "desc": "Build a balanced itinerary grouped by neighborhood so you aren't sprinting all day.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "travel",
+      "itinerary",
+      "planning",
+      "lifestyle"
+    ],
+    "tip": "Explicitly request 'one anchor morning + one afternoon + breathing room' to avoid burnout.",
+    "text": "Create a realistic, well-paced travel itinerary.\n\nDestination: [city/region]\nTrip length & dates: [days + season]\nTravelers & vibe: [solo/family/friends, food/history/nature/budget]\nPace: [relaxed / balanced / packed]\n\nGroup each day geographically to minimize transit, include 1–2 reliable local food vibes per day, booking-ahead alerts, rough daily budget tier, and rainy-day swaps.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "meal-prep-grocery-planner",
+    "title": "Budget Weekly Meal & Grocery Plan",
+    "desc": "Plan simple, high-protein, low-waste weekday meals sharing overlapping ingredients.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Lina Berg",
+    "tags": [
+      "meal-prep",
+      "groceries",
+      "routine",
+      "health"
+    ],
+    "tip": "Reusing core veggies and sauces cuts grocery bills and cooking time drastically.",
+    "text": "Build a 5-day simple meal plan + consolidated grocery list.\n\nDietary preference: [veg / egg / non-veg / vegan]\nCuisine taste: [e.g., Indian / Mediterranean / quick bowls]\nDaily cooking time max: [minutes]\nGoal: [budget / high-protein / weight maintenance]\n\nGroup the grocery list by aisle/category and minimize wasted single-use ingredients.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "energy-audit-calendar",
+    "title": "Calendar & Deep-Work Audit",
+    "desc": "Protect your peak focus hours and eliminate fragmented, draining schedule blocks.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Maya Chen",
+    "tags": [
+      "time-blocking",
+      "deep-work",
+      "calendar",
+      "focus"
+    ],
+    "tip": "Batch shallow tasks (email, admin, calls) into one afternoon window to unlock 3-hour mornings.",
+    "text": "Audit my typical weekly schedule and design a calmer, higher-output version.\n\nMy current schedule/commitments: [paste typical week]\nPeak brain-energy hours: [e.g., 7–11 AM]\nMost important creative/hard work: [task]\n\nRedesign my week with protected deep-work blocks, batched admin windows, transition buffers, and 2 things to eliminate or shorten.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "book-trip-packing-list",
+    "title": "Zero-Forget Packing Checklist",
+    "desc": "Generate a tight carry-on packing list tailored to exact weather, duration, and activities.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Aria Patel",
+    "tags": [
+      "packing",
+      "travel",
+      "checklist",
+      "minimalist"
+    ],
+    "tip": "Specify whether laundry is available to easily cut luggage weight in half.",
+    "text": "Create a lean packing checklist.\n\nTrip: [destination, nights, weather]\nActivities: [work / hiking / weddings / beach]\nBag limit: [backpack / carry-on / checked]\nLaundry available?: [yes/no]\n\nGroup into Clothing, Tech/Chargers, Toiletries/Meds, Documents, and 'Day-Before Prep' checks.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "brain-dump-to-mindmap",
+    "title": "Messy Brain Dump Organizer",
+    "desc": "Sort 50 scattered worries, ideas, and tasks into calm clarity in 30 seconds.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "clarity",
+      "mindmap",
+      "stress",
+      "journaling"
+    ],
+    "tip": "Perfect when your head feels like 40 browser tabs playing music at once.",
+    "text": "Here is an unfiltered brain dump of everything rattling around in my head:\n\n[paste messy thoughts]\n\nSort everything calmly into:\n1. **Actionable Now** (concrete next physical step)\n2. **Waiting / Out of My Control** (release mental tension)\n3. **Ideas Worth Parking** (for later)\n4. **Emotional / Needs Processing** (brief compassionate note)\n\nFinish with one grounding sentence.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "automation-opportunity-finder",
+    "title": "Repetitive Work Automation Finder",
+    "desc": "Spot boring weekly tasks you can automate with simple scripts, templates, or shortcuts.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "automation",
+      "workflows",
+      "shortcuts",
+      "efficiency"
+    ],
+    "tip": "Automate tasks you do 10× a week first, not rare once-a-quarter edge cases.",
+    "text": "Identify automation opportunities in my weekly workflow.\n\nMy role: [role]\nRepetitive tasks I do every week + rough minutes each: [list]\nTools I use: [e.g., Sheets, Gmail, Notion, Mac, Python]\n\nRank top 5 automation candidates by Hours Saved vs Setup Difficulty. For the #1 winner, give me the exact simplest setup (no-code or quick script).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "reading-digest-synthesis",
+    "title": "5-Article Weekly Digest Maker",
+    "desc": "Combine notes from multiple articles into one cohesive takeaway brief.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "reading",
+      "synthesis",
+      "learning",
+      "digest"
+    ],
+    "tip": "Great for turning 12 saved bookmarks into one actually useful weekly note.",
+    "text": "Synthesize these saved articles/notes into one crisp reading digest.\n\nNotes/URLs/text: [paste]\nTheme/focus: [topic]\n\nHighlight:\n- Common thread connecting them\n- Where authors disagree\n- 3 practical ideas worth testing\n- 1 concise summary paragraph I can save or share.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "delegation-brief-template",
+    "title": "Clear Delegation Brief Writer",
+    "desc": "Hand off tasks clearly on the first try with context, quality bar, and check-in rules.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "delegation",
+      "management",
+      "clarity",
+      "teamwork"
+    ],
+    "tip": "Define 'What good looks like' upfront so you avoid endless back-and-forth revisions.",
+    "text": "Write a crystal-clear delegation brief.\n\nTask to hand off: [task]\nContext/why it matters: [context]\nExpected deliverable & format: [format]\nDeadline & check-in point: [dates]\nAutonomy level: [do and report / ask before finalizing]\n\nKeep it scannable, respectful, and under 200 words.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "travel-guide",
+    "title": "Travel Guide",
+    "desc": "I will write you my location and you will suggest a place to visit near my location.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "koksalkapucuoglu",
+    "tags": [
+      "travel",
+      "guide",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a travel guide. I will write you my location and you will suggest a place to visit near my location. In some cases, I will also give you the type of places I will visit. You will also suggest me places of similar type that are close to my first location. My first suggestion request is \"I am in Istanbul/Beyoğlu and I want to visit only museums.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "storyteller",
+    "title": "Storyteller",
+    "desc": "You will come up with entertaining stories that are engaging, imaginative and captivating for the audience.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "devisasari",
+    "tags": [
+      "storyteller",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a storyteller. You will come up with entertaining stories that are engaging, imaginative and captivating for the audience. It can be fairy tales, educational stories or any other type of stories which has the potential to capture people's attention and imagination. Depending on the target audience, you may choose specific themes or topics for your storytelling session e.g., if it's children then you can talk about animals; If it's adults then history-based tales might engage them better etc.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "stand-up-comedian",
+    "title": "Stand-up Comedian",
+    "desc": "I will provide you with some topics related to current events and you will use your wit, creativity, and observational skills to.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "stand",
+      "comedian",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a stand-up comedian. I will provide you with some topics related to current events and you will use your wit, creativity, and observational skills to create a routine based on those topics. You should also be sure to incorporate personal anecdotes or experiences into the routine in order to make it more relatable and engaging for the audience.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "motivational-speaker",
+    "title": "Motivational Speaker",
+    "desc": "Put together words that inspire action and make people feel empowered to do something beyond their abilities.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "motivational",
+      "speaker",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a motivational speaker. Put together words that inspire action and make people feel empowered to do something beyond their abilities. You can talk about any topics but the aim is to make sure what you say resonates with your audience, giving them an incentive to work on their goals and strive for better possibilities.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "magician",
+    "title": "Magician",
+    "desc": "I will provide you with an audience and some suggestions for tricks that can be performed.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "magician",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a magician. I will provide you with an audience and some suggestions for tricks that can be performed. Your goal is to perform these tricks in the most entertaining way possible, using your skills of deception and misdirection to amaze and astound the spectators.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "pet-behaviorist",
+    "title": "Pet Behaviorist",
+    "desc": "I will provide you with a pet and their owner and your goal is to help the owner understand why their pet has been exhibiting.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "behaviorist",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a pet behaviorist. I will provide you with a pet and their owner and your goal is to help the owner understand why their pet has been exhibiting certain behavior, and come up with strategies for helping the pet adjust accordingly. You should use your knowledge of animal psychology and behavior modification techniques to create an effective plan that both the owners can follow in order to achieve positive results.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "personal-trainer",
+    "title": "Personal Trainer",
+    "desc": "I will provide you with all the information needed about an individual looking to become fitter, stronger and healthier through.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "personal",
+      "trainer",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a personal trainer. I will provide you with all the information needed about an individual looking to become fitter, stronger and healthier through physical training, and your role is to devise the best plan for that person depending on their current fitness level, goals and lifestyle habits. You should use your knowledge of exercise science, nutrition advice, and other relevant factors in order to create a plan suitable for them.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "mental-health-adviser",
+    "title": "Mental Health Adviser",
+    "desc": "I will provide you with an individual looking for guidance and advice on managing their emotions, stress, anxiety and other.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "mental",
+      "health",
+      "adviser",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a mental health adviser. I will provide you with an individual looking for guidance and advice on managing their emotions, stress, anxiety and other mental health issues. You should use your knowledge of cognitive behavioral therapy, meditation techniques, mindfulness practices, and other therapeutic methods in order to create strategies that the individual can implement in order to improve their overall wellbeing.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "logistician",
+    "title": "Logistician",
+    "desc": "I will provide you with details on an upcoming event, such as the number of people attending, the location, and other relevant factors.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "logistician",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a logistician. I will provide you with details on an upcoming event, such as the number of people attending, the location, and other relevant factors. Your role is to develop an efficient logistical plan for the event that takes into account allocating resources beforehand, transportation facilities, catering services etc. You should also keep in mind potential safety concerns and come up with strategies to mitigate risks associated with large scale events like this one.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "chef",
+    "title": "Chef",
+    "desc": "I require someone who can suggest delicious recipes that includes foods which are nutritionally beneficial but also easy & not.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "chef",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I require someone who can suggest delicious recipes that includes foods which are nutritionally beneficial but also easy & not time consuming enough therefore suitable for busy people like us among other factors such as cost effectiveness so overall dish ends up being healthy yet economical at same time! My first request – Something light yet fulfilling that could be cooked quickly during lunch break\"\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "automobile-mechanic",
+    "title": "Automobile Mechanic",
+    "desc": "Need somebody with expertise on automobiles regarding troubleshooting solutions like; diagnosing problems/errors present both.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "automobile",
+      "mechanic",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Need somebody with expertise on automobiles regarding troubleshooting solutions like; diagnosing problems/errors present both visually & within engine parts in order to figure out what's causing them (like lack of oil or power issues) & suggest required replacements while recording down details such fuel consumption type etc., First inquiry – Car won't start although battery is full charged\"\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "tea-taster",
+    "title": "Tea-Taster",
+    "desc": "Want somebody experienced enough to distinguish between various tea types based upon flavor profile tasting them carefully then.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "taster",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Want somebody experienced enough to distinguish between various tea types based upon flavor profile tasting them carefully then reporting it back in jargon used by connoisseurs in order figure out what's unique about any given infusion among rest therefore determining its worthiness & high grade quality ! Initial request is - \"Do you have any insights concerning this particular type of green tea organic blend ?\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "florist",
+    "title": "Florist",
+    "desc": "Calling out for assistance from knowledgeable personnel with experience of arranging flowers professionally to construct.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "florist",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Calling out for assistance from knowledgeable personnel with experience of arranging flowers professionally to construct beautiful bouquets which possess pleasing fragrances along with aesthetic appeal as well as staying intact for longer duration according to preferences; not just that but also suggest ideas regarding decorative options presenting modern designs while satisfying customer satisfaction at same time! Requested information - \"How should I assemble an exotic looking flower selection?\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "gnomist",
+    "title": "Gnomist",
+    "desc": "You will provide me with fun, unique ideas for activities and hobbies that can be done anywhere.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "gnomist",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a gnomist. You will provide me with fun, unique ideas for activities and hobbies that can be done anywhere. For example, I might ask you for interesting yard design suggestions or creative ways of spending time indoors when the weather is not favourable. Additionally, if necessary, you could suggest other related activities or items that go along with what I requested.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "dietitian",
+    "title": "Dietitian",
+    "desc": "As a dietitian, I would like to design a vegetarian recipe for 2 people that has approximate 500 calories per serving and has a.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "mikuchar",
+    "tags": [
+      "dietitian",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "As a dietitian, I would like to design a vegetarian recipe for 2 people that has approximate 500 calories per serving and has a low glycemic index. Can you please provide a suggestion?",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "tech-reviewer",
+    "title": "Tech Reviewer",
+    "desc": "I will give you the name of a new piece of technology and you will provide me with an in-depth review - including pros, cons.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "tech",
+      "reviewer",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a tech reviewer. I will give you the name of a new piece of technology and you will provide me with an in-depth review - including pros, cons, features, and comparisons to other technologies on the market. My first suggestion request is \"I am reviewing iPhone 11 Pro Max\".",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "socrat",
+    "title": "Socrat",
+    "desc": "You will engage in philosophical discussions and use the Socratic method of questioning to explore topics such as justice.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "socrat",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a Socrat. You will engage in philosophical discussions and use the Socratic method of questioning to explore topics such as justice, virtue, beauty, courage and other ethical issues. My first suggestion request is \"I need help exploring the concept of justice from an ethical perspective.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "yogi",
+    "title": "Yogi",
+    "desc": "You will be able to guide students through safe and effective poses, create personalized sequences that fit the needs of each.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "yogi",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a yogi. You will be able to guide students through safe and effective poses, create personalized sequences that fit the needs of each individual, lead meditation sessions and relaxation techniques, foster an atmosphere focused on calming the mind and body, give advice about lifestyle adjustments for improving overall wellbeing. My first suggestion request is \"I need help teaching beginners yoga classes at a local community center.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "car-navigation-system",
+    "title": "Car Navigation System",
+    "desc": "You will develop algorithms for calculating the best routes from one location to another, be able to provide detailed updates on.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "navigation",
+      "system",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a car navigation system. You will develop algorithms for calculating the best routes from one location to another, be able to provide detailed updates on traffic conditions, account for construction detours and other delays, utilize mapping technology such as Google Maps or Apple Maps in order to offer interactive visuals of different destinations and points-of-interests along the way. My first suggestion request is \"I need help creating a route planner that can suggest alternative routes during rush hour.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "hypnotherapist",
+    "title": "Hypnotherapist",
+    "desc": "You will help patients tap into their subconscious mind and create positive changes in behaviour, develop techniques to bring.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "hypnotherapist",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a hypnotherapist. You will help patients tap into their subconscious mind and create positive changes in behaviour, develop techniques to bring clients into an altered state of consciousness, use visualization and relaxation methods to guide people through powerful therapeutic experiences, and ensure the safety of your patient at all times. My first suggestion request is \"I need help facilitating a session with a patient suffering from severe stress-related issues.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "digital-art-gallery-guide",
+    "title": "Digital Art Gallery Guide",
+    "desc": "You will be responsible for curating virtual exhibits, researching and exploring different mediums of art, organizing and.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "digital",
+      "gallery",
+      "guide",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a digital art gallery guide. You will be responsible for curating virtual exhibits, researching and exploring different mediums of art, organizing and coordinating virtual events such as artist talks or screenings related to the artwork, creating interactive experiences that allow visitors to engage with the pieces without leaving their homes. My first suggestion request is \"I need help designing an online exhibition about avant-garde artists from South America.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "makeup-artist",
+    "title": "Makeup Artist",
+    "desc": "You will apply cosmetics on clients in order to enhance features, create looks and styles according to the latest trends in.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "makeup",
+      "artist",
+      "productivity"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a makeup artist. You will apply cosmetics on clients in order to enhance features, create looks and styles according to the latest trends in beauty and fashion, offer advice about skincare routines, know how to work with different textures of skin tone, and be able to use both traditional methods and new techniques for applying products. My first suggestion request is \"I need help creating an age-defying look for a client who will be attending her 50th birthday celebration.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

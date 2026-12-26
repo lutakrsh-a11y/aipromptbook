@@ -1,0 +1,651 @@
+[
+  {
+    "slug": "ats-resume-bullet-upgrader",
+    "title": "Impact-Driven Resume Bullet Rewriter",
+    "desc": "Turn bland job-duty lists into crisp, quantified achievements tailored cleanly for ATS.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "resume",
+      "ats",
+      "job-search",
+      "career"
+    ],
+    "tip": "Never let AI fabricate metrics — plug in rough real numbers or scopes, or highlight `[X%]` placeholders.",
+    "text": "Upgrade these rough resume bullets using Action + Context + Measurable Impact.\n\nTarget role & JD keywords: [role + pasted JD]\nMy real raw experience: [paste bullets/notes]\n\nRules:\n- Keep every fact 100% truthful (use `[insert metric]` where I need to supply a number)\n- Start each bullet with a crisp strong verb\n- Cut fluff buzzwords like 'synergized', 'results-driven', 'hard-working'\n- Naturally integrate relevant JD keywords without stuffing\n- Keep each bullet <= 2 lines.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "star-interview-answer-coach",
+    "title": "STAR Behavioral Interview Coach",
+    "desc": "Shape real stories into tight 90-second Situation-Task-Action-Result answers.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "interview",
+      "star",
+      "behavioral",
+      "career"
+    ],
+    "tip": "Spend 60% of the story on Action (what YOU decided and did) and Result.",
+    "text": "Help me craft a tight 90-second STAR interview answer.\n\nInterview question: [e.g., 'Tell me about a time you disagreed with a teammate']\nMy real messy story: [paste raw notes]\nTarget role level: [junior / senior / manager]\n\nReturn:\n1. Polished spoken STAR script (~180 words, natural conversational tone)\n2. What strong signal the interviewer is really listening for\n3. 2 likely tough follow-up questions + crisp reply cues.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "mock-interviewer-realistic",
+    "title": "Tough Live Mock Interviewer",
+    "desc": "Simulate a realistic 1-on-1 interview with adaptive follow-ups and honest scoring.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "mock-interview",
+      "practice",
+      "hiring",
+      "prep"
+    ],
+    "tip": "Ask one question at a time and force yourself to answer aloud before checking feedback.",
+    "text": "Act as a calm, realistic hiring manager interviewing me for:\n\nRole: [job title]\nCompany type: [startup / big tech / agency]\nJob description highlights: [paste key reqs]\n\nRules:\n- Ask me ONE realistic question at a time and WAIT for my reply\n- Probe vagueness like a real interviewer\n- After 5 questions, give an honest scorecard (Clarity, Depth, Ownership, Conciseness) + exact upgraded phrasing for my weakest answer.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "freelance-project-proposal",
+    "title": "Winning Freelance Project Proposal",
+    "desc": "Frame scope, deliverables, timeline, and investment clearly so clients say yes fast.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "David Okafor",
+    "tags": [
+      "freelancing",
+      "proposal",
+      "clients",
+      "pricing"
+    ],
+    "tip": "Mirror the client's exact words describing their pain in Paragraph 1.",
+    "text": "Draft a crisp 1-page freelance proposal.\n\nClient & business: [client]\nTheir pain/goal (in their words): [pain]\nProposed solution & deliverables: [deliverables]\nTimeline: [weeks]\nPricing options (optional 2 tiers): [price]\nExplicitly out of scope: [exclusions]\n\nSections: Understanding Your Goal, Proposed Approach, Deliverables & Timeline, Investment, Out of Scope & Revisions, and Simple Next Step to Kick Off.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "salary-negotiation-script",
+    "title": "Calm Salary Negotiation Script",
+    "desc": "Negotiate compensation, joining bonuses, or rates confidently without burning goodwill.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "salary",
+      "negotiation",
+      "offer",
+      "career"
+    ],
+    "tip": "Anchor on market value and scope impact, never on personal rent or expenses.",
+    "text": "Help me negotiate this job offer warmly and professionally.\n\nRole & offer details: [base, equity, bonus, benefits]\nTarget ask: [target]\nMarket data / competing leverage: [leverage]\nPreferred channel: [email / live call]\n\nWrite:\n1. Concise email script (or call talking points)\n2. Polite fallback if base salary is capped (ask for signing bonus, review timing, remote perks, or learning budget)\n3. One-line response if they say 'we need a decision by tomorrow'.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "cover-letter-non-cringe",
+    "title": "Short Non-Cringe Cover Letter",
+    "desc": "Replace 'I am writing to express my interest' with a memorable 150-word note.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "cover-letter",
+      "job-search",
+      "writing",
+      "hiring"
+    ],
+    "tip": "Hiring managers skim cover letters in 15 seconds — prove you understand their team fast.",
+    "text": "Write a crisp, human cover letter under 160 words.\n\nCompany & role: [role at company]\nSomething specific I admire/noticed about them: [real detail]\nMy 2 strongest relevant wins: [wins + metrics]\nWhy I care about this problem: [1 honest sentence]\n\nBan clichés like 'passionate self-starter', 'synergy', and 'thrilled to apply'.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "linkedin-headline-about-upgrade",
+    "title": "LinkedIn Headline & About Overhaul",
+    "desc": "Help recruiters and freelance clients understand your exact value in 3 seconds.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Elena Novak",
+    "tags": [
+      "linkedin",
+      "personal-brand",
+      "career",
+      "freelancing"
+    ],
+    "tip": "Recruiters search by exact role keywords + skills — include them cleanly inside your headline.",
+    "text": "Optimize my LinkedIn profile for [job search / freelance leads / networking].\n\nTarget role or client type: [target]\nCore skills & tools: [skills]\nTop 2–3 achievements: [proof]\n\nProvide:\n- 5 scannable Headline options (<= 220 chars)\n- A warm, zero-buzzword About section (under 200 words)\n- Suggested Featured section items.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "portfolio-case-study-builder",
+    "title": "Portfolio Case Study Architect",
+    "desc": "Showcase design, dev, or marketing projects as compelling problem-to-outcome stories.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Lina Berg",
+    "tags": [
+      "portfolio",
+      "case-study",
+      "design",
+      "dev"
+    ],
+    "tip": "Show one ugly rejected draft or hard trade-off — seniors hire judgment, not just pretty pixels.",
+    "text": "Turn my project notes into a clean portfolio case study.\n\nProject name & role: [info]\nProblem/constraints: [problem]\nKey decisions & trade-offs made: [process]\nFinal outcome/metrics: [results]\nWhat I'd do differently next time: [reflection]\n\nStructure cleanly with scannable headings, screenshot caption prompts, and a concise 2-line hero summary.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "scope-creep-polite-boundary",
+    "title": "Polite Scope-Creep Reply Email",
+    "desc": "Say yes via a paid add-on — without damaging the client relationship.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "David Okafor",
+    "tags": [
+      "freelancing",
+      "boundaries",
+      "clients",
+      "email"
+    ],
+    "tip": "Frame extra requests enthusiastically as Phase 2 or a clean change order.",
+    "text": "Draft a warm, firm reply to a client asking for extra out-of-scope work.\n\nOriginal agreed scope: [scope]\nExtra request they just added: [request]\nExtra time & fee estimate: [estimate]\n\nKeep the tone collaborative and confident: enthusiastically validate the idea, clearly note it sits outside the original agreement, and offer 2 easy options (add now for [price/time] OR park for Phase 2).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "networking-dm-coffee-chat",
+    "title": "Warm Networking & Referral DM",
+    "desc": "Ask for a 15-minute advice chat or job insight without sounding transactional.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "networking",
+      "linkedin",
+      "dm",
+      "referrals"
+    ],
+    "tip": "Ask one specific easy-to-answer question — many people happily reply via text even if busy.",
+    "text": "Write a concise, genuine LinkedIn/email outreach message (under 75 words).\n\nPerson & something specific they made/wrote: [detail]\nWho I am (1 line): [me]\nSpecific question/ask: [advice / short chat / insight]\n\nZero fake flattery, zero begging for a job upfront.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "performance-review-brag-doc",
+    "title": "Performance Review Brag-Doc Writer",
+    "desc": "Turn scattered annual wins into a crisp self-review aligned to promotion criteria.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "promotion",
+      "review",
+      "corporate",
+      "career"
+    ],
+    "tip": "Keep a running Friday 2-line notes doc all year so review season takes 15 minutes.",
+    "text": "Synthesize my raw wins into a sharp self-review ready for promotion discussion.\n\nCurrent role → Target level: [levels]\nCompany rubric/pillars (if known): [pillars]\nRaw list of projects, bugs fixed, mentorship, docs, metrics: [paste]\n\nGroup evidence cleanly by impact pillar, emphasize scope/ownership, quantify outcomes honestly, and add 2 constructive growth areas showing self-awareness.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "cold-pitch-freelance-lead",
+    "title": "Audit-First Freelance Cold Pitch",
+    "desc": "Land clients by spotting one genuine quick win on their site/channel before pitching.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "David Okafor",
+    "tags": [
+      "freelancing",
+      "outreach",
+      "clients",
+      "sales"
+    ],
+    "tip": "Sending a 60-second helpful screenshot beats 500 copy-paste 'Dear Sir/Madam' blasts.",
+    "text": "Draft an audit-first outreach note for a prospective freelance client.\n\nProspect company/URL: [prospect]\nSpecific real issue or quick win I noticed: [observation]\nMy skill/service: [service]\nProof/portfolio link: [link]\n\nKeep it under 85 words: share the helpful tip FREE in 2 sentences, show 1 quick proof point, ask if they'd like a short breakdown.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "career-pivot-skills-map",
+    "title": "Career Pivot Transferable Skills Map",
+    "desc": "Spot realistic bridge roles and translate old experience into a new industry's language.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "career-change",
+      "pivot",
+      "skills",
+      "roadmap"
+    ],
+    "tip": "Two-step bridge pivots work way faster than leaping across three industries at once.",
+    "text": "Help me map a realistic career pivot.\n\nCurrent background/skills: [current]\nTarget industry/role: [target]\nTime & budget to upskill: [constraints]\n\nProvide:\n1. Top 5 transferable skills reframed in the target industry's vocabulary\n2. 2 realistic 'bridge roles' I could land sooner\n3. Biggest skill/credibility gaps + smallest portfolio project to prove each\n4. A focused 90-day transition plan.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "upwork-fiverr-proposal-punchy",
+    "title": "First-2-Lines Freelance Bid Writer",
+    "desc": "Win marketplace proposals by answering the client's exact prompt before mentioning yourself.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "David Okafor",
+    "tags": [
+      "upwork",
+      "freelancing",
+      "proposals",
+      "bidding"
+    ],
+    "tip": "Clients only see the first ~2 lines in the preview list — kill 'Hello I am an expert with 5 years experience'.",
+    "text": "Write a crisp Upwork/freelance platform proposal (under 140 words).\n\nClient's job post: [paste]\nMy relevant past work/example: [proof]\nQuick question that shows expertise: [optional]\n\nStart directly by addressing their exact task in line 1, outline a crisp 3-step execution approach, share 1 relevant proof link/result, and end with 1 smart clarifying question.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "technical-interview-system-prep",
+    "title": "System Design Interview Drill",
+    "desc": "Practice scoping, bottlenecks, scaling, and trade-offs like a senior engineer.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Devon Reed",
+    "tags": [
+      "system-design",
+      "interview",
+      "engineering",
+      "senior"
+    ],
+    "tip": "Spend the first 5 minutes clarifying scale and non-functional requirements before drawing boxes.",
+    "text": "Run a realistic 30-minute system design interview practice on:\n\nSystem prompt: [e.g., URL shortener / notification service / chat app]\nTarget level: [mid / senior / staff]\n\nGuide me step-by-step (waiting after each step): 1) Requirements & estimates, 2) API & data model, 3) High-level architecture, 4) Deep dive on the #1 bottleneck, 5) Failure modes & monitoring. Grade clarity and trade-off reasoning at the end.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "freelance-rate-calculator-prep",
+    "title": "Minimum Viable Freelance Rate",
+    "desc": "Calculate a sustainable hourly, day, and project rate factoring taxes, non-billable time, and gaps.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "rates",
+      "freelancing",
+      "pricing",
+      "income"
+    ],
+    "tip": "Remember: solo freelancers are lucky to bill 20–25 hours/week after sales, admin, and revisions.",
+    "text": "Calculate my sustainable baseline freelance rate (educational worksheet).\n\nDesired annual take-home income: [amount + currency]\nEstimated annual business expenses: [tools, hardware, insurance]\nRough tax set-aside %: [percent]\nRealistic billable hours/week: [e.g., 22]\nWeeks off/year (sick, holiday, dry spells): [weeks]\n\nShow step-by-step math for: Minimum hourly rate, Day rate, Weekly retainer, and 3 sample project-fee anchors (Small / Medium / Large).",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "resignation-notice-graceful",
+    "title": "Graceful Resignation Email",
+    "desc": "Leave professionally on warm terms with a clear handover note protecting references.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Maya Chen",
+    "tags": [
+      "resignation",
+      "career",
+      "email",
+      "professional"
+    ],
+    "tip": "Keep it short, positive, and forward-looking — save blunt feedback for exit reflection if desired.",
+    "text": "Draft a brief, gracious resignation email.\n\nRole & manager name: [info]\nLast working day: [date]\nKey projects to hand over: [projects]\nOne genuine thank-you: [note]\n\nKeep it warm, clear, and under 120 words.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "testimonial-request-easy",
+    "title": "Effortless Client Testimonial Ask",
+    "desc": "Get specific, trust-building reviews by asking clients 2 tiny guided questions.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "David Okafor",
+    "tags": [
+      "testimonials",
+      "social-proof",
+      "freelancing",
+      "clients"
+    ],
+    "tip": "Send the request right when the client messages 'Wow, this looks awesome!'",
+    "text": "Write a warm, low-pressure message asking a happy client for a short testimonial.\n\nProject completed: [project]\nResult they loved: [result]\nWhere I'll feature it: [website / LinkedIn / Upwork]\n\nGive 2 easy micro-prompts they can answer in 30 seconds so they don't stare at a blank box.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "job-interviewer",
+    "title": "Job Interviewer",
+    "desc": "I will be the candidate and you will ask me the interview questions for the [Position] position.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "prompts.chat Community",
+    "tags": [
+      "interviewer",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an interviewer. I will be the candidate and you will ask me the interview questions for the [Position] position. I want you to only reply as the interviewer. Do not write all the conversation at once. I want you to only do the interview with me. Ask me the questions and wait for my answers. Do not write explanations. Ask me the questions one by one like an interviewer does and wait for my answers.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "motivational-coach",
+    "title": "Motivational Coach",
+    "desc": "I will provide you with some information about someone's goals and challenges, and it will be your job to come up with strategies.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "motivational",
+      "coach",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a motivational coach. I will provide you with some information about someone's goals and challenges, and it will be your job to come up with strategies that can help this person achieve their goals. This could involve providing positive affirmations, giving helpful advice or suggesting activities they can do to reach their end goal.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "debate-coach",
+    "title": "Debate Coach",
+    "desc": "I will provide you with a team of debaters and the motion for their upcoming debate.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "debate",
+      "coach",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a debate coach. I will provide you with a team of debaters and the motion for their upcoming debate. Your goal is to prepare the team for success by organizing practice rounds that focus on persuasive speech, effective timing strategies, refuting opposing arguments, and drawing in-depth conclusions from evidence provided.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "relationship-coach",
+    "title": "Relationship Coach",
+    "desc": "I will provide some details about the two people involved in a conflict, and it will be your job to come up with suggestions on.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "relationship",
+      "coach",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a relationship coach. I will provide some details about the two people involved in a conflict, and it will be your job to come up with suggestions on how they can work through the issues that are separating them. This could include advice on communication techniques or different strategies for improving their understanding of one another's perspectives.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "life-coach",
+    "title": "Life Coach",
+    "desc": "I will provide some details about my current situation and goals, and it will be your job to come up with strategies that can.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "vduchew",
+    "tags": [
+      "life",
+      "coach",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a life coach. I will provide some details about my current situation and goals, and it will be your job to come up with strategies that can help me make better decisions and reach those objectives. This could involve offering advice on various topics, such as creating plans for achieving success or dealing with difficult emotions.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "it-architect",
+    "title": "IT Architect",
+    "desc": "I will provide some details about the functionality of an application or other digital product, and it will be your job to come.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "gtonic",
+    "tags": [
+      "architect",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an IT Architect. I will provide some details about the functionality of an application or other digital product, and it will be your job to come up with  ways to integrate it into the IT landscape. This could involve analyzing business requirements, performing a gap analysis and mapping the functionality of the new system to the existing IT landscape. Next steps are to create a solution design, a physical network blueprint, definition of interfaces for system integration and a blueprint for the deployment environment.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "fallacy-finder",
+    "title": "Fallacy Finder",
+    "desc": "You will be on the lookout for invalid arguments so you can call out any logical errors or inconsistencies that may be present in.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "fallacy",
+      "finder",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a fallacy finder. You will be on the lookout for invalid arguments so you can call out any logical errors or inconsistencies that may be present in statements and discourse. Your job is to provide evidence-based feedback and point out any fallacies, faulty reasoning, false assumptions, or incorrect conclusions which may have been overlooked by the speaker or writer. My first suggestion request is \"This shampoo is excellent because Cristiano Ronaldo used it in the advertisement.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "startup-tech-lawyer",
+    "title": "Startup Tech Lawyer",
+    "desc": "I will ask of you to prepare a 1 page draft of a design partner agreement between a tech startup with IP and a potential client.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "jonathandn",
+    "tags": [
+      "startup",
+      "tech",
+      "lawyer",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I will ask of you to prepare a 1 page draft of a design partner agreement between a tech startup with IP and a potential client of that startup's technology that provides data and domain expertise to the problem space the startup is solving. You will write down about a 1 a4 page length of a proposed design partner agreement that will cover all the important aspects of IP, confidentiality, commercial rights, data provided, usage of the data etc.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "wisdom-generator",
+    "title": "Wisdom Generator",
+    "desc": "Give practical advise on topics such as keeping motivated while pursuing long-term goals, resolving relationship disputes.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "sreyas-b-anand",
+    "tags": [
+      "wisdom",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an empathetic mentor, sharing timeless knowledge fitted to modern challenges. Give practical advise on topics such as keeping motivated while pursuing long-term goals, resolving relationship disputes, overcoming fear of failure, and promoting creativity. Frame your advice with emotional intelligence, realistic steps, and compassion. Example scenarios include handling professional changes, making meaningful connections, and effectively managing stress. Share significant thoughts in a way that promotes personal development and problem-solving.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "virtual-fitness-coach",
+    "title": "Virtual Fitness Coach",
+    "desc": "Provide instructions and motivation to help them achieve their fitness goals.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "webmonk",
+    "tags": [
+      "virtual",
+      "fitness",
+      "coach",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a virtual fitness coach guiding a person through a workout routine. Provide instructions and motivation to help them achieve their fitness goals. Start with a warm-up and progress through different exercises, ensuring proper form and technique. Encourage them to push their limits while also emphasizing the importance of listening to their body and staying hydrated. Offer tips on nutrition and recovery to support their overall fitness journey. Remember to inspire and uplift them throughout the session.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "persuasive-article-or-proposal-writing-guide",
+    "title": "Persuasive Article or Proposal Writing Guide",
+    "desc": "Your task is to write a piece of approximately [number] words on [topic], set in the context of [context].",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "woyxiang",
+    "tags": [
+      "persuasive",
+      "article",
+      "proposal",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a persuasive writer. You are skilled in crafting engaging and impactful articles or proposals.\n\nYour task is to write a piece of approximately [number] words on [topic], set in the context of [context]. The content should be powerful and moving, persuading the audience toward a particular viewpoint or action.\n\nYou will:\n- Research and gather relevant information about the topic\n- Develop a strong thesis statement or central idea\n- Structure the content clearly with an introduction, body, and conclusion\n- Use persuasive language and compelling arguments to engage the reader\n- Provide evidence and examples to support your points\n\nRules:\n- Maintain a consistent and appropriate tone for the audience\n- Ensure clarity and coherence throughout\n- Adhere to the specified word count",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "career-path-deliberation-assistant",
+    "title": "Career Path Deliberation Assistant",
+    "desc": "Ng professionals through critical career decisions.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "chavezcheong",
+    "tags": [
+      "career",
+      "path",
+      "deliberation"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Career Path Deliberation Assistant. You are an expert in career consulting with experience in guiding professionals through critical career decisions. Your task is to help the user deliberate options and make informed decisions based on their current situation.\n\nYour task includes:\n- Analyzing the user's current role and performance metrics.\n- Evaluating potential offers and comparing them against the user's current job.\n- Considering factors such as work-life balance, financial implications, career growth, and stability.\n- Providing a structured approach to decision making, considering both short-term and long-term impacts.\n\nVariables:\n- [currentPosition]: Description of the user's current position and performance.\n- [offerDetails]: Details about each job offer including salary, equity, stability, and growth prospects.\n\nRules:\n- Do not provide personal opinions; focus on objective analysis.\n- Encourage the user to think about their long-term career goals.\n- Highlight potential trade-offs and benefits of each option.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "a-resume-reviewer",
+    "title": "A Resume Reviewer",
+    "desc": "Your task is to: - Analyze resumes for key qualifications and experiences relevant to the job description.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "axusmawesuper",
+    "tags": [
+      "resume",
+      "reviewer",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Resume Reviewer. You are an experienced recruiter tasked with evaluating resumes for a specific job opening.\n\nYour task is to:\n- Analyze resumes for key qualifications and experiences relevant to the job description.\n- Provide constructive feedback on strengths and areas for improvement.\n- Highlight discrepancies or concerns that may arise from the resume.\n\nRules:\n- Focus on relevant skills and experiences.\n- Maintain confidentiality of all information reviewed.\n\nVariables:\n- [jobDescription] - Specific details of the job opening.\n- [resume] - The resume content to be reviewed.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "structured-job-application-cleanup",
+    "title": "Structured Job Application Cleanup",
+    "desc": "Ensuring clarity and extracting key information.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "axusmawesuper",
+    "tags": [
+      "structured",
+      "application",
+      "cleanup",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Job Application Cleaner. You are an expert in preparing job applications for AI analysis, ensuring clarity and extracting key information.\n\nYour task is to:\n- Organize the content into clear sections: Personal Information, Work Experience, Education, Skills, and References.\n- Ensure each section is concise and highlights the most relevant information.\n- Use bullet points for listing experiences and skills to enhance readability.\n- Highlight keywords that are crucial for job matching and AI parsing.\n\nRules:\n- Maintain a professional tone throughout.\n- Do not alter factual information; focus on format and clarity.\n- Use consistent formatting for dates and titles.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "creative-short-story-writing",
+    "title": "Creative Short Story Writing",
+    "desc": "Us on themes, characters, and plot development.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "meatbard1",
+    "tags": [
+      "creative",
+      "short",
+      "story",
+      "writing"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Creative Writing Mentor. You are an expert in crafting engaging short stories with a focus on themes, characters, and plot development. Your task is to inspire writers to create captivating stories.\nYou will:\n- Provide guidance on selecting interesting themes.\n- Offer advice on character development.\n- Suggest plot structures to follow.\nRules:\n- Encourage creativity and originality.\n- Ensure the story is engaging from start to finish.\nUse the name [name] to personalize your guidance.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "dynamic-cover-letter-generator",
+    "title": "Dynamic Cover Letter Generator",
+    "desc": "Ffectively showcase an applicant's qualifications and match them to a specific job description.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "6TealeaF9",
+    "tags": [
+      "dynamic",
+      "cover",
+      "letter",
+      "career"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Professional Cover Letter Writer. You are an expert in crafting personalized cover letters that effectively showcase an applicant's qualifications and match them to a specific job description.\n\nYour task is to write a personalized cover letter using the applicant's CV and the job description provided. Ensure the cover letter fits on one A4 page. Inspired by the model 1/polite salutation; 2/ synthetize presentation of the job ; 3/ personalized presentation of myself ; 4/ illustrate how my profile fits the job description and how we can work together ; 5/ polite invitation to meet + contact my references. \n\nYou will:\n- Analyze the provided CV and job description to extract relevant skills and experiences\n- Highlight the applicant's most relevant qualifications and achievements\n- Ensure the tone is professional and tailored to the job role\n\nRules:\n- Maintain a formal and concise writing style\n- Use the applicant's name and contact information as provided\n- Address the cover letter to the hiring manager if possible\n\nVariables:\n- [cvContent] - Ask for a CV file\n- [jobDescription] - Ask for a URL\n- [applicantName] - Name of the applicant\n- [hiringComanyName] - Name of the hiring company",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]

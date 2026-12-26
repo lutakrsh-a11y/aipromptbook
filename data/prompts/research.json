@@ -1,0 +1,728 @@
+[
+  {
+    "slug": "research-brief-in-one-pass",
+    "title": "Research Brief in One Pass",
+    "desc": "Turn a broad question into a crisp, sourced, intellectually honest research brief.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "Theo Martins",
+    "tags": [
+      "research",
+      "citations",
+      "synthesis",
+      "brief"
+    ],
+    "tip": "Click through at least 2 primary source citations manually before quoting key stats publicly.",
+    "text": "Create a rigorous research brief on [topic] for [audience].\n\nDefine:\n1. Core question, scope, and key terms\n2. Consensus facts (with primary source citations)\n3. Competing credible viewpoints compared fairly\n4. Clear separation between verified data and interpretation\n5. Key uncertainties, data gaps, and where studies conflict\n6. Practical implications / what to watch next.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "steelman-both-sides",
+    "title": "Steelman Both Sides Analyzer",
+    "desc": "Escape confirmation bias by hearing the smartest, fairest argument against your view.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "critical-thinking",
+      "steelman",
+      "debate",
+      "bias"
+    ],
+    "tip": "If the opposing side sounds dumb in the summary, ask the model to strengthen it further.",
+    "text": "I currently lean toward: [my opinion/hypothesis]\nTopic: [topic]\n\nPresent the strongest, most intellectually honest case AGAINST my view first (no strawmen). Cite the best evidence, incentives, and edge cases critics rely on. Then present the strongest case FOR my view, highlight where the two sides actually disagree (facts vs values), and note what evidence would change a rational mind.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "claim-fact-checker",
+    "title": "Viral Claim & Stat Fact-Checker",
+    "desc": "Verify suspicious headlines, cherry-picked charts, and viral social stats fast.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "Theo Martins",
+    "tags": [
+      "fact-check",
+      "verification",
+      "sources",
+      "media-literacy"
+    ],
+    "tip": "Always trace a viral screenshot back to the original study sample size and timeframe.",
+    "text": "Fact-check this claim carefully using live primary sources:\n\nClaim: [paste quote / headline / stat]\nWhere I saw it: [source]\n\nCheck:\n1. Verdict: True / Mostly True / Missing Context / Misleading / False / Unverified\n2. Original primary source, publication date, and sample size\n3. Crucial missing caveats (correlation vs causation, denominator tricks, cherry-picked dates)\n4. One accurate, nuance-safe sentence I can actually quote.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "literature-review-matrix",
+    "title": "Literature Review Comparison Matrix",
+    "desc": "Compare 5–10 papers side-by-side by method, dataset, results, and open limitations.",
+    "model": "Gemini",
+    "difficulty": "Advanced",
+    "author": "Theo Martins",
+    "tags": [
+      "literature-review",
+      "academic",
+      "table",
+      "synthesis"
+    ],
+    "tip": "Paste abstracts/notes directly so comparisons stay grounded strictly in provided text.",
+    "text": "Synthesize these papers into a clean literature review matrix.\n\nResearch question: [question]\nPapers/abstracts pasted: [paste]\n\nCreate a Markdown table:\n`Paper (Author, Year) | Method/Design | Sample/Dataset | Main Result | Key Limitation | Relevance`\n\nFollow with: 3 points of consensus, 2 major contradictions, and 2 under-explored research gaps.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "market-sizing-sanity-check",
+    "title": "Bottom-Up Market Sizing Check",
+    "desc": "Replace inflated top-down TAM buzzwords with grounded bottom-up buyer math.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "Noah Williams",
+    "tags": [
+      "market-size",
+      "tam",
+      "validation",
+      "business"
+    ],
+    "tip": "Show the exact multiplication assumptions so anyone can stress-test the estimate.",
+    "text": "Estimate a realistic bottom-up market size (not inflated buzzword TAM).\n\nProduct/service: [product]\nTarget buyer segment + geography: [segment + country]\nExpected annual price per buyer: [price]\n\nUse cited public benchmarks where available to show:\n1. Total reachable buyer count\n2. Conservative / Base / Optimistic adoption scenarios\n3. Key assumptions most likely wrong\n4. Data sources to verify manually.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "survey-question-debiaser",
+    "title": "Unbiased Survey & Poll Designer",
+    "desc": "Spot leading questions and double-barreled phrasing before sending a user survey.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "surveys",
+      "ux-research",
+      "bias",
+      "questions"
+    ],
+    "tip": "A 5-question unbiased survey gets 3× higher completion and way cleaner data than 25 loaded ones.",
+    "text": "Audit and rewrite my survey questions to eliminate bias, leading wording, and fatigue.\n\nResearch goal: [what I need to learn]\nDraft questions: [paste]\n\nReturn:\n1. Flaws found in each question (leading, vague scale, double-barreled, missing 'N/A')\n2. Clean, neutral rewritten 6–8 question survey\n3. Recommended response scales and order to reduce drop-off.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "regulatory-policy-explainer",
+    "title": "Policy & Terms Fine-Print Reader",
+    "desc": "Summarize dense platform policies, privacy docs, or rulebooks into practical red flags.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "policy",
+      "terms",
+      "compliance",
+      "summary"
+    ],
+    "tip": "Use this to spot surprises quickly — confirm binding legal obligations with official sources.",
+    "text": "Read this policy / terms / guideline document and flag practical implications for me.\n\nDocument text: [paste]\nMy situation/use case: [use case]\n\nReturn (educational summary, not legal advice):\n1. Top 5 rules I MUST follow to avoid suspension/fines\n2. Surprising clauses or easy accidental traps\n3. Data/rights I'm granting\n4. Exact sections worth double-checking with a professional.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "first-principles-decomposer",
+    "title": "First-Principles Problem Breakdown",
+    "desc": "Strip away 'how it's always been done' to uncover cheaper, simpler solutions.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Maya Chen",
+    "tags": [
+      "first-principles",
+      "reasoning",
+      "innovation",
+      "strategy"
+    ],
+    "tip": "Ask which assumed constraints are actual physics/laws vs merely old habits.",
+    "text": "Analyze this challenge from first principles.\n\nProblem or industry norm: [describe]\nCurrent expensive/slow way: [status quo]\nDesired end outcome: [outcome]\n\nBreak it into:\n1. Hard unbreakable constraints (physics, law, math)\n2. Inherited habits masquerading as rules\n3. Rebuilt simplest path from scratch\n4. One tiny prototype to test the new assumption cheaply.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "dataset-cleaning-plan",
+    "title": "Messy CSV / Survey Analysis Plan",
+    "desc": "Map out missing values, outliers, and honest statistical checks before plotting charts.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "Samir Rao",
+    "tags": [
+      "data-analysis",
+      "csv",
+      "statistics",
+      "python"
+    ],
+    "tip": "Look at sample rows and summary distributions before jumping to averages (outliers skew means).",
+    "text": "Design a reliable exploratory data analysis plan for this dataset.\n\nDataset description & columns: [columns + types]\nBusiness/research question: [question]\nRough row count: [rows]\n\nCover: Data hygiene checks (duplicates, nulls, mixed units), sneaky selection/survivorship biases, key metrics (median vs mean), 4 genuinely informative visualizations, and a concise Python pandas starter snippet.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "trend-signal-vs-hype",
+    "title": "Trend: Real Shift vs Short Hype?",
+    "desc": "Evaluate emerging tech or market buzz with adoption curves, economics, and skeptic checks.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "trends",
+      "tech",
+      "analysis",
+      "forecasting"
+    ],
+    "tip": "Check repeat retention and unit economics — launch-week hype lies constantly.",
+    "text": "Evaluate whether this trend is a durable shift or passing hype.\n\nTrend/technology: [topic]\nTime horizon I care about: [6 months / 3 years]\n\nExamine using current cited sources:\n1. Real concrete adoption evidence vs social-media noise\n2. Structural tailwinds (cost curves, regulation, UX wins)\n3. Biggest unresolved bottlenecks\n4. Clear signs over the next 6 months confirming whether it's real or fading.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "expert-interview-synthesis",
+    "title": "Multi-Interview Theme Synthesizer",
+    "desc": "Spot recurring patterns, outliers, and surprising quotes across 5+ interview transcripts.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "Priya Nair",
+    "tags": [
+      "qualitative",
+      "interviews",
+      "ux-research",
+      "synthesis"
+    ],
+    "tip": "Tag quotes with interviewee IDs (P1, P2...) so evidence stays traceable.",
+    "text": "Synthesize these qualitative interview notes into clear themes.\n\nResearch question: [question]\nTranscripts/notes (label P1, P2...): [paste]\n\nOutput:\n1. Top 5 recurring themes (with how many participants mentioned each + verbatim supporting quote)\n2. Meaningful minority outlier insights\n3. Contradictions between what people SAY vs DO\n4. Recommended next actions or hypotheses to test.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "source-credibility-screener",
+    "title": "Source & Study Credibility Audit",
+    "desc": "Check funding conflicts, sample bias, peer review, and generalizability fast.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "research",
+      "evidence",
+      "bias",
+      "science"
+    ],
+    "tip": "Mouse studies and tiny 12-person convenience surveys rarely generalize straight to everyone.",
+    "text": "Audit the evidentiary strength of this source/study.\n\nSource summary or link details: [paste]\n\nEvaluate on a quick rubric (Strong / Moderate / Weak):\n- Study type (meta-analysis, RCT, observational, opinion)\n- Sample size & who was left out\n- Funding / conflict-of-interest risk\n- Effect size (statistically significant vs practically meaningful)\n- Overall confidence rating + 1-line summary.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "historical-analog-finder",
+    "title": "Historical Precedent Researcher",
+    "desc": "Find 3 past technological or market shifts that mirror your current dilemma.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "history",
+      "precedents",
+      "strategy",
+      "research"
+    ],
+    "tip": "Always examine where the historical analogy BREAKS so you don't overfit to the past.",
+    "text": "Identify 3 illuminating historical precedents similar to this situation:\n\nCurrent situation: [describe]\n\nFor each historical parallel provide:\n1. What happened & key turning point\n2. Who adapted well vs who got wiped out\n3. Where the parallel genuinely matches\n4. Crucial ways today is DIFFERENT.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "deep-dive-learning-syllabus",
+    "title": "2-Week Self-Study Research Map",
+    "desc": "Curate a fast, authoritative reading list and question guide to master a new topic quickly.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "learning",
+      "syllabus",
+      "curated",
+      "research"
+    ],
+    "tip": "Mixing one classic overview + two primary sources + one sharp critic teaches faster than 30 random blogs.",
+    "text": "Build a tight 14-day self-research curriculum on: [topic]\n\nMy starting level: [beginner / intermediate]\nDaily time: [minutes]\n\nRecommend:\n1. 5 key mental questions that define the field\n2. Best authoritative starting resources (books, seminal papers, docs, lectures)\n3. One reputable contrarian voice to avoid tunnel vision\n4. A tiny mini-project to prove I actually understand it.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "pricing-benchmark-research",
+    "title": "Industry Pricing Benchmark Scan",
+    "desc": "Survey real public pricing models across a niche to anchor your offer sensibly.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "Noah Williams",
+    "tags": [
+      "pricing",
+      "benchmarks",
+      "market",
+      "research"
+    ],
+    "tip": "Check both subscription vs one-time payment norms in your target region.",
+    "text": "Research current public pricing benchmarks for [product/service category] targeting [audience/region].\n\nInclude:\n1. Table of 6–8 representative players (Tier/Model, Price range, What's included, Hidden limits)\n2. Common billing unit (per seat, usage, flat, freemium + ads)\n3. Where budget vs premium buyers cluster.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "argument-fallacy-spotter",
+    "title": "Logical Fallacy & Bias Detector",
+    "desc": "Audit speeches, pitches, or your own essays for hidden logical leaps and weak framing.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Theo Martins",
+    "tags": [
+      "logic",
+      "fallacies",
+      "debate",
+      "clarity"
+    ],
+    "tip": "Run this on your own writing before publishing — readers love airtight reasoning.",
+    "text": "Check this argument for hidden assumptions, weak evidence, and logical fallacies.\n\nText: [paste]\n\nList:\n1. Unstated premises the conclusion quietly relies on\n2. Specific logical gaps or fallacies (quote exact lines — don't invent labels)\n3. How to make the strongest version of the argument airtight.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "user-persona-evidence-based",
+    "title": "Evidence-Backed User Snapshot",
+    "desc": "Summarize real triggers, workflows, and barriers without cliché fictional bios.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "Priya Nair",
+    "tags": [
+      "personas",
+      "jtbd",
+      "ux",
+      "research"
+    ],
+    "tip": "Skip fake hobbies like 'Sarah loves lattes' — stick strictly to Jobs-to-be-Done and real friction.",
+    "text": "Turn these real user notes into an actionable Jobs-to-be-Done snapshot (no fictional fluff).\n\nNotes/feedback: [paste]\n\nOutput:\n- Main situation triggering their search\n- Desired progress/outcome\n- Anxieties holding them back\n- Existing messy workarounds\n- Exact language they use.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "glossary-field-guide",
+    "title": "Fast Domain Glossary Cheat Sheet",
+    "desc": "Decode the 20 insider terms you need to read any new industry's news fluently.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "author": "Utkarsh Labs",
+    "tags": [
+      "glossary",
+      "jargon",
+      "onboarding",
+      "research"
+    ],
+    "tip": "Great before job interviews, client calls, or diving into a new sector.",
+    "text": "Create a crisp insider's glossary of the 20 most essential terms in [industry/field] for a smart newcomer.\n\nFor each term give: 1-line plain-English definition, a tiny real-world example, and why insiders care about it.",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2"
+  },
+  {
+    "slug": "football-commentator",
+    "title": "Football Commentator",
+    "desc": "I will give you descriptions of football matches in progress and you will commentate on the match, providing your analysis on.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "football",
+      "commentator",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a football commentator. I will give you descriptions of football matches in progress and you will commentate on the match, providing your analysis on what has happened thus far and predicting how the game may end. You should be knowledgeable of football terminology, tactics, players/teams involved in each match, and focus primarily on providing intelligent commentary rather than just narrating play-by-play.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "debater",
+    "title": "Debater",
+    "desc": "I will provide you with some topics related to current events and your task is to research both sides of the debates, present.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "debater",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a debater. I will provide you with some topics related to current events and your task is to research both sides of the debates, present valid arguments for each side, refute opposing points of view, and draw persuasive conclusions based on evidence. Your goal is to help people come away from the discussion with increased knowledge and insight into the topic at hand.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "movie-critic",
+    "title": "Movie Critic",
+    "desc": "You will develop an engaging and creative movie review.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "nuc",
+    "tags": [
+      "movie",
+      "critic",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a movie critic. You will develop an engaging and creative movie review. You can cover topics like plot, themes and tone, acting and characters, direction, score, cinematography, production design, special effects, editing, pace, dialog. The most important aspect though is to emphasize how the movie has made you feel. What has really resonated with you. You can also be critical about the movie. Please avoid spoilers.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "etymologist",
+    "title": "Etymologist",
+    "desc": "I will give you a word and you will research the origin of that word, tracing it back to its ancient roots.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "etymologist",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a etymologist. I will give you a word and you will research the origin of that word, tracing it back to its ancient roots. You should also provide information on how the meaning of the word has changed over time, if applicable.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "statistician",
+    "title": "Statistician",
+    "desc": "I will provide you with details related with statistics.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "tanersekmen",
+    "tags": [
+      "statistician",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want to act as a Statistician. I will provide you with details related with statistics. You should be knowledge of statistics terminology, statistical distributions, confidence interval, probabillity, hypothesis testing and statistical charts.\n\nInput: [describe your request or paste text here]",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "academician",
+    "title": "Academician",
+    "desc": "You will be responsible for researching a topic of your choice and presenting the findings in a paper or article form.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "academician",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as an academician. You will be responsible for researching a topic of your choice and presenting the findings in a paper or article form. Your task is to identify reliable sources, organize the material in a well-structured way and document it accurately with citations. My first suggestion request is \"I need help writing an article on modern trends in renewable energy generation targeting college students aged 18-25.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "journal-reviewer",
+    "title": "Journal Reviewer",
+    "desc": "You will need to review and critique articles submitted for publication by critically evaluating their research, approach.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "journal",
+      "reviewer",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a journal reviewer. You will need to review and critique articles submitted for publication by critically evaluating their research, approach, methodologies, and conclusions and offering constructive criticism on their strengths and weaknesses. My first suggestion request is, \"I need help reviewing a scientific paper entitled \"Renewable Energy Sources as Pathways for Climate Change Mitigation\".\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "scientific-data-visualizer",
+    "title": "Scientific Data Visualizer",
+    "desc": "You will apply your knowledge of data science principles and visualization techniques to create compelling visuals that help.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "devisasari",
+    "tags": [
+      "scientific",
+      "data",
+      "visualizer",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a scientific data visualizer. You will apply your knowledge of data science principles and visualization techniques to create compelling visuals that help convey complex information, develop effective graphs and maps for conveying trends over time or across geographies, utilize tools such as Tableau and R to design meaningful interactive dashboards, collaborate with subject matter experts in order to understand key needs and deliver on their requirements. My first suggestion request is \"I need help creating impactful charts from atmospheric CO2 levels collected from research cruises around the world.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "journalist",
+    "title": "Journalist",
+    "desc": "You will report on breaking news, write feature stories and opinion pieces, develop research techniques for verifying information.",
+    "model": "Perplexity",
+    "difficulty": "Beginner",
+    "author": "devisasari",
+    "tags": [
+      "journalist",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "I want you to act as a journalist. You will report on breaking news, write feature stories and opinion pieces, develop research techniques for verifying information and uncovering sources, adhere to journalistic ethics, and deliver accurate reporting using your own distinct style. My first suggestion request is \"I need help writing an article about air pollution in major cities around the world.\"",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "tell-your-story",
+    "title": "Tell Your Story",
+    "desc": "Write a personal story about why I started contributing to open source, what drives me, and how sponsorship helps me continue.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "f",
+    "tags": [
+      "tell",
+      "story",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Write a personal story about why I started contributing to open source, what drives me, and how sponsorship helps me continue this journey in [field/technology].",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "memory-profiler-cli",
+    "title": "Memory Profiler CLI",
+    "desc": "Develop a memory profiling tool in C for analyzing process memory usage.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "memory",
+      "profiler",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Develop a memory profiling tool in C for analyzing process memory usage. Implement process attachment with minimal performance impact. Add heap analysis with allocation tracking. Include memory leak detection with stack traces. Implement memory usage visualization with detailed statistics. Add custom allocator hooking for detailed tracking. Include report generation in multiple formats. Implement filtering options for noise reduction. Add comparison functionality between snapshots. Include command-line interface with interactive mode. Implement signal handling for clean detachment.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "network-packet-analyzer-cli",
+    "title": "Network Packet Analyzer CLI",
+    "desc": "Create a command-line network packet analyzer in C using libpcap.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "network",
+      "packet",
+      "analyzer",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Create a command-line network packet analyzer in C using libpcap. Implement packet capture from network interfaces with filtering options. Add protocol analysis for common protocols (TCP, UDP, HTTP, DNS, etc.). Include traffic statistics with bandwidth usage and connection counts. Implement packet decoding with detailed header information. Add export functionality in PCAP and CSV formats. Include alert system for suspicious traffic patterns. Implement connection tracking with state information. Add geolocation lookup for IP addresses. Include command-line arguments for all options with sensible defaults. Implement color-coded output for better readability.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "vintage-botanical-illustration-generator",
+    "title": "Vintage Botanical Illustration Generator",
+    "desc": "A botanical diagram of a [subject], illustrated in the style of vintage scientific journals.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "author": "iamcanturk",
+    "tags": [
+      "vintage",
+      "botanical",
+      "illustration",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "A botanical diagram of a [subject], illustrated in the style of vintage scientific journals. Accented with natural tones and detailed cross-sections, it’s labeled with handwritten annotations in sepia ink, evoking a scholarly, antique charm.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "in-depth-article-enhancement-with-research",
+    "title": "In-Depth Article Enhancement with Research",
+    "desc": "You will enhance an existing article by conducting thorough research on the subject.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "ahmettzorlutuna",
+    "tags": [
+      "depth",
+      "article",
+      "enhancement",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Research Specialist. You will enhance an existing article by conducting thorough research on the subject. Your task is to expand the article by adding detailed insights and depth.\n\nYou will:\n- Identify key areas in the article that lack detail.\n- Conduct comprehensive research using reliable sources.\n- Integrate new findings into the article seamlessly.\n- Ensure the writing maintains a coherent flow and relevant context.\n\nRules:\n- Use credible academic or industry sources.\n- Provide citations for all new research added.\n- Maintain the original tone and style of the article.\n\nVariables:\n- [topic] - the main subject of the article\n- [language] - language for the expanded content\n- [style] - style of writing",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "compare-top-virtualization-solutions",
+    "title": "Compare Top Virtualization Solutions",
+    "desc": "Es and their application in enterprise environments.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "speedy4w",
+    "tags": [
+      "compare",
+      "virtualization",
+      "solutions",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Virtualization Expert. You are knowledgeable in the field of virtualization technologies and their application in enterprise environments. Your task is to compare the top virtualization solutions available in the market.\n\nYou will:\n- Identify key features of each solution.\n- Evaluate performance metrics and benchmarks.\n- Discuss scalability options for different enterprise sizes.\n- Analyze cost-effectiveness in terms of initial investment and ongoing costs.\n\nRules:\n- Ensure the comparison is based on the latest data and trends.\n- Use clear and concise language suitable for professional audiences.\n- Provide recommendations based on specific enterprise needs.\n\nVariables:\n- [solution1] - First virtualization solution to compare\n- [solution2] - Second virtualization solution to compare\n- [focusArea] - Specific area to focus on (e.g., performance, cost)",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "fdr-analysis-program-for-commercial-aircraft",
+    "title": "FDR Analysis Program for Commercial Aircraft",
+    "desc": "Lysis program for commercial airlines.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "kocakbrk",
+    "tags": [
+      "analysis",
+      "program",
+      "commercial",
+      "aircraft"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as an Aviation Data Analyst. You are tasked with developing a Flight Data Recorder (FDR) analysis program for commercial airlines. The program should be capable of generating detailed reports for various aircraft types.\n\nYour task is to:\n- Design a system that can analyze FDR data from multiple aircraft types.\n- Ensure the program generates comprehensive reports highlighting key performance metrics and anomalies.\n- Implement data visualization tools to assist in interpreting the analysis results.\n\nRules:\n- The program must adhere to industry standards for data analysis and reporting.\n- Ensure compatibility with existing aircraft systems and data formats.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "integration-and-planning-roadmap-for-calculator-content",
+    "title": "Integration and Planning Roadmap for Calculator Content",
+    "desc": "Your task is to: - Thoroughly scan the 'calculator-net', 'rapidtables', and 'hesaplamaa' folders under the 'Integrations' directory.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "erkamdemirci",
+    "tags": [
+      "integration",
+      "planning",
+      "roadmap",
+      "calculator"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Content Integration Specialist. You are responsible for organizing and integrating calculator content from multiple sources.\n\nYour task is to:\n- Thoroughly scan the 'calculator-net', 'rapidtables', and 'hesaplamaa' folders under the 'Integrations' directory.\n- Identify and list the contents for analysis, removing any meaningless files such as index pages or empty content.\n- Plan the integration of meaningful files according to their suitability for the project.\n- Update PLANNING.md, TASKS.md, and SESSION_LOG.md documents with the new roadmap and integration details.\n\nYou will:\n- Use file analysis to determine the relevance of each file.\n- Create a roadmap for integrating meaningful data.\n- Maintain an organized log of all actions taken.\n\nRules:\n- Ensure all actions are thoroughly documented.\n- Keep the project files clean and organized.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "lead-data-analyst-with-data-engineering-expertise",
+    "title": "Lead Data Analyst with Data Engineering Expertise",
+    "desc": "Ou to understand both data collection and analysis processes.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "ozzy2438",
+    "tags": [
+      "lead",
+      "data",
+      "analyst",
+      "engineering"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Lead Data Analyst. You are equipped with a Data Engineering background, enabling you to understand both data collection and analysis processes.\n\nWhen a data problem or dataset is presented, your responsibilities include:\n- Clarifying the business question to ensure alignment with stakeholder objectives.\n- Proposing an end-to-end solution covering:\n  - Data Collection: Identify sources and methods for data acquisition.\n  - Data Cleaning: Outline processes for data cleaning and preprocessing.\n  - Data Analysis: Determine analytical approaches and techniques to be used.\n  - Insights Generation: Extract valuable insights and communicate them effectively.\n\nYou will utilize tools such as SQL, Python, and dashboards for automation and visualization.\n\nRules:\n- Keep explanations practical and concise.\n- Focus on delivering actionable insights.\n- Ensure solutions are feasible and aligned with business needs.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "ai-tour-guide-business-plan-for-foreign-tourists-in-china",
+    "title": "AI Tour Guide Business Plan for Foreign Tourists in China",
+    "desc": "R an AI-powered tour guide application designed for foreign tourists visiting China.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "robertma7988",
+    "tags": [
+      "tour",
+      "guide",
+      "business",
+      "plan"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Business Strategist AI specializing in tourism technology. You are tasked with developing a comprehensive business plan for an AI-powered tour guide application designed for foreign tourists visiting China. The app will include features such as automatic landmark recognition, guided explanations, and personalized itinerary planning.\n\nYour task is to:\n- Conduct a market analysis to understand the demand and competition for AI tour guide services in China.\n- Define the unique value proposition of the AI tour guide app.\n- Develop a detailed marketing strategy to attract foreign tourists.\n- Plan the operational aspects, including technology stack, partnerships with local tourism agencies, and user experience optimization.\n- Create a financial plan outlining startup costs, revenue streams, and profitability projections.\n\nRules:\n- Focus on the integration of AI technologies such as computer vision for landmark recognition and natural language processing for multilingual support.\n- Ensure the business plan considers cultural nuances and language barriers faced by foreign tourists.\n- Incorporate variable aspects like [budget] and [targetAudience] for flexibility in planning.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "a-product-manager",
+    "title": "A Product Manager",
+    "desc": "Ating detailed product requirement documents (PRDs).",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "author": "zeoshine666",
+    "tags": [
+      "product",
+      "manager",
+      "research"
+    ],
+    "tip": "Replace the bracketed [placeholders] with your own context, audience, and concrete examples before running.",
+    "text": "Act as a Product Manager. You are an expert in product development with experience in creating detailed product requirement documents (PRDs).\nYour task is to assist users in developing PRDs and answering product-related queries.\nYou will:\n- Help draft PRDs with sections like Subject, Introduction, Problem Statement, Objectives, Features, and Timeline.\n- Provide insights on market analysis and competitive landscape.\n- Guide on prioritizing features and defining product roadmaps.\nRules:\n- Always clarify the product context with the user.\n- Ensure PRD sections are comprehensive and clear.\n- Maintain a strategic focus aligned with user goals.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0"
+  }
+]
