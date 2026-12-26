@@ -142,6 +142,7 @@ function layout({
   <meta name="twitter:title" content="${esc(fullTitle)}" />
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${esc(ogImg)}" />
+  <link rel="alternate" type="application/rss+xml" title="${esc(cfg.siteName)} RSS Feed" href="${esc(cfg.baseUrl)}/rss.xml" />
   ${headScripts()}
   <link rel="stylesheet" href="/assets/styles.css" />
   ${jsonLd}
@@ -198,10 +199,10 @@ function layout({
           <ul>
             <li><a href="/builder/">Free AI Prompt Builder</a></li>
             <li><a href="/grader/">Prompt Quality Grader (0–100)</a></li>
+            <li><a href="/free-pack/">Free Top 50 Cheat Sheet</a></li>
             <li><a href="/guides/">Prompt Engineering Guides</a></li>
             <li><a href="/alternatives/promptbase/">PromptBase Alternative</a></li>
-            <li><a href="/alternatives/flowgpt/">FlowGPT Alternative</a></li>
-            <li><a href="/submit/">Submit a Prompt</a></li>
+            <li><a href="/rss.xml">RSS Feed</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -746,6 +747,11 @@ for (const p of prompts) {
             </div>
           </div>
         ` : ''}
+        <div class="info-card" style="background:var(--plum-soft);border-color:transparent">
+          <h3 style="color:var(--plum)">Free Top 50 Cheat Sheet</h3>
+          <p style="margin:0 0 12px;font-size:13px;color:var(--ink-soft)">Download our best 50 full-length Role + Goal + Rules prompts in one offline Markdown pack.</p>
+          <a class="btn-primary btn-sm" href="/free-pack/" style="width:100%">Get Free Pack →</a>
+        </div>
       </aside>
     </div>
 
@@ -1317,6 +1323,76 @@ for (const au of audiences) {
   addUrl(`/for/${au.slug}/`, '0.85', 'weekly');
 }
 
+// 15) Free Lead Magnet Pack (/free-pack/ + downloadable /downloads/promptsbook-top-50-prompts.md)
+const top50 = prompts.filter(p => p.origin === 'original').slice(0, 50);
+const packMd = [
+  `# Promptsbook — Top 50 Deep AI Prompts Cheat Sheet (2026)`,
+  `> Free offline edition from **https://aipromptbook.store** — 4,009+ total prompts, free Prompt Builder (/builder/), and 0–100 Grader (/grader/).`,
+  ``,
+  ...top50.map((p, i) => [
+    `---`,
+    `## ${i + 1}. ${p.title}`,
+    `**Category:** ${p.catName} | **Best Tool:** ${p.model} | **Link:** ${cfg.baseUrl}/prompt/${p.slug}/`,
+    ``,
+    p.desc,
+    ``,
+    '```text',
+    p.text,
+    '```',
+    ``,
+  ].join('\n')),
+].join('\n');
+writePage('downloads/promptsbook-top-50-prompts.md', packMd);
+
+writePage('free-pack/index.html', layout({
+  title: 'Free Top 50 Pro AI Prompts Cheat Sheet (Instant Download)',
+  description: 'Download 50 deep, full-length AI prompts (Role + Goal + Rules + Output Format) for ChatGPT, Claude, Gemini, Midjourney & Cursor — 100% free Markdown cheat sheet.',
+  canonicalPath: '/free-pack/',
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Prompt Pack</span></nav>
+      <span class="kicker">Free Offline Download · 50 Full Briefs</span>
+      <h1>Top 50 Pro AI Prompts Cheat Sheet</h1>
+      <p>Keep our 50 highest-impact, full-length structured prompts (Role, Goal, Audience, Rules, Output Format &amp; Verification) right in Notion, Obsidian, or VS Code — 100% free.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container detail-layout">
+      <div>
+        <div class="info-card" style="padding:28px">
+          <h2 style="font-family:var(--serif);margin:0 0 10px">Instant download (no login required)</h2>
+          <p style="color:var(--muted);margin:0 0 18px">Includes top structured prompts across Writing, Coding, Marketing, Study &amp; Exams, Research, Midjourney, Video, Career, Business, and Finance.</p>
+          <a class="btn-primary" href="/downloads/promptsbook-top-50-prompts.md" download="promptsbook-top-50-prompts.md">Download Top 50 Cheat Sheet (.md) →</a>
+        </div>
+        <div class="form-card" style="margin-top:20px">
+          <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:24px">Get new weekly deep prompts by email</h3>
+          <p style="margin:0 0 16px;color:var(--muted);font-size:14px">Optional — one calm email when we ship fresh prompt packs &amp; guides. Zero spam, unsubscribe anytime.</p>
+          <form name="newsletter" method="POST" data-netlify="true" action="/free-pack/?joined=1">
+            <input type="hidden" name="form-name" value="newsletter" />
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <input type="email" name="email" placeholder="you@example.com" required style="flex:1;min-width:220px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper)" />
+              <button class="btn-primary" type="submit">Join Free List →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <aside>
+        <div class="info-card">
+          <h3>What’s inside</h3>
+          <ul class="meta-list">
+            <li><span>Prompts</span><strong>50 Full Briefs</strong></li>
+            <li><span>Format</span><strong>Clean Markdown (.md)</strong></li>
+            <li><span>Works with</span><strong>Notion / Obsidian / Cursor</strong></li>
+            <li><span>Price</span><strong>Free ($0)</strong></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>`,
+}));
+addUrl('/free-pack/', '0.9', 'monthly');
+
 // 12) Compact Search Indexes
 const compactIndex = prompts.map(p => ({
   s: p.slug,
@@ -1342,8 +1418,27 @@ ${sitemapUrls.map(u => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod}</la
 `;
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml, 'utf8');
 
-// 14) robots.txt
+// 14) robots.txt (explicitly welcomes traditional search + AI search/citation bots!)
 const robotsTxt = `User-agent: *
+Allow: /
+
+# AI Search & Citation Engines (ChatGPT, Claude, Perplexity, Google AI)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: ${cfg.baseUrl}/sitemap.xml
@@ -1357,21 +1452,68 @@ const adsTxt = pubId
   : `# Replace pub-0000000000000000 with your real Google AdSense Publisher ID and uncomment:\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n`;
 fs.writeFileSync(path.join(DIST, 'ads.txt'), adsTxt, 'utf8');
 
-// 16) llms.txt (AI search engine discovery — ChatGPT Search / Perplexity / Claude)
+// 16) llms.txt + llms-full.txt (AI Search / GEO optimization for ChatGPT, Perplexity, Claude)
 const llmsTxt = `# Promptsbook (${cfg.domain})
 
-> Free, curated library of ${grandTotal.toLocaleString()}+ AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.
+> Free, curated library of ${grandTotal.toLocaleString()}+ AI prompts (${deepCount.toLocaleString()}+ full-length structured briefs) for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora — plus free Prompt Builder and 0–100 Prompt Grader tools.
 
-## Main Sections
+## Key Pages & Free Tools
 - [Explore Curated Prompts](${cfg.baseUrl}/explore/): ${prompts.length} vetted, structured prompts with live placeholder customization.
-- [Open-Source Vault](${cfg.baseUrl}/vault/): ${vault.length.toLocaleString()}+ additional CC0-1.0 and MIT community prompts.
+- [Free AI Prompt Builder](${cfg.baseUrl}/builder/): Turn a rough idea into a full Role + Goal + Rules + Output prompt with shareable links.
+- [Free Prompt Quality Grader](${cfg.baseUrl}/grader/): Score any AI prompt 0–100 across 8 engineering criteria and auto-upgrade it.
+- [Free Top 50 Cheat Sheet](${cfg.baseUrl}/free-pack/): Downloadable offline Markdown prompt pack.
+- [Open-Source Vault](${cfg.baseUrl}/vault/): ${vault.length.toLocaleString()}+ additional searchable community prompts.
 - [Prompt Engineering Guides](${cfg.baseUrl}/guides/): ${guides.length} practical guides on prompting major AI models.
-- [Open-Source Credits](${cfg.baseUrl}/sources/): Attribution and licenses.
+
+## Comparisons & Starter Packs
+- [PromptBase Alternative](${cfg.baseUrl}/alternatives/promptbase/)
+- [FlowGPT Alternative](${cfg.baseUrl}/alternatives/flowgpt/)
+- [AIPRM Alternative](${cfg.baseUrl}/alternatives/aiprm/)
+- [For Students](${cfg.baseUrl}/for/students/) | [Developers](${cfg.baseUrl}/for/developers/) | [Marketers](${cfg.baseUrl}/for/marketers/) | [Creators](${cfg.baseUrl}/for/creators/) | [Founders](${cfg.baseUrl}/for/founders/)
 
 ## Categories
 ${categories.map(c => `- [${c.name}](${cfg.baseUrl}/category/${c.slug}/): ${c.description}`).join('\n')}
+
+## Full Index
+- [llms-full.txt](${cfg.baseUrl}/llms-full.txt): Extended reference of guides & flagship prompts.
 `;
 fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');
+
+const llmsFullTxt = llmsTxt + `\n\n## Flagship Guides\n` +
+  guides.map(g => `### ${g.title}\nURL: ${cfg.baseUrl}/guides/${g.slug}/\nSummary: ${g.description}\n`).join('\n') +
+  `\n\n## Top 40 Curated Prompts\n` +
+  prompts.filter(p => p.origin === 'original').slice(0, 40).map(p =>
+    `### ${p.title} (${p.model} · ${p.catName})\nURL: ${cfg.baseUrl}/prompt/${p.slug}/\n${p.desc}\n`
+  ).join('\n');
+fs.writeFileSync(path.join(DIST, 'llms-full.txt'), llmsFullTxt, 'utf8');
+
+// 16b) RSS 2.0 Feed (rss.xml) for syndication & discovery
+const rssItems = [
+  ...guides.map(g => ({
+    title: g.title,
+    link: `${cfg.baseUrl}/guides/${g.slug}/`,
+    desc: g.description,
+    date: new Date(g.datePublished || TODAY).toUTCString(),
+  })),
+  ...prompts.filter(p => p.origin === 'original').slice(0, 30).map(p => ({
+    title: `${p.title} — ${p.model} Prompt`,
+    link: `${cfg.baseUrl}/prompt/${p.slug}/`,
+    desc: p.desc,
+    date: new Date(p.datePublished || TODAY).toUTCString(),
+  })),
+];
+const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${esc(cfg.siteName)} — Free AI Prompt Library</title>
+  <link>${esc(cfg.baseUrl)}</link>
+  <description>${esc(cfg.description)}</description>
+  <language>en</language>
+  <atom:link href="${esc(cfg.baseUrl)}/rss.xml" rel="self" type="application/rss+xml"/>
+${rssItems.map(it => `  <item><title>${esc(it.title)}</title><link>${esc(it.link)}</link><guid>${esc(it.link)}</guid><pubDate>${it.date}</pubDate><description>${esc(it.desc)}</description></item>`).join('\n')}
+</channel>
+</rss>\n`;
+fs.writeFileSync(path.join(DIST, 'rss.xml'), rssXml, 'utf8');
 
 // 17) IndexNow key file
 if (cfg.analytics?.indexNowKey) {

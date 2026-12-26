@@ -185,5 +185,158 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "best-chatgpt-prompts-for-students",
+    "title": "Best ChatGPT Prompts for Students, Exams & Active Recall (2026)",
+    "seoTitle": "Best ChatGPT Prompts for Students & Exam Prep (Copy-Paste 2026)",
+    "description": "Use these tested, copy-ready ChatGPT prompts for diagnostic tutoring, hint-mode math practice, Anki flashcards, mock exams, and mistake-log analysis.",
+    "category": "Education",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "The best study prompts stop ChatGPT from handing over easy answers — they force retrieval, expose weak concepts, and build lasting exam recall.",
+    "sections": [
+      {
+        "heading": "Quick answer: the 4 study workflows that raise scores fastest",
+        "bullets": [
+          "<strong>Diagnostic Tutor:</strong> Force the AI to ask 3 quick quiz questions BEFORE explaining so it targets your actual weak spots.",
+          "<strong>Hint Mode (No Spoilers):</strong> Request one small hint at a time for math, physics, or coding problems.",
+          "<strong>Feynman Gap Check:</strong> Type what you remember from memory and ask the AI to flag only missing logic.",
+          "<strong>Mistake Log Analyzer:</strong> Sort wrong mock-test answers into concept gap, silly slip, or time pressure."
+        ]
+      },
+      {
+        "heading": "How to customize any study prompt",
+        "paragraphs": [
+          "Always include your exact exam syllabus, exam date, and current confidence level. Open Promptsbook's Student Starter Pack at /for/students/ to customize fillable brackets live before copying into ChatGPT or Gemini."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-claude-prompts-for-coding",
+    "title": "Best Claude Prompts for Coding, Code Review & Root-Cause Debugging",
+    "seoTitle": "Best Claude Prompts for Coding & Debugging (Senior Engineer Pack)",
+    "description": "Practical XML-structured Claude prompts for code reviews, root-cause debugging, unit tests, safe refactors, and architecture trade-offs.",
+    "category": "Coding",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Claude shines on complex engineering tasks when you separate context, file scope, do-not-touch rules, and verifiable done criteria.",
+    "sections": [
+      {
+        "heading": "Why XML tags improve coding accuracy",
+        "paragraphs": [
+          "Wrapping pasted code, error traces, constraints, and expected behavior inside clear tags (<context>, <task>, <constraints>, <verification>) prevents instructions from blurring together inside long prompts."
+        ]
+      },
+      {
+        "heading": "Top 4 engineering prompt patterns",
+        "bullets": [
+          "<strong>Severity-ranked code review:</strong> Ask for Critical / Major / Minor bugs, security risks, and minimal diffs only.",
+          "<strong>Root-cause debugger:</strong> List what you already ruled out so Claude skips dead ends immediately.",
+          "<strong>Safe legacy refactor:</strong> Add characterization tests before changing tangled functions.",
+          "<strong>Architecture trade-off table:</strong> Always state your real 12-month traffic scale so you avoid over-engineering."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-midjourney-prompts-logos-products",
+    "title": "Best Midjourney Prompts for Logos, Icons & Studio Product Photos",
+    "seoTitle": "Best Midjourney Prompts for Logos, App Icons & Product Photography",
+    "description": "Copy-ready Midjourney and DALL·E visual formulas for clean app icons, luxury product shots, packaging mockups, and minimalist branding.",
+    "category": "Image Generation",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Clean commercial imagery comes from restrained palettes, real materials, lens choice, and strict --no exclusions — never word soup.",
+    "sections": [
+      {
+        "heading": "Commercial product shot formula",
+        "paragraphs": [
+          "Anchor the product on one realistic material (warm travertine stone, brushed linen, dark slate), add soft directional window light, specify an 85mm macro lens, reserve clean negative space for headline copy, and finish with --no text, watermark, cluttered background."
+        ]
+      },
+      {
+        "heading": "App icon & logo clarity test",
+        "paragraphs": [
+          "Demand one bold geometric silhouette, generous outer padding, 2–3 core tones, and zero embedded letters. Always shrink the result to 48×48px to verify instant legibility before shipping."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-perplexity-prompts-deep-research",
+    "title": "Best Perplexity Prompts for Deep Research & Source Verification",
+    "seoTitle": "Best Perplexity Prompts for Research, Fact-Checking & Citations (2026)",
+    "description": "Structured research prompts for Perplexity and Gemini that verify viral claims, compare literature, steelman opposing views, and cite primary sources.",
+    "category": "Research",
+    "readTime": "5 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Search-grounded AI is a research superpower when you force it to separate verified data, interpretation, caveats, and missing evidence.",
+    "sections": [
+      {
+        "heading": "Reduce hallucinations in every research brief",
+        "bullets": [
+          "<strong>Specify Search vs Analyze vs Compare</strong> directly in the first sentence.",
+          "<strong>Demand primary sources</strong> with publication date and sample size.",
+          "<strong>Add a steelman rule:</strong> Hear the strongest counterargument before trusting any thesis.",
+          "<strong>Label uncertainty:</strong> Instruct the model to mark unverified claims as [uncertain]."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-ai-prompts-for-digital-marketing",
+    "title": "Best AI Prompts for Digital Marketing, SEO & Landing Pages",
+    "seoTitle": "Best AI Marketing Prompts for SEO, Ads & Copywriting (2026)",
+    "description": "High-converting marketing prompts for landing page teardowns, SEO topical clusters, Meta/Google ads, email sequences, and positioning.",
+    "category": "Marketing",
+    "readTime": "7 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Generic marketing prompts write generic ads. Feed real customer phrasing, objections, and proof points to unlock sharp conversion copy.",
+    "sections": [
+      {
+        "heading": "Start with Voice-of-Customer input",
+        "paragraphs": [
+          "Paste 10–20 real customer reviews, support questions, or Reddit comments before asking AI for headlines or ad copy. Real buyer phrases consistently outperform invented taglines."
+        ]
+      },
+      {
+        "heading": "Core marketing workflows worth bookmarking",
+        "bullets": [
+          "<strong>5-second landing page audit:</strong> Diagnose clarity killers above the fold.",
+          "<strong>SEO topical cluster map:</strong> Build pillar + long-tail pages with clean internal links.",
+          "<strong>Character-locked Google Search Ads:</strong> Enforce <=30 char headlines and <=90 char descriptions.",
+          "<strong>5-part welcome email sequence:</strong> Deliver quick wins before making any offer."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-ai-prompts-for-resumes-interviews",
+    "title": "Best AI Prompts for Resumes, Cover Letters & Job Interviews",
+    "seoTitle": "Best AI Prompts for Resumes, ATS Bullets & Interviews (2026)",
+    "description": "Stand out honestly with structured AI prompts for ATS-friendly resume bullets, STAR interview stories, live mock interviews, and salary negotiation.",
+    "category": "Career",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-26",
+    "excerpt": "Recruiters spot robotic buzzwords instantly. These prompts force concrete metrics, natural spoken answers, and calm negotiation scripts.",
+    "sections": [
+      {
+        "heading": "Golden rule for career prompts",
+        "paragraphs": [
+          "Never allow AI to invent achievements or fake percentages. Use [insert metric] placeholders so every single resume bullet stays 100% truthful and defensible in live interviews."
+        ]
+      },
+      {
+        "heading": "Interview prep sequence",
+        "bullets": [
+          "<strong>ATS Bullet Upgrader:</strong> Action + Context + Measurable Impact in <= 2 lines.",
+          "<strong>STAR Coach:</strong> Tighten messy stories into crisp 90-second (~180 word) spoken answers.",
+          "<strong>One-at-a-time Mock Interviewer:</strong> Answer aloud before viewing feedback.",
+          "<strong>Calm Salary Script:</strong> Anchor on role scope and market value, never personal expenses."
+        ]
+      }
+    ]
   }
 ]

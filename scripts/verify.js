@@ -15,10 +15,12 @@ function mustExist(rel) {
   if (!fs.existsSync(path.join(DIST, rel))) fail(`Missing required file: ${rel}`);
 }
 
-['index.html', 'explore/index.html', 'vault/index.html', 'guides/index.html', 'about/index.html',
+['index.html', 'explore/index.html', 'vault/index.html', 'builder/index.html', 'grader/index.html',
+ 'free-pack/index.html', 'downloads/promptsbook-top-50-prompts.md', 'guides/index.html', 'about/index.html',
  'contact/index.html', 'privacy-policy/index.html', 'terms/index.html', 'editorial-policy/index.html',
  'sources/index.html', 'submit/index.html', '404.html', 'sitemap.xml', 'robots.txt', 'ads.txt',
- 'llms.txt', 'prompts-index.json', 'vault-index.json', 'assets/styles.css', 'assets/app.js'].forEach(mustExist);
+ 'llms.txt', 'llms-full.txt', 'rss.xml', 'prompts-index.json', 'vault-index.json',
+ 'assets/styles.css', 'assets/app.js', 'assets/tools.js'].forEach(mustExist);
 
 const htmlFiles = [];
 function walk(dir) {
@@ -49,6 +51,16 @@ for (const f of htmlFiles) {
   }
   if (!html.includes('<meta name="description"')) fail(`No meta description in ${rel}`);
   if (!html.includes('<link rel="canonical"')) fail(`No canonical link in ${rel}`);
+
+  // Single <h1> audit (claude-seo & AI-citation best practice: 2.8x citation lift!)
+  const h1Count = (html.match(/<h1[\s>]/gi) || []).length;
+  if (h1Count !== 1) fail(`Expected exactly 1 <h1> in ${rel}, found ${h1Count}`);
+
+  // Valid JSON-LD schema audit
+  for (const sm of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { JSON.parse(sm[1]); }
+    catch (e) { fail(`Invalid JSON-LD in ${rel}: ${e.message}`); }
+  }
 
   // Check internal absolute hrefs
   const hrefRe = /href="(\/[^"#?]*)/g;
