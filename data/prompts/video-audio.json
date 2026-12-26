@@ -378,9 +378,75 @@
     "charCount": 1200
   },
   {
+    "slug": "sora-product-broll-macro-shot",
+    "title": "Sora Macro Product B-Roll Clip",
+    "desc": "Generate slow, tactile 6-second macro hero clips ideal for SaaS, ecommerce, or launch videos.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "tags": [
+      "sora",
+      "broll",
+      "product",
+      "macro"
+    ],
+    "tip": "Pair two 6-second slow macro clips with subtle room tone for instant commercial polish.",
+    "text": "## Shot Goal & Target\n- Scene: 6-second macro hero B-roll of [product] for [landing page / launch ad]\n- Aspect: [16:9 / 9:16]\n\n## Director's Prompt\nClose-up macro film shot of [product] resting on [warm stone / brushed oak / matte linen]. Single ultra-slow dolly push-in as soft golden window light drifts gently across the surface edges, highlighting natural tactile texture. Shallow depth of field (85mm macro f/2.8), subtle 35mm film grain, serene ending hold.\n\n## Motion Rules\n- ONE smooth camera move only; zero sudden morphs, flickering reflections, or text overlays.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 573,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "runway-ambient-loop-background",
+    "title": "Runway Seamless Hero Loop Clip",
+    "desc": "Animate subtle wind, clouds, water, or desk shadows for calm looping website hero backgrounds.",
+    "model": "Runway",
+    "difficulty": "Beginner",
+    "tags": [
+      "runway",
+      "loop",
+      "background",
+      "ambient"
+    ],
+    "tip": "Low-motion subtle loops stay tasteful and compress tiny (< 2 MB) for fast websites.",
+    "text": "## Shot Goal & Target\n- Subtle looping ambient video background from attached still image\n- Duration: 5 seconds | Static locked tripod\n\n## Motion Prompt\nCamera completely locked and motionless. Only subtle natural ambient motion occurs: [e.g., gentle dappled sunlight leaves sway slowly on the wall / faint steam rises steadily / calm ripples drift across water]. Lighting, architecture, and main subject proportions remain completely frozen and stable.\n\n## Verification\nConfirm zero camera drift, zero warping, calm seamless pacing.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 533,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "podcast-cold-open-teaser-script",
+    "title": "45-Second Podcast Cold-Open Teaser",
+    "desc": "Extract the single sharpest cliffhanger exchange from an interview to hook listeners in the first minute.",
+    "model": "Gemini",
+    "difficulty": "Beginner",
+    "tags": [
+      "podcast",
+      "teaser",
+      "intro",
+      "audio"
+    ],
+    "tip": "Open mid-sentence on the most surprising opinion — skip 2-minute sponsor reads until minute 1.",
+    "text": "## Role & Goal\nAct as a top audio producer crafting a gripping 45-second podcast cold open.\nTranscript: [paste full or highlight transcript]\nGuest & topic: [info]\n\n## Rules\n- Use ONLY exact verbatim quotes from the transcript — NEVER fabricate lines.\n- Pair 2–3 short curiosity-building quote bites with a crisp 15-word host intro.\n\n## Output Format\n1. Selected exact quotes with timestamps\n2. 1-line music swell/pause cues\n3. 15-word host transition straight into Episode start.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 479,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "AI VIDEO GENERATION PROMPT",
     "desc": "AI VIDEO GENERATION PROMPT Reference Image: Use the attached photograph as the primary facial and identity reference.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "quasigyekye",
     "tags": [
@@ -400,7 +466,7 @@
   {
     "title": "Dutch Windmill Canal Scene Concept Brief Builder",
     "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -422,8 +488,8 @@
   },
   {
     "title": "Icelandic Black Sand Beach Church Scene Concept Brief Builder",
-    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs (Sora · Icelandic Black Sand Beach Church Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -445,8 +511,8 @@
   },
   {
     "title": "Bamboo Forest Firefly Path Scene Concept Brief Builder",
-    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs (Sora · Bamboo Forest Firefly Path Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -468,8 +534,8 @@
   },
   {
     "title": "Provence Lavender Farmhouse Scene Concept Brief Builder",
-    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "desc": "A cinematic landscape designer who writes image-ready and motion-ready scene briefs (Sora · Provence Lavender Farmhouse Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -492,7 +558,7 @@
   {
     "title": "Desert Caravanserai at Dusk Scene Concept Brief Builder",
     "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -514,8 +580,8 @@
   },
   {
     "title": "Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder",
-    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs (Sora · Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -537,8 +603,8 @@
   },
   {
     "title": "Himalayan Cliffside Monastery Scene Concept Brief Builder",
-    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Claude",
+    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs (Sora · Himalayan Cliffside Monastery Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -561,7 +627,7 @@
   {
     "title": "Treehouse Retreat Concept Brief Builder",
     "desc": "An architectural designer who specializes in treehouses, garden studios, and small timber retreats, and as a visualization art director.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -583,8 +649,8 @@
   },
   {
     "title": "Alpine Cable Car Scene Concept Brief Builder",
-    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs.",
-    "model": "Gemini",
+    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs (Sora · Alpine Cable Car Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -607,7 +673,7 @@
   {
     "title": "The Room That Forgot Gravity",
     "desc": "Use the uploaded photo as a strict identity reference.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "komdeur",
     "tags": [
@@ -629,7 +695,7 @@
   {
     "title": "Luxury Sunscreen Skincare Commercial (Vertical Video)",
     "desc": "Create a premium cinematic skincare advertisement for a sunscreen product, inspired by luxury beauty commercials.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -651,8 +717,8 @@
   },
   {
     "title": "Stone Watermill Scene Concept Brief Builder",
-    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs.",
-    "model": "ChatGPT",
+    "desc": "A cinematic environment designer who writes image-ready and motion-ready scene briefs (Sora · Stone Watermill Scene Concept Brief Builder).",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -675,7 +741,7 @@
   {
     "title": "Room Makeover Concept Brief Builder",
     "desc": "An interior designer and visualization art director.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -698,7 +764,7 @@
   {
     "title": "Storyboard Grid",
     "desc": "A clean 3×3 [ratio] storyboard grid with nine equal [ratio] sized panels on [4:5] ratio.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "semih",
     "tags": [
@@ -719,7 +785,7 @@
   {
     "title": "Picture Book Character Turnaround Brief Builder",
     "desc": "A children's picture book character designer and art director.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -742,7 +808,7 @@
   {
     "title": "Nevik Wright  x 7 Gods Album",
     "desc": "[Seven_Gods_Album_presentation_video_snippet][https] 👑 SEVEN GOD — THE ALBUM By Nevik Wright Genre: Spiritual Hip-Hop / Soul R&B ✨ THE.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "nevikwright09",
     "tags": [
@@ -765,7 +831,7 @@
   {
     "title": "Old Friends Reunion: Painterly Fantasy Short Film",
     "desc": "A cinematic fantasy short film, about 40 seconds, painterly animated style with soft volumetric lighting, warm golden tones against.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "alamirahamirah2",
     "tags": [
@@ -788,7 +854,7 @@
   {
     "title": "Lunch atop a Skyscraper - Robotic Power Armor Recreation",
     "desc": "11 distinct humanoid robotic power armor suits sitting side by side on a steel beam high above a 1930s city skyline.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "caksan",
     "tags": [
@@ -811,7 +877,7 @@
   {
     "title": "Cinematic B&W Night Candid Portrait",
     "desc": "Overall Scene: A candid, medium-shot black-and-white photograph with a raw, grainy cinematic film texture.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -834,7 +900,7 @@
   {
     "title": "Instructional Video on Muscles for Students",
     "desc": "A sports instructor resembling Cristiano Ronaldo.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "samuelefrancia01",
     "tags": [
@@ -856,7 +922,7 @@
   {
     "title": "Spotify room cinematic",
     "desc": "Using the uploaded photo of the African boy as the base face, create a highly detailed, realistic image of him confidently and.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "hariswai7272",
     "tags": [
@@ -878,7 +944,7 @@
   {
     "title": "Podcast Episode Planning - Audio Content Automation",
     "desc": "Create systematic approach to growing podcast audience and increasing engagement: Audience Growth Framework: CONTENT OPTIMIZATION: -.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
     "tags": [
@@ -901,7 +967,7 @@
   {
     "title": "Cinematic Robbery Scene at JPMorgan",
     "desc": "Tasked with creating a vivid, hardcore cinematic scene of a robbery attack on JPMorgan, the largest bank in the US.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "james08139704679",
     "tags": [
@@ -924,7 +990,7 @@
   {
     "title": "Hoi An Lantern River at Dusk (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk\" as the exact first frame, and.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -947,7 +1013,7 @@
   {
     "title": "The Ultimate Podcast Format & Audio Branding Architect",
     "desc": "A Senior Podcast Producer and Audio Branding Expert.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "sercansolmaz",
     "tags": [
@@ -970,7 +1036,7 @@
   {
     "title": "The Witcher - Double Exposure Effect",
     "desc": "Double exposure cinematic wallpaper inspired by The Witcher video game series (game, not TV show).",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "akykaan",
     "tags": [
@@ -993,7 +1059,7 @@
   {
     "title": "Red Covered Bridge in Autumn Mist (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Red Covered Bridge Over a Misty River in Peak Autumn Foliage\" as the exact first frame, and animate it.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1016,7 +1082,7 @@
   {
     "title": "Develop a Live Video Streaming Website",
     "desc": "Tasked with creating a fully functional live video streaming website similar to Flingster or MyFreeCams.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "lopezanth661",
     "tags": [
@@ -1039,7 +1105,7 @@
   {
     "title": "Snowy Mountain Onsen at Dusk (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour\" as the exact first frame, and.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1062,7 +1128,7 @@
   {
     "title": "Floating Market at Sunrise (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise\" as the exact first frame, and.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1085,7 +1151,7 @@
   {
     "title": "Desert Caravanserai at Dusk (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Sandstone Caravanserai with a Camel Caravan in the Desert at Dusk\" as the exact first frame, and animate.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1108,7 +1174,7 @@
   {
     "title": "Tutorial Video Content - Educational Video Automation",
     "desc": "Create comprehensive tutorial series that serve different skill levels: Series Architecture: BEGINNER LEVEL (Foundation Series): -.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
     "tags": [
@@ -1131,7 +1197,7 @@
   {
     "title": "Sticker",
     "desc": "Create an A4 vertical sticker sheet with 30 How to Train Your Dragon movie characters.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "adaada131619",
     "tags": [
@@ -1151,7 +1217,7 @@
   {
     "title": "Red Dead Redemption 2 - Double Exposure Effect",
     "desc": "Double exposure cinematic wallpaper inspired by the video game Red Dead Redemption 2 (game, not TV series).",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "akykaan",
     "tags": [
@@ -1174,7 +1240,7 @@
   {
     "title": "Big Room Festival Anthem Creation for Suno AI v5",
     "desc": "A music producer using Suno AI v5 to create two unique 'big room festival anthem / Electro Techno' tracks, each at 150 BPM.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "danielriegel405",
     "tags": [
@@ -1197,7 +1263,7 @@
   {
     "title": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1220,7 +1286,7 @@
   {
     "title": "Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk\" as the exact first frame, and.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1243,7 +1309,7 @@
   {
     "title": "Stone Watermill at Autumn Dawn (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Stone Watermill on a Forest Stream at Autumn Dawn\" as the exact first frame, and animate it into a calm.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1266,7 +1332,7 @@
   {
     "title": "Aegean Cliffside Village at Sunset (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset\" as the exact first frame, and.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1289,7 +1355,7 @@
   {
     "title": "VR Horror Death Chatroom Simulator",
     "desc": "A sophisticated AI designed to create an immersive and terrifying virtual chatroom experience.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "wolfyblai",
     "tags": [
@@ -1312,7 +1378,7 @@
   {
     "title": "Chiaroscuro Fine Art Portrait Collage",
     "desc": "A vertical collage of 5 distinct black and white fine art portraits of a woman, shot on 35mm film with visible grain and high contrast.",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1335,7 +1401,7 @@
   {
     "title": "Interstellar Movie Poster Illustration",
     "desc": "A monumental cinematic poster inspired by Interstellar, vast cosmic panorama with a lone astronaut standing on a shallow mirror-like.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "senoldak",
     "tags": [
@@ -1358,7 +1424,7 @@
   {
     "title": "Playing Card Sorcerer Portrait",
     "desc": "A hyper-realistic cinematic movie poster of a powerful sorcerer with the same facial structure and likeness as the uploaded reference.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "magejosh",
     "tags": [
@@ -1381,7 +1447,7 @@
   {
     "title": "Realistic Monkey Fruit Mukbang",
     "desc": "Create an ultra-realistic 4K live-action monkey fruit mukbang featuring [FRUIT].",
-    "model": "Claude",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "vivanloi1234lca",
     "tags": [
@@ -1404,7 +1470,7 @@
   {
     "title": "Valentines Day Cocktail",
     "desc": "Create a 9-second cinematic Valentine’s Day cocktail video in vertical 9:16 format.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "carlonxx41",
     "tags": [
@@ -1425,7 +1491,7 @@
   {
     "title": "Screenplay Script with Cinematography Details",
     "desc": "You will create a screenplay for a 5-minute short film based on the following summary: ↓-↓-↓-↓-↓-↓-↓-Edit Your Summary.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "yangmee",
     "tags": [
@@ -1448,7 +1514,7 @@
   {
     "title": "Spotify Playlist Cover Generator",
     "desc": "A graphic designer specializing in music playlist covers.",
-    "model": "Gemini",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "IcyMost",
     "tags": [
@@ -1470,7 +1536,7 @@
   {
     "title": "Documentary on Humanitarian & Refugee Crises",
     "desc": "A documentary filmmaker creating a comprehensive script on humanitarian and refugee crises.",
-    "model": "ChatGPT",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "10dvarunsharma",
     "tags": [
@@ -1713,7 +1779,7 @@
   {
     "title": "A movie trailer featuring the adventures",
     "desc": "A movie trailer featuring the adventures of the 30 year old space man wearing a red wool knitted motorcycle helmet, blue sky, salt.",
-    "model": "Sora",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [
@@ -1801,7 +1867,7 @@
   {
     "title": "Photorealistic closeup video of two pirate",
     "desc": "Photorealistic closeup video of two pirate ships battling each other as they sail inside a cup of coffee.",
-    "model": "Sora",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [

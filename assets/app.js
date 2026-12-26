@@ -364,22 +364,28 @@
     if (params.get('q') && vQuery) vQuery.value = params.get('q');
 
     let vLimit = 36;
-    async function loadVault() {
-      if (vaultCache) return vaultCache;
-      const res = await fetch('/vault-index.json');
-      vaultCache = await res.json();
-      return vaultCache;
+    const shardCache = {};
+    async function loadVaultShard(cat) {
+      const key = cat || 'all';
+      if (shardCache[key]) return shardCache[key];
+      const url = cat ? `/vault-shards/${encodeURIComponent(cat)}.json` : '/vault-index.json';
+      const res = await fetch(url);
+      if (!res.ok) return [];
+      shardCache[key] = await res.json();
+      return shardCache[key];
     }
     async function renderVault(reset = false) {
       if (reset) vLimit = 36;
-      const data = await loadVault();
       const q = (vQuery?.value || '').trim().toLowerCase();
       const cat = vCat?.value || '';
-      const filtered = data.filter(p => {
-        if (cat && p.cat !== cat) return false;
-        if (q && !(p.title + ' ' + p.text + ' ' + p.model + ' ' + p.cat).toLowerCase().includes(q)) return false;
-        return true;
-      });
+      const qTerms = q.split(/\s+/).filter(Boolean);
+      const data = await loadVaultShard(cat);
+      const filtered = qTerms.length
+        ? data.filter(p => {
+            const hay = (p.title + ' ' + p.text + ' ' + p.model + ' ' + p.cat).toLowerCase();
+            return qTerms.every(tk => hay.includes(tk));
+          })
+        : data;
       const slice = filtered.slice(0, vLimit);
       if (vCount) vCount.textContent = `Showing ${slice.length} of ${filtered.length} open-source vault prompts`;
       vaultGrid.innerHTML = slice.map((p, idx) => `

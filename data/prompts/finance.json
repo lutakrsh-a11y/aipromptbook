@@ -378,6 +378,72 @@
     "charCount": 1345
   },
   {
+    "slug": "tax-season-prep-checklist-solo",
+    "title": "Solo Creator Tax Prep Organizer",
+    "desc": "List the exact income logs, receipts, platform forms, and questions to bring to a qualified accountant.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "tags": [
+      "taxes",
+      "freelancing",
+      "bookkeeping",
+      "planning"
+    ],
+    "tip": "Always confirm filing rules and deductions with a licensed CA/CPA in your country.",
+    "text": "<role_and_goal>\nAct as an organized bookkeeping assistant preparing a pre-meeting folder (educational organizer only — NOT tax or legal advice).\nCountry: [e.g., India / USA / UK / Canada]\nBusiness type: [solo creator / freelancer / AdSense publisher]\n</role_and_goal>\n\n<inputs>\nIncome sources: [e.g., AdSense, freelance invoices, affiliates, Stripe]\nExpense types: [domains, hosting, laptops, software, internet]\n</inputs>\n\n<output_format>\n1. Document checklist to gather before meeting a CA/CPA\n2. Clean CSV column headers for income/expense tracking\n3. 5 smart questions to ask your qualified tax professional.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 629,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "creator-adsense-rpm-model",
+    "title": "Website Traffic & Revenue Scenario Model",
+    "desc": "Model illustrative monthly revenue across AdSense RPM, affiliate clicks, and sponsors at different traffic levels.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "adsense",
+      "rpm",
+      "monetization",
+      "planning"
+    ],
+    "tip": "Educational scenario modeling only — real RPM shifts heavily by GEO (US/UK vs global) and niche.",
+    "text": "## Role & Goal\nBuild a realistic illustrative revenue scenario table for an informational website (educational math only — NOT guaranteed earnings or financial advice).\n\n## Inputs\nCurrent or target monthly pageviews: [e.g., 5k / 25k / 100k]\nPrimary visitor GEO mix: [e.g., 50% US/UK/CA/AU, 50% Global]\nMonetization mix: [AdSense / Affiliates / Sponsors / Digital Packs]\n\n## Rules\n- Show **Conservative / Base / Optimistic** assumptions transparently.\n- Double-check all arithmetic explicitly.\n\n## Output Format\nClean Markdown scenario table + top 2 highest-leverage metrics (RPM vs traffic GEO vs CTR).",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 602,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "saas-build-vs-buy-roi",
+    "title": "Software Build vs Buy Cost Check",
+    "desc": "Compare paying a SaaS subscription vs maintaining a custom script over 12–24 months honestly.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "roi",
+      "saas",
+      "costs",
+      "business"
+    ],
+    "tip": "People forget maintenance hours — price your own time realistically before self-building everything.",
+    "text": "<role_and_goal>\nAct as a pragmatic CFO/CTO advisor running a Build vs Buy comparison (educational analysis).\n</role_and_goal>\n\n<inputs>\nTool / problem: [describe]\nSaaS price: [$/mo + seats]\nEstimated hours to build + monthly maintenance hours: [hours]\nValue of your hour: [$/hr]\n</inputs>\n\n<output_format>\n1. 12-month & 24-month Total Cost table (hidden maintenance included)\n2. Risk & lock-in trade-offs\n3. Clear Buy vs Build vs Hybrid recommendation.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 469,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "AI-Powered DTC Amazon & Retail Marketplace Analytics",
     "desc": "Runs a full-stack marketplace analytics intelligence engine for DTC brands selling across Amazon, Walmart, Target Plus, and other.",
     "model": "ChatGPT",

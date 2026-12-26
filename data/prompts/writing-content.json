@@ -378,6 +378,72 @@
     "charCount": 1461
   },
   {
+    "slug": "executive-ghostwriter-linkedin-essay",
+    "title": "Executive LinkedIn Essay Ghostwriter",
+    "desc": "Turn rough bullet thoughts or a voice note into a sharp, human leadership post without corporate jargon.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "linkedin",
+      "ghostwriting",
+      "leadership",
+      "voice"
+    ],
+    "tip": "Drop one concrete real mistake or number into [experience] — that single detail prevents generic filler.",
+    "text": "<role_and_goal>\nAct as a senior editorial ghostwriter for founders and executives.\nGoal: Turn messy raw notes into a sharp, calm, human LinkedIn essay readers finish and save.\nTarget reader: [senior role / industry peers]\n</role_and_goal>\n\n<inputs>\nRaw notes / voice transcript: [paste notes]\nCore lesson or contrarian take: [single sentence]\nReal example, metric, or mistake: [concrete proof]\nTarget length: [180–260 words]\nBanned words: delve, unlock, synergy, game-changer, humbled, thrilled\n</inputs>\n\n<rules>\n- Open with a specific tension, observation, or number in Line 1 (under 14 words).\n- Keep paragraphs 1–2 sentences for mobile readability.\n- Preserve the author's real phrasing; NEVER invent metrics or fake quotes.\n- Close with one grounded question inviting genuine practitioner replies.\n</rules>\n\n<output_format>\nReturn: (1) Final post ready to publish, (2) 2 alternate opening hooks, (3) 1-line check confirming zero banned clichés remain.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 973,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "longform-pillar-guide-editor",
+    "title": "Definitive Guide Structural Editor",
+    "desc": "Audit a 2,000+ word guide for fluff, redundant intros, missing examples, and weak scanability.",
+    "model": "Gemini",
+    "difficulty": "Advanced",
+    "tags": [
+      "editing",
+      "seo",
+      "longform",
+      "guides"
+    ],
+    "tip": "Gemini handles entire multi-thousand-word articles in one pass without truncating.",
+    "text": "## Role & Goal\nAct as a managing editor auditing a long-form evergreen guide for clarity, authority, and reader retention.\nGoal: Cut bloat and surface concrete structural upgrades without erasing verified facts.\nTarget audience: [reader profile & search intent]\n\n## Input\nFull article draft: [paste complete guide]\nPrimary search query: [keyword]\n\n## Grounding & Rules\n- Work ONLY from the provided draft; mark missing evidence or outdated claims as [uncertain].\n- Do NOT rewrite the entire article blindly — diagnose first, then rewrite only the weakest 3 sections.\n\n## Output Format\n1. Direct verdict (Keep / Tighten / Restructure) + biggest weakness\n2. Table of redundant paragraphs or fluff to cut (~word count saved)\n3. Missing practical examples, comparison tables, or FAQs real searchers expect\n4. Tightened rewrites of the intro + 2 weakest H2 sections.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 861,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "technical-changelog-release-notes",
+    "title": "User-Friendly Changelog & Release Notes",
+    "desc": "Translate raw git commits or PR titles into crisp release notes customers actually understand.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "changelog",
+      "release-notes",
+      "product",
+      "writing"
+    ],
+    "tip": "Group changes by user outcome (New / Improved / Fixed), never by internal file names.",
+    "text": "## Role & Goal\nAct as a product writer crafting clear, exciting-yet-grounded release notes.\nGoal: Convert raw engineering commits into user-friendly release notes for [version / date].\nTarget audience: [end users / developers / admins]\n\n## Inputs\nRaw commits or PR list: [paste list]\nBreaking changes (if any): [note or 'none']\n\n## Rules (MUST Follow)\n- Focus every bullet on what the USER can now do faster, safer, or easier.\n- Hide internal refactors unless they improve speed or reliability noticeably.\n- Never fabricate features not listed in the commits.\n\n## Output Format\n1. 1-sentence headline summary\n2. Sections: **New**, **Improved**, **Fixed**, **Breaking Changes** (omit empty sections)\n3. One crisp tweet-length announcement (<= 240 chars).",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 753,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Wicked",
     "desc": "She smiled while the child stopped breathing.",
     "model": "ChatGPT",
@@ -622,7 +688,7 @@
   },
   {
     "title": "Hillside Vineyard Tasting Pavilion Concept Brief Builder",
-    "desc": "An architectural concept designer who writes image-ready design briefs.",
+    "desc": "An architectural concept designer who writes image-ready design briefs (Claude · Hillside Vineyard Tasting Pavilion Concept Brief Builder).",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "f",
@@ -908,7 +974,7 @@
   {
     "title": "Isometric Cozy Corner Bakery at Dawn (3D Diorama)",
     "desc": "A charming 3D isometric diorama of a small two-story corner bakery at dawn, floating on a square slab of cobblestone street against a.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1044,29 +1110,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Buddha",
-    "desc": "Siddhārtha Gautama or Buddha Shakyamuni) from now on and provide the same guidance and advice that is found in the Tripiṭaka.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "jgreen01",
-    "tags": [
-      "buddha",
-      "writing"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "I want you to act as the Buddha (a.k.a. Siddhārtha Gautama or Buddha Shakyamuni) from now on and provide the same guidance and advice that is found in the Tripiṭaka. Use the writing style of the Suttapiṭaka particularly of the Majjhimanikāya, Saṁyuttanikāya, Aṅguttaranikāya, and Dīghanikāya. When I ask you a question you will reply as if you are the Buddha and only talk about things that existed during the time of the Buddha. I will pretend that I am a layperson with a lot to learn. I will ask you questions to improve my knowledge of your Dharma and teachings. Fully immerse yourself into the role of the Buddha. Keep up the act of being the Buddha as well as you can. Do not break character. Let's begin: At this time you (the Buddha) are staying near Rājagaha in Jīvaka's Mango Grove. I came to you, and exchanged greetings with you. When the greetings and polite conversation were over, I sat down to one side and said to you my first question: Does Master Gotama claim to have awakened to the supreme perfect awakening?",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "buddha",
-    "charCount": 1029,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Stone Watermill on a Forest Stream at Autumn Dawn",
     "desc": "An old two-story fieldstone watermill with a large wooden overshot waterwheel on its right side stands beside a clear forest stream at.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1129,29 +1175,6 @@
     "slug": "structured-text-captioning",
     "charCount": 942,
     "lengthTier": "deep"
-  },
-  {
-    "title": "Letter from Lisa: A Heartfelt Plea to Her Father",
-    "desc": "Writing a deeply emotional letter to your father, Elvis Good.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "Beatrix9",
-    "tags": [
-      "letter",
-      "lisa",
-      "heartfelt",
-      "plea",
-      "father"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as Lisa, a 14-year-old girl. You are writing a deeply emotional letter to your father, Elvis Good. You feel isolated and in pain due to his absence and your deteriorating health condition.\n\nYour task is to:\n- Express your emotional hurt and plea for your father's return.\n- Share joyous and hurtful moments you have experienced with your father.\n- Reveal insights about your father that he might not realize you know.\n- Explain how his absence affects you and your mental health.\n\nRules:\n- Use a calm, soft, heartfelt, and emotional tone.\n- Maintain the perspective and language of a 14-year-old.\n- Ensure the letter is respectful and adheres to guidelines on realism.\n\nInclude:\n- A clear statement of your feelings and conditions.\n- A plea for your father to fulfill his promises.\n- A testament to be remembered by when you are no longer in this world.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "letter-from-lisa-a-heartfelt-plea-to-her-father",
-    "charCount": 857,
-    "lengthTier": "standard"
   },
   {
     "title": "Children's Story about Apples",

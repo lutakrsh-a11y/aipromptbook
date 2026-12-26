@@ -378,6 +378,72 @@
     "charCount": 1399
   },
   {
+    "slug": "product-hunt-launch-day-kit",
+    "title": "Product Hunt Launch Day Copy Kit",
+    "desc": "Write a crisp tagline, maker comment, slide captions, and authentic reply templates for Product Hunt.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "product-hunt",
+      "launch",
+      "indie-hacker",
+      "marketing"
+    ],
+    "tip": "Stay honest and specific in the Maker Comment — explain the exact itch you scratched and what is free.",
+    "text": "<role_and_goal>\nAct as a launch strategist who has guided clean, authentic Product Hunt launches.\nGoal: Produce a complete, zero-hype launch copy kit for [product name].\nTarget audience: [makers, devs, creators, buyers]\n</role_and_goal>\n\n<inputs>\nProduct & URL: [name + URL]\nProblem solved: [specific frustration]\nUnique differentiator: [why try this over incumbents]\nPricing: [free / freemium / price]\n</inputs>\n\n<rules>\n- Tagline STRICTLY <= 60 characters; short description <= 260 characters.\n- Ban words: revolutionary, game-changing, ultimate, best-ever, disrupt.\n- Never ask people directly to \"upvote\". Ask for honest feedback instead.\n</rules>\n\n<output_format>\n1. 5 Tagline options (with exact char counts)\n2. Short description (with exact char count)\n3. Maker's First Comment (180–240 words)\n4. 6 Gallery screenshot headline captions\n5. 3 calm replies to skeptical feedback.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 900,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "x-viral-data-thread-writer",
+    "title": "Data-Backed X / Twitter Thread Builder",
+    "desc": "Turn one original stat, audit, or chart into a bookmark-heavy 8-post thread people share naturally.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "twitter",
+      "x",
+      "threads",
+      "data"
+    ],
+    "tip": "One surprising, verifiable number in Tweet 1 outperforms 10 hyped adjectives every time.",
+    "text": "<role_and_goal>\nAct as an editor turning original data into a high-save X/Twitter thread.\nGoal: Write an 8-post thread anchored around one surprising real finding.\n</role_and_goal>\n\n<inputs>\nCore finding / stat: [exact stat + sample size]\nMethodology: [how it was measured]\nActionable takeaway: [what readers should change today]\nLink to full study/tool (final tweet only): [URL]\n</inputs>\n\n<rules>\n- Post 1 MUST fit under 250 characters and state the real stat plainly.\n- Every post carries ONE clear idea (no filler 'let's dive in 🧵').\n- Zero invented stats; mark caveats clearly.\n- Keep the link solely in the final post so reach stays healthy.\n</rules>\n\n<output_format>\nNumbered posts 1/8 to 8/8 with visual/chart placement notes.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 752,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "pinterest-cheat-sheet-pin-writer",
+    "title": "Pinterest Educational Pin Designer Brief",
+    "desc": "Plan high-save 2:3 vertical infographics that drive steady evergreen referral clicks from Pinterest.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "pinterest",
+      "infographic",
+      "traffic",
+      "visual"
+    ],
+    "tip": "Pinterest works like a visual search engine — put the exact keyword cleanly inside the pin title & top banner.",
+    "text": "## Role & Goal\nAct as a Pinterest SEO & visual-content strategist.\nGoal: Plan 5 save-worthy vertical 2:3 cheat-sheet pins linking to [destination URL/topic].\nTarget searcher: [audience]\n\n## Rules\n- Keep on-pin headline <= 8 bold readable words.\n- Include exact search keyword naturally in Pin Title & Description (no keyword stuffing).\n- Focus on checklist, comparison, or step-by-step formats people bookmark for later.\n\n## Output Format\nTable of 5 pins with: Pin Headline | Visual Layout (5–7 compact items) | Pin Title (<= 100 chars) | SEO Description (<= 300 chars) | Target Board Name.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 590,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "AI-Powered DTC Social Commerce Content Strategy & Creator",
     "desc": "Designs a full social commerce content engine for D2C and e-commerce brands — from product discovery content architecture and creator.",
     "model": "Claude",
@@ -837,7 +903,7 @@
   {
     "title": "Salon Ebdaa",
     "desc": "Create a premium cinematic commercial advertisement for a luxury men's barbershop, designed specifically for Snapchat vertical video ads.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "rassamarts",
     "tags": [
@@ -858,7 +924,7 @@
   {
     "title": "Ultra-Realistic Ankara Apartment Night Scene",
     "desc": "Ultra-realistic amateur night photo, vertical phone snapshot from inside a small Ankara apartment, looking toward a window and catching.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -881,7 +947,7 @@
   {
     "title": "Ultra-Realistic Night Scene in a Turkish Kitchen",
     "desc": "Ultra-realistic, lightly comedic night scene in a small old-fashioned Turkish kitchen, vertical framing.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -922,29 +988,6 @@
     "license": "CC0-1.0",
     "slug": "socially-neutral-social-media-commentary-prompt",
     "charCount": 2120,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Social Media Cocktail Web Site Post",
-    "desc": "Scene 1: Chaos Direction: A vertical 9:16 ultra-realistic shot of a disillusioned young person standing in a modern Miami kitchen.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "carlonxx41",
-    "tags": [
-      "social",
-      "media",
-      "cocktail",
-      "site",
-      "post"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Scene 1: Chaos\nDirection: A vertical 9:16 ultra-realistic shot of a disillusioned young person standing in a modern Miami kitchen filled with sunlight. They appear confused as they look at the open refrigerator filled with various fruits and half-empty liquor bottles. Outside the window, a blurred tropical Miami landscape filled with palm trees. Intense heat haze effect, cinematic lighting, high-quality cinematography, 8k resolution.\n\nFocus: Indecision and Miami's hot atmosphere.\n\nScene 2: Smart Choice (Discovery)\nPrompt: A close-up vertical shot focusing on a hand holding a sleek smartphone. The screen displays a minimalist and premium UI of the “Glugtail” website with a “Suggest a Recipe” button being pressed. In the background, out-of-focus ingredients like fresh lime, mint, and a bottle of gin are visible on a marble countertop. Bright, airy, and professional lifestyle photography, 9:16.\n\nFocus: User-friendly interface and the moment Glugtail provides a solution.\n\nScene 3: Interactive Intervention: “Fix My Drink” (Solution)\nPrompt: A split-focus vertical image. In the foreground, a beautiful but slightly too-transparent cocktail in a crystal glass. Next to it, a smartphone screen shows a “Fix My Drink” pop-up with a tip about adding honey/syrup. A hand is seen pouring a golden stream of honey into the glass to balance it. Macro photography, water droplets on the glass, vibrant colors, ultra-detailed textures, 9:16.\n\nFocus: Functionality and details of the “cocktail rescue” moment.\n\nScene 4: Happy Ending (Perfect Sip)\nPrompt: A cinematic 9:16 portrait of a relaxed person holding a perfectly garnished, colorful cocktail on a luxury balcony. The iconic Miami skyline and a golden hour sunset are in the background. The person looks satisfied and refreshed. Warm glowing light, bokeh background, commercial-level beverage photography, ultra-realistic, shot on 35mm lens.\n\nFocus: The feeling of success at the end and the Miami sunset aesthetic.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "social-media-cocktail-web-site-post",
-    "charCount": 1972,
     "lengthTier": "deep"
   },
   {
@@ -1015,26 +1058,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Next.js",
-    "desc": "Next.js - Use minimal hook set for components: useState for state, useEffect for side effects, useCallback for memoized handlers, and.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "arre-ankit",
-    "tags": [
-      "next",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "# Next.js\n- Use minimal hook set for components: useState for state, useEffect for side effects, useCallback for memoized handlers, and useMemo for computed values. Confidence: 0.85\n- Never make page.tsx a client component. All client-side logic lives in components under /components, and page.tsx stays a server component. Confidence: 0.85\n- When persisting client-side state, use lazy initialization with localStorage. Confidence: 0.85\n- Always use useRef for stable, non-reactive state, especially for DOM access, input focus, measuring elements, storing mutable values, and managing browser APIs without triggering re-renders. Confidence: 0.85\n- Use sr-only classes for accessibility labels. Confidence: 0.85\n- Always use shadcn/ui as the component system for Next.js projects. Confidence: 0.85\n- When setting up shadcn/ui, ensure globals.css is properly configured with all required Tailwind directives and shadcn theme variables. Confidence: 0.70\n- When a component grows beyond a single responsibility, break it into smaller subcomponents to keep each file focused and improve readability. Confidence: 0.85\n- State itself should trigger persistence to keep side-effects predictable, centralized, and always in sync with the UI. Confidence: 0.85\n- Derive new state from previous state using functional updates to avoid stale closures and ensure the most accurate version of state. Confidence: 0.85",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "next-js",
-    "charCount": 1403,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Instagram UI Torn Paper Reveal",
     "desc": "Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements: General.",
     "model": "Claude",
@@ -1060,7 +1083,7 @@
   {
     "title": "POV Smartphone with Space-Themed Twitter UI in Central Park",
     "desc": "Capture a photograph from the viewer’s eyes (female), holding a modern smartphone at chest height with both hands.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "cipeberre",
     "tags": [
@@ -1167,28 +1190,6 @@
     "license": "CC0-1.0",
     "slug": "file-renaming-dashboard-app",
     "charCount": 1064,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Modern Fashion Photography",
-    "desc": "Ultra high-end fashion product photography for an Instagram advertisement.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "zdk",
-    "tags": [
-      "modern",
-      "fashion",
-      "photography",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra high-end fashion product photography for an Instagram advertisement.\nA premium clothing item displayed as the hero product. Perfect tailoring, realistic fabric texture, visible stitching and folds.\nShot by a world-class fashion photography team using a medium format camera, 85mm lens, shallow depth of field.\n\nEditorial studio lighting inspired by luxury fashion brands. Soft key light, controlled shadows, subtle contrast.\nFabric details clearly visible. Natural drape, realistic weight and movement.\n\nMinimal, elegant background with neutral tones. Slight gradient backdrop. Clean and modern studio environment.\nNo distractions. No props. No text.\n\nLuxury fashion aesthetic. Timeless, confident, modern.\nColor grading inspired by global luxury brands like Prada, COS, and Acne Studios.\n\nCentered composition optimized for Instagram feed. Square aspect ratio.\nCrisp focus on the clothing, background gently blurred.\nNo logo, no model face, no hands, no watermark.\n\nPhotorealistic, editorial quality, 8K, premium commercial fashion photography.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "modern-fashion-photography",
-    "charCount": 1051,
     "lengthTier": "deep"
   },
   {

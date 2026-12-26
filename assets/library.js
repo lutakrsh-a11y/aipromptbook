@@ -73,7 +73,7 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
           <input id="newFolderName" placeholder="New folder name (e.g., Client Pitch)" maxlength="36" style="height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);min-width:220px" />
           <button class="btn-primary btn-sm" id="createFolderBtn" type="button" style="height:40px">+ Create Folder</button>
-          ${items.length ? `<button class="btn-secondary btn-sm" id="expFolderMdBtn" type="button" style="height:40px">Export "${esc(activeFolder)}" (.md)</button>` : ''}
+          ${items.length ? `<button class="btn-secondary btn-sm" id="expFolderMdBtn" type="button" style="height:40px">Export .md</button><button class="btn-secondary btn-sm" id="expFolderAnkiBtn" type="button" style="height:40px">Export Anki CSV</button>` : ''}
           ${activeFolder !== 'Favorites' ? `<button class="btn-secondary btn-sm" id="delFolderBtn" type="button" style="height:40px">Delete "${esc(activeFolder)}"</button>` : ''}
         </div>
         <div class="folder-tabs">
@@ -148,6 +148,18 @@
       a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 300);
       toast(`Exported ${fItems.length} prompts as Markdown!`);
+    });
+    document.getElementById('expFolderAnkiBtn')?.addEventListener('click', () => {
+      const fItems = (PBStore.getFolders()[activeFolder] || []).map(s => map[s]).filter(Boolean);
+      const csvSafe = s => String(s || '').replace(/[\r\n;]+/g, ' ').trim();
+      const rows = fItems.map(p => `${csvSafe(p.t)} (${csvSafe(p.m)});${csvSafe(p.d)} — https://aipromptbook.store/prompt/${p.s}/`);
+      const blob = new Blob([rows.join('\n') + '\n'], { type: 'text/csv;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `promptsbook-${activeFolder.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-anki.csv`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 300);
+      toast(`Exported ${fItems.length} cards as Anki CSV!`);
     });
     document.getElementById('expLibBtn')?.addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(PBStore.exportAll(), null, 2)], { type: 'application/json' });

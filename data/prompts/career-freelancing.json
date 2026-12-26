@@ -378,6 +378,72 @@
     "charCount": 1304
   },
   {
+    "slug": "fractional-retainer-pitch-builder",
+    "title": "Monthly Retainer Proposal Upgrade",
+    "desc": "Turn stressful one-off freelance gigs into calm, predictable monthly advisory or execution retainers.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "freelancing",
+      "retainer",
+      "pricing",
+      "clients"
+    ],
+    "tip": "Offer 1 clear outcome + response window + monthly cap — never sell an undefined \"unlimited hours\" bucket.",
+    "text": "<role_and_goal>\nAct as a freelance business strategist.\nGoal: Package my repeatable service into a calm 3-tier monthly retainer proposal.\n</role_and_goal>\n\n<inputs>\nService / niche: [service]\nRecent win for client: [result]\nHours I can comfortably commit per month: [hours]\nTarget monthly fee range: [range]\n</inputs>\n\n<rules>\n- Define crystal-clear monthly limits (revisions, response SLA, meetings) so scope creep stays impossible.\n- Avoid manipulative urgency or fake scarcity.\n</rules>\n\n<output_format>\n1. 3 clean retainer tiers (Maintain / Growth / Partner)\n2. Short transition email pitching an existing happy client\n3. 2 polite boundary clauses for out-of-scope requests.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 695,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "take-home-assignment-planner",
+    "title": "Job Take-Home Case Study Architect",
+    "desc": "Structure crisp, senior-signal take-home submissions that respect reviewer time and stand out immediately.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "tags": [
+      "interviews",
+      "case-study",
+      "job-search",
+      "career"
+    ],
+    "tip": "Lead Page 1 with an Executive Summary & assumptions — hiring managers decide fast.",
+    "text": "## Role & Goal\nAct as a hiring manager evaluating take-home assignments for [target role].\nPrompt/assignment brief: [paste]\nTime budget: [e.g., 4 hours]\n\n## Rules\n- Stay within the stated time box — show prioritization judgment over sprawling fluff.\n- Call out explicit trade-offs & what you intentionally skipped.\n\n## Output Format\n1. Ideal submission outline (TL;DR, Approach, Core Deliverable, Trade-Offs, Next Steps)\n2. Top 3 grading signals reviewers secretly look for\n3. Quick polish checklist before sending.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 515,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "remote-async-standup-writer",
+    "title": "Crisp Remote Async Standup Note",
+    "desc": "Communicate progress, blockers, and decisions cleanly in Slack/Linear across time zones.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "remote-work",
+      "slack",
+      "communication",
+      "career"
+    ],
+    "tip": "Always attach a concrete blocker owner + default action if nobody replies in 24h.",
+    "text": "## Role & Goal\nTurn these rough bullet notes into a 6-line async update built for distributed teams.\nRaw notes: [paste]\n\n## Output Format\n- **Done** (outcomes, not busywork)\n- **Next** (top 1–2 items)\n- **Blocked / Decision Needed** (tag who + default path forward if no reply by [time])",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 287,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Pay Appraisal",
     "desc": "A career and compensation analyst for the UK market, specifically London.",
     "model": "ChatGPT",

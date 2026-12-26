@@ -378,6 +378,72 @@
     "charCount": 1306
   },
   {
+    "slug": "reddit-pain-point-synthesis",
+    "title": "Community Pain-Point Miner (Ethically)",
+    "desc": "Distill real pasted Reddit/forum threads into ranked unmet needs, exact phrasing, and product ideas.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "research",
+      "voc",
+      "reddit",
+      "product"
+    ],
+    "tip": "Paste 15–30 real comments — recurring frustrations reveal instant SEO guides and free tool ideas.",
+    "text": "<role_and_goal>\nAct as a qualitative UX researcher analyzing real user discussions.\nGoal: Extract ranked unmet needs, exact language, and free-tool opportunities from pasted threads.\n</role_and_goal>\n\n<inputs>\nNiche / topic: [topic]\nPasted comments / threads: [paste anonymized text]\n</inputs>\n\n<rules>\n- Use ONLY verbatim themes present in the pasted text; never invent quotes.\n- Separate 'minor annoyance' from 'repeated urgent blocker'.\n</rules>\n\n<output_format>\n1. Top 5 pain clusters ranked by frequency\n2. Verbatim user phrases worth mirroring in SEO headlines\n3. 3 free mini-tool or guide ideas solving the #1 gap.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 638,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "us-uk-market-entry-research",
+    "title": "US / UK / CA / AU Market Scan Brief",
+    "desc": "Compare buyer norms, pricing expectations, regulations, and search phrasing across English markets.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "tags": [
+      "international",
+      "markets",
+      "research",
+      "strategy"
+    ],
+    "tip": "Spelling and intent differ (\"resume\" US vs \"CV\" UK, \"vacation\" vs \"holiday\") — localize landing titles cleanly.",
+    "text": "## Role & Goal\nAct as an international go-to-market researcher.\nGoal: Compare launching [product/site] across USA, UK, Canada, and Australia.\n\n## Grounding Rules (MUST Follow)\n- Cite live primary/official sources with dates where applicable; label unverified claims [uncertain].\n- Separate verified regulatory facts from general marketing impressions.\n\n## Output Format\nMarkdown table (Dimension | US | UK | Canada | Australia) covering: Terminology differences, Typical willingness-to-pay/currency, Key privacy/consent expectations (CCPA/UK GDPR/etc.), Top discovery channels, and 3 quick localization wins.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 608,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "evidence-synthesis-executive-table",
+    "title": "Multi-Source Evidence Synthesizer",
+    "desc": "Reconcile conflicting articles, reports, or studies into one honest, nuance-safe matrix.",
+    "model": "Perplexity",
+    "difficulty": "Advanced",
+    "tags": [
+      "synthesis",
+      "evidence",
+      "fact-check",
+      "reports"
+    ],
+    "tip": "Asking \"where do credible sources genuinely disagree?\" prevents shallow one-sided summaries.",
+    "text": "## Role & Goal\nAct as a neutral research analyst synthesizing multiple sources on [topic].\nSources/links (optional): [paste or search live]\n\n## Grounding Rules\n- Cite exact source name & date for every quantitative figure; mark uncertain gaps [uncertain].\n- Do NOT cherry-pick one side — show strong consensus AND real disagreements.\n\n## Output Format\n1. 3-sentence consensus summary\n2. Matrix: Source | Date | Core Claim | Method/Basis | Main Caveat\n3. Key open questions remaining.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 483,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Real-Time Competitive Monitoring & Market Signal Intelligence Engine",
     "desc": "Deploys a continuous competitive surveillance system that monitors competitor pricing changes, messaging updates, product launches.",
     "model": "Claude",
@@ -2472,7 +2538,7 @@
   {
     "title": "AI-Generated Patent Illustration Instructions",
     "desc": "Tasked with creating high-quality patent illustrations based on user descriptions and articles.",
-    "model": "Perplexity",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "phambichha55684",
     "tags": [
@@ -2538,7 +2604,7 @@
   {
     "title": "Pip the Otter Librarian Character Turnaround Sheet",
     "desc": "A children's picture book character turnaround sheet of Pip, a gentle young river otter librarian, drawn in soft watercolor and colored.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2627,7 +2693,7 @@
   {
     "title": "Loose Watercolor of Venetian Gondolas on the Grand Canal at Dawn",
     "desc": "A loose, atmospheric watercolor painting of covered gondolas moored on the Grand Canal in Venice at dawn, in a landscape 4:3 frame on.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [

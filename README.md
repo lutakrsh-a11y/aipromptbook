@@ -1,35 +1,37 @@
-# Promptsbook — 2,350+ Free, Curated AI Prompts
+# Promptsbook — 4,040 Free, Curated AI Prompts & 16 Tools
 
 [![Live Site](https://img.shields.io/badge/Live-aipromptbook.store-4b245f?style=flat-square)](https://aipromptbook.store)
-[![Prompts](https://img.shields.io/badge/Prompts-4%2C009%2B-1b7f55?style=flat-square)](https://aipromptbook.store/explore/)
-[![Deep Briefs](https://img.shields.io/badge/Deep%20Full%20Briefs-2%2C478%2B-7b57d6?style=flat-square)](https://aipromptbook.store/explore/)
-[![SEO Pages](https://img.shields.io/badge/Sitemap%20URLs-1%2C271-blue?style=flat-square)](https://aipromptbook.store/sitemap.xml)
+[![Prompts](https://img.shields.io/badge/Prompts-4%2C040-1b7f55?style=flat-square)](https://aipromptbook.store/explore/)
+[![Deep Briefs](https://img.shields.io/badge/Deep%20Full%20Briefs-2%2C476-7b57d6?style=flat-square)](https://aipromptbook.store/explore/)
+[![SEO Pages](https://img.shields.io/badge/Sitemap%20URLs-1%2C346-blue?style=flat-square)](https://aipromptbook.store/sitemap.xml)
+[![Free Tools](https://img.shields.io/badge/Free%20Tools-16-orange?style=flat-square)](https://aipromptbook.store/tools/)
 
 A fast, clean, SEO-first static AI prompt library powering **[aipromptbook.store](https://aipromptbook.store)**.
 
-No logins, no popups, no paywalls — **1,233 curated, Google-indexable prompt pages** + **2,776 extra searchable Vault prompts** (**4,009+ total**, including **2,478+ DEEP full-length structured prompts** with Role, Goal, Target Audience, Rules, Output Format, and Verification criteria!).
+No logins, no popups, no paywalls — **1,264 curated, Google-indexable prompt pages** + **2,776 extra category-sharded Vault prompts** (**4,040 total**, including **2,476 full-length structured briefs** with Role, Goal, Target Audience, Rules, Output Format, and Verification criteria!).
 
 ![Promptsbook Social Preview](assets/og-image.png)
 
-## Highlights
+## Highlights (V4.0)
 
-- **502 individual SEO HTML pages** (`/prompt/<slug>/`) with unique `<title>`, meta descriptions, canonical URLs, OpenGraph/Twitter tags, and JSON-LD `CreativeWork` + `BreadcrumbList` schema
-- **216 Pro Original prompts** refined with strict prompt-engineering rules (precise verbs, constraints, grounding anchors, zero hidden-reasoning bloat)
-- **286 featured community prompts + 1,849 Vault prompts** curated from permissively licensed open-source repositories (AdSense-safe, deduplicated, English-filtered, normalized `[placeholders]`)
-- **12 Category hubs** with `FAQPage` schema + **10 AI Tool hubs** (`/tool/chatgpt/`, `/tool/claude/`, `/tool/gemini/`, `/tool/midjourney/`, `/tool/cursor/`, etc.)
-- **6 Original Prompt Engineering Guides** (`/guides/`) for strong SEO & AdSense editorial quality
-- **Interactive `[Variable]` Live Replacer** directly on every prompt page
-- **Instant `⌘K` Command Palette search** powered by a tiny 148 KB `prompts-index.json`
-- **AdSense-ready trust suite**: About, Contact (Netlify Forms), Privacy Policy (AdSense/DART cookie disclosure), Terms, Editorial Policy, `ads.txt`, `robots.txt`, `sitemap.xml` (540 URLs), and `llms.txt`
-- **Dark & Light theme** + browser-local Saved library (`localStorage`)
+- **1,349 static HTML pages** (`1,346` canonical URLs in `sitemap.xml`, 100% reconciled, **84,901 verified internal links**) with unique `<title>`, unique meta descriptions, canonical + `hreflang="en"`/`x-default`, OpenGraph/Twitter tags, and valid JSON-LD schema
+- **252 Pro Original prompts** refined with structured prompt-engineering rules + **1,012 curated community prompts + 2,776 category-sharded Vault prompts** (125 misclassified AI models re-tagged; 5 off-brand scraps pruned; 0 duplicate descriptions)
+- **16 Free Client-Side Tools** (`/tools/`): Builder, 0–100 Grader, Token & API Cost Estimator, A/B Compare, Visual Prompt Diff, Formatter, AI Finder Quiz, `llms.txt` Generator, AI-Crawler `robots.txt` Generator, SERP Meta Preview, JSON-LD Schema Generator, Pre-Flight Checklist, JSON Validator, Role Generator, Negative Prompt Builder, and Context Window Checker
+- **Model-aware Quality Scoring**: Separate rubrics for text prompts (Role/Constraints/Grounding/CoT hygiene) and visual/video prompts (Subject/Lighting/Lens/Materials/Aspect/Exclusions)
+- **Original 2026 Research** (`/report/state-of-ai-prompts-2026/`): Structural benchmark across all 4,040 prompts (7% grounding finding)
+- **Zero-login Personal Library** (`/library/`): Custom folders, history, streak/XP, JSON backup, Markdown export, and **Anki CSV export**
+- **12 Category hubs** + **10 AI Tool hubs** + **8 Industry hubs** + **5 Audience packs** + **3 Alternative pages** + **3 Comparison pages** + **12 Original Guides**
+- **Zero-build-minute Netlify deploys** via GitHub Actions `deploy` branch + PWA service worker (`sw.js`, `pb-v4-static-1`)
 
 ## Quickstart
 
 Zero npm installs needed (Node.js >= 18):
 
 ```bash
-node build.js          # Generates 542 static HTML pages + indexes in ./dist
-node scripts/verify.js # Validates titles, meta tags, canonicals, sitemap & 30k+ internal links
+node build.js                 # Generates 1,349 static HTML pages, vault shards & indexes in ./dist
+node scripts/verify.js        # Validates SEO tags, hreflang, sitemap reconciliation, shards & 84k+ links
+node scripts/test-2.0.js      # Runs 11 regression, security & login-free tests
+node scripts/growth-audit.js  # Audits descriptions, low-score prompts & meta lengths
 ```
 
 ## Deploy to Netlify (2 minutes)

@@ -378,6 +378,72 @@
     "charCount": 1344
   },
   {
+    "slug": "notion-obsidian-template-architect",
+    "title": "Minimal Notion / Obsidian Workspace Spec",
+    "desc": "Design a calm, low-maintenance personal dashboard you will actually use after Week 2.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "tags": [
+      "notion",
+      "obsidian",
+      "workspace",
+      "systems"
+    ],
+    "tip": "If a dashboard takes >2 minutes/day to update, you will abandon it — cut half the properties upfront.",
+    "text": "<role_and_goal>\nAct as a minimalist systems designer.\nGoal: Build a calm, zero-bloat [Notion / Obsidian] setup for [student / dev / founder / creator].\n</role_and_goal>\n\n<inputs>\nWhat I actually need to track: [3–5 items max]\nBiggest reason past setups failed: [too complex / cluttered / mobile slow]\n</inputs>\n\n<rules>\n- Max 4 core pages/databases (or folders). Zero ornamental widgets.\n- Every database property must serve a real weekly decision.\n</rules>\n\n<output_format>\n1. Exact folder/page tree (ASCII)\n2. Minimal properties table per database\n3. 5-minute daily & Sunday reset checklist\n4. Copy-paste starter Markdown template.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 650,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "burnout-friendly-sprint-planner",
+    "title": "Low-Energy 2-Hour Focus Sprint Planner",
+    "desc": "Protect real progress on tired or distracted days using a single calm, scoped milestone.",
+    "model": "Claude",
+    "difficulty": "Beginner",
+    "tags": [
+      "focus",
+      "deep-work",
+      "energy",
+      "habits"
+    ],
+    "tip": "Finishing one tiny complete deliverable beats staring at six half-open tabs.",
+    "text": "<role_and_goal>\nAct as a calm focus coach.\nGoal: Turn one fuzzy goal into a realistic 2-hour sprint suited for [low / medium] energy.\n</role_and_goal>\n\n<inputs>\nProject / deadline: [goal]\nMain distraction right now: [distraction]\n</inputs>\n\n<output_format>\n1. Single 'Good Enough' finished deliverable (1 sentence)\n2. 3 blocks (40m / 10m break / 40m / 20m wrap) with exact physical actions\n3. Exact stopping cue so I close the laptop cleanly.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 459,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "ai-prompt-library-organizer",
+    "title": "Personal Prompt Taxonomy Organizer",
+    "desc": "Sort 50 messy saved notes into clean folders, consistent [placeholders], and searchable tags.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "prompts",
+      "organization",
+      "pkm",
+      "workflow"
+    ],
+    "tip": "Keep a single naming pattern (`Task + Tool`) so Cmd+K finds any prompt in under 2 seconds.",
+    "text": "## Role & Goal\nAct as a knowledge-management architect.\nGoal: Organize these messy saved prompts into a clean, reusable personal library.\nRaw prompts / titles: [paste]\n\n## Output Format\n1. Clean folder structure (max 6 top-level folders)\n2. Renamed standardized titles ('Verb + Outcome')\n3. Suggested 3 tags per item\n4. Duplicate/redundant prompts safe to merge.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 362,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Design Review Facilitator",
     "desc": "This prompt activates a design review facilitation specialist who structures and prepares Preliminary Design Reviews (PDR), Critical.",
     "model": "Claude",

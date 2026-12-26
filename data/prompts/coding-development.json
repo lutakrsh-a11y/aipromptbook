@@ -378,6 +378,72 @@
     "charCount": 1419
   },
   {
+    "slug": "zero-downtime-db-migration-check",
+    "title": "Safe Database Migration Reviewer",
+    "desc": "Catch lock risks, backfill bottlenecks, and rollback traps before touching production Postgres/MySQL.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "tags": [
+      "postgres",
+      "database",
+      "migrations",
+      "devops"
+    ],
+    "tip": "Always prefer Expand → Backfill → Contract over blocking column renames on busy tables.",
+    "text": "<role_and_goal>\nAct as a staff database reliability engineer reviewing a production migration.\nGoal: Ensure zero downtime, fast rollback, and no accidental table locks.\n</role_and_goal>\n\n<inputs>\nEngine & version: [e.g., Postgres 16]\nTable size / rough row count: [rows]\nProposed SQL migration: [paste SQL]\n</inputs>\n\n<rules>\n- Flag any lock-heavy operation (ALTER TYPE, NOT NULL without CHECK, non-concurrent CREATE INDEX).\n- Break risky changes into Expand → Backfill → Contract steps.\n- Include exact rollback SQL and verification query.\n</rules>\n\n<output_format>\n1. Risk Rating (Safe / Needs Split / Dangerous)\n2. Exact locks & downtime risks\n3. Rewritten zero-downtime migration sequence\n4. Rollback script & row-count check.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 747,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "mcp-tool-schema-designer",
+    "title": "MCP Server Tool Schema Architect",
+    "desc": "Design clean, safe, low-token Model Context Protocol tool definitions with tight validation.",
+    "model": "Cursor",
+    "difficulty": "Advanced",
+    "tags": [
+      "mcp",
+      "agents",
+      "json-schema",
+      "api"
+    ],
+    "tip": "Concise descriptions + clear error messages make LLMs call your MCP tools accurately on the first attempt.",
+    "text": "## Role & Objective\nAct as a senior API & MCP architect designing clean, minimal tool schemas.\nGoal: Define safe MCP tool specifications for [service / domain].\n\n## Scope & Stack\n- Runtime: [TypeScript / Python]\n- Actions needed: [list read/write actions]\n- Auth boundary: [env var names only — NEVER real secrets]\n\n## Hard Rules\n- Separate read-only vs mutating tools clearly; mark destructive actions explicitly.\n- Enforce strict JSON Schema input bounds (enums, max lengths, pagination limits).\n- Return compact, structured errors telling the agent exactly how to recover.\n\n## Done When\nOutput complete JSON tool schemas, 1 example valid/invalid call per tool, and a 5-line security review checklist.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 703,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "excel-google-sheets-formula-smith",
+    "title": "Excel & Google Sheets Formula Builder",
+    "desc": "Build clean, error-safe XLOOKUP, QUERY, INDEX/MATCH, and dynamic array formulas with edge-case tests.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "excel",
+      "sheets",
+      "formulas",
+      "analytics"
+    ],
+    "tip": "Paste 3 sample rows + exact column letters so the formula copies straight into cell C2 with zero tweaks.",
+    "text": "## Role & Goal\nAct as a spreadsheet architect.\nGoal: Write the simplest, fastest formula solving my exact lookup/calculation without fragile hacks.\nPlatform: [Google Sheets / Excel 365 / LibreOffice]\n\n## Inputs\nSheet names & exact columns: [e.g., Sheet1!A:D]\nSample rows (3 rows): [paste]\nDesired result & edge cases (blanks, duplicates, text numbers): [describe]\n\n## Rules\n- Wrap cleanly in IFERROR / IFNA only where appropriate (never mask real logic bugs).\n- Avoid volatile functions (INDIRECT/OFFSET) on large sheets.\n\n## Output Format\n1. Copy-ready formula\n2. Plain-English breakdown of each function\n3. 2 test cases proving blanks & duplicates behave cleanly.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 665,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Regulatory Compliance Engineer",
     "desc": "This prompt activates a regulatory compliance engineer who develops certification strategies, navigates applicable standards, and plans.",
     "model": "Claude",

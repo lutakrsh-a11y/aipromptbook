@@ -33,12 +33,15 @@ function walk(dir) {
 walk(DIST);
 
 const titles = new Map();
+const descs = new Map();
+const canonicalNonNoindex = new Set();
 let brokenLinks = 0;
 let checkedLinks = 0;
 
 for (const f of htmlFiles) {
   const html = fs.readFileSync(f, 'utf8');
   const rel = path.relative(DIST, f);
+  const isNoindex = /<meta name="robots" content="noindex/i.test(html);
   const tMatch = html.match(/<title>([^<]+)<\/title>/);
   if (!tMatch) fail(`No <title> in ${rel}`);
   else {
@@ -49,8 +52,21 @@ for (const f of htmlFiles) {
       titles.set(t, rel);
     }
   }
-  if (!html.includes('<meta name="description"')) fail(`No meta description in ${rel}`);
-  if (!html.includes('<link rel="canonical"')) fail(`No canonical link in ${rel}`);
+  const dMatch = html.match(/<meta name="description" content="([^"]*)"/);
+  if (!dMatch) fail(`No meta description in ${rel}`);
+  else if (!isNoindex) {
+    const d = dMatch[1].trim().toLowerCase();
+    if (descs.has(d)) fail(`Duplicate meta description in ${rel} (same as ${descs.get(d)})`);
+    else descs.set(d, rel);
+  }
+  const cMatch = html.match(/<link rel="canonical" href="([^"]+)"/);
+  if (!cMatch) fail(`No canonical link in ${rel}`);
+  else if (!isNoindex) {
+    canonicalNonNoindex.add(cMatch[1]);
+    if (!html.includes('hreflang="en"') || !html.includes('hreflang="x-default"')) {
+      fail(`Missing hreflang tags in ${rel}`);
+    }
+  }
 
   // Single <h1> audit (claude-seo & AI-citation best practice: 2.8x citation lift!)
   const h1Count = (html.match(/<h1[\s>]/gi) || []).length;
@@ -84,12 +100,37 @@ for (const f of htmlFiles) {
 }
 
 const sm = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
-const urlCount = (sm.match(/<loc>/g) || []).length;
+const smUrls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+const urlCount = smUrls.length;
+const smSet = new Set(smUrls);
+for (const u of smUrls) {
+  if (!canonicalNonNoindex.has(u)) fail(`Sitemap URL missing matching indexable canonical HTML: ${u}`);
+}
+for (const u of canonicalNonNoindex) {
+  if (!smSet.has(u)) fail(`Indexable canonical HTML missing from sitemap.xml: ${u}`);
+}
+
+const shardManifestPath = path.join(DIST, 'vault-shards/manifest.json');
+if (!fs.existsSync(shardManifestPath)) fail('Missing vault-shards/manifest.json');
+else {
+  const man = JSON.parse(fs.readFileSync(shardManifestPath, 'utf8'));
+  const shardKeys = Object.keys(man.shards || {});
+  if (shardKeys.length < 12) fail(`Expected 12 vault shards, found ${shardKeys.length}`);
+  let shardSum = 0;
+  for (const k of shardKeys) {
+    const sp = path.join(DIST, 'vault-shards', `${k}.json`);
+    if (!fs.existsSync(sp)) fail(`Missing shard file: vault-shards/${k}.json`);
+    else shardSum += JSON.parse(fs.readFileSync(sp, 'utf8')).length;
+  }
+  const vAll = JSON.parse(fs.readFileSync(path.join(DIST, 'vault-index.json'), 'utf8')).length;
+  if (shardSum !== vAll) fail(`Vault shards sum (${shardSum}) !== vault-index.json (${vAll})`);
+}
+
 const pIdx = JSON.parse(fs.readFileSync(path.join(DIST, 'prompts-index.json'), 'utf8'));
 const vIdx = JSON.parse(fs.readFileSync(path.join(DIST, 'vault-index.json'), 'utf8'));
 
 console.log(`Checked ${htmlFiles.length} HTML pages, ${checkedLinks} internal links`);
-console.log(`Sitemap URLs: ${urlCount} | Featured prompts: ${pIdx.length} | Vault prompts: ${vIdx.length}`);
+console.log(`Sitemap URLs: ${urlCount} (100% reconciled with ${canonicalNonNoindex.size} canonical pages) | Featured prompts: ${pIdx.length} | Vault prompts: ${vIdx.length}`);
 
 if (errors > 0) {
   console.error(`\nVerification FAILED with ${errors} error(s).`);

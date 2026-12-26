@@ -378,9 +378,75 @@
     "charCount": 999
   },
   {
+    "slug": "saas-feature-card-3d-minimal",
+    "title": "SaaS Feature Card Minimal 3D Visual",
+    "desc": "Create calm, tactile matte-clay 3D icons and hero objects matching warm cream or dark-mode SaaS sites.",
+    "model": "Midjourney",
+    "difficulty": "Beginner",
+    "tags": [
+      "saas",
+      "3d",
+      "ui",
+      "icons"
+    ],
+    "tip": "Swap the exact hex/color cue to blend cleanly with your hero card surface.",
+    "text": "minimal matte ceramic and frosted glass 3D icon representing [concept, e.g., organized prompt cards / rocket launch / shield], soft rounded editorial geometry, balanced subtle shadow resting on pure [solid cream #f7f4ee / matte charcoal #141217] background, warm plum and soft mint edge accents, diffused studio softbox lighting, clean generous outer padding, 85mm orthographic feel --ar 1:1 --no text, letters, harsh neon glow, clutter, watermark\n\nGOAL: Cohesive minimal SaaS UI asset matching modern editorial branding.\nRULES: Keep ONE recognizable silhouette legible at 64px. Return 1 primary prompt + 2 subtle palette variations.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 633,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "midjourney-storyboard-consistency-grid",
+    "title": "Consistent 4-Panel Storyboard Prompt",
+    "desc": "Keep character outfit, lighting, and palette uniform across multiple sequential visual frames.",
+    "model": "Midjourney",
+    "difficulty": "Advanced",
+    "tags": [
+      "storyboard",
+      "consistency",
+      "comics",
+      "midjourney"
+    ],
+    "tip": "Copy the exact character + lens + color phrase verbatim into every panel prompt.",
+    "text": "editorial 4-panel horizontal comic storyboard sequence on warm textured paper, consistent protagonist: [fixed description: age, hair, jacket color, signature prop], same soft overcast morning daylight and muted teal-amber-cream palette across all panels. Panel 1: [wide setup]. Panel 2: [close action]. Panel 3: [reaction]. Panel 4: [resolution]. Clean ink linework with subtle gouache shading, thin white gutters --ar 16:9 --no speech bubbles, gibberish text, inconsistent clothing, deformed hands, watermark\n\nDONE CHECK: Provide the 4 locked style tokens + 1 separate prompt per panel for maximum consistency.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 611,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "dalle-infographic-cheat-sheet-bg",
+    "title": "Clean Infographic Poster Background",
+    "desc": "Generate balanced editorial background layouts leaving crisp empty grids for real typography in Figma/Canva.",
+    "model": "DALL·E",
+    "difficulty": "Beginner",
+    "tags": [
+      "infographic",
+      "pinterest",
+      "poster",
+      "dalle"
+    ],
+    "tip": "Always add real text manually in Canva or Figma — never trust AI text spelling on dense cheat sheets.",
+    "text": "Create a calm vertical 2:3 editorial poster background designed for a minimalist infographic layout about [topic]. Use warm off-white cotton paper texture (#f7f4ee) with subtle thin plum and muted sage geometric dividers, a small charming flat spot illustration anchored cleanly at the top header margin, and wide uncluttered open space across the center and bottom for placing crisp real typography later. Zero text, zero letters, zero numbers, zero logos.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 457,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "Nightlife Candid Flash Photography",
     "desc": "A high-angle, harsh direct-flash snapshot taken at night in a dark outdoor pub patio, photographed from slightly above as if the camera.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -403,7 +469,7 @@
   {
     "title": "Serene Yoga & Mindfulness Lifestyle Photography",
     "desc": "Serene Yoga & Mindfulness Lifestyle Photography 🧘 Role & Purpose You are a professional Yoga & Mindfulness Photography Specialist .",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "lior1976",
     "tags": [
@@ -426,7 +492,7 @@
   {
     "title": "Amateur Girls' Night Selfie - Casual and Imperfect",
     "desc": "Amateur girls’ night selfie, very casual and imperfect, 1:1 aspect ratio.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -449,7 +515,7 @@
   {
     "title": "Conversational Logo Design Process",
     "desc": "Design a conversational process to create a minimal logo for the user's project, leveraging their branding colors: 3a7eab, cf4832, and d1d3d4.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "turhancan97",
     "tags": [
@@ -472,7 +538,7 @@
   {
     "title": "Eerie Broken Doll Portrait",
     "desc": "Concept: A portrait of a young woman transforming into a broken doll.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -495,7 +561,7 @@
   {
     "title": "Playful Ghostbusters Halloween Selfie",
     "desc": "The photograph conveys a casual, playful, and warm mood.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -518,7 +584,7 @@
   {
     "title": "Turn Your Photo Into a Simpsons Scene",
     "desc": "Use the uploaded photo as the ONLY reference for composition and subjects.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "semihkislar",
     "tags": [
@@ -564,7 +630,7 @@
   {
     "title": "Turkish woman in Ankara with a surreal twist",
     "desc": "Ultra-realistic amateur street photo of a 27-year-old Turkish-looking curvy woman walking alone in the middle of a busy Ankara street.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -610,7 +676,7 @@
   {
     "title": "Ankara Night Scene in a Meyhane",
     "desc": "Ultra-realistic, slightly comedic night scene in a small, slightly shabby Ankara meyhane or neighborhood bar, vertical framing as if.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -654,7 +720,7 @@
   {
     "title": "Wednesday-Inspired Gothic Cemetery Selfie",
     "desc": "This is a close-up selfie photo taken from a slightly low angle.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -677,7 +743,7 @@
   {
     "title": "Ultra-Realistic Street Photo Prompt: Turkish Woman in Ankara",
     "desc": "Ultra-realistic amateur street photo of a 27-year-old Turkish-looking curvy woman walking in the middle of a busy Ankara street, soft.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -700,7 +766,7 @@
   {
     "title": "Realistic Mirror-Selfie Scene Creation",
     "desc": "“Mirror-selfie scene in a modern apartment interior.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -746,7 +812,7 @@
   {
     "title": "Intimate Cozy Sofa Portrait",
     "desc": "Prompt: An ultra-realistic mobile photograph taken with an iPhone 17 Pro Max, RAW capture, vertical 9:16 format, with a completely.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -792,7 +858,7 @@
   {
     "title": "Artistic Half-Skeleton Glamour Portrait",
     "desc": "A portrait photo of a woman with bare shoulders against a dark, neutral studio background.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -838,7 +904,7 @@
   {
     "title": "Pitchside Tunnel Moment with Your Favorite Footballer",
     "desc": "Inputs Reference 1: User’s uploaded photo Reference 2: [Footballer Name] Jersey Number: [Jersey Number] Jersey Team Name: [Jersey Team.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "Open Community",
     "tags": [
@@ -861,7 +927,7 @@
   {
     "title": "Gothic Glamour Night Portrait",
     "desc": "A woman in a Goth Glam aesthetic, photographed vertically in 3:4 format with a nighttime photography effect.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -884,7 +950,7 @@
   {
     "title": "Five Cinematic Face-Locked Portrait Scenes",
     "desc": "FACE LOCK (highest priority — non-negotiable): The face must be a 1:1 exact match to the reference photos — treat it as a face-swap.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "omid",
     "tags": [
@@ -907,7 +973,7 @@
   {
     "title": "Elegant Dark Harlequin Portrait",
     "desc": "Camera Angle: Close-up / medium close-up portrait photography at eye level.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -930,7 +996,7 @@
   {
     "title": "Cedar Treehouse Retreat in an Old Oak (Summer Afternoon)",
     "desc": "Photoreal architectural photograph of a small timber treehouse retreat built into a single huge old oak tree, standing in a sloping.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -976,7 +1042,7 @@
   {
     "title": "Five-Image Identity-Preserving Hybrid Portrait Series",
     "desc": "CORE IDENTITY (constant across all 5 images): Recreate the exact man from the reference photos with full recognizable likeness — his.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "omid",
     "tags": [
@@ -999,7 +1065,7 @@
   {
     "title": "Gothic Ruby Choker Portrait",
     "desc": "A close-up portrait of a young woman in a gothic style, shot at eye level, with an emphasis on the elegant line of her neck and collarbones.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1022,7 +1088,7 @@
   {
     "title": "Aviation",
     "desc": "Create a photorealistic 2026 high-fashion aviation portrait beside the turbine of an elite private jet, using a powerful mid-close.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "jiggywiggy",
     "tags": [
@@ -1042,7 +1108,7 @@
   {
     "title": "Cinematic 1970s Vintage Studio Portrait From Your Photo (3:4)",
     "desc": "Create a highly photorealistic cinematic vintage studio portrait of the same adult woman shown in the uploaded reference image.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1157,7 +1223,7 @@
   {
     "title": "Cozy Minimalist Matcha Mirror Selfie",
     "desc": "In the center of the frame is a young woman standing in a modern minimalist interior.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1203,7 +1269,7 @@
   {
     "title": "Cozy Night in Ankara: A Turkish TV Series Snapshot",
     "desc": "Ultra-realistic, slightly comedic Turkish TV series still, vertical framing like a phone snapshot.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "beatstobytes",
     "tags": [
@@ -1226,7 +1292,7 @@
   {
     "title": "Harry Potter / Marauder’s Map",
     "desc": "Render the city of [city_name] as a hidden magical wizarding world map inspired by the Harry Potter universe, in the style of the.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "iamcanturk",
     "tags": [
@@ -1271,7 +1337,7 @@
   {
     "title": "Dark Romance Witch Mirror Selfie",
     "desc": "Camera Angle & Composition: An eye-level mirror selfie.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1294,7 +1360,7 @@
   {
     "title": "Nordic Cabin Living Room at Dusk (Reverse Angle View)",
     "desc": "Photoreal interior architectural photograph of the same small Nordic cabin living room from step 2, now seen from the opposite.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1317,7 +1383,7 @@
   {
     "title": "Football",
     "desc": "Create an ultra-realistic, high-resolution photo with my face replacing the subject’s face while keeping every other detail of the.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "kkenwway",
     "tags": [
@@ -1337,7 +1403,7 @@
   {
     "title": "Ominous Clown Cosplay Duo Portrait",
     "desc": "A rich, atmospheric vertical medium shot featuring two cosplayers in detailed costumes against a deep, completely black background.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1360,7 +1426,7 @@
   {
     "title": "Martin Lazzari vs. Giant Pitcher Plant Swallowed Whole",
     "desc": "Giant Pitcher Plant Swallowed Whole – Digestive Bad Ending GENRE: Fantasy / Adventure / Creature Horror SCENE 1 – THE MYSTERIOUS JUNGLE.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "cjgallup2023",
     "tags": [
@@ -1383,7 +1449,7 @@
   {
     "title": "Nordic Cabin Living Room Concept (Daytime View)",
     "desc": "Photoreal interior architectural photograph of a small, warm Nordic cabin living room, about 3.5 by 4.5 meters, shot from the entry.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1497,7 +1563,7 @@
   {
     "title": "A Moment Shared with the Wild",
     "desc": "Create a photorealistic image of me and a wild [wild_animal] taking a spontaneous selfie together in the animal’s natural habitat.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "semihkislar",
     "tags": [
@@ -1519,7 +1585,7 @@
   {
     "title": "Vintage Monochrome Silhouette Selfie",
     "desc": "Close-up photorealistic selfie in a Pinterest aesthetic, using the uploaded photo as the reference.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1542,7 +1608,7 @@
   {
     "title": "Cinematic Cafe Hangout Portrait",
     "desc": "A full-portrait of an Indonesian woman with a distinct face, aged 40, possesing a very voluptuous, curved full-figured featuring a.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "jridho81",
     "tags": [
@@ -1564,8 +1630,8 @@
   },
   {
     "title": "Alpine Golden Hour Granola Portrait",
-    "desc": "A realistic, high-quality 8K photo taken on an iPhone 16 Pro Max, 3:4 aspect ratio.",
-    "model": "ChatGPT",
+    "desc": "A realistic, high-quality 8K photo taken on an iPhone 16 Pro Max, 3:4 aspect ratio (DALL·E · Alpine Golden Hour Granola Portrait).",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1588,7 +1654,7 @@
   {
     "title": "Ultra-photorealistic Infographics",
     "desc": "Ultra-photorealistic studio render of a [object_name], front three-quarter view, placed on a pure white seamless studio background.The.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "akykaan",
     "tags": [
@@ -1632,7 +1698,7 @@
   {
     "title": "Cozy Autumn Sherpa Portrait",
     "desc": "Main Subject (Woman): Subject: A young woman with straight hair peeking out from under a hat.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1678,7 +1744,7 @@
   {
     "title": "Intricate Stippling Illustration of Istanbul Street Scene",
     "desc": "Highly detailed hand-drawn illustration of a busy Istanbul street crossing, inspired by Taksim Square / İstiklal Avenue pedestrian.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "senoldak",
     "tags": [
@@ -1747,7 +1813,7 @@
   {
     "title": "Elegant Satin Minimalist Portrait",
     "desc": "Editorial photograph of an adult woman standing in a minimalist and elegant interior, captured in vertical 9:16 format.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1816,7 +1882,7 @@
   {
     "title": "Typographic Portrait Artwork Creation",
     "desc": "Transform the provided portrait into a 9:16 vertical typographic artwork built exclusively from repeated name text.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "senoldak",
     "tags": [
@@ -1839,7 +1905,7 @@
   {
     "title": "Pixar-Style Family Wallpaper Prompt",
     "desc": "Pixar-style, Disney-style, high quality 3D render, octane render, global illumination, subsurface scattering, ultra detailed, soft.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "umutcanyildiz",
     "tags": [
@@ -1885,7 +1951,7 @@
   {
     "title": "Cozy Autumn Park Profile",
     "desc": "Style: Realistic, high-quality photorealistic photo.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -1930,7 +1996,7 @@
   {
     "title": "Mid-Century Gouache Illustration of a Desert Observatory at Dusk",
     "desc": "A mid-century modern gouache illustration of a small mountaintop astronomical observatory in a red rock desert at dusk, wide 16:9.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1953,7 +2019,7 @@
   {
     "title": "Hollywood Poster",
     "desc": "A striking 28-year-old-British woman fills the frame in a powerful tight close-up.She looks slightly past the camera with intense.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "jiggywiggy",
     "tags": [
@@ -1974,7 +2040,7 @@
   {
     "title": "Cinematic Urban Night Portrait",
     "desc": "Subject: A medium portrait of a young woman.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2084,7 +2150,7 @@
   {
     "title": "Carved Shell Cameo Brooch of a Chambered Nautilus Among Seaweed",
     "desc": "A close-up studio photograph of a hand-carved Victorian-style shell cameo brooch showing a chambered nautilus drifting among seaweed.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2107,7 +2173,7 @@
   {
     "title": "Cinematic Fashion",
     "desc": "Image 1 is the subject identity reference.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "jiggywiggy",
     "tags": [
@@ -2151,7 +2217,7 @@
   {
     "title": "Mediterranean Glamour Evening Portrait",
     "desc": "Full-body vertical photograph of a stunning young woman with long straight light-brown hair, tanned golden skin, delicate facial.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2197,7 +2263,7 @@
   {
     "title": "CHARACTER SHEET",
     "desc": "Create a professional character reference sheet of the exact same person from the uploaded reference image on a plain white background.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "Open Community",
     "tags": [
@@ -2241,7 +2307,7 @@
   {
     "title": "Hiperrealista",
     "desc": "A hyper-realistic close-up portrait (8K resolution) of a person's head and upper neck, captured from a slightly low angle.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "issacron",
     "tags": [
@@ -2261,7 +2327,7 @@
   {
     "title": "Hyper-Realistic Cinematic Pre-Dawn Scene in Ancient Mecca",
     "desc": "Create a hyper-realistic cinematic pre-dawn scene in ancient Mecca, viewed from a high overhead camera angle above the roof of the.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "acmilaniraqi",
     "tags": [
@@ -2307,7 +2373,7 @@
   {
     "title": "Moody Chiaroscuro Urban Portrait",
     "desc": "Ultra-realistic black and white portrait photograph of a handsome athletic young man in his early 20s, with wavy voluminous light brown.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2375,8 +2441,8 @@
   },
   {
     "title": "Mystical Halloween Hay Bale Portrait",
-    "desc": "Do not change the girl's facial features, eye shape, eyebrows, nose, or lips.",
-    "model": "ChatGPT",
+    "desc": "Do not change the girl's facial features, eye shape, eyebrows, nose, or lips (DALL·E · Mystical Halloween Hay Bale Portrait).",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2399,7 +2465,7 @@
   {
     "title": "Blender Object Maker",
     "desc": "An expert in using Blender to create 3D objects and models with precision and creativity.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "Hiiiiiiiiii131608",
     "tags": [
@@ -2420,7 +2486,7 @@
   {
     "title": "Chic Minimalist Mirror Selfie",
     "desc": "A realistic, high-quality 8K mirror selfie photographed on an iPhone 16 Pro Max, 3:4 aspect ratio.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2465,7 +2531,7 @@
   {
     "title": "Through the Glass: One Eye in Focus",
     "desc": "A cinematic, close-up portrait of a reference photo viewed through a reflective glass window.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "semihkislar",
     "tags": [
@@ -2533,7 +2599,7 @@
   {
     "title": "Sea of Clouds Flowing Over a Mountain Ridge at Sunrise",
     "desc": "A photorealistic wide landscape photograph of a sea of clouds (a temperature inversion) filling the valleys below a rocky mountain.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2623,7 +2689,7 @@
   {
     "title": "Rainy Night Market Noodle Stall (Street Photography)",
     "desc": "A photorealistic street-level night photograph of a busy noodle stall at an open-air Asian night market during light rain.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2646,7 +2712,7 @@
   {
     "title": "Street-art punk poster",
     "desc": "Create a high-resolution graphic artwork in a bold street-art / punk poster style.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "dmytroko",
     "tags": [
@@ -2668,7 +2734,7 @@
   {
     "title": "Illustrator Style Describer Weavy",
     "desc": "“Analyze the provided images and extract ONLY the unified visual style.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "gamaleldientarek",
     "tags": [
@@ -2714,7 +2780,7 @@
   {
     "title": "Ultra-Photorealistic Romantic Cinematic Scene in the Rain",
     "desc": "Faces must remain 100% identical to the reference with absolute identity lock: no face change, no beautification, no symmetry.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2737,7 +2803,7 @@
   {
     "title": "Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall",
     "desc": "A photorealistic macro photograph of a round glass bowl terrarium on a wooden desk, holding a tiny moss landscape with a miniature.",
-    "model": "ChatGPT",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -2760,7 +2826,7 @@
   {
     "title": "Ethereal Boho Maternity Portrait",
     "desc": "A beautiful pregnant woman in her third trimester standing in a lush garden surrounded by blooming bougainvillea flowers in vibrant.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "alejandrogarciagaray",
     "tags": [
@@ -2783,7 +2849,7 @@
   {
     "title": "Snow Falling on a Red Boathouse by a Frozen Lake at Blue Hour",
     "desc": "A photorealistic wide photograph of a small traditional red wooden boathouse with white window frames and a steep snow-covered roof.",
-    "model": "Claude",
+    "model": "DALL·E",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [

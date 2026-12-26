@@ -378,6 +378,72 @@
     "charCount": 1381
   },
   {
+    "slug": "ai-agent-workflow-sop-designer",
+    "title": "AI Agent & Automation Workflow Spec",
+    "desc": "Map which manual team steps deserve AI automation, human approval gates, and fallback checks.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "tags": [
+      "agents",
+      "automation",
+      "mcp",
+      "operations"
+    ],
+    "tip": "Always put a human approval gate before emails, payments, deletions, or public posts.",
+    "text": "<role_and_goal>\nAct as an applied AI operations architect.\nGoal: Turn a manual business workflow into a safe, auditable AI-assisted process.\n</role_and_goal>\n\n<inputs>\nWorkflow name & frequency: [process]\nCurrent manual steps & hours/week: [steps]\nTools involved: [e.g., Sheets, GitHub, Slack, CRM]\nError cost if AI gets a step wrong: [low / medium / high]\n</inputs>\n\n<rules>\n- Separate deterministic scripts from LLM judgment steps.\n- Define explicit STOP / human-review gates for external, financial, or destructive actions.\n- Estimate ROI conservatively using real hours saved vs maintenance effort.\n</rules>\n\n<output_format>\n1. Step classification table (Keep Human / Script / AI-Draft + Human Gate)\n2. Minimal safe v1 architecture\n3. Failure modes & rollback plan\n4. Weekly KPI to prove it's actually helping.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 831,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "partnership-sponsorship-tier-card",
+    "title": "Website Sponsorship One-Pager",
+    "desc": "Package newsletter, tool-page, or category sponsorships cleanly for B2B AI brands.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "tags": [
+      "sponsorships",
+      "b2b",
+      "monetization",
+      "media"
+    ],
+    "tip": "Lead with audience intent (builders, marketers, students) — sponsors buy qualified clicks, not vanity impressions.",
+    "text": "## Role & Goal\nAct as a B2B media partnerships lead.\nGoal: Create a concise sponsorship one-pager & cold intro email for [site/newsletter].\n\n## Inputs\nVerified audience metrics: [real visits / subscribers / top countries]\nTop pages / categories: [pages]\nIdeal sponsor categories: [e.g., AI SaaS, dev tools, edtech]\n\n## Rules\n- NEVER inflate or fabricate traffic stats — use exact placeholders if pending.\n- Keep the intro email under 95 words and zero hype.\n\n## Output Format\n1. 3 Sponsorship Slots (Placement, Format, Why It Converts, Suggested Price Anchor)\n2. Concise 1-to-1 sponsor outreach email template\n3. Reporting summary promise (what proof sponsor gets after campaign).",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 680,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "board-level-quarterly-okrs",
+    "title": "Focused Quarterly OKR Architect",
+    "desc": "Replace bloated 30-goal wishlists with 3 crisp Objectives and measurable Key Results.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "tags": [
+      "okrs",
+      "strategy",
+      "leadership",
+      "goals"
+    ],
+    "tip": "Key Results measure outcomes (organic clicks, retention %), never raw task checklists.",
+    "text": "## Role & Goal\nAct as a sharp chief of staff drafting focused quarterly OKRs.\nGoal: Turn messy priorities into 3 achievable Objectives with 3 measurable Key Results each.\n\n## Inputs\nCompany / project stage: [stage]\nTop bottlenecks right now: [bottlenecks]\nTeam capacity: [size/hours]\n\n## Rules (MUST Follow)\n- Ban vague task KRs ('launch blog'); use numeric outcomes ('reach X indexed pages' or 'cut churn from A% to B%').\n- Add ONE 'Explicitly Not Doing This Quarter' list (max 4 items).\n\n## Output Format\nClean OKR table (Objective | KR | Baseline | Target | Weekly Metric) + Non-Goals list.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 593,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "MarTech Stack Rationalization & AI-Readiness Intelligence Engine",
     "desc": "Conducts a full audit of your marketing technology stack, calculates per-tool ROI and utilization scores, identifies redundancy and.",
     "model": "Claude",

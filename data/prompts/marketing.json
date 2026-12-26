@@ -378,6 +378,72 @@
     "charCount": 1435
   },
   {
+    "slug": "saas-homepage-hero-split-tester",
+    "title": "Homepage Hero A/B Variant Generator",
+    "desc": "Create 6 distinct above-the-fold hero combinations anchored in clarity, speed, proof, and objection removal.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "cro",
+      "homepage",
+      "ab-testing",
+      "copywriting"
+    ],
+    "tip": "Test ONE completely different value angle per variant — tiny synonym swaps rarely move conversion rates.",
+    "text": "<role_and_goal>\nAct as a SaaS conversion copywriter.\nGoal: Generate 6 distinct above-the-fold hero tests designed for 5-second stranger clarity.\nTarget visitor: [who lands here & where they came from]\n</role_and_goal>\n\n<inputs>\nProduct & core action: [product]\nMain painful workaround replaced: [old way]\nReal proof (numbers/logos, or 'none yet'): [proof]\nPrimary CTA action: [e.g., Try Free / Copy First Prompt]\n</inputs>\n\n<rules>\n- Headline <= 9 words; Subheadline <= 22 words; CTA <= 4 words.\n- ZERO vague slogans ('supercharge your workflow', 'next-gen AI platform').\n- NEVER invent user counts, testimonials, or star ratings.\n</rules>\n\n<output_format>\nPresent a clean table across 6 angles (Outcome, Speed, Anti-Pain, Free Alternative, Specificity, Social Proof) with columns: Angle | Headline | Subheadline | CTA | Micro-Trust Line.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 855,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "ai-search-geo-content-audit",
+    "title": "GEO / AI-Search Citation Readiness Audit",
+    "desc": "Restructure any blog post or landing page so ChatGPT Search, Perplexity, and Google AI Overviews cite it.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "tags": [
+      "geo",
+      "aeo",
+      "ai-seo",
+      "citations"
+    ],
+    "tip": "Clear H2 questions followed by tight 40–60 word direct answers dramatically boost extractability.",
+    "text": "## Role & Goal\nAct as an Answer Engine Optimization (GEO/AEO) specialist.\nGoal: Make the page below cleanly extractable and citable by ChatGPT Search, Perplexity, Claude, and Google AI Overviews.\n\n## Input\nPage URL / topic: [topic]\nDraft content: [paste visible copy]\n\n## Rules (MUST Follow)\n- Preserve verified facts strictly; flag vague or unsourced claims as [uncertain].\n- Replace fluffy intros with direct, standalone answer blocks (40–60 words).\n- Recommend only accurate Schema.org types matching visible content.\n\n## Output Format\n1. Citation-readiness score (0–100) + top 4 gaps\n2. Rewritten 50-word direct answer summary\n3. 3 suggested extractable comparison tables or definition blocks\n4. Clean llms.txt 2-line entry for this page.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 742,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "bofu-buyer-intent-seo-brief",
+    "title": "Bottom-of-Funnel SEO Page Brief",
+    "desc": "Design honest \"Best [Category]\", \"[Tool] Alternative\", or \"[A] vs [B]\" pages that convert high-intent searchers.",
+    "model": "Perplexity",
+    "difficulty": "Intermediate",
+    "tags": [
+      "seo",
+      "bofu",
+      "comparisons",
+      "conversion"
+    ],
+    "tip": "Conceding one real strength of a competitor increases trust and conversion dramatically.",
+    "text": "## Role & Goal\nAct as a B2B SEO strategist building a high-intent commercial comparison brief.\nTarget query: [e.g., 'free PromptBase alternative' / 'Notion vs Obsidian']\nTarget reader: [active evaluator ready to switch]\n\n## Inputs\nOur product: [product + real strengths + honest limits]\nCompetitor(s): [names]\n\n## Grounding & Rules\n- Cite ONLY verifiable public features and current pricing; mark unverified figures [uncertain].\n- Never trash competitors unfairly — state clearly who SHOULD pick each option.\n\n## Output Format\n1. SEO Title (<= 60 chars) & Meta Description (<= 155 chars)\n2. Direct 45-word TL;DR verdict block\n3. Comparison table columns + exact rows\n4. 5 buyer-objection FAQs + internal link targets.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 717,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "AI-Powered B2B Marketing Team AI Transformation & Change",
     "desc": "Analyzes your existing marketing team's role inventory against AI automation capabilities, redesigns job functions for human-AI.",
     "model": "ChatGPT",

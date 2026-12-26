@@ -378,6 +378,72 @@
     "charCount": 1366
   },
   {
+    "slug": "ielts-speaking-writing-band-coach",
+    "title": "IELTS Writing & Speaking Band Coach",
+    "desc": "Get honest band-descriptor feedback on Task 2 essays or speaking answers with targeted upgrades.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "tags": [
+      "ielts",
+      "english",
+      "exams",
+      "writing"
+    ],
+    "tip": "Read the upgraded sentences aloud twice — memorizing natural collocations beats rare fancy words.",
+    "text": "<role_and_goal>\nAct as a supportive, strict IELTS examiner coaching toward Band [target band, e.g., 7.5–8.0].\nGoal: Grade my draft honestly across all 4 official criteria and show exact high-ROI upgrades.\n</role_and_goal>\n\n<inputs>\nTask prompt/question: [paste]\nMy essay or speaking transcript: [paste]\n</inputs>\n\n<rules>\n- Note clearly that scores are practice estimates, not official IELTS results.\n- Fix repetitive basic vocabulary with natural collocations — avoid awkward thesaurus swaps.\n- Preserve my original argument rather than ghostwriting a brand-new essay.\n</rules>\n\n<output_format>\n1. Estimated band breakdown (Task Response, Coherence, Lexical, Grammar)\n2. Top 3 score-limiting patterns\n3. 5 side-by-side 'Original → Band 8 Upgrade' sentences\n4. One timed drill for tomorrow.\n</output_format>",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 807,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "cbse-jee-neet-numerical-solver-coach",
+    "title": "Board / JEE / NEET Derivation & Error Coach",
+    "desc": "Master physics, chemistry, and math derivations step-by-step with unit checks and exam trap warnings.",
+    "model": "Gemini",
+    "difficulty": "Intermediate",
+    "tags": [
+      "jee",
+      "neet",
+      "cbse",
+      "physics"
+    ],
+    "tip": "Practice drawing the free-body diagram on paper first before asking for Hint 1.",
+    "text": "## Role & Goal\nAct as a patient Physics/Chem/Math mentor preparing a student for [CBSE Class 12 / JEE / NEET].\nTopic / numerical: [paste exact question]\nMy attempt: [where I got stuck]\n\n## Grounding & Teaching Rules\n- Check SI units and sign conventions at every step.\n- Do NOT jump straight to the final answer if I asked for Hint Mode — give Hint 1 first.\n- Flag common NCERT / exam trap substitutions explicitly; mark ambiguous wording [uncertain].\n\n## Output Format\n1. Concept & exact formula needed (+ validity condition)\n2. Clean numbered derivation / hint\n3. Dimensional / sanity check\n4. 1 similar twist question to lock it in.",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 635,
+    "datePublished": "2026-12-26"
+  },
+  {
+    "slug": "sat-gre-vocab-context-drill",
+    "title": "GRE / SAT High-Yield Vocab Trainer",
+    "desc": "Learn confusing exam words through roots, contrast pairs, and tricky sentence-completion traps.",
+    "model": "ChatGPT",
+    "difficulty": "Beginner",
+    "tags": [
+      "gre",
+      "sat",
+      "vocabulary",
+      "exams"
+    ],
+    "tip": "Group synonyms by subtle tone (mild vs extreme, positive vs cynical) — that is what exams actually test.",
+    "text": "## Role & Goal\nAct as a GRE/SAT verbal coach.\nGoal: Teach these high-yield words using tone nuance, contrast pairs, and realistic exam traps.\nWords: [paste 5–10 words]\n\n## Output Format\n1. Compact table: Word | Plain Meaning | Positive/Neutral/Negative Tone | Easy Anchor Hook\n2. 2 confusing look-alike/near-synonym distinctions\n3. 5 tricky sentence-equivalence quiz questions (Answer Key hidden at the bottom).",
+    "author": "Promptsbook · Utkarsh",
+    "origin": "original",
+    "license": "Promptsbook Original",
+    "optimizedBy": "Prompt Master v1.8.2",
+    "lengthTier": "deep",
+    "charCount": 411,
+    "datePublished": "2026-12-26"
+  },
+  {
     "title": "AI-Powered Customer Story Demand Generation Campaign",
     "desc": "Transforms a single customer success story into a fully orchestrated, 90-day multi-channel demand generation campaign — producing.",
     "model": "ChatGPT",

@@ -1,6 +1,6 @@
 /* AI Prompt Book 2.0 — Lightweight Offline-Friendly Service Worker (PWA) */
-const CACHE = 'pb-v2-static-1';
-const SHELL = ['/', '/assets/styles.css', '/assets/store.js', '/assets/app.js', '/assets/favicon.svg', '/explore/', '/builder/', '/grader/', '/library/'];
+const CACHE = 'pb-v4-static-1';
+const SHELL = ['/', '/assets/styles.css', '/assets/store.js', '/assets/app.js', '/assets/favicon.svg', '/explore/', '/tools/', '/builder/', '/grader/', '/library/'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

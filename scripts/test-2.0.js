@@ -33,7 +33,7 @@ test('Zero exposed API keys or tokens in dist/ or assets/', () => {
   }
 });
 
-test('All 12 free tools + benchmark report + /library/ + /free-pack/ exist', () => {
+test('All 16 free tools + benchmark report + /library/ + /free-pack/ + vault shards exist', () => {
   [
     'builder/index.html', 'grader/index.html', 'tools/index.html',
     'tools/token-estimator/index.html', 'tools/compare/index.html',
@@ -41,18 +41,28 @@ test('All 12 free tools + benchmark report + /library/ + /free-pack/ exist', () 
     'tools/llms-txt/index.html', 'tools/checklist/index.html',
     'tools/json-prompt-validator/index.html', 'tools/role-generator/index.html',
     'tools/negative-prompt/index.html', 'tools/word-to-token/index.html',
+    'tools/robots-ai/index.html', 'tools/prompt-diff/index.html',
+    'tools/meta-preview/index.html', 'tools/schema-generator/index.html',
     'report/state-of-ai-prompts-2026/index.html',
     'compare/chatgpt-vs-claude/index.html', 'compare/gemini-vs-perplexity/index.html', 'compare/midjourney-vs-dalle/index.html',
     'industry/software-engineering/index.html', 'industry/saas-startups/index.html',
     'library/index.html', 'free-pack/index.html', 'sw.js',
+    'vault-shards/manifest.json', 'vault-shards/marketing.json', 'vault-shards/coding-development.json',
     'downloads/promptsbook-top-50-prompts.md', 'llms-full.txt', 'rss.xml',
   ].forEach(p => assert.strictEqual(fs.existsSync(path.join(DIST, p)), true, `Missing ${p}`));
 });
 
 test('All JavaScript files pass syntax validation', () => {
   const { execFileSync } = require('child_process');
-  ['build.js', 'sw.js', 'assets/store.js', 'assets/app.js', 'assets/tools.js', 'assets/toolkit.js', 'assets/tools-v3.js', 'assets/library.js']
+  ['build.js', 'sw.js', 'assets/store.js', 'assets/app.js', 'assets/tools.js', 'assets/toolkit.js', 'assets/tools-v3.js', 'assets/tools-v4.js', 'assets/library.js']
     .forEach(f => execFileSync(process.execPath, ['--check', path.join(ROOT, f)]));
+});
+
+test('Anki CSV export exists in library.js & vault-shards loader exists in app.js', () => {
+  assert.ok(fs.readFileSync(path.join(ROOT, 'assets/library.js'), 'utf8').includes('expFolderAnkiBtn'), 'Missing Anki CSV export');
+  assert.ok(fs.readFileSync(path.join(ROOT, 'assets/app.js'), 'utf8').includes('/vault-shards/'), 'Missing sharded vault fetch');
+  const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  assert.ok(home.includes('hreflang="en"') && home.includes('hreflang="x-default"'), 'Missing hreflang on homepage');
 });
 
 test('All prompt detail pages include Quality Score, Token count, Folder picker, and Export buttons', () => {
