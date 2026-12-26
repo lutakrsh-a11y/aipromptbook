@@ -154,18 +154,21 @@ function layout({
       <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
       <nav class="main-links" id="mainNav" aria-label="Primary navigation">
         <a class="nav-link ${nav === 'explore' ? 'active' : ''}" href="/explore/">Explore</a>
+        <a class="nav-link ${nav === 'tools' ? 'active' : ''}" href="/tools/">Tools</a>
         <a class="nav-link ${nav === 'builder' ? 'active' : ''}" href="/builder/">Builder</a>
         <a class="nav-link ${nav === 'grader' ? 'active' : ''}" href="/grader/">Grader</a>
-        <a class="nav-link ${nav === 'vault' ? 'active' : ''}" href="/vault/">Vault</a>
         <a class="nav-link ${nav === 'guides' ? 'active' : ''}" href="/guides/">Guides</a>
       </nav>
       <div class="header-actions">
         <button class="header-search" type="button" data-action="open-search" aria-label="Search prompts">
-          <span aria-hidden="true">⌕</span><span>Search prompts…</span><kbd>⌘K</kbd>
+          <span aria-hidden="true">⌕</span><span>Search…</span><kbd>⌘K</kbd>
         </button>
+        <a class="streak-pill" href="/library/" aria-label="Daily prompt streak and XP">
+          <span aria-hidden="true">🔥</span><span data-streak-count>0</span>
+        </a>
         <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark or light theme">◐</button>
-        <a class="saved-pill" href="/explore/?saved=1" aria-label="Saved prompts">
-          <span>♥</span><span class="saved-label">Saved</span><span class="saved-count" data-saved-count>0</span>
+        <a class="saved-pill" href="/library/" aria-label="My personal prompt library">
+          <span>♥</span><span class="saved-label">Library</span><span class="saved-count" data-saved-count>0</span>
         </a>
         <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu"><span></span><span></span><span></span></button>
       </div>
@@ -197,11 +200,11 @@ function layout({
         <div class="footer-col">
           <h4>Learn &amp; Free Tools</h4>
           <ul>
-            <li><a href="/builder/">Free AI Prompt Builder</a></li>
-            <li><a href="/grader/">Prompt Quality Grader (0–100)</a></li>
+            <li><a href="/tools/">All Free AI Tools (8)</a></li>
+            <li><a href="/builder/">AI Prompt Builder</a></li>
+            <li><a href="/grader/">Prompt Quality Grader</a></li>
+            <li><a href="/tools/token-estimator/">Token &amp; Cost Estimator</a></li>
             <li><a href="/free-pack/">Free Top 50 Cheat Sheet</a></li>
-            <li><a href="/guides/">Prompt Engineering Guides</a></li>
-            <li><a href="/alternatives/promptbase/">PromptBase Alternative</a></li>
             <li><a href="/rss.xml">RSS Feed</a></li>
           </ul>
         </div>
@@ -234,9 +237,29 @@ function layout({
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/store.js" defer></script>
   <script src="/assets/app.js" defer></script>
 </body>
 </html>`;
+}
+
+function promptScore(raw = '') {
+  const low = raw.toLowerCase();
+  const checks = [
+    [12, /\b(act as|you are|operate as|role:|<role|<role_and_goal>|# role)\b/i.test(raw)],
+    [15, /\b(audit|rewrite|compare|build|extract|design|debug|review|draft|outline|summarize|analyze|generate|create|optimize|rank|convert|evaluate)\b/i.test(raw)],
+    [13, /\b(audience|reader|target|customer|user|context|level|beginner|senior|founder|student|goal:)\b/i.test(raw)],
+    [15, /\b(format|table|bullet|json|markdown|checklist|sections|heading|words|sentences|lines|<=|max \d|columns|step-by-step|output)\b/i.test(raw)],
+    [15, /\b(must|never|do not|don't|avoid|without|constraint|rules|exclude|no fluff|--no|limit|strictly|ban)\b/i.test(raw)],
+    [10, /\b(uncertain|verified|do not invent|don't invent|do not fabricate|primary source|cite only|only supplied|only provided|no hallucinat)\b/i.test(raw)],
+    [10, /\[[^\]\n]{2,50}\]/.test(raw)],
+    [10, !/\b(think step by step|chain[- ]of[- ]thought|private reasoning|<thinking>|scratchpad)\b/i.test(low)],
+  ];
+  return checks.reduce((s, [pts, ok]) => s + (ok ? pts : 0), 0);
+}
+function estTokens(t = '') {
+  if (!t.trim()) return 0;
+  return Math.max(1, Math.round((t.length / 4.1) * 0.65 + (t.trim().split(/\s+/).length * 1.32) * 0.35));
 }
 
 function promptCardHtml(p) {
@@ -665,7 +688,10 @@ for (const p of prompts) {
   const perpBase = 'https://www.perplexity.ai/search?q=';
   const isOriginal = p.origin === 'original';
 
+  const pScore = promptScore(p.text || '');
+  const pToks = estTokens(p.text || '');
   const body = `
+  <div id="promptMetaNode" data-slug="${esc(p.slug)}" data-title="${esc(p.title)}" data-model="${esc(p.model)}" data-cat="${esc(p.cat)}" data-cat-short="${esc(p.catShort)}" style="display:none"></div>
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -675,8 +701,9 @@ for (const p of prompts) {
       </nav>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
         <span class="pill model">${esc(p.model)}</span>
-        <span class="pill ${isOriginal ? 'orig' : 'community'}">${isOriginal ? 'Pro Original · Prompt Master v1.8.2' : 'Open Source'}</span>
-        <span class="pill">${esc(p.difficulty || 'Beginner')}</span>
+        <span class="pill ${isOriginal ? 'orig' : 'community'}">${isOriginal ? 'Pro Full · Prompt Master v1.8.2' : (pScore >= 75 ? 'Deep Prompt' : 'Open Source')}</span>
+        <span class="pill">Score: ${pScore}/100</span>
+        <span class="pill">~${pToks} tokens</span>
       </div>
       <h1>${esc(p.title)}</h1>
       <p>${esc(p.desc)}</p>
@@ -690,7 +717,7 @@ for (const p of prompts) {
         <div class="prompt-box">
           <div class="prompt-box-head">
             <strong>Copy-ready prompt</strong>
-            <div style="display:flex;gap:8px">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
               <button class="btn-secondary btn-sm" type="button" data-save-btn="${esc(p.slug)}">♡ Save</button>
               <button class="btn-primary btn-sm" type="button" data-copy-prompt="promptText">Copy prompt</button>
             </div>
@@ -698,8 +725,11 @@ for (const p of prompts) {
           <pre class="prompt-pre" id="promptText" data-raw="${esc(p.text)}">${esc(p.text)}</pre>
           <div class="prompt-actions">
             <button class="btn-primary" type="button" data-copy-prompt="promptText">Copy to clipboard</button>
-            <button class="btn-secondary" type="button" data-share-url="${esc(cfg.baseUrl + '/prompt/' + p.slug + '/')}">Share link</button>
-            <a class="btn-ghost" href="/category/${esc(p.cat)}/">More ${esc(p.catShort)} prompts →</a>
+            <button class="btn-secondary btn-sm" type="button" data-copy-md="promptText" data-md-title="${esc(p.title)}">Copy Markdown</button>
+            <button class="btn-secondary btn-sm" type="button" data-download-prompt="promptText" data-filename="${esc(p.slug)}">Download .txt</button>
+            <button class="btn-secondary btn-sm" type="button" data-share-url="${esc(cfg.baseUrl + '/prompt/' + p.slug + '/')}">Share link</button>
+            <select id="promptFolderSelect" aria-label="Choose folder" style="height:34px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:12.5px"></select>
+            <button class="btn-secondary btn-sm" type="button" data-add-folder="${esc(p.slug)}">+ Folder</button>
           </div>
         </div>
 
@@ -1392,6 +1422,191 @@ writePage('free-pack/index.html', layout({
   </section>`,
 }));
 addUrl('/free-pack/', '0.9', 'monthly');
+
+fs.copyFileSync(path.join(ROOT, 'sw.js'), path.join(DIST, 'sw.js'));
+
+// 16) My Personal Local Library (/library/) — Zero Login, Custom Folders, History, Streak, Export/Import!
+writePage('library/index.html', layout({
+  title: 'My Library — Saved Prompts, Custom Folders & Streak (No Login)',
+  description: 'Organize saved AI prompts into custom folders, view recently visited prompts, track your daily streak, and export/import JSON backups — 100% locally in your browser.',
+  canonicalPath: '/library/',
+  noindex: true,
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>My Library</span></nav>
+      <span class="kicker">Zero Login · Stored Locally in Browser</span>
+      <h1>My Personal Prompt Library</h1>
+      <p>Bookmark favorites, organize custom folders, review history, and back up everything as JSON — zero accounts, zero tracking.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container" id="libraryApp">
+      <div class="empty-state"><h3>Loading your local library…</h3></div>
+    </div>
+  </section>
+  <script src="/assets/library.js" defer></script>`,
+}));
+
+// 17) Free AI Prompt Toolkit Hub (/tools/) + 6 Client-Side Free SEO Tools
+const toolCards = [
+  { href: '/builder/', icon: '✦', title: 'AI Prompt Builder', desc: 'Turn a rough 1-line idea into a full Role + Goal + Rules + Output brief with shareable links.' },
+  { href: '/grader/', icon: '◈', title: 'Prompt Quality Grader (0–100)', desc: 'Score any prompt across 8 engineering signals with instant fixes and auto-upgrade.' },
+  { href: '/tools/token-estimator/', icon: '◒', title: 'Token & API Cost Estimator', desc: 'Estimate input/output tokens & 2026 API costs across OpenAI, Claude & Gemini plus trim filler.' },
+  { href: '/tools/compare/', icon: '⇄', title: 'Prompt A vs B Comparator', desc: 'Compare two prompt drafts side-by-side across 8 quality checks to pick the sharper one.' },
+  { href: '/tools/formatter/', icon: '</>', title: 'Prompt Formatter & Cleaner', desc: 'Convert messy text into Claude XML, ChatGPT Markdown, JSON System Prompt, or Midjourney specs.' },
+  { href: '/tools/ai-finder/', icon: '⌕', title: 'AI Tool Finder Quiz', desc: '3 quick picks → get the best AI model, cost strategy & matching starter pack instantly.' },
+  { href: '/tools/llms-txt/', icon: '◉', title: 'Free llms.txt Generator', desc: 'Generate a clean llms.txt file for your own website so ChatGPT, Claude & Perplexity cite you.' },
+  { href: '/tools/checklist/', icon: '✓', title: 'Prompt Pre-Flight Checklist', desc: 'Interactive task-specific checklists for Writing, Coding, Research, Image & Video prompts.' },
+];
+
+writePage('tools/index.html', layout({
+  title: '8 Free AI Prompt Tools — Builder, Grader, Token Calculator & llms.txt Generator',
+  description: 'Free browser-based AI prompt utilities with zero login: Prompt Builder, 0–100 Grader, Token & API Cost Estimator, A/B Comparator, Formatter, AI Finder, llms.txt Generator & Checklist.',
+  canonicalPath: '/tools/',
+  nav: 'tools',
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Tools</span></nav>
+      <span class="kicker">8 Free Utilities · 100% Browser-Side · Zero Login</span>
+      <h1>Free AI Prompt Toolkit</h1>
+      <p>Fast, privacy-first utilities that process everything directly inside your browser — zero sign-ups, zero fake AI calls, zero data leaving your device.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="tool-hub-grid">
+        ${toolCards.map(tc => `<a class="tool-hub-card" href="${tc.href}"><div class="tool-hub-icon">${tc.icon}</div><h2 style="font-family:var(--serif);font-size:21px;margin:0">${esc(tc.title)}</h2><p style="margin:0;color:var(--muted);font-size:14px;flex:1">${esc(tc.desc)}</p><span class="text-link">Open tool →</span></a>`).join('')}
+      </div>
+    </div>
+  </section>`,
+}));
+addUrl('/tools/', '0.95', 'weekly');
+
+function toolSchema(name, url) {
+  return [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (Web Browser)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url }];
+}
+
+writePage('tools/token-estimator/index.html', layout({
+  title: 'Free AI Token Counter & API Cost Estimator (OpenAI, Claude, Gemini 2026)',
+  description: 'Estimate prompt tokens, detect filler phrase bloat, and compare API costs per 1M tokens across OpenAI, Claude, and Gemini — 100% free in your browser.',
+  canonicalPath: '/tools/token-estimator/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Token & API Cost Estimator', `${cfg.baseUrl}/tools/token-estimator/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Token Estimator</span></nav><span class="kicker">Local Client-Side Estimator</span><h1>Prompt Token &amp; API Cost Estimator</h1><p>Estimate BPE tokens, trim wasteful filler phrases, and compare approximate 2026 API costs across OpenAI, Claude, and Gemini tiers. Always verify final billing on your provider’s official pricing page.</p></div></section>
+  <section class="section"><div class="container" style="max-width:960px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-field full"><label for="tokInput">Paste your prompt or context text</label><textarea id="tokInput" style="min-height:170px" placeholder="Paste any system prompt, article, or code snippet here…"></textarea></div>
+      <div class="form-grid" style="margin-top:14px">
+        <div class="form-field"><label for="tokOutCount">Expected output tokens / call</label><input id="tokOutCount" type="number" value="500" min="0" /></div>
+        <div class="form-field"><label for="tokCalls">Monthly API calls</label><input id="tokCalls" type="number" value="1000" min="1" /></div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px">
+        <label style="display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;cursor:pointer"><input type="checkbox" id="tokBatch" /> Apply 50% Batch API discount</label>
+        <button class="btn-secondary btn-sm" id="tokTrimBtn" type="button">Trim Filler Phrases</button>
+      </div>
+    </div>
+    <div class="stat-grid-4" id="tokStats"></div>
+    <table class="cmp-table"><thead><tr><th>Model Tier (2026 Range)</th><th>In / Out per 1M</th><th>Context</th><th>Est. / Call</th><th>Est. Total</th></tr></thead><tbody id="tokTableBody"></tbody></table>
+    <p style="font-size:12.5px;color:var(--muted)">Note: Token counts use an honest client-side heuristic (~4.1 chars/token blended with word/symbol count); pricing figures are representative estimates, not live billing quotes.</p>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/token-estimator/', '0.9', 'monthly');
+
+writePage('tools/compare/index.html', layout({
+  title: 'Prompt A vs Prompt B Comparator — Free Side-by-Side Prompt Grader',
+  description: 'Compare two AI prompts side-by-side across 8 prompt-engineering criteria, token count, and clarity score to pick the winner before running.',
+  canonicalPath: '/tools/compare/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Prompt A vs B Comparator', `${cfg.baseUrl}/tools/compare/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Compare</span></nav><span class="kicker">Free A/B Prompt Analyzer</span><h1>Prompt A vs Prompt B Comparator</h1><p>Paste two versions of a prompt to compare their structure, constraints, grounding rules, token weight, and score out of 100.</p></div></section>
+  <section class="section"><div class="container" style="max-width:980px">
+    <div class="form-grid">
+      <div class="form-field"><label for="cmpA">Prompt A</label><textarea id="cmpA" style="min-height:200px" placeholder="Paste your first prompt version…"></textarea></div>
+      <div class="form-field"><label for="cmpB">Prompt B</label><textarea id="cmpB" style="min-height:200px" placeholder="Paste your second prompt version…"></textarea></div>
+    </div>
+    <button class="btn-primary" id="cmpRunBtn" type="button" style="margin-top:16px">Compare Both Prompts →</button>
+    <div id="cmpResult" style="display:none;margin-top:24px"></div>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/compare/', '0.9', 'monthly');
+
+writePage('tools/formatter/index.html', layout({
+  title: 'Free Prompt Formatter & Cleaner (Claude XML, Markdown, JSON, Midjourney)',
+  description: 'Convert rough prompts cleanly into Claude XML tags, ChatGPT Markdown briefs, JSON system prompts, or Midjourney comma-separated descriptors.',
+  canonicalPath: '/tools/formatter/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Prompt Formatter & Cleaner', `${cfg.baseUrl}/tools/formatter/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Formatter</span></nav><span class="kicker">Multi-Model Syntax Converter</span><h1>Prompt Formatter &amp; Cleaner</h1><p>Convert any raw prompt into clean Claude XML, ChatGPT Markdown, JSON system-prompt schema, or Midjourney descriptors — stripping filler clichés automatically.</p></div></section>
+  <section class="section"><div class="container" style="max-width:860px">
+    <div class="form-card" style="max-width:none"><form id="fmtForm">
+      <div class="form-field full"><label for="fmtRaw">Raw prompt text *</label><textarea id="fmtRaw" name="raw" style="min-height:150px" placeholder="Paste any messy prompt here…" required></textarea></div>
+      <div class="form-field" style="margin-top:14px;max-width:340px"><label for="fmtTarget">Target Format</label><select id="fmtTarget" name="target"><option value="claude-xml">Claude XML Tags (&lt;role&gt; / &lt;task&gt;)</option><option value="chatgpt-md">ChatGPT Markdown Brief</option><option value="json-system">JSON System Prompt</option><option value="midjourney">Midjourney Comma Descriptors</option></select></div>
+      <button class="btn-primary" type="submit" style="margin-top:16px">Format &amp; Clean →</button>
+    </form></div>
+    <div id="fmtResultWrap" class="prompt-box" style="display:none;margin-top:24px"><div class="prompt-box-head"><strong>Formatted Output</strong><div style="display:flex;gap:8px"><button class="btn-secondary btn-sm" id="fmtDlBtn" type="button">Download .txt</button><button class="btn-primary btn-sm" id="fmtCopyBtn" type="button">Copy</button></div></div><pre class="prompt-pre" id="fmtOutput"></pre></div>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/formatter/', '0.9', 'monthly');
+
+writePage('tools/ai-finder/index.html', layout({
+  title: 'AI Tool Finder Quiz — Which AI Is Best for My Task? (2026)',
+  description: 'Answer 3 quick questions to find the best AI model (ChatGPT, Claude, Gemini, Perplexity, Cursor, Midjourney, or Sora) and starter prompt pack for your goal.',
+  canonicalPath: '/tools/ai-finder/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook AI Tool Finder Quiz', `${cfg.baseUrl}/tools/ai-finder/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>AI Finder</span></nav><span class="kicker">3-Click Recommender</span><h1>Which AI Tool Fits Your Task?</h1><p>Pick your goal, preferred prompt depth, and budget — get a clear recommendation plus matching copy-ready starter prompts.</p></div></section>
+  <section class="section"><div class="container" style="max-width:760px">
+    <div class="form-card" style="max-width:none"><form id="finderForm"><div class="form-grid">
+      <div class="form-field full"><label for="fnGoal">What is your #1 goal today?</label><select id="fnGoal" name="goal"><option value="writing">Writing, editing &amp; newsletters</option><option value="coding">Coding, debugging &amp; refactoring</option><option value="research">Deep research &amp; fact-checking</option><option value="study">Exam prep, tutoring &amp; notes</option><option value="marketing">Marketing, SEO &amp; landing pages</option><option value="images">Logos, product shots &amp; images</option><option value="video">AI video clips &amp; scripts</option></select></div>
+      <div class="form-field"><label for="fnStyle">Preferred workflow</label><select id="fnStyle" name="style"><option value="long">Deep full-length briefs</option><option value="quick">Fast customizable templates</option></select></div>
+      <div class="form-field"><label for="fnBudget">Budget</label><select id="fnBudget" name="budget"><option value="free">Free web tier only</option><option value="api">Paid / API volume</option></select></div>
+    </div><button class="btn-primary" type="submit" style="margin-top:16px">Find My Best AI Tool →</button></form></div>
+    <div id="finderResult" style="display:none;margin-top:24px"></div>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/ai-finder/', '0.88', 'monthly');
+
+writePage('tools/llms-txt/index.html', layout({
+  title: 'Free llms.txt Generator for SEO & AI Search (ChatGPT, Claude, Perplexity)',
+  description: 'Create a valid, structured llms.txt file for your website in seconds so ChatGPT Search, Claude, and Perplexity understand and cite your pages accurately.',
+  canonicalPath: '/tools/llms-txt/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Free llms.txt Generator', `${cfg.baseUrl}/tools/llms-txt/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>llms.txt Generator</span></nav><span class="kicker">GEO / AI-Search Utility</span><h1>Free llms.txt Generator</h1><p>Help ChatGPT Search, Perplexity, and Claude read your website cleanly. Fill your site details and download a ready-to-upload <code>llms.txt</code> file.</p></div></section>
+  <section class="section"><div class="container" style="max-width:860px">
+    <div class="form-card" style="max-width:none"><form id="llmsForm"><div class="form-grid">
+      <div class="form-field"><label for="lmName">Website / Brand Name *</label><input id="lmName" name="name" placeholder="Promptsbook" required /></div>
+      <div class="form-field"><label for="lmUrl">Website URL *</label><input id="lmUrl" name="url" placeholder="https://example.com" required /></div>
+      <div class="form-field full"><label for="lmDesc">1–2 Sentence Description *</label><input id="lmDesc" name="desc" placeholder="What your site does and who it helps" required /></div>
+      <div class="form-field full"><label for="lmPages">Key Pages (one per line: Title | /path/ | short note)</label><textarea id="lmPages" name="pages" style="min-height:120px" placeholder="Pricing | /pricing/ | Simple monthly plans&#10;Docs | /docs/ | API guides and quickstart&#10;About | /about/ | Who builds this"></textarea></div>
+    </div><button class="btn-primary" type="submit" style="margin-top:16px">Generate llms.txt →</button></form></div>
+    <div id="llmsResultWrap" class="prompt-box" style="display:none;margin-top:24px"><div class="prompt-box-head"><strong>Generated llms.txt</strong><div style="display:flex;gap:8px"><button class="btn-secondary btn-sm" id="llmsDlBtn" type="button">Download llms.txt</button><button class="btn-primary btn-sm" id="llmsCopyBtn" type="button">Copy</button></div></div><pre class="prompt-pre" id="llmsOutput"></pre></div>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/llms-txt/', '0.92', 'monthly');
+
+writePage('tools/checklist/index.html', layout({
+  title: 'Interactive Prompt Pre-Flight Checklist Generator (Writing, Coding, Research, Image, Video)',
+  description: 'Run a fast 6-point pre-flight check before hitting Enter in ChatGPT, Claude, Gemini, Midjourney, Cursor, or Sora.',
+  canonicalPath: '/tools/checklist/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Prompt Pre-Flight Checklist', `${cfg.baseUrl}/tools/checklist/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Checklist</span></nav><span class="kicker">Interactive Quality Gate</span><h1>Prompt Pre-Flight Checklist</h1><p>Check off 6 fast items before pasting your prompt — cut re-prompts in half on the first run.</p></div></section>
+  <section class="section"><div class="container" style="max-width:740px">
+    <div class="form-field" style="max-width:300px;margin-bottom:18px"><label for="chkType">Task Type</label><select id="chkType" style="height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 12px"><option value="writing">Writing &amp; Editing</option><option value="coding">Coding &amp; Debugging</option><option value="research">Research &amp; Fact-Check</option><option value="image">Image Generation</option><option value="video">AI Video Generation</option></select></div>
+    <div id="chkList" style="display:grid;gap:10px"></div>
+    <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn-primary btn-sm" href="/grader/">Grade Your Prompt (0–100) →</a><a class="btn-secondary btn-sm" href="/builder/">Build Full Prompt</a></div>
+  </div></section><script src="/assets/toolkit.js" defer></script>`,
+}));
+addUrl('/tools/checklist/', '0.88', 'monthly');
 
 // 12) Compact Search Indexes
 const compactIndex = prompts.map(p => ({

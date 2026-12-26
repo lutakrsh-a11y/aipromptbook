@@ -21,7 +21,8 @@
     const exists = list.includes(slug);
     const next = exists ? list.filter(x => x !== slug) : [...list, slug];
     setSaved(next);
-    toast(exists ? 'Removed from saved prompts.' : 'Saved to your browser library.');
+    if (!exists) window.PBStore?.awardXP?.(5, 'save');
+    toast(exists ? 'Removed from saved prompts.' : 'Saved to My Library (+5 XP)!');
     return !exists;
   }
   function updateSavedUI() {
@@ -60,7 +61,8 @@
       document.execCommand('copy');
       ta.remove();
     }
-    toast('Prompt copied — ready to paste!');
+    toast('Prompt copied (+10 XP) — ready to paste!');
+    window.PBStore?.awardXP?.(10, 'copy');
   }
 
   // Theme toggle
@@ -113,6 +115,42 @@
     }
     if (e.target.closest('[data-action="open-search"]')) {
       openCmd();
+      return;
+    }
+    const dlBtn = e.target.closest('[data-download-prompt]');
+    if (dlBtn) {
+      e.preventDefault();
+      const el = document.getElementById(dlBtn.dataset.downloadPrompt);
+      if (el) {
+        const blob = new Blob([el.innerText || el.textContent], { type: 'text/plain;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${dlBtn.dataset.filename || 'prompt'}.txt`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 300);
+        toast('Downloaded .txt (+8 XP)!');
+        window.PBStore?.awardXP?.(8, 'copy');
+      }
+      return;
+    }
+    const mdBtn = e.target.closest('[data-copy-md]');
+    if (mdBtn) {
+      e.preventDefault();
+      const el = document.getElementById(mdBtn.dataset.copyMd);
+      if (el) {
+        const md = `# ${mdBtn.dataset.mdTitle || 'AI Prompt'}\n\n\`\`\`text\n${el.innerText || el.textContent}\n\`\`\`\n\n> From ${location.href}`;
+        copyText(md);
+      }
+      return;
+    }
+    const folderBtn = e.target.closest('[data-add-folder]');
+    if (folderBtn && window.PBStore) {
+      e.preventDefault();
+      const slug = folderBtn.dataset.addFolder;
+      const sel = document.getElementById('promptFolderSelect');
+      const target = sel?.value || 'Favorites';
+      const added = window.PBStore.toggleInFolder(target, slug);
+      toast(added ? `Added to "${target}" (+5 XP)!` : `Removed from "${target}".`);
       return;
     }
     if (e.target.id === 'cmdBackdrop' || e.target.closest('[data-action="close-search"]')) {
@@ -388,4 +426,28 @@
   }
 
   updateSavedUI();
+
+  // Record Recently Viewed + populate folder picker on prompt detail pages
+  const metaNode = document.getElementById('promptMetaNode');
+  if (metaNode && window.PBStore) {
+    window.PBStore.recordView({
+      slug: metaNode.dataset.slug,
+      title: metaNode.dataset.title,
+      model: metaNode.dataset.model,
+      cat: metaNode.dataset.cat,
+      catShort: metaNode.dataset.catShort,
+    });
+    const fSel = document.getElementById('promptFolderSelect');
+    if (fSel) {
+      const fNames = Object.keys(window.PBStore.getFolders());
+      fSel.innerHTML = fNames.map(n => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
+    }
+  }
+
+  // Register lightweight PWA Service Worker
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    });
+  }
 })();

@@ -21,6 +21,8 @@ jobs:
         run: node build.js
       - name: Verify SEO, links & outputs
         run: node scripts/verify.js
+      - name: Run 2.0 unit, security & login-free tests
+        run: node scripts/test-2.0.js
       - name: Publish pre-built dist/ to deploy branch (0 Netlify build minutes!)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: peaceiris/actions-gh-pages@v4
