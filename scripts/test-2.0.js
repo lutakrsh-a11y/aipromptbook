@@ -33,12 +33,17 @@ test('Zero exposed API keys or tokens in dist/ or assets/', () => {
   }
 });
 
-test('All 8 free tools + /library/ + /free-pack/ exist', () => {
+test('All 12 free tools + benchmark report + /library/ + /free-pack/ exist', () => {
   [
     'builder/index.html', 'grader/index.html', 'tools/index.html',
     'tools/token-estimator/index.html', 'tools/compare/index.html',
     'tools/formatter/index.html', 'tools/ai-finder/index.html',
     'tools/llms-txt/index.html', 'tools/checklist/index.html',
+    'tools/json-prompt-validator/index.html', 'tools/role-generator/index.html',
+    'tools/negative-prompt/index.html', 'tools/word-to-token/index.html',
+    'report/state-of-ai-prompts-2026/index.html',
+    'compare/chatgpt-vs-claude/index.html', 'compare/gemini-vs-perplexity/index.html', 'compare/midjourney-vs-dalle/index.html',
+    'industry/software-engineering/index.html', 'industry/saas-startups/index.html',
     'library/index.html', 'free-pack/index.html', 'sw.js',
     'downloads/promptsbook-top-50-prompts.md', 'llms-full.txt', 'rss.xml',
   ].forEach(p => assert.strictEqual(fs.existsSync(path.join(DIST, p)), true, `Missing ${p}`));
@@ -46,7 +51,7 @@ test('All 8 free tools + /library/ + /free-pack/ exist', () => {
 
 test('All JavaScript files pass syntax validation', () => {
   const { execFileSync } = require('child_process');
-  ['build.js', 'sw.js', 'assets/store.js', 'assets/app.js', 'assets/tools.js', 'assets/toolkit.js', 'assets/library.js']
+  ['build.js', 'sw.js', 'assets/store.js', 'assets/app.js', 'assets/tools.js', 'assets/toolkit.js', 'assets/tools-v3.js', 'assets/library.js']
     .forEach(f => execFileSync(process.execPath, ['--check', path.join(ROOT, f)]));
 });
 

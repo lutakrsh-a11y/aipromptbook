@@ -1,0 +1,86 @@
+{
+  "auditedAt": "2026-12-26",
+  "totalHtmlPages": 1314,
+  "featuredPrompts": 1233,
+  "thinDescriptionsCount": 0,
+  "duplicateDescriptionsCount": 10,
+  "lowScoreUnder40Count": 170,
+  "metaDescriptionLengthIssues": 0,
+  "sampleRefreshTargets": [
+    {
+      "slug": "incident-timeline-writer",
+      "score": 38,
+      "model": "Claude"
+    },
+    {
+      "slug": "isometric-cozy-corner-bakery-at-dawn-3d-diorama",
+      "score": 10,
+      "model": "Claude"
+    },
+    {
+      "slug": "buddha",
+      "score": 37,
+      "model": "Claude"
+    },
+    {
+      "slug": "stone-watermill-on-a-forest-stream-at-autumn-dawn",
+      "score": 10,
+      "model": "ChatGPT"
+    },
+    {
+      "slug": "letter-from-lisa-a-heartfelt-plea-to-her-father",
+      "score": 37,
+      "model": "Claude"
+    },
+    {
+      "slug": "trend-identification-expert",
+      "score": 38,
+      "model": "Claude"
+    },
+    {
+      "slug": "swot-analysis-expert",
+      "score": 23,
+      "model": "Claude"
+    },
+    {
+      "slug": "cozy-ankara-night-capturing-a-realistic-bedroom-scene",
+      "score": 38,
+      "model": "Gemini"
+    },
+    {
+      "slug": "ultra-realistic-ankara-apartment-night-scene",
+      "score": 38,
+      "model": "ChatGPT"
+    },
+    {
+      "slug": "ultra-realistic-night-scene-in-a-turkish-kitchen",
+      "score": 38,
+      "model": "Claude"
+    },
+    {
+      "slug": "social-media-cocktail-web-site-post",
+      "score": 23,
+      "model": "ChatGPT"
+    },
+    {
+      "slug": "next-js",
+      "score": 25,
+      "model": "ChatGPT"
+    },
+    {
+      "slug": "pov-smartphone-with-space-themed-twitter-ui-in-central-park",
+      "score": 35,
+      "model": "ChatGPT"
+    },
+    {
+      "slug": "3d-cartoon-animation-baby-bunny-adventure",
+      "score": 20,
+      "model": "Gemini"
+    },
+    {
+      "slug": "modern-fashion-photography",
+      "score": 25,
+      "model": "Claude"
+    }
+  ]
+}

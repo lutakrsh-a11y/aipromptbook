@@ -1,0 +1,12 @@
+cluster_name,pillar_url,supporting_pages_count,cannibalization_check
+Prompt Library Core,https://aipromptbook.store/,1233,Single primary homepage; Vault marked noindex
+Free Prompt Utilities,https://aipromptbook.store/tools/,12,Each tool targets one distinct task query
+AI Model Hubs,https://aipromptbook.store/tool/chatgpt/,10,One canonical page per model (no duplicates)
+Category Hubs,https://aipromptbook.store/explore/,12,Distinct category slugs mapped cleanly
+Industry Solutions,https://aipromptbook.store/industry/software-engineering/,8,Role-focused curations distinct from categories
+Audience Starter Packs,https://aipromptbook.store/for/students/,5,Beginner quick-starts distinct from industry hubs
+Competitor Alternatives,https://aipromptbook.store/alternatives/promptbase/,3,Dedicated comparison per brand name
+Model Comparisons,https://aipromptbook.store/compare/chatgpt-vs-claude/,3,One head-to-head page per pair
+Editorial Guides,https://aipromptbook.store/guides/,12,Unique search intent per guide
+Original Research & PR,https://aipromptbook.store/report/state-of-ai-prompts-2026/,1,Primary citable benchmark dataset URL
+Lead Magnet Funnel,https://aipromptbook.store/free-pack/,1,Dedicated download + email capture page

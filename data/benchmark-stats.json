@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-26",
+  "totalAnalyzed": 4009,
+  "featuredCount": 1233,
+  "vaultCount": 2776,
+  "avgChars": 1749,
+  "medianChars": 1343,
+  "avgTokens": 394,
+  "medianTokens": 309,
+  "signalStats": [
+    {
+      "key": "hasRole",
+      "count": 2366,
+      "pct": 59
+    },
+    {
+      "key": "hasActionVerb",
+      "count": 2486,
+      "pct": 62
+    },
+    {
+      "key": "hasAudienceOrGoal",
+      "count": 2026,
+      "pct": 50.5
+    },
+    {
+      "key": "hasOutputFormat",
+      "count": 1765,
+      "pct": 44
+    },
+    {
+      "key": "hasConstraints",
+      "count": 2218,
+      "pct": 55.3
+    },
+    {
+      "key": "hasGrounding",
+      "count": 276,
+      "pct": 6.9
+    },
+    {
+      "key": "hasPlaceholders",
+      "count": 1613,
+      "pct": 40.2
+    },
+    {
+      "key": "hasDeepLength",
+      "count": 2478,
+      "pct": 61.8
+    },
+    {
+      "key": "avoidsHiddenCot",
+      "count": 3820,
+      "pct": 95.3
+    }
+  ],
+  "modelStats": [
+    {
+      "model": "Claude",
+      "count": 1613,
+      "pct": 40.2
+    },
+    {
+      "model": "ChatGPT",
+      "count": 1033,
+      "pct": 25.8
+    },
+    {
+      "model": "Gemini",
+      "count": 616,
+      "pct": 15.4
+    },
+    {
+      "model": "Midjourney",
+      "count": 414,
+      "pct": 10.3
+    },
+    {
+      "model": "Cursor",
+      "count": 121,
+      "pct": 3
+    },
+    {
+      "model": "Copilot",
+      "count": 115,
+      "pct": 2.9
+    },
+    {
+      "model": "Perplexity",
+      "count": 43,
+      "pct": 1.1
+    },
+    {
+      "model": "Sora",
+      "count": 40,
+      "pct": 1
+    },
+    {
+      "model": "DALL·E",
+      "count": 12,
+      "pct": 0.3
+    },
+    {
+      "model": "Runway",
+      "count": 2,
+      "pct": 0
+    }
+  ],
+  "catStats": [
+    {
+      "slug": "coding-development",
+      "name": "Coding & Development",
+      "count": 829,
+      "pct": 20.7
+    },
+    {
+      "slug": "marketing",
+      "name": "Marketing",
+      "count": 668,
+      "pct": 16.7
+    },
+    {
+      "slug": "video-audio",
+      "name": "Video & Audio",
+      "count": 587,
+      "pct": 14.6
+    },
+    {
+      "slug": "image-generation",
+      "name": "Image Generation",
+      "count": 524,
+      "pct": 13.1
+    },
+    {
+      "slug": "productivity",
+      "name": "Productivity",
+      "count": 336,
+      "pct": 8.4
+    },
+    {
+      "slug": "education-study",
+      "name": "Education & Study",
+      "count": 259,
+      "pct": 6.5
+    },
+    {
+      "slug": "research",
+      "name": "Research",
+      "count": 198,
+      "pct": 4.9
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "count": 189,
+      "pct": 4.7
+    },
+    {
+      "slug": "finance",
+      "name": "Finance",
+      "count": 129,
+      "pct": 3.2
+    },
+    {
+      "slug": "writing-content",
+      "name": "Writing & Content",
+      "count": 110,
+      "pct": 2.7
+    },
+    {
+      "slug": "social-media",
+      "name": "Social Media",
+      "count": 95,
+      "pct": 2.4
+    },
+    {
+      "slug": "career-freelancing",
+      "name": "Career & Freelancing",
+      "count": 85,
+      "pct": 2.1
+    }
+  ]
+}

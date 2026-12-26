@@ -16,6 +16,9 @@ const categories = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.j
 const tools = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools.json'), 'utf8'));
 const guides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guides.json'), 'utf8'));
 const vault = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vault.json'), 'utf8'));
+const benchStats = fs.existsSync(path.join(ROOT, 'data/benchmark-stats.json'))
+  ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/benchmark-stats.json'), 'utf8'))
+  : null;
 
 const catMap = Object.fromEntries(categories.map(c => [c.slug, c]));
 const toolMap = Object.fromEntries(tools.map(t => [t.name.toLowerCase(), t]));
@@ -200,9 +203,9 @@ function layout({
         <div class="footer-col">
           <h4>Learn &amp; Free Tools</h4>
           <ul>
-            <li><a href="/tools/">All Free AI Tools (8)</a></li>
-            <li><a href="/builder/">AI Prompt Builder</a></li>
-            <li><a href="/grader/">Prompt Quality Grader</a></li>
+            <li><a href="/tools/">All Free AI Tools (12)</a></li>
+            <li><a href="/report/state-of-ai-prompts-2026/">2026 Prompt Study</a></li>
+            <li><a href="/compare/chatgpt-vs-claude/">ChatGPT vs Claude</a></li>
             <li><a href="/tools/token-estimator/">Token &amp; Cost Estimator</a></li>
             <li><a href="/free-pack/">Free Top 50 Cheat Sheet</a></li>
             <li><a href="/rss.xml">RSS Feed</a></li>
@@ -344,7 +347,7 @@ const homeBody = `
         <a class="pill" href="/for/marketers/" style="text-decoration:none">Marketers</a>
         <a class="pill" href="/for/creators/" style="text-decoration:none">Creators</a>
         <a class="pill" href="/for/founders/" style="text-decoration:none">Founders</a>
-        <a class="pill orig" href="/grader/" style="text-decoration:none">Grade a prompt →</a>
+        <a class="pill orig" href="/report/state-of-ai-prompts-2026/" style="text-decoration:none">2026 Prompt Study →</a>
       </div>
     </div>
     <aside class="hero-spotlight" aria-label="Featured prompt preview">
@@ -1458,18 +1461,22 @@ const toolCards = [
   { href: '/tools/ai-finder/', icon: '⌕', title: 'AI Tool Finder Quiz', desc: '3 quick picks → get the best AI model, cost strategy & matching starter pack instantly.' },
   { href: '/tools/llms-txt/', icon: '◉', title: 'Free llms.txt Generator', desc: 'Generate a clean llms.txt file for your own website so ChatGPT, Claude & Perplexity cite you.' },
   { href: '/tools/checklist/', icon: '✓', title: 'Prompt Pre-Flight Checklist', desc: 'Interactive task-specific checklists for Writing, Coding, Research, Image & Video prompts.' },
+  { href: '/tools/json-prompt-validator/', icon: '{}', title: 'JSON System Prompt Validator', desc: 'Validate, pretty-print, minify & audit structured JSON prompts for missing fields.' },
+  { href: '/tools/role-generator/', icon: '◎', title: 'Expert Role Block Generator', desc: 'Create crisp XML or Markdown <role> persona headers tailored to your domain and tone.' },
+  { href: '/tools/negative-prompt/', icon: '⊘', title: 'Negative Prompt Builder', desc: 'Build clean Midjourney --no flags & Stable Diffusion exclusions by image preset.' },
+  { href: '/tools/word-to-token/', icon: '▤', title: 'Context Window Fit Checker', desc: 'Check whether your document fits inside 32K, 128K, 200K, 400K, 1M, or 2M windows.' },
 ];
 
 writePage('tools/index.html', layout({
-  title: '8 Free AI Prompt Tools — Builder, Grader, Token Calculator & llms.txt Generator',
-  description: 'Free browser-based AI prompt utilities with zero login: Prompt Builder, 0–100 Grader, Token & API Cost Estimator, A/B Comparator, Formatter, AI Finder, llms.txt Generator & Checklist.',
+  title: '12 Free AI Prompt Tools — Builder, Grader, Token, JSON, llms.txt & Negative Prompt',
+  description: '12 free browser-based AI prompt utilities with zero login: Builder, 0–100 Grader, Token Estimator, A/B Compare, Formatter, AI Finder, llms.txt Generator, Checklist, JSON Validator, Role Generator, Negative Prompt & Context Checker.',
   canonicalPath: '/tools/',
   nav: 'tools',
   body: `
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Tools</span></nav>
-      <span class="kicker">8 Free Utilities · 100% Browser-Side · Zero Login</span>
+      <span class="kicker">12 Free Utilities · 100% Browser-Side · Zero Login</span>
       <h1>Free AI Prompt Toolkit</h1>
       <p>Fast, privacy-first utilities that process everything directly inside your browser — zero sign-ups, zero fake AI calls, zero data leaving your device.</p>
     </div>
@@ -1607,6 +1614,190 @@ writePage('tools/checklist/index.html', layout({
   </div></section><script src="/assets/toolkit.js" defer></script>`,
 }));
 addUrl('/tools/checklist/', '0.88', 'monthly');
+
+// 18) Growth Engine v3.0 — 4 Additional Free Tools (12 Total!)
+writePage('tools/json-prompt-validator/index.html', layout({
+  title: 'Free JSON System Prompt Validator & Formatter',
+  description: 'Validate, pretty-print, minify, and audit structured JSON AI system prompts for missing role, task, rules, and output schema fields — free, private in your browser.',
+  canonicalPath: '/tools/json-prompt-validator/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook JSON System Prompt Validator', `${cfg.baseUrl}/tools/json-prompt-validator/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>JSON Validator</span></nav><span class="kicker">Developer Utility</span><h1>JSON System Prompt Validator</h1><p>Paste any JSON prompt or tool config to check syntax validity plus essential fields (role, task, rules, output_format) locally in your browser.</p></div></section>
+  <section class="section"><div class="container" style="max-width:880px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-field full"><label for="jsonValInput">JSON Prompt</label><textarea id="jsonValInput" style="min-height:200px" placeholder='{"role":"senior reviewer","task":"audit code","rules":["cite exact lines"],"output_format":"markdown"}'></textarea></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="btn-primary" id="jsonValBtn" type="button">Validate &amp; Format →</button><button class="btn-secondary" id="jsonMinBtn" type="button">Minify</button></div>
+    </div>
+    <div id="jsonValStatus" style="margin-top:18px"></div>
+    <div id="jsonOutWrap" class="prompt-box" style="display:none;margin-top:18px"><div class="prompt-box-head"><strong>Output JSON</strong><button class="btn-primary btn-sm" id="jsonCopyBtn" type="button">Copy JSON</button></div><pre class="prompt-pre" id="jsonValOut"></pre></div>
+  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+}));
+addUrl('/tools/json-prompt-validator/', '0.88', 'monthly');
+
+writePage('tools/role-generator/index.html', layout({
+  title: 'Free AI Role & Persona Prompt Generator (XML & Markdown)',
+  description: 'Build crisp, zero-fluff <role> or ## Role headers tailored to your domain, experience level, tone, and decision lens for Claude, ChatGPT & Gemini.',
+  canonicalPath: '/tools/role-generator/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook AI Role Block Generator', `${cfg.baseUrl}/tools/role-generator/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Role Generator</span></nav><span class="kicker">Instant Prompt Header</span><h1>Expert AI Role Generator</h1><p>Stop writing "You are a helpful assistant." Build a sharp, domain-anchored role header in 5 seconds.</p></div></section>
+  <section class="section"><div class="container" style="max-width:820px">
+    <div class="form-card" style="max-width:none"><form id="roleGenForm"><div class="form-grid">
+      <div class="form-field"><label for="rgDomain">Domain / Expertise</label><input id="rgDomain" name="domain" placeholder="e.g., B2B SaaS positioning / Python debugging" required /></div>
+      <div class="form-field"><label for="rgYears">Experience Anchor</label><input id="rgYears" name="years" value="12+" /></div>
+      <div class="form-field"><label for="rgStyle">Communication Style</label><input id="rgStyle" name="style" value="direct, calm, zero-fluff" /></div>
+      <div class="form-field"><label for="rgLens">Decision Lens</label><input id="rgLens" name="lens" value="evidence & simplicity over hype" /></div>
+      <div class="form-field"><label for="rgFmt">Syntax</label><select id="rgFmt" name="fmt"><option value="xml">Claude XML (&lt;role&gt;)</option><option value="md">Markdown (## Role)</option></select></div>
+    </div><button class="btn-primary" type="submit" style="margin-top:16px">Generate Role Block →</button></form></div>
+    <div id="roleGenWrap" class="prompt-box" style="display:none;margin-top:20px"><div class="prompt-box-head"><strong>Copy-Ready Role Block</strong><button class="btn-primary btn-sm" id="roleCopyBtn" type="button">Copy</button></div><pre class="prompt-pre" id="roleGenOut"></pre></div>
+  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+}));
+addUrl('/tools/role-generator/', '0.88', 'monthly');
+
+writePage('tools/negative-prompt/index.html', layout({
+  title: 'Free Midjourney & Stable Diffusion Negative Prompt Builder',
+  description: 'Build clean --no flags for Midjourney and comma-separated negative prompts for Stable Diffusion & Flux across photo, product, portrait, logo, interior & anime styles.',
+  canonicalPath: '/tools/negative-prompt/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Negative Prompt Builder', `${cfg.baseUrl}/tools/negative-prompt/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Negative Prompt Builder</span></nav><span class="kicker">Image AI Utility</span><h1>Negative Prompt Builder</h1><p>Pick a visual preset, toggle unwanted artifacts, and copy clean Midjourney <code>--no</code> flags or Stable Diffusion negative prompts.</p></div></section>
+  <section class="section"><div class="container" style="max-width:860px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-grid">
+        <div class="form-field"><label for="negPreset">Preset</label><select id="negPreset"><option value="photo">General Photorealistic</option><option value="product">Product Studio Shot</option><option value="portrait">Natural Portrait</option><option value="interior">Architecture / Interior</option><option value="logo">Logo / App Icon</option><option value="anime">Anime / Illustration</option></select></div>
+        <div class="form-field"><label for="negExtra">Extra items to exclude (comma-separated)</label><input id="negExtra" placeholder="e.g., sunglasses, red background" /></div>
+      </div>
+      <div id="negCheckboxes" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"></div>
+    </div>
+    <div class="prompt-box" style="margin-top:20px"><div class="prompt-box-head"><strong>Midjourney Flag Format</strong><button class="btn-primary btn-sm" id="negCopyMj" type="button">Copy --no</button></div><pre class="prompt-pre" id="negOutput"></pre></div>
+    <div class="prompt-box" style="margin-top:14px"><div class="prompt-box-head"><strong>Stable Diffusion / ComfyUI Block</strong><button class="btn-secondary btn-sm" id="negCopySd" type="button">Copy Block</button></div><pre class="prompt-pre" id="negSdOutput"></pre></div>
+  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+}));
+addUrl('/tools/negative-prompt/', '0.9', 'monthly');
+
+writePage('tools/word-to-token/index.html', layout({
+  title: 'Free AI Context Window Fit Checker (Words to Tokens)',
+  description: 'Check whether your essay, transcript, codebase, or PDF text fits cleanly inside 32K, 128K, 200K, 400K, 1M, or 2M token AI context windows.',
+  canonicalPath: '/tools/word-to-token/',
+  nav: 'tools',
+  schema: toolSchema('Promptsbook Context Window Fit Checker', `${cfg.baseUrl}/tools/word-to-token/`),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Context Checker</span></nav><span class="kicker">Long-Context Utility</span><h1>Context Window Fit Checker</h1><p>Paste any long document or transcript to see exact estimated tokens, reading time, pages, and how cleanly it fits across modern AI context windows.</p></div></section>
+  <section class="section"><div class="container" style="max-width:900px">
+    <div class="form-card" style="max-width:none"><div class="form-field full"><label for="ctxInput">Paste text to measure</label><textarea id="ctxInput" style="min-height:190px" placeholder="Paste your article, transcript, or notes…"></textarea></div></div>
+    <div class="stat-grid-4" id="ctxStats"></div>
+    <table class="cmp-table"><thead><tr><th>Context Window Tier</th><th>Token Limit</th><th>Usage %</th><th>Recommendation</th></tr></thead><tbody id="ctxTableBody"></tbody></table>
+  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+}));
+addUrl('/tools/word-to-token/', '0.88', 'monthly');
+
+// 19) Linkable Original Benchmark Study (/report/state-of-ai-prompts-2026/) — Digital PR & Backlink Magnet!
+if (benchStats) {
+  const sigLabels = {
+    hasActionVerb: 'Specific Action Verb',
+    hasRole: 'Explicit Expert Role',
+    hasConstraints: 'Constraints / Rules',
+    hasAudienceOrGoal: 'Audience or Goal',
+    hasOutputFormat: 'Output Format Lock',
+    hasPlaceholders: 'Reusable [Placeholders]',
+    hasGrounding: 'Grounding / Anti-Hallucination',
+    avoidsHiddenCot: 'No Hidden-CoT Bloat',
+    hasDeepLength: 'Deep Full Length (900+ chars)',
+  };
+  const orderedSigs = ['avoidsHiddenCot', 'hasActionVerb', 'hasDeepLength', 'hasRole', 'hasConstraints', 'hasAudienceOrGoal', 'hasOutputFormat', 'hasPlaceholders', 'hasGrounding']
+    .map(k => benchStats.signalStats.find(s => s.key === k)).filter(Boolean);
+  const svgRows = orderedSigs.map((s, idx) => {
+    const y = idx * 42 + 12;
+    const w = Math.max(4, Math.round((s.pct / 100) * 380));
+    const color = s.key === 'hasGrounding' ? '#c95240' : (s.pct >= 55 ? '#4b245f' : '#7b57d6');
+    return `<g transform="translate(0,${y})"><text x="0" y="18" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="currentColor">${esc(sigLabels[s.key] || s.key)}</text><rect x="230" y="4" width="380" height="18" rx="9" fill="rgba(128,120,112,0.16)"/><rect x="230" y="4" width="${w}" height="18" rx="9" fill="${color}"/><text x="622" y="18" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="currentColor">${s.pct}%</text></g>`;
+  }).join('');
+  const groundingPct = (benchStats.signalStats.find(s => s.key === 'hasGrounding') || {}).pct || 6.9;
+
+  writePage('report/state-of-ai-prompts-2026/index.html', layout({
+    title: `State of AI Prompts 2026 — We Analyzed ${benchStats.totalAnalyzed.toLocaleString()} Prompts`,
+    description: `Original benchmark study analyzing ${benchStats.totalAnalyzed.toLocaleString()} vetted AI prompts: average length, token weight, role usage, constraints, placeholders, and why only ${groundingPct}% include anti-hallucination grounding.`,
+    canonicalPath: '/report/state-of-ai-prompts-2026/',
+    ogType: 'article',
+    schema: [{
+      '@context': 'https://schema.org',
+      '@type': 'Dataset',
+      name: 'Promptsbook State of AI Prompts 2026 Benchmark',
+      description: `Structural analysis of ${benchStats.totalAnalyzed.toLocaleString()} vetted AI prompts across 12 categories and 10 AI tools.`,
+      url: `${cfg.baseUrl}/report/state-of-ai-prompts-2026/`,
+      dateModified: benchStats.generatedAt,
+      creator: { '@type': 'Organization', name: cfg.siteName, url: cfg.baseUrl },
+    }],
+    body: `
+    <section class="page-hero"><div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Research</span><span>/</span><span>State of AI Prompts 2026</span></nav>
+      <span class="kicker">Original Research · Updated ${esc(benchStats.generatedAt)}</span>
+      <h1>The State of AI Prompts (2026): We Analyzed ${benchStats.totalAnalyzed.toLocaleString()} Prompts</h1>
+      <p>Key finding: <strong>only ${groundingPct}% of public AI prompts include an anti-hallucination grounding rule</strong> — leaving most users exposed to invented citations and unverified claims.</p>
+    </div></section>
+    <section class="section"><div class="container prose" style="max-width:920px">
+      <div class="stat-grid-4">
+        <div class="stat-tile"><strong>${benchStats.totalAnalyzed.toLocaleString()}</strong><span>Prompts Analyzed</span></div>
+        <div class="stat-tile"><strong>${benchStats.avgChars.toLocaleString()}</strong><span>Avg Characters</span></div>
+        <div class="stat-tile"><strong>~${benchStats.avgTokens}</strong><span>Avg Est. Tokens</span></div>
+        <div class="stat-tile"><strong>${groundingPct}%</strong><span>Include Grounding</span></div>
+      </div>
+      <h2>Structural signals found across all ${benchStats.totalAnalyzed.toLocaleString()} prompts</h2>
+      <div class="info-card" style="padding:22px;overflow-x:auto">
+        <svg viewBox="0 0 680 ${orderedSigs.length * 42 + 18}" width="100%" role="img" aria-label="Bar chart showing percentage of prompts containing each structural signal" style="max-width:680px;display:block;color:var(--ink)">${svgRows}</svg>
+      </div>
+      <h2>Distribution by Category</h2>
+      <table class="cmp-table"><thead><tr><th>Category</th><th>Prompts</th><th>Share</th></tr></thead><tbody>
+        ${benchStats.catStats.map(c => `<tr><td><a href="/category/${esc(c.slug)}/"><strong>${esc(c.name)}</strong></a></td><td>${c.count.toLocaleString()}</td><td>${c.pct}%</td></tr>`).join('')}
+      </tbody></table>
+      <h2>How to cite this study</h2>
+      <div class="source-callout">Promptsbook (2026). <em>The State of AI Prompts: Structural Analysis of ${benchStats.totalAnalyzed.toLocaleString()} Curated Prompts.</em> Available at <a href="${cfg.baseUrl}/report/state-of-ai-prompts-2026/">${cfg.baseUrl}/report/state-of-ai-prompts-2026/</a>.</div>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-primary" href="/grader/">Test Your Own Prompt (0–100) →</a><a class="btn-secondary" href="/builder/">Build a Grounded Prompt</a></div>
+    </div></section>`,
+  }));
+  addUrl('/report/state-of-ai-prompts-2026/', '0.92', 'monthly');
+}
+
+// 20) 8 Industry / Profession Programmatic SEO Hubs (/industry/*)
+const industries = [
+  { slug: 'software-engineering', name: 'Software Engineering', cats: ['coding-development', 'research'], desc: 'Code reviews, root-cause debuggers, Cursor blueprints, SQL optimizers, unit tests, and security checklists for dev teams.' },
+  { slug: 'ecommerce-retail', name: 'Ecommerce & Retail', cats: ['marketing', 'image-generation', 'writing-content'], desc: 'High-converting product descriptions, studio product photo prompts, Meta/Google ad matrices, and retention email flows.' },
+  { slug: 'digital-agencies', name: 'Digital Marketing Agencies', cats: ['marketing', 'business', 'social-media'], desc: 'Client onboarding kits, SOP builders, landing page audits, SEO topical clusters, and scope-creep boundary templates.' },
+  { slug: 'education-teaching', name: 'Teachers, Tutors & EdTech', cats: ['education-study', 'writing-content', 'research'], desc: 'Lesson outlines, adaptive diagnostic quizzes, plain-English explainers, formula sheets, and rubric coaching prompts.' },
+  { slug: 'saas-startups', name: 'SaaS & Startup Teams', cats: ['business', 'marketing', 'finance'], desc: 'One-page PRDs, positioning statements, pricing tier design, unit economics models, churn analysis, and investor updates.' },
+  { slug: 'content-creators', name: 'Video & Content Creators', cats: ['social-media', 'video-audio', 'image-generation'], desc: 'YouTube retention hooks, Shorts scripts, thumbnail concepts, Sora/Runway shot sheets, and 1-to-10 repurposing pyramids.' },
+  { slug: 'consulting-strategy', name: 'Consulting & Strategy', cats: ['business', 'research', 'productivity'], desc: 'Pre-mortem risk audits, steelman analyses, executive decision memos, SWOT-to-action plans, and competitive matrices.' },
+  { slug: 'personal-finance', name: 'Personal Finance & Freelance Ops', cats: ['finance', 'career-freelancing', 'productivity'], desc: 'Educational budgeting templates, freelance rate math, overdue invoice sequences, subscription audits, and debt comparators.' },
+];
+for (const ind of industries) {
+  const picks = prompts.filter(p => ind.cats.includes(p.cat)).slice(0, 18);
+  writePage(`industry/${ind.slug}/index.html`, layout({
+    title: `Best AI Prompts for ${ind.name} (2026 Library)`,
+    description: `${ind.desc} Free, login-free, copy-ready prompts on Promptsbook.`,
+    canonicalPath: `/industry/${ind.slug}/`,
+    body: `<section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Industry</span><span>/</span><span>${esc(ind.name)}</span></nav><span class="kicker">Industry Pack · ${picks.length} Picks</span><h1>AI Prompts for ${esc(ind.name)}</h1><p>${esc(ind.desc)}</p></div></section><section class="section"><div class="container"><div class="prompt-grid">${picks.map(promptCardHtml).join('\n')}</div><div style="text-align:center;margin-top:28px"><a class="btn-primary" href="/explore/">Browse all ${prompts.length.toLocaleString()} prompts →</a></div></div></section>`,
+  }));
+  addUrl(`/industry/${ind.slug}/`, '0.84', 'weekly');
+}
+
+// 21) 3 Fair Model-Comparison Pages (/compare/*)
+const comparisons = [
+  { slug: 'chatgpt-vs-claude', title: 'ChatGPT vs Claude (2026): Which AI Is Better for Prompting?', desc: 'Honest side-by-side comparison of ChatGPT vs Claude for writing, coding, research, structure, XML prompting, and pricing workflows.', rows: [['Best for prose & voice', 'Strong general style', 'More natural, less cliché-heavy'], ['Code review & refactors', 'Great quick answers', 'Excellent multi-file & diff discipline'], ['Prompt syntax sweet spot', 'Markdown Goal / Constraints / Done', 'XML tags (<role>, <context>, <task>)'], ['Brainstorming & multimodal', 'Very versatile all-rounder', 'Strong deep reasoning & synthesis'], ['Promptsbook picks', '/tool/chatgpt/', '/tool/claude/']] },
+  { slug: 'gemini-vs-perplexity', title: 'Gemini vs Perplexity (2026): Research & Long-Context Comparison', desc: 'Compare Google Gemini vs Perplexity for deep research, cited sources, PDFs, study tutoring, and fact-checking prompts.', rows: [['Primary superpower', 'Ultra-long context (1M+) & Workspace', 'Live web search + inline citations'], ['Best study workflow', 'Upload whole chapters & adaptive tutoring', 'Verify facts & compare current news'], ['Hallucination tip', 'Add strict grounding anchor', 'Always click primary source links'], ['Best use case', 'Transcripts, PDFs, multimodal analysis', 'Market scans, benchmarks, fact-checking'], ['Promptsbook picks', '/tool/gemini/', '/tool/perplexity/']] },
+  { slug: 'midjourney-vs-dalle', title: 'Midjourney vs DALL·E (2026): Which Image AI Fits Your Prompt Style?', desc: 'Fair comparison of Midjourney vs DALL·E for editorial photography, product mockups, app icons, illustrations, and prompt syntax.', rows: [['Prompt syntax', 'Comma-separated descriptors + flags (--ar --no)', 'Natural-language prose sentences'], ['Editorial photography', 'Class-leading lighting & film texture', 'Clean, predictable composition'], ['Concept & icon clarity', 'Strong aesthetic flair', 'Easy literal instruction following'], ['Text rendering', 'Check & refine manually', 'Stronger literal layout control'], ['Promptsbook picks', '/tool/midjourney/', '/tool/dalle/']] },
+];
+for (const cm of comparisons) {
+  writePage(`compare/${cm.slug}/index.html`, layout({
+    title: cm.title,
+    description: cm.desc,
+    canonicalPath: `/compare/${cm.slug}/`,
+    body: `<section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Compare</span></nav><span class="kicker">Fair Model Comparison · 2026</span><h1>${esc(cm.title)}</h1><p>${esc(cm.desc)}</p></div></section><section class="section"><div class="container prose" style="max-width:920px"><table class="cmp-table"><thead><tr><th>Dimension</th><th>Option A</th><th>Option B</th></tr></thead><tbody>${cm.rows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${r[1].startsWith('/') ? `<a href="${r[1]}">Explore prompts →</a>` : esc(r[1])}</td><td>${r[2].startsWith('/') ? `<a href="${r[2]}">Explore prompts →</a>` : esc(r[2])}</td></tr>`).join('')}</tbody></table><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn-primary" href="/tools/ai-finder/">Take the 3-Click AI Finder Quiz →</a><a class="btn-secondary" href="/tools/formatter/">Convert Prompt Syntax</a></div></div></section>`,
+  }));
+  addUrl(`/compare/${cm.slug}/`, '0.86', 'monthly');
+}
 
 // 12) Compact Search Indexes
 const compactIndex = prompts.map(p => ({
