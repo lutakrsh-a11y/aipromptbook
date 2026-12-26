@@ -1126,6 +1126,38 @@ if (cfg.analytics?.indexNowKey) {
   fs.writeFileSync(path.join(DIST, `${cfg.analytics.indexNowKey}.txt`), cfg.analytics.indexNowKey, 'utf8');
 }
 
+// 18) Netlify _headers & _redirects inside dist/ (for zero-build-minute drag-and-drop or deploy branch!)
+const netlifyHeaders = `/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/prompts-index.json
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/ads.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+`;
+fs.writeFileSync(path.join(DIST, '_headers'), netlifyHeaders, 'utf8');
+
+const netlifyRedirects = `http://www.aipromptbook.store/*  https://aipromptbook.store/:splat  301!
+https://www.aipromptbook.store/* https://aipromptbook.store/:splat  301!
+`;
+fs.writeFileSync(path.join(DIST, '_redirects'), netlifyRedirects, 'utf8');
+
 console.log(`✅ Build complete!`);
 console.log(`   Featured SEO prompts: ${prompts.length} (${origCount} originals + ${commCount} community)`);
 console.log(`   Vault prompts:        ${vault.length}`);

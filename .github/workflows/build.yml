@@ -1,4 +1,4 @@
-name: Build & Verify Promptsbook
+name: Build & Publish Zero-Credit Deploy Branch
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -21,3 +21,11 @@ jobs:
         run: node build.js
       - name: Verify SEO, links & outputs
         run: node scripts/verify.js
+      - name: Publish pre-built dist/ to deploy branch (0 Netlify build minutes!)
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: deploy
+          force_orphan: true
