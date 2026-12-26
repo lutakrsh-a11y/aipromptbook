@@ -1,17 +1,24 @@
-# AI SEARCH (GEO / AEO) VISIBILITY REPORT
+# AI SEARCH (GEO / AEO) VISIBILITY REPORT (V4.0)
+
+*Updated 2026-12-26 after V4.0 GEO/AEO upgrade.*
 
 ## Verified AI-Readiness Signals (Live on `aipromptbook.store`)
-- **Crawler Access (`robots.txt`):** Explicitly allows `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`.
-- **Machine-Readable Summaries:** `https://aipromptbook.store/llms.txt` & `https://aipromptbook.store/llms-full.txt` live (`HTTP 200`).
-- **IndexNow (Powers Bing / Copilot / DuckDuckGo / ChatGPT Search):** Submitted & accepted (`HTTP 200 OK`).
-- **Bing Webmaster Tools:** Ownership verified (`msvalidate.01`) + `sitemap.xml` submitted.
-- **Extractable Structure:** Strictly **1 `<h1>` per page** across all 1,314 HTML pages, direct answer bullets in guides, valid JSON-LD (`WebSite`, `Organization`, `CreativeWork`, `Article`, `FAQPage`, `BreadcrumbList`, `SoftwareApplication`, `Dataset`).
+- **Expanded AI Crawler Access (`robots.txt`):** Explicitly allows `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Perplexity-User`, `Google-Extended`, `Bingbot`, `Applebot`, `Applebot-Extended`, `DuckAssistBot`, `Amazonbot`, `Meta-ExternalAgent`.
+- **Rich Machine-Readable Knowledge Files:**
+  - `https://aipromptbook.store/llms.txt` — lists **Key Citation Facts**, all **16 free tools**, 3 alternatives, 3 model comparisons, 8 industry hubs, 5 audience packs, and 12 categories.
+  - `https://aipromptbook.store/llms-full.txt` — adds the full **State of AI Prompts 2026** dataset summary (`n=4,040`), flagship guides, and top 40 curated prompts.
+- **Entity Disambiguation Schema:** `WebSite` + `Organization` JSON-LD includes `alternateName: ["AI Prompt Book", "AI Prompt Book 2.0", "aipromptbook.store"]` + `sameAs` links to GitHub repo and public Gist backlink.
+- **Extractable Q&A (`FAQPage`):** Homepage + 12 category hubs carry visible Q&A paired with valid `FAQPage` JSON-LD for direct AI Overviews / Perplexity extraction.
+- **IndexNow (Powers Bing / Copilot / DuckDuckGo / ChatGPT Search):** Verified `HTTP/2 200` submission on V4.0 URLs.
+- **Bing Webmaster Tools & GSC:** Both verified via HTML tags + `sitemap.xml` (`1,346` URLs, 100% canonical reconciled).
 
-## Manual Citation Monitoring Routine (Monthly)
-Test these 6 queries directly in **ChatGPT Search**, **Perplexity**, **Claude**, and **Google AI Overviews** and log whether `aipromptbook.store` is cited:
+## Honest Reality Check
+No website can force ChatGPT, Perplexity, Claude, or Google AI Overviews to rank it #1 overnight. On-site GEO/AEO gives crawlers clean facts to cite; **off-site mentions & links** (Product Hunt, X threads, Quora answers, GitHub awesome-lists, AlternativeTo) are what build real citation authority over weeks.
+
+## Monthly Citation Check Prompts (Test in ChatGPT Search, Perplexity, Claude & Google AI Overviews)
 1. `"free AI prompt library no login"`
 2. `"free AI prompt grader tool"`
-3. `"best ChatGPT prompts for active recall studying"`
+3. `"free PromptBase alternative no signup"`
 4. `"free llms.txt generator"`
 5. `"what percentage of AI prompts include grounding rules"`
-6. `"free PromptBase alternative"`
+6. `"Promptsbook vs AIPRM"`

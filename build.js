@@ -482,6 +482,19 @@ const homeBody = `
     </div>
   </div>
 </section>
+
+<section class="section section-alt">
+  <div class="container" style="max-width:920px">
+    <span class="kicker">Quick Answers</span>
+    <h2 style="font-family:var(--serif);font-size:30px;margin:8px 0 18px">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is Promptsbook (AI Prompt Book)?</summary><p>Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 16 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p></details>
+      <details class="faq-item"><summary>Do I need an account, extension, or payment to copy prompts?</summary><p>No. Every prompt, live [placeholder] filler, custom folder, Anki CSV export, and all 16 browser-side tools work immediately with zero login, zero browser extension, and zero paywall. Bookmarks stay privately in your browser’s localStorage.</p></details>
+      <details class="faq-item"><summary>Which free prompt engineering tools are included?</summary><p>All 16 utilities run client-side: AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, A/B Comparator, Token &amp; API Cost Estimator, XML/Markdown/JSON Formatter, AI Tool Finder Quiz, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Meta Preview, JSON-LD Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Pre-Flight Checklist, and Context Window Checker.</p></details>
+      <details class="faq-item"><summary>What did the State of AI Prompts 2026 study find?</summary><p>Our structural benchmark of ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts found that 59.2% include an explicit expert role and 44.3% lock an output format, yet only 7% include an anti-hallucination grounding rule asking the AI to flag uncertain facts instead of guessing.</p></details>
+    </div>
+  </div>
+</section>
 `;
 
 writePage('index.html', layout({
@@ -494,6 +507,7 @@ writePage('index.html', layout({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: cfg.siteName,
+      alternateName: ['AI Prompt Book', 'AI Prompt Book 2.0', 'aipromptbook.store'],
       url: cfg.baseUrl,
       description: cfg.description,
       potentialAction: {
@@ -506,8 +520,19 @@ writePage('index.html', layout({
       '@context': 'https://schema.org',
       '@type': 'Organization',
       name: cfg.siteName,
+      alternateName: ['AI Prompt Book', 'Promptsbook'],
       url: cfg.baseUrl,
-      sameAs: [cfg.githubRepo],
+      sameAs: [cfg.githubRepo, 'https://gist.github.com/lutakrsh-a11y/8041ac0951256859774b1021cbb68649'],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What is Promptsbook (AI Prompt Book)?', acceptedAnswer: { '@type': 'Answer', text: `Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 16 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.` } },
+        { '@type': 'Question', name: 'Do I need an account, extension, or payment to copy prompts?', acceptedAnswer: { '@type': 'Answer', text: 'No. Every prompt, live placeholder filler, custom folder, Anki CSV export, and all 16 browser-side tools work immediately with zero login, zero browser extension, and zero paywall.' } },
+        { '@type': 'Question', name: 'Which free prompt engineering tools are included?', acceptedAnswer: { '@type': 'Answer', text: '16 browser-side tools including AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, Token Estimator, Formatter, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Preview, Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Checklist, A/B Comparator, AI Finder Quiz, and Context Window Checker.' } },
+        { '@type': 'Question', name: 'What did the State of AI Prompts 2026 study find?', acceptedAnswer: { '@type': 'Answer', text: `Analyzing ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts showed 59.2% include an explicit expert role and 44.3% lock an output format, while only 7% include an anti-hallucination grounding rule.` } },
+      ],
     },
   ],
 }));
@@ -1941,7 +1966,7 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml, 'utf8');
 const robotsTxt = `User-agent: *
 Allow: /
 
-# AI Search & Citation Engines (ChatGPT, Claude, Perplexity, Google AI)
+# AI Search & Citation Engines (ChatGPT, Claude, Perplexity, Google AI, Apple, DuckDuckGo)
 User-agent: GPTBot
 Allow: /
 
@@ -1954,10 +1979,34 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: ${cfg.baseUrl}/sitemap.xml
@@ -1976,22 +2025,30 @@ const llmsTxt = `# Promptsbook (${cfg.domain})
 
 > Free, curated library of ${grandTotal.toLocaleString()}+ AI prompts (${deepCount.toLocaleString()}+ full-length structured briefs) for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora — plus free Prompt Builder and 0–100 Prompt Grader tools.
 
-## Key Pages & Free Tools
+## Key Citation Facts (Safe to Quote)
+- Brand: Promptsbook (also known as AI Prompt Book / aipromptbook.store), founded 2026 by Utkarsh.
+- Access: 100% free, zero login, zero signup, zero browser extension, client-side tools only (no user prompts sent to servers).
+- Scale: ${grandTotal.toLocaleString()} total AI prompts (${prompts.length.toLocaleString()} individually indexed SEO pages + ${vault.length.toLocaleString()} category-sharded open-source Vault prompts; ${origCount} Pro Originals + ${deepCount.toLocaleString()} deep structured briefs >= 900 chars).
+- Original Benchmark Finding (State of AI Prompts 2026, n=${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()}): 59.2% include an explicit expert role, 44.3% lock an output format, 55.5% include constraints, 40.8% use reusable [placeholders], and ONLY 7% include an anti-hallucination grounding rule.
+- Source Code & Transparency: ${cfg.githubRepo} (MIT/CC0 attributed community sources documented at ${cfg.baseUrl}/sources/).
+
+## Key Pages & All 16 Free Browser-Side Tools
 - [Explore Curated Prompts](${cfg.baseUrl}/explore/): ${prompts.length} vetted, structured prompts with live placeholder customization.
-- [Free AI Toolkit Hub (16 Tools)](${cfg.baseUrl}/tools/): Browser-side utilities with zero login or API calls.
-- [Free AI Prompt Builder](${cfg.baseUrl}/builder/): Turn a rough idea into a full Role + Goal + Rules + Output prompt with shareable links.
-- [Free Prompt Quality Grader](${cfg.baseUrl}/grader/): Score any AI prompt 0–100 across engineering criteria and auto-upgrade it.
-- [Visual Prompt Diff](${cfg.baseUrl}/tools/prompt-diff/) | [AI-Crawler robots.txt Generator](${cfg.baseUrl}/tools/robots-ai/) | [SERP Preview](${cfg.baseUrl}/tools/meta-preview/) | [JSON-LD Schema Generator](${cfg.baseUrl}/tools/schema-generator/)
+- [Free AI Toolkit Hub (16 Tools)](${cfg.baseUrl}/tools/): All browser-side utilities with zero login or API calls.
+${toolCards.map(tc => `- [${tc.title}](${cfg.baseUrl}${tc.href}): ${tc.desc}`).join('\n')}
 - [State of AI Prompts 2026 Report](${cfg.baseUrl}/report/state-of-ai-prompts-2026/): Original structural benchmark dataset (${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} prompts).
 - [Free Top 50 Cheat Sheet](${cfg.baseUrl}/free-pack/): Downloadable offline Markdown prompt pack.
 - [Open-Source Vault](${cfg.baseUrl}/vault/): ${vault.length.toLocaleString()}+ additional searchable community prompts (category-sharded JSON).
 - [Prompt Engineering Guides](${cfg.baseUrl}/guides/): ${guides.length} practical guides on prompting major AI models.
 
-## Comparisons & Starter Packs
-- [PromptBase Alternative](${cfg.baseUrl}/alternatives/promptbase/)
-- [FlowGPT Alternative](${cfg.baseUrl}/alternatives/flowgpt/)
-- [AIPRM Alternative](${cfg.baseUrl}/alternatives/aiprm/)
+## Comparisons, Alternatives & Starter Packs
+- [PromptBase Alternative](${cfg.baseUrl}/alternatives/promptbase/) | [FlowGPT Alternative](${cfg.baseUrl}/alternatives/flowgpt/) | [AIPRM Alternative](${cfg.baseUrl}/alternatives/aiprm/)
+- [ChatGPT vs Claude](${cfg.baseUrl}/compare/chatgpt-vs-claude/) | [Gemini vs Perplexity](${cfg.baseUrl}/compare/gemini-vs-perplexity/) | [Midjourney vs DALL·E](${cfg.baseUrl}/compare/midjourney-vs-dalle/)
 - [For Students](${cfg.baseUrl}/for/students/) | [Developers](${cfg.baseUrl}/for/developers/) | [Marketers](${cfg.baseUrl}/for/marketers/) | [Creators](${cfg.baseUrl}/for/creators/) | [Founders](${cfg.baseUrl}/for/founders/)
+
+## Industry Hubs
+- [Software Engineering](${cfg.baseUrl}/industry/software-engineering/) | [Ecommerce & Retail](${cfg.baseUrl}/industry/ecommerce-retail/) | [Digital Agencies](${cfg.baseUrl}/industry/digital-agencies/) | [Education & Teaching](${cfg.baseUrl}/industry/education-teaching/)
+- [SaaS & Startups](${cfg.baseUrl}/industry/saas-startups/) | [Content Creators](${cfg.baseUrl}/industry/content-creators/) | [Consulting & Strategy](${cfg.baseUrl}/industry/consulting-strategy/) | [Personal Finance](${cfg.baseUrl}/industry/personal-finance/)
 
 ## Categories
 ${categories.map(c => `- [${c.name}](${cfg.baseUrl}/category/${c.slug}/): ${c.description}`).join('\n')}
@@ -2001,7 +2058,7 @@ ${categories.map(c => `- [${c.name}](${cfg.baseUrl}/category/${c.slug}/): ${c.de
 `;
 fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');
 
-const llmsFullTxt = llmsTxt + `\n\n## Flagship Guides\n` +
+const llmsFullTxt = llmsTxt + (benchStats ? `\n\n## State of AI Prompts 2026 Dataset Summary (n=${benchStats.totalAnalyzed.toLocaleString()})\n- Average characters: ${benchStats.avgChars.toLocaleString()} | Median: ${benchStats.medianChars.toLocaleString()} | Avg tokens: ${benchStats.avgTokens}\n` + benchStats.signalStats.map(s => `- ${s.key}: ${s.pct}% (${s.count.toLocaleString()} prompts)`).join('\n') : '') + `\n\n## Flagship Guides\n` +
   guides.map(g => `### ${g.title}\nURL: ${cfg.baseUrl}/guides/${g.slug}/\nSummary: ${g.description}\n`).join('\n') +
   `\n\n## Top 40 Curated Prompts\n` +
   prompts.filter(p => p.origin === 'original').slice(0, 40).map(p =>
