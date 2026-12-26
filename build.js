@@ -153,10 +153,10 @@ function layout({
       <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
       <nav class="main-links" id="mainNav" aria-label="Primary navigation">
         <a class="nav-link ${nav === 'explore' ? 'active' : ''}" href="/explore/">Explore</a>
-        <a class="nav-link ${nav === 'categories' ? 'active' : ''}" href="/#categories">Categories</a>
-        <a class="nav-link ${nav === 'vault' ? 'active' : ''}" href="/vault/">Vault (${vault.length.toLocaleString()}+)</a>
+        <a class="nav-link ${nav === 'builder' ? 'active' : ''}" href="/builder/">Builder</a>
+        <a class="nav-link ${nav === 'grader' ? 'active' : ''}" href="/grader/">Grader</a>
+        <a class="nav-link ${nav === 'vault' ? 'active' : ''}" href="/vault/">Vault</a>
         <a class="nav-link ${nav === 'guides' ? 'active' : ''}" href="/guides/">Guides</a>
-        <a class="nav-link ${nav === 'submit' ? 'active' : ''}" href="/submit/">Submit</a>
       </nav>
       <div class="header-actions">
         <button class="header-search" type="button" data-action="open-search" aria-label="Search prompts">
@@ -194,12 +194,14 @@ function layout({
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Learn &amp; Contribute</h4>
+          <h4>Learn &amp; Free Tools</h4>
           <ul>
+            <li><a href="/builder/">Free AI Prompt Builder</a></li>
+            <li><a href="/grader/">Prompt Quality Grader (0–100)</a></li>
             <li><a href="/guides/">Prompt Engineering Guides</a></li>
+            <li><a href="/alternatives/promptbase/">PromptBase Alternative</a></li>
+            <li><a href="/alternatives/flowgpt/">FlowGPT Alternative</a></li>
             <li><a href="/submit/">Submit a Prompt</a></li>
-            <li><a href="/sources/">Open-Source Credits</a></li>
-            <li><a href="${esc(cfg.githubRepo)}" target="_blank" rel="noopener">GitHub Repository</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -311,6 +313,15 @@ const homeBody = `
         <div class="stat"><strong>${prompts.length.toLocaleString()}</strong><span>SEO Prompt Pages</span></div>
         <div class="stat"><strong>100% Free</strong><span>No Sign-Up Needed</span></div>
       </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;align-items:center">
+        <span style="font-size:12.5px;color:var(--muted);font-weight:600">Starter packs:</span>
+        <a class="pill" href="/for/students/" style="text-decoration:none">Students</a>
+        <a class="pill" href="/for/developers/" style="text-decoration:none">Developers</a>
+        <a class="pill" href="/for/marketers/" style="text-decoration:none">Marketers</a>
+        <a class="pill" href="/for/creators/" style="text-decoration:none">Creators</a>
+        <a class="pill" href="/for/founders/" style="text-decoration:none">Founders</a>
+        <a class="pill orig" href="/grader/" style="text-decoration:none">Grade a prompt →</a>
+      </div>
     </div>
     <aside class="hero-spotlight" aria-label="Featured prompt preview">
       <div class="spotlight-label">
@@ -421,12 +432,12 @@ const homeBody = `
   <div class="container">
     <div class="cta-banner">
       <div>
-        <h2>Need even more prompts?</h2>
-        <p>Explore the open-source Prompt Vault with ${vault.length.toLocaleString()}+ extra searchable prompts — or contribute your own best workflow via GitHub.</p>
+        <h2>Build or grade any prompt in 10 seconds</h2>
+        <p>Turn a rough one-line idea into a full Role + Goal + Rules + Output brief, or score your existing prompt out of 100 — 100% free, shareable, no login.</p>
       </div>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn-primary" href="/vault/">Open Prompt Vault →</a>
-        <a class="btn-secondary" href="/submit/">Submit a Prompt</a>
+        <a class="btn-primary" href="/builder/">Open Prompt Builder →</a>
+        <a class="btn-secondary" href="/grader/">Grade My Prompt (0–100)</a>
       </div>
     </div>
   </div>
@@ -1078,6 +1089,233 @@ writePage('404.html', layout({
     </div>
   </section>`,
 }));
+
+// 12) Free Viral Tools: /builder/ and /grader/ (Engineering as Marketing!)
+writePage('builder/index.html', layout({
+  title: 'Free AI Prompt Builder & Generator (ChatGPT, Claude, Gemini, Midjourney)',
+  description: 'Turn any rough idea into a full-length, structured AI prompt with Role, Goal, Target Audience, Rules, Output Format, and Verification criteria — 100% free, shareable link, no login.',
+  canonicalPath: '/builder/',
+  nav: 'builder',
+  schema: [{
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Promptsbook Free AI Prompt Builder',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any (Web Browser)',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    url: `${cfg.baseUrl}/builder/`,
+  }],
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Prompt Builder</span></nav>
+      <span class="kicker">Free Tool · Zero Sign-Up · Shareable</span>
+      <h1>AI Prompt Builder &amp; Optimizer</h1>
+      <p>Turn a messy 1-line idea into a full, model-tuned brief with Role, Goal, Audience, Rules, Output Format, and Done Criteria — formatted natively for ChatGPT, Claude, Gemini, Midjourney, Cursor, or Sora.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="form-card" style="max-width:860px">
+        <form id="builderForm">
+          <div class="form-grid">
+            <div class="form-field full"><label for="bIdea">What do you want the AI to do? *</label><textarea id="bIdea" name="idea" style="min-height:92px;font-family:var(--sans)" placeholder="e.g., Audit my landing page copy and rewrite the hero to boost free signups" required></textarea></div>
+            <div class="form-field"><label for="bTool">Target AI Tool</label><select id="bTool" name="tool">${tools.map(t => `<option>${esc(t.name)}</option>`).join('')}</select></div>
+            <div class="form-field"><label for="bRole">Expert Role (optional)</label><input id="bRole" name="role" placeholder="e.g., senior conversion copywriter" /></div>
+            <div class="form-field"><label for="bAud">Target Audience (optional)</label><input id="bAud" name="audience" placeholder="e.g., indie SaaS founders" /></div>
+            <div class="form-field"><label for="bFmt">Output Format (optional)</label><input id="bFmt" name="format" placeholder="e.g., 3 hero variants + checklist" /></div>
+            <div class="form-field full"><label for="bRules">Extra Constraints / Must-NOTs (optional)</label><input id="bRules" name="rules" placeholder="e.g., Under 120 words, no buzzwords, keep Hindi/English friendly" /></div>
+          </div>
+          <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn-primary" type="submit">Generate Full Prompt →</button>
+            <a class="btn-secondary" href="/grader/">Or Grade an Existing Prompt (0–100)</a>
+          </div>
+        </form>
+      </div>
+
+      <div id="builderResultCard" class="prompt-box" style="display:none;max-width:860px;margin-top:26px">
+        <div class="prompt-box-head">
+          <strong>Your Full Production Prompt</strong>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn-secondary btn-sm" id="builderShareBtn" type="button">Copy Share Link</button>
+            <button class="btn-primary btn-sm" id="builderCopyBtn" type="button">Copy Prompt</button>
+          </div>
+        </div>
+        <pre class="prompt-pre" id="builderOutput"></pre>
+        <div class="prompt-actions">
+          <a class="btn-secondary btn-sm" id="builderOpenGpt" href="https://chatgpt.com/" target="_blank" rel="noopener nofollow">Open in ChatGPT ↗</a>
+          <a class="btn-secondary btn-sm" id="builderOpenClaude" href="https://claude.ai/" target="_blank" rel="noopener nofollow">Open in Claude ↗</a>
+          <a class="btn-secondary btn-sm" id="builderOpenPerp" href="https://www.perplexity.ai/" target="_blank" rel="noopener nofollow">Open in Perplexity ↗</a>
+        </div>
+      </div>
+      ${adSlot('articleBottom')}
+    </div>
+  </section>
+  <script src="/assets/tools.js" defer></script>`,
+}));
+addUrl('/builder/', '0.95', 'weekly');
+
+writePage('grader/index.html', layout({
+  title: 'Free AI Prompt Quality Grader (Score Your Prompt 0–100)',
+  description: 'Paste any ChatGPT, Claude, Gemini, or coding prompt to score it 0–100 across 8 prompt-engineering criteria — with instant fixes and a 1-click auto-upgraded version.',
+  canonicalPath: '/grader/',
+  nav: 'grader',
+  schema: [{
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Promptsbook AI Prompt Quality Grader',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any (Web Browser)',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    url: `${cfg.baseUrl}/grader/`,
+  }],
+  body: `
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Prompt Grader</span></nav>
+      <span class="kicker">Free Viral Checker · Instant 0–100 Score</span>
+      <h1>AI Prompt Quality Grader</h1>
+      <p>Paste any prompt below to score it out of 100 across Role, Task Clarity, Audience, Constraints, Output Format, Grounding, Placeholders, and Hidden-Reasoning Hygiene — plus get a 1-click upgraded brief.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="form-card" style="max-width:860px">
+        <form id="graderForm">
+          <div class="form-field full">
+            <label for="gPrompt">Paste your prompt to grade *</label>
+            <textarea id="gPrompt" name="prompt" style="min-height:165px" placeholder="e.g., Write a blog post about AI tools for students" required></textarea>
+          </div>
+          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn-primary" type="submit">Grade My Prompt (0–100) →</button>
+            <a class="btn-secondary" href="/builder/">Build a New Prompt</a>
+          </div>
+        </form>
+      </div>
+      <div id="graderResult" style="display:none;max-width:860px;margin-top:26px"></div>
+      ${adSlot('articleBottom')}
+    </div>
+  </section>
+  <script src="/assets/tools.js" defer></script>`,
+}));
+addUrl('/grader/', '0.95', 'weekly');
+
+// 13) High-Converting Comparison / Alternative SEO Pages
+const altPages = [
+  {
+    slug: 'promptbase',
+    name: 'PromptBase',
+    title: 'Free PromptBase Alternative (2026) — 4,009+ Free AI Prompts',
+    desc: 'Looking for a free PromptBase alternative without buying individual prompts? Explore 4,009+ vetted, full-length AI prompts with live placeholder customization on Promptsbook.',
+    rows: [
+      ['Pricing', 'Paid per prompt ($2–$10+)', '100% Free — no paywalls'],
+      ['Sign-up required', 'Yes, to buy/view full prompts', 'No account required'],
+      ['Live placeholder filler', 'Manual editing after buying', 'Built-in live input boxes'],
+      ['Free Prompt Builder & Grader', 'No', 'Yes (/builder/ & /grader/)'],
+      ['Full-length Role + Rules briefs', 'Varies by seller', '2,478+ deep structured briefs'],
+    ],
+    verdict: 'PromptBase can make sense if you want exclusive commissioned Midjourney art packs from a single seller. For everyday writing, coding, marketing, study, research, and image prompts you can customize and copy free in seconds, Promptsbook gives you 4,009+ ready briefs with zero signup.',
+  },
+  {
+    slug: 'flowgpt',
+    name: 'FlowGPT',
+    title: 'Clean, Safe FlowGPT Alternative (2026) — Zero Clutter, Pro Prompts',
+    desc: 'Want a calmer, family-safe FlowGPT alternative built for real work instead of noisy roleplay bots? Browse 4,009+ structured, AdSense-safe prompts on Promptsbook.',
+    rows: [
+      ['Focus', 'Heavy character roleplay & social feeds', 'Practical work, study, coding & creative prompts'],
+      ['Safety & filtering', 'Mixed user-generated quality', 'Vetted, clean, zero NSFW/jailbreaks'],
+      ['Page speed & clutter', 'Heavy SPA feed', 'Instant static HTML pages'],
+      ['Direct tool launch', 'In-platform chat wrapper', '1-click open in ChatGPT, Claude & Perplexity'],
+      ['Prompt Grader (0–100)', 'No', 'Yes — free built-in checker'],
+    ],
+    verdict: 'If you enjoy fictional character chats, FlowGPT has a big entertainment feed. If you want fast, clean, copy-ready productivity, engineering, study, and marketing prompts that work directly inside your own ChatGPT, Claude, or Gemini account, Promptsbook is built for you.',
+  },
+  {
+    slug: 'aiprm',
+    name: 'AIPRM',
+    title: 'No-Extension AIPRM Alternative (2026) — Works in ChatGPT, Claude & Gemini',
+    desc: 'Tired of installing Chrome extensions just to access prompts inside ChatGPT? Promptsbook is a fast, extension-free alternative supporting 10+ AI tools.',
+    rows: [
+      ['Browser extension required', 'Yes (Chrome extension)', 'No — works on any browser & phone'],
+      ['AI tools supported', 'Primarily ChatGPT', 'ChatGPT, Claude, Gemini, Midjourney, Cursor, Sora & more'],
+      ['Free plan limits', 'Limited features on free tier', 'All 4,009+ prompts free'],
+      ['Privacy', 'Extension injects inside AI tabs', 'Zero extensions; localStorage only'],
+      ['Shareable custom links', 'Team plan features', 'Free instant share links in /builder/'],
+    ],
+    verdict: 'AIPRM is handy if your team lives exclusively inside ChatGPT on desktop Chrome. Promptsbook works seamlessly on mobile, Safari, Firefox, Chrome, and across Claude, Gemini, Perplexity, Cursor, and Midjourney with zero browser extension permissions.',
+  },
+];
+
+for (const a of altPages) {
+  writePage(`alternatives/${a.slug}/index.html`, layout({
+    title: a.title,
+    description: a.desc,
+    canonicalPath: `/alternatives/${a.slug}/`,
+    body: `
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Alternatives</span><span>/</span><span>${esc(a.name)}</span></nav>
+        <span class="kicker">Honest Comparison · 2026</span>
+        <h1>Best Free ${esc(a.name)} Alternative</h1>
+        <p>${esc(a.desc)}</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container prose" style="max-width:920px">
+        <table class="cmp-table">
+          <thead><tr><th>Feature</th><th>${esc(a.name)}</th><th>Promptsbook</th></tr></thead>
+          <tbody>
+            ${a.rows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}
+          </tbody>
+        </table>
+        <h2>Honest verdict</h2>
+        <p>${esc(a.verdict)}</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+          <a class="btn-primary" href="/explore/">Explore ${prompts.length.toLocaleString()} Curated Prompts →</a>
+          <a class="btn-secondary" href="/builder/">Try Free Prompt Builder</a>
+        </div>
+      </div>
+    </section>`,
+  }));
+  addUrl(`/alternatives/${a.slug}/`, '0.85', 'monthly');
+}
+
+// 14) High-Intent Audience / Use-Case Pages (/for/*)
+const audiences = [
+  { slug: 'students', name: 'Students & Exam Prep', cats: ['education-study', 'research', 'writing-content'], intro: 'Active-recall tutors, hint-mode math coaches, Anki flashcards, mock tests, mistake-log analyzers, and essay outlines built for faster exam retention.' },
+  { slug: 'developers', name: 'Developers & Engineers', cats: ['coding-development', 'productivity', 'research'], intro: 'Senior-level code reviews, systematic root-cause debuggers, Cursor/Copilot file-scope blueprints, SQL optimizers, unit tests, and security checklists.' },
+  { slug: 'marketers', name: 'Marketers & SEO Teams', cats: ['marketing', 'social-media', 'writing-content'], intro: 'Landing page teardowns, SEO topical clusters, Meta/Google ad packs, email sequences, voice-of-customer miners, and full agency growth playbooks.' },
+  { slug: 'creators', name: 'YouTubers & Creators', cats: ['social-media', 'video-audio', 'image-generation'], intro: 'High-retention YouTube hooks, Shorts/Reels scripts, title+thumbnail pairings, Midjourney/Gemini art direction, Sora camera prompts, and repurposing flows.' },
+  { slug: 'founders', name: 'Founders & Freelancers', cats: ['business', 'career-freelancing', 'finance'], intro: 'Positioning frameworks, one-page PRDs, SaaS pricing models, client proposals, scope-creep boundaries, cold outreach, and financial clarity templates.' },
+];
+
+for (const au of audiences) {
+  const picks = prompts.filter(p => au.cats.includes(p.cat)).slice(0, 18);
+  writePage(`for/${au.slug}/index.html`, layout({
+    title: `Best Free AI Prompts for ${au.name} (2026)`,
+    description: `${au.intro} Copy and customize free prompts for ChatGPT, Claude, and Gemini.`,
+    canonicalPath: `/for/${au.slug}/`,
+    body: `
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>For ${esc(au.name)}</span></nav>
+        <span class="kicker">Curated Starter Pack</span>
+        <h1>Best AI Prompts for ${esc(au.name)}</h1>
+        <p>${esc(au.intro)}</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="prompt-grid">${picks.map(promptCardHtml).join('\n')}</div>
+        <div style="text-align:center;margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a class="btn-primary" href="/explore/">Browse all ${prompts.length.toLocaleString()} prompts →</a>
+          <a class="btn-secondary" href="/builder/">Build a custom prompt</a>
+        </div>
+      </div>
+    </section>`,
+  }));
+  addUrl(`/for/${au.slug}/`, '0.85', 'weekly');
+}
 
 // 12) Compact Search Indexes
 const compactIndex = prompts.map(p => ({
