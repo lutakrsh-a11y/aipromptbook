@@ -11,7 +11,7 @@ The repository has **zero runtime npm dependencies** (`package.json` has no `dep
 ```mermaid
 flowchart LR
     A["git push main"] --> B["GitHub Actions\n(.github/workflows/build.yml)"]
-    B --> C["node build.js\n(1,358 HTML pages + indexes)"]
+    B --> C["node build.js\n(1,362 HTML pages + indexes)"]
     C --> D["node scripts/verify.js\n(SEO, H1, JSON-LD, links)"]
     D --> E["node scripts/test-2.0.js\n(no-login, secrets, headers)"]
     E --> F["peaceiris/actions-gh-pages@v4\npublish ./dist → deploy (force_orphan)"]
@@ -22,7 +22,7 @@ flowchart LR
 ### Key Architectural Facts (Live Today)
 - **Single-source config:** `site.config.json` controls domain metadata, AdSense publisher ID (`ca-pub-2006187602554047`), slot IDs, verification tokens, and IndexNow key (`apb2026promptsbookindexnow`).
 - **Build outputs (`./dist`):**
-  - `1,358` HTML pages (`100%` canonical URL reconciliation in `sitemap.xml`), including `1,264` featured prompt pages (`/prompt/<slug>/`), 12 category hubs, 10 AI tool hubs, 8 industry hubs, **16 guides**, **20 free client-side tools**, `/report/state-of-ai-prompts-2026/`, `/library/`, `/vault/`, `/offline/`, and trust pages.
+  - `1,362` HTML pages (`100%` canonical URL reconciliation in `sitemap.xml`), including `1,264` featured prompt pages (`/prompt/<slug>/`), 12 category hubs, 10 AI tool hubs, 8 industry hubs, **20 guides**, **20 free client-side tools**, `/report/state-of-ai-prompts-2026/`, `/library/`, `/vault/`, `/offline/`, and trust pages.
   - `prompts-index.json`: `438 KB` (`448,687` bytes) — kept under the `500 KB` CI cap for instant `⌘K` search.
   - `vault-shards/*.json`: **LIVE in V4.0** — 12 per-category JSON shards + `manifest.json` (`vault-index.json` kept as full-index fallback for cross-category search).
   - Discovery & monetization files: `ads.txt`, `robots.txt` (allows Googlebot, Bingbot, `GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), `sitemap.xml`, `rss.xml`, `llms.txt`, `llms-full.txt`, `hreflang="en"` + `hreflang="x-default"`, `_headers`, `_redirects`.
@@ -167,5 +167,5 @@ Any automated or multi-agent ("swarm") content generation/refresh workflow targe
 1. **Safety filter:** Reject jailbreaks, NSFW, malware/phishing, self-harm, hate speech, and leaked proprietary system prompts.
 2. **Metadata quality (`scripts/growth-audit.js`):** Zero thin descriptions (`< 40 chars`), zero duplicate descriptions (`0` in `GROWTH_HEALTH_LIVE.json`), keep meta lengths compliant (`45–160` chars).
 3. **Structural quality target:** Zero featured prompts scoring `< 40` under the category/model-aware visual/text rubric (`0` in `GROWTH_HEALTH_LIVE.json`). Swarm refreshes must prioritize clear verbs, explicit `[placeholders]`, output format specs, and grounding constraints — without inventing fake facts, URLs, or benchmark scores.
-4. **Canonical & noindex hygiene:** Programmatic/utility pages (`/vault/`, `/library/`, `/offline/`, `404.html`) stay `noindex, follow` to preserve crawl budget for the `1,354` canonical sitemap URLs.
+4. **Canonical & noindex hygiene:** Programmatic/utility pages (`/vault/`, `/library/`, `/offline/`, `404.html`) stay `noindex, follow` to preserve crawl budget for the `1,358` canonical sitemap URLs.
 5. **Single PR / CI green rule:** Swarm edits never push directly to `deploy`; all changes land on `main` (or a PR) and deploy only after `build.js` + `verify.js` + `test-2.0.js` pass.

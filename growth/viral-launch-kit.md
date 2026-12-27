@@ -11,7 +11,7 @@ Built using the **Engineering-as-Marketing (`free-tools`)**, **Viral Generator B
 | Directory | Positioning Angle | Copy-Ready Pitch |
 |---|---|---|
 | **Product Hunt** | Outcome + Free Viral Tools | *Promptsbook — 4,040+ vetted AI prompts + 20 free browser tools (Prompt Grader, Builder, Diff, Compressor). Zero logins.* |
-| **Hacker News (`Show HN`)** | Minimalist zero-dep engineering | *Show HN: Promptsbook – 1,354 static HTML SEO URLs + 20 client-side tools (zero npm deps, builds in <1s)* |
+| **Hacker News (`Show HN`)** | Minimalist zero-dep engineering | *Show HN: Promptsbook – 1,358 static HTML SEO URLs + 20 client-side tools (zero npm deps, builds in <1s)* |
 | **AlternativeTo** | Free alternative | List under alternatives to **PromptBase**, **FlowGPT**, **AIPRM** (links to `/alternatives/promptbase/`, `/alternatives/flowgpt/`, `/alternatives/aiprm/`!) |
 | **There's An AI For That** | Free AI utility + library | Focus on `/builder/` and `/grader/` + 10+ AI tool support |
 | **Futurepedia / Toolify.ai** | Prompt library + optimizer | Highlight 2,718 full Role/Goal/Rules structured briefs + 20 free browser tools + 1-click ChatGPT/Claude launch |

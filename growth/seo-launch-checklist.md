@@ -1,6 +1,6 @@
 # SEO & Google Ranking Launch Checklist — aipromptbook.store
 
-Your site now has **1,354 clean, crawlable static URLs** (`1,358` total HTML pages), unique `<title>` + `<meta name="description">`, canonical URLs, `hreflang` (`en`, `en-US`, `en-GB`, `en-CA`, `en-AU`, `x-default`), JSON-LD schema (`WebSite`, `CreativeWork`, `FAQPage`, `Article`, `BreadcrumbList`), `robots.txt`, `sitemap.xml`, `llms.txt`, and `ads.txt`.
+Your site now has **1,358 clean, crawlable static URLs** (`1,362` total HTML pages), unique `<title>` + `<meta name="description">`, canonical URLs, `hreflang` (`en`, `en-US`, `en-GB`, `en-CA`, `en-AU`, `x-default`), JSON-LD schema (`WebSite`, `CreativeWork`, `FAQPage`, `Article`, `BreadcrumbList`), `robots.txt`, `sitemap.xml`, `llms.txt`, and `ads.txt`.
 
 Follow these steps in order right after Netlify deploys the new build:
 
@@ -14,7 +14,7 @@ Follow these steps in order right after Netlify deploys the new build:
    - **Publish directory:** `dist`
 4. Trigger deploy and confirm:
    - `https://aipromptbook.store/robots.txt` returns 200 OK
-   - `https://aipromptbook.store/sitemap.xml` returns 200 OK (1,354 canonical URLs)
+   - `https://aipromptbook.store/sitemap.xml` returns 200 OK (1,358 canonical URLs)
    - `https://aipromptbook.store/prompt/the-clear-thinking-coach/` loads instantly
 
 ## Step 2: Google Search Console (MOST IMPORTANT for ranking!)

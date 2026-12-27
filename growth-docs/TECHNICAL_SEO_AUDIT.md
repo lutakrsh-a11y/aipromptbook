@@ -1,7 +1,7 @@
 # TECHNICAL SEO AUDIT — AI Prompt Book 2.0
 
 ## Verified Results (Automated via `scripts/verify.js` + `scripts/growth-audit.js`)
-- **Indexable Canonical URLs:** `1,354` (`sitemap.xml`, 100% reconciled with non-noindex HTML; `1,358` total HTML pages)
+- **Indexable Canonical URLs:** `1,358` (`sitemap.xml`, 100% reconciled with non-noindex HTML; `1,362` total HTML pages)
 - **Broken Internal Links:** `0` across all `85,000+` verified links
 - **Duplicate `<title>` Tags:** `0`
 - **Multiple/Missing `<h1>` Tags:** `0` (strictly 1 `<h1>` per page)

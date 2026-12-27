@@ -26,7 +26,7 @@
 ```text
 Hi team,
 
-I built Promptsbook (https://aipromptbook.store/?utm_source=editorial) — a 100% free, login-free library of 4,040 vetted AI prompts, 16 guides, and 20 browser-side tools (including a 0–100 Prompt Grader, Visual Diff, Prompt Compressor, and llms.txt / AI-crawler robots.txt generators).
+I built Promptsbook (https://aipromptbook.store/?utm_source=editorial) — a 100% free, login-free library of 4,040 vetted AI prompts, 20 guides, and 20 browser-side tools (including a 0–100 Prompt Grader, Visual Diff, Prompt Compressor, and llms.txt / AI-crawler robots.txt generators).
 
 We also analyzed all 4,040 prompts structurally and found only 18.2% include an anti-hallucination grounding rule (report: https://aipromptbook.store/report/state-of-ai-prompts-2026/?utm_source=editorial).
 

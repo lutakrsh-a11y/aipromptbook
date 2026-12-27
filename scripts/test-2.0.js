@@ -35,7 +35,7 @@ test('Zero exposed API keys or tokens in dist/ or assets/', () => {
   }
 });
 
-test('All 20 free tools + 16 guides + benchmark report + /library/ + /offline/ + /free-pack/ + vault shards exist', () => {
+test('All 20 free tools + 20 guides + benchmark report + /library/ + /offline/ + /free-pack/ + vault shards exist', () => {
   [
     'builder/index.html', 'grader/index.html', 'tools/index.html',
     'tools/token-estimator/index.html', 'tools/compare/index.html',
@@ -57,7 +57,7 @@ test('All 20 free tools + 16 guides + benchmark report + /library/ + /offline/ +
     'llms-full.txt', 'rss.xml',
   ].forEach(p => assert.strictEqual(fs.existsSync(path.join(DIST, p)), true, `Missing ${p}`));
   const guides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guides.json'), 'utf8'));
-  assert.ok(guides.length >= 16, `Expected 16+ guides, got ${guides.length}`);
+  assert.ok(guides.length >= 20, `Expected 20+ guides, got ${guides.length}`);
   guides.forEach(g => {
     assert.strictEqual(fs.existsSync(path.join(DIST, 'guides', g.slug, 'index.html')), true, `Missing guide /guides/${g.slug}/`);
   });

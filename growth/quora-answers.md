@@ -30,7 +30,7 @@ If you want a ready-to-copy editing prompt that runs this exact pass automatical
 Three genuinely useful free options without paywalls or mandatory accounts:
 1. **f/prompts.chat** (GitHub, CC0-1.0) — the classic open-source community prompt collection.
 2. **AgriciDaniel/claude-prompts** (GitHub, MIT) — strong collection of visual & video prompt templates.
-3. **[Promptsbook](https://aipromptbook.store)** — combines 252 original structured briefs with curated CC0/MIT community collections (4,040+ total vetted prompts), 16 guides, and 20 free browser-side tools featuring a live `[placeholder]` filler and 1-click Copy (zero sign-up).
+3. **[Promptsbook](https://aipromptbook.store)** — combines 252 original structured briefs with curated CC0/MIT community collections (4,040+ total vetted prompts), 20 guides, and 20 free browser-side tools featuring a live `[placeholder]` filler and 1-click Copy (zero sign-up).
 
 ---
 

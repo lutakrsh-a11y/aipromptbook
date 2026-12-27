@@ -69,13 +69,13 @@ What's the ONE prompt you find yourself pasting every single week? Happy to add 
 ---
 
 ## 3. r/SideProject (Makers love honest before/after stories!)
-**Title:** Turned my 8-prompt single-page prototype into a 1,354-URL static SEO library + 20 free browser tools (zero npm deps, builds in <1s)
+**Title:** Turned my 8-prompt single-page prototype into a 1,358-URL static SEO library + 20 free browser tools (zero npm deps, builds in <1s)
 
 **Body:**
 Before: `aipromptbook.store` was literally a 44-line JS SPA with 8 seed prompts, hash routing (`#home`), no `robots.txt`, no `sitemap.xml` — completely invisible to Google.
 
 What I rebuilt:
-- Pure Node.js static site generator (zero npm dependencies, builds 1,358 HTML pages / 1,354 canonical URLs + 85,000+ verified internal links in <1 second)
+- Pure Node.js static site generator (zero npm dependencies, builds 1,362 HTML pages / 1,358 canonical URLs + 85,000+ verified internal links in <1 second)
 - 252 original structured prompts + curated CC0/MIT open-source prompts (`f/prompts.chat`, `AgriciDaniel/claude-prompts`, `SoraEase/sora-prompt`) with proper attribution (4,040+ total prompts)
 - 12 category hubs with FAQPage schema, 10 AI tool hubs, 16 prompt engineering guides, and 20 free client-side tools
 - Live `[variable]` replacer, `⌘K` instant search (<500 KB index), dark mode, localStorage bookmarks & Anki CSV export

@@ -34,7 +34,7 @@ function mustExist(rel) {
  'assets/styles.css', 'assets/app.js', 'assets/tools.js'].forEach(mustExist);
 
 const guidesData = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/guides.json'), 'utf8'));
-if (guidesData.length < 16) fail(`Expected at least 16 guides in data/guides.json, found ${guidesData.length}`);
+if (guidesData.length < 20) fail(`Expected at least 20 guides in data/guides.json, found ${guidesData.length}`);
 for (const g of guidesData) {
   mustExist(`guides/${g.slug}/index.html`);
 }
