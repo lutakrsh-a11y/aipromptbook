@@ -1,0 +1,4 @@
+http://www.aipromptbook.store/*  https://aipromptbook.store/:splat  301!
+https://www.aipromptbook.store/* https://aipromptbook.store/:splat  301!
+/feed.xml                        /rss.xml                           301!
+/site.webmanifest                /assets/site.webmanifest           301!

@@ -1,0 +1,11 @@
+/* TEAM */
+Site: Promptsbook (https://aipromptbook.store)
+Maker: Utkarsh
+Contact: hello@aipromptbook.store
+Repository: https://github.com/lutakrsh-a11y/aipromptbook
+
+/* SITE */
+Prompts: 4040 (1264 featured + 2776 vault)
+Tools: 20 free, zero-login client-side utilities
+Guides: 20
+Stack: Pure static HTML, CSS, Vanilla JS (zero runtime npm dependencies)

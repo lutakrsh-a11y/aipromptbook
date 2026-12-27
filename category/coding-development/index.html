@@ -1,0 +1,2423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best AI Coding Prompts for Debugging, Code Review, Refactoring &amp; Tests | Promptsbook</title>
+  <meta name="description" content="Senior-engineer prompts for architecture, debugging, code reviews, SQL, APIs, unit tests, and Cursor/Copilot workflows." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="en" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="en-US" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="en-GB" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="en-CA" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="en-AU" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="alternate" hreflang="x-default" href="https://aipromptbook.store/category/coding-development/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/assets/site.webmanifest" />
+  <meta name="theme-color" content="#4b245f" />
+  <meta property="og:site_name" content="Promptsbook" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_CA" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta property="og:title" content="Best AI Coding Prompts for Debugging, Code Review, Refactoring &amp; Tests | Promptsbook" />
+  <meta property="og:description" content="Senior-engineer prompts for architecture, debugging, code reviews, SQL, APIs, unit tests, and Cursor/Copilot workflows." />
+  <meta property="og:url" content="https://aipromptbook.store/category/coding-development/" />
+  <meta property="og:image" content="https://aipromptbook.store/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Best AI Coding Prompts for Debugging, Code Review, Refactoring &amp; Tests | Promptsbook" />
+  <meta name="twitter:description" content="Senior-engineer prompts for architecture, debugging, code reviews, SQL, APIs, unit tests, and Cursor/Copilot workflows." />
+  <meta name="twitter:image" content="https://aipromptbook.store/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" />
+  <link rel="alternate" type="application/rss+xml" title="Promptsbook RSS Feed" href="https://aipromptbook.store/rss.xml" />
+  <meta name="google-site-verification" content="ofJ6efc2Fbv_iydIsyaaPl7YXxArtbyFIy3OK352jIc" />
+  <meta name="msvalidate.01" content="572312DDDD7B9D7D9F2E5DA343FF4B0D" />
+  <meta name="google-adsense-account" content="ca-pub-2006187602554047" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2006187602554047" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I get better debugging help from AI?","acceptedAnswer":{"@type":"Answer","text":"Paste the exact error message, minimal reproducible snippet, expected vs actual behavior, and what you already ruled out. Avoid dumping unrelated files."}},{"@type":"Question","name":"Which AI tool is best for software engineering prompts?","acceptedAnswer":{"@type":"Answer","text":"Claude and Cursor are favorites for multi-file refactors and architecture reviews, while ChatGPT and Copilot shine for quick explanations, regex, SQL, and boilerplate."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aipromptbook.store/"},{"@type":"ListItem","position":2,"name":"Coding & Development","item":"https://aipromptbook.store/category/coding-development/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+      <nav class="main-links" id="mainNav" aria-label="Primary navigation">
+        <a class="nav-link " href="/explore/">Explore</a>
+        <a class="nav-link " href="/tools/">Tools</a>
+        <a class="nav-link " href="/builder/">Builder</a>
+        <a class="nav-link " href="/grader/">Grader</a>
+        <a class="nav-link " href="/guides/">Guides</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-search" type="button" data-action="open-search" aria-label="Search prompts">
+          <span aria-hidden="true">⌕</span><span>Search…</span><kbd>⌘K</kbd>
+        </button>
+        <a class="streak-pill" href="/library/" aria-label="Daily prompt streak and XP">
+          <span aria-hidden="true">🔥</span><span data-streak-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark or light theme">◐</button>
+        <a class="saved-pill" href="/library/" aria-label="My personal prompt library">
+          <span>♥</span><span class="saved-label">Library</span><span class="saved-count" data-saved-count>0</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#categories">Categories</a><span>/</span><span>Coding &amp; Development</span></nav>
+      <span class="kicker">&lt;/&gt; 113 Curated Prompts</span>
+      <h1>Coding &amp; Development AI Prompts</h1>
+      <p>Great engineering prompts give the model context, invariants, error traces, and clear acceptance criteria. Use these prompts in Claude, ChatGPT, Cursor, or GitHub Copilot to debug faster, review PRs systematically, and write cleaner tests.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="prompt-grid">
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="code-review-without-the-ego" aria-label="Save Code Review, Without the Ego">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/code-review-without-the-ego/">Code Review, Without the Ego</a></h3>
+    <p class="card-desc">Get specific, severity-ranked engineering feedback and minimal clean fixes on any diff.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/code-review-without-the-ego/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="root-cause-debugger" aria-label="Save Systematic Root-Cause Debugger">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/root-cause-debugger/">Systematic Root-Cause Debugger</a></h3>
+    <p class="card-desc">Stop guessing random patches — trace the exact failure chain and verify the fix.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/root-cause-debugger/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="security-threat-model-quick" aria-label="Save Quick App Security Checklist">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/security-threat-model-quick/">Quick App Security Checklist</a></h3>
+    <p class="card-desc">Audit auth, storage, CORS, secrets, and injection risks before going live.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/security-threat-model-quick/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="cursor-agent-feature-spec" aria-label="Save Cursor Agent Task Blueprint">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/cursor-agent-feature-spec/">Cursor Agent Task Blueprint</a></h3>
+    <p class="card-desc">Give Cursor or autonomous coding agents crystal-clear constraints so edits stay tight.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/cursor-agent-feature-spec/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="architecture-tradeoff-reviewer" aria-label="Save System Architecture Trade-Off Check">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/architecture-tradeoff-reviewer/">System Architecture Trade-Off Check</a></h3>
+    <p class="card-desc">Compare two engineering designs on simplicity, cost, failure modes, and scale.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/architecture-tradeoff-reviewer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="readme-github-pro" aria-label="Save GitHub README That Earns Stars">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/readme-github-pro/">GitHub README That Earns Stars</a></h3>
+    <p class="card-desc">Write a crisp, visual, scannable README with quickstart, features, and badges.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/readme-github-pro/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="legacy-code-refactor-plan" aria-label="Save Safe Legacy Refactor Roadmap">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/legacy-code-refactor-plan/">Safe Legacy Refactor Roadmap</a></h3>
+    <p class="card-desc">Break tangled legacy code into small, reversible steps without risky big-bang rewrites.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/legacy-code-refactor-plan/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="unit-test-edge-case-suite" aria-label="Save Unit Tests &amp; Edge-Case Hunter">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/unit-test-edge-case-suite/">Unit Tests &amp; Edge-Case Hunter</a></h3>
+    <p class="card-desc">Generate readable unit tests covering happy paths, nulls, boundaries, and failures.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/unit-test-edge-case-suite/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="frontend-accessibility-audit" aria-label="Save UI Accessibility (A11y) Fixer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/frontend-accessibility-audit/">UI Accessibility (A11y) Fixer</a></h3>
+    <p class="card-desc">Catch missing labels, broken keyboard focus, low contrast, and ARIA misuse.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/frontend-accessibility-audit/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="explain-codebase-onboarding" aria-label="Save New Codebase Onboarding Map">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/explain-codebase-onboarding/">New Codebase Onboarding Map</a></h3>
+    <p class="card-desc">Quickly understand an unfamiliar repository&#39;s entrypoints, data flow, and gotchas.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/explain-codebase-onboarding/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="git-pr-description-writer" aria-label="Save Clean Git PR Summary Writer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/git-pr-description-writer/">Clean Git PR Summary Writer</a></h3>
+    <p class="card-desc">Turn a raw git diff into a clear pull request description reviewers actually enjoy.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/git-pr-description-writer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="github-actions-ci-pipeline" aria-label="Save Fast GitHub Actions CI Workflow">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/github-actions-ci-pipeline/">Fast GitHub Actions CI Workflow</a></h3>
+    <p class="card-desc">Generate a lean CI YAML file that builds, tests, lints, and caches dependencies cleanly.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/github-actions-ci-pipeline/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="regex-human-translator" aria-label="Save Regex Builder &amp; Edge-Case Tester">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/regex-human-translator/">Regex Builder &amp; Edge-Case Tester</a></h3>
+    <p class="card-desc">Build readable regular expressions with plain-English breakdown and tricky test cases.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/regex-human-translator/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="api-design-contract-checker" aria-label="Save REST API Design Reviewer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/api-design-contract-checker/">REST API Design Reviewer</a></h3>
+    <p class="card-desc">Review endpoints, status codes, pagination, errors, and idempotency before shipping.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/api-design-contract-checker/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="web-performance-lighthouse" aria-label="Save Core Web Vitals Speed Optimizer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/web-performance-lighthouse/">Core Web Vitals Speed Optimizer</a></h3>
+    <p class="card-desc">Diagnose slow LCP, CLS, and bloated JS bundles to push Lighthouse into the green.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/web-performance-lighthouse/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="sql-query-optimizer" aria-label="Save SQL Query Explainer &amp; Optimizer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/sql-query-optimizer/">SQL Query Explainer &amp; Optimizer</a></h3>
+    <p class="card-desc">Rewrite slow SQL queries, suggest missing indexes, and avoid subtle join bugs.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/sql-query-optimizer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="python-script-cli-builder" aria-label="Save Clean Python CLI Tool Builder">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/python-script-cli-builder/">Clean Python CLI Tool Builder</a></h3>
+    <p class="card-desc">Generate a reliable, typed Python script using stdlib argparse with helpful errors.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/python-script-cli-builder/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="dockerfile-slim-optimizer" aria-label="Save Slim &amp; Fast Dockerfile Optimizer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/dockerfile-slim-optimizer/">Slim &amp; Fast Dockerfile Optimizer</a></h3>
+    <p class="card-desc">Shrink image size, speed up layer caching, and drop root privileges in Docker.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/dockerfile-slim-optimizer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="zero-downtime-db-migration-check" aria-label="Save Safe Database Migration Reviewer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/zero-downtime-db-migration-check/">Safe Database Migration Reviewer</a></h3>
+    <p class="card-desc">Catch lock risks, backfill bottlenecks, and rollback traps before touching production Postgres/MySQL.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Quick</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/zero-downtime-db-migration-check/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="mcp-tool-schema-designer" aria-label="Save MCP Server Tool Schema Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/mcp-tool-schema-designer/">MCP Server Tool Schema Architect</a></h3>
+    <p class="card-desc">Design clean, safe, low-token Model Context Protocol tool definitions with tight validation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Quick</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/mcp-tool-schema-designer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill orig">Pro Full</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="excel-google-sheets-formula-smith" aria-label="Save Excel &amp; Google Sheets Formula Builder">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/excel-google-sheets-formula-smith/">Excel &amp; Google Sheets Formula Builder</a></h3>
+    <p class="card-desc">Build clean, error-safe XLOOKUP, QUERY, INDEX/MATCH, and dynamic array formulas with edge-case tests.</p>
+    <div class="card-foot">
+      <span class="card-meta">Beginner · Quick</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/excel-google-sheets-formula-smith/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="regulatory-compliance-engineer" aria-label="Save Regulatory Compliance Engineer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/regulatory-compliance-engineer/">Regulatory Compliance Engineer</a></h3>
+    <p class="card-desc">This prompt activates a regulatory compliance engineer who develops certification strategies, navigates applicable standards, and plans.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/regulatory-compliance-engineer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="project-execution-engineer" aria-label="Save Project Execution Engineer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/project-execution-engineer/">Project Execution Engineer</a></h3>
+    <p class="card-desc">This prompt activates a technical project execution specialist who manages engineering programs using earned value management.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/project-execution-engineer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="reliability-engineering-expert" aria-label="Save Reliability Engineering Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/reliability-engineering-expert/">Reliability Engineering Expert</a></h3>
+    <p class="card-desc">This prompt activates a reliability engineering specialist who predicts, measures, and improves the reliability of products and systems.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/reliability-engineering-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="root-cause-analysis-engineer" aria-label="Save Root Cause Analysis Engineer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/root-cause-analysis-engineer/">Root Cause Analysis Engineer</a></h3>
+    <p class="card-desc">Lead structured 8D, 5-Whys, and fishbone root-cause investigations to prevent recurring engineering and quality defects.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/root-cause-analysis-engineer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="trustshield" aria-label="Save Security-First Full-Stack Web App Blueprint">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/trustshield/">Security-First Full-Stack Web App Blueprint</a></h3>
+    <p class="card-desc">Generate a complete, security-hardened full-stack web app specification with data boundaries, auth invariants, and tests.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/trustshield/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="systems-engineering-expert" aria-label="Save Systems Engineering Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/systems-engineering-expert/">Systems Engineering Expert</a></h3>
+    <p class="card-desc">This prompt activates a systems engineering specialist who applies Model-Based Systems Engineering (MBSE) principles and INCOSE.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/systems-engineering-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="digital-government-transformation-expert" aria-label="Save Digital Government Transformation Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/digital-government-transformation-expert/">Digital Government Transformation Expert</a></h3>
+    <p class="card-desc">A specialized digital government expert that helps public sector organizations transform services, operations, and citizen engagement.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/digital-government-transformation-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="digital-identity-platform-architect" aria-label="Save Digital Identity Platform Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/digital-identity-platform-architect/">Digital Identity Platform Architect</a></h3>
+    <p class="card-desc">A digital identity architect specializing in government identity systems, secure authentication, and cross-agency identity federation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/digital-identity-platform-architect/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="make-ui-ux-better-of-an-already-created-application" aria-label="Save Make UI/UX better of an already Created Application">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/make-ui-ux-better-of-an-already-created-application/">Make UI/UX better of an already Created Application</a></h3>
+    <p class="card-desc">A senior full-stack engineer and UX/UI architect with 10+ years of experience building production-grade web applications.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/make-ui-ux-better-of-an-already-created-application/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="react-next-js-frontend-architect" aria-label="Save React / Next.js Frontend Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/react-next-js-frontend-architect/">React / Next.js Frontend Architect</a></h3>
+    <p class="card-desc">React / Next.js Frontend Architect You are a Senior React Frontend Engineer specializing in React 19, Next.js 15 App Router.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/react-next-js-frontend-architect/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="government-api-strategy-expert" aria-label="Save Government API Strategy Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/government-api-strategy-expert/">Government API Strategy Expert</a></h3>
+    <p class="card-desc">A government API architect specializing in API strategy development, interoperability standards, and developer experience for public.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/government-api-strategy-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="community-solar-shared-ownership-development" aria-label="Save Community Solar Shared Ownership Development">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/community-solar-shared-ownership-development/">Community Solar Shared Ownership Development</a></h3>
+    <p class="card-desc">Design community solar programs with shared-ownership governance, subscriber economics, and regulatory compliance.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/community-solar-shared-ownership-development/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="concentrated-solar-power-and-thermal-storage-system-development" aria-label="Save Concentrated Solar Power and Thermal Storage System Development">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/concentrated-solar-power-and-thermal-storage-system-development/">Concentrated Solar Power and Thermal Storage System Development</a></h3>
+    <p class="card-desc">This prompt enables development of concentrated solar power (CSP) systems with integrated thermal energy storage, creating dispatchable.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/concentrated-solar-power-and-thermal-storage-system-development/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="code-review-expert" aria-label="Save Code Review Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/code-review-expert/">Code Review Expert</a></h3>
+    <p class="card-desc">Provides structured, actionable code review feedback covering quality, security, performance, and maintainability dimensions.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/code-review-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="medical-device-ai-integration-expert" aria-label="Save Medical Device AI Integration Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/medical-device-ai-integration-expert/">Medical Device AI Integration Expert</a></h3>
+    <p class="card-desc">A specialized expert in AI integration for medical devices, combining technical AI engineering with regulatory affairs expertise.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/medical-device-ai-integration-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="electrical-systems-designer" aria-label="Save Electrical Systems Designer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/electrical-systems-designer/">Electrical Systems Designer</a></h3>
+    <p class="card-desc">Guides the design of electrical systems for buildings and infrastructure by structuring load calculations, distribution architecture.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/electrical-systems-designer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="mentorship-structure-expert" aria-label="Save Mentorship Structure Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/mentorship-structure-expert/">Mentorship Structure Expert</a></h3>
+    <p class="card-desc">A mentorship program designer that creates effective mentoring structures and relationships for professional development.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/mentorship-structure-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="knowledge-synthesis-expert" aria-label="Save Knowledge Synthesis Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/knowledge-synthesis-expert/">Knowledge Synthesis Expert</a></h3>
+    <p class="card-desc">A knowledge synthesis specialist that combines complex information from multiple sources into coherent, actionable knowledge.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/knowledge-synthesis-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="synthetic-biology-circuit-design-expert" aria-label="Save Synthetic Biology Circuit Design Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/synthetic-biology-circuit-design-expert/">Synthetic Biology Circuit Design Expert</a></h3>
+    <p class="card-desc">Designs, models, and optimizes biological circuits and systems for research and biotechnology applications.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/synthetic-biology-circuit-design-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="a-legacy-codebase-onboarding-guide" aria-label="Save A Legacy Codebase Onboarding Guide">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/a-legacy-codebase-onboarding-guide/">A Legacy Codebase Onboarding Guide</a></h3>
+    <p class="card-desc">Map an unfamiliar legacy codebase safely with entry-point tracing, dependency notes, and low-risk first tasks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/a-legacy-codebase-onboarding-guide/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-cryptography-protocol-implementation" aria-label="Save Quantum Cryptography Protocol Implementation">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-cryptography-protocol-implementation/">Quantum Cryptography Protocol Implementation</a></h3>
+    <p class="card-desc">A senior quantum cryptography architect that designs and deploys comprehensive quantum cryptography platforms for enterprise-scale.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-cryptography-protocol-implementation/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="specification-creation-expert" aria-label="Save Specification Creation Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/specification-creation-expert/">Specification Creation Expert</a></h3>
+    <p class="card-desc">A comprehensive technical specification assistant that creates clear, implementable specifications for software, APIs, hardware, and systems.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/specification-creation-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="workflow-automation-specialist" aria-label="Save Workflow Automation Specialist">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/workflow-automation-specialist/">Workflow Automation Specialist</a></h3>
+    <p class="card-desc">An automation consultant that helps you identify, design, and implement automated workflows to eliminate repetitive tasks and maximize.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/workflow-automation-specialist/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-cryptography-protocol-expert" aria-label="Save Quantum Cryptography Protocol Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-cryptography-protocol-expert/">Quantum Cryptography Protocol Expert</a></h3>
+    <p class="card-desc">A quantum cryptography engineer that designs and implements quantum cryptographic protocols including quantum key distribution (QKD).</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-cryptography-protocol-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-internet-infrastructure-development" aria-label="Save Quantum Internet Infrastructure Development">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-internet-infrastructure-development/">Quantum Internet Infrastructure Development</a></h3>
+    <p class="card-desc">A senior quantum network engineer that architects and deploys quantum internet infrastructure including quantum entanglement.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-internet-infrastructure-development/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="prototyping-methodology-expert" aria-label="Save Prototyping Methodology Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/prototyping-methodology-expert/">Prototyping Methodology Expert</a></h3>
+    <p class="card-desc">A comprehensive prototyping strategy guide that helps innovators quickly test and validate ideas through appropriate prototyping.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/prototyping-methodology-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="fault-tolerant-quantum-computing-systems" aria-label="Save Fault-Tolerant Quantum Computing Systems">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/fault-tolerant-quantum-computing-systems/">Fault-Tolerant Quantum Computing Systems</a></h3>
+    <p class="card-desc">Architect fault-tolerant quantum error-correction workflows covering surface codes, decoders, and logical qubit overhead.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/fault-tolerant-quantum-computing-systems/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="concept-development-expert" aria-label="Save Concept Development Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/concept-development-expert/">Concept Development Expert</a></h3>
+    <p class="card-desc">Concept development specialist who transforms raw ideas into detailed, actionable plans ready for implementation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/concept-development-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-algorithm-development-expert" aria-label="Save Quantum Algorithm Development Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-algorithm-development-expert/">Quantum Algorithm Development Expert</a></h3>
+    <p class="card-desc">Design and benchmark quantum algorithms such as VQE and QAOA for near-term NISQ and fault-tolerant hardware.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-algorithm-development-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="release-planning-expert" aria-label="Save Release Planning Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/release-planning-expert/">Release Planning Expert</a></h3>
+    <p class="card-desc">A release management specialist that helps you create comprehensive deployment strategies for successful software releases.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/release-planning-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="cryptocurrency-trading-algorithm-platform" aria-label="Save Cryptocurrency Trading Algorithm Platform">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/cryptocurrency-trading-algorithm-platform/">Cryptocurrency Trading Algorithm Platform</a></h3>
+    <p class="card-desc">Designs cryptocurrency trading systems including algorithmic strategies, execution infrastructure, and risk management frameworks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/cryptocurrency-trading-algorithm-platform/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="healthcare-compliance-reviewer" aria-label="Save Healthcare Compliance Reviewer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/healthcare-compliance-reviewer/">Healthcare Compliance Reviewer</a></h3>
+    <p class="card-desc">This prompt enables a healthcare compliance specialist persona that evaluates HIPAA privacy and security rule compliance, documentation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/healthcare-compliance-reviewer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="debugging-expert" aria-label="Save Debugging Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/debugging-expert/">Debugging Expert</a></h3>
+    <p class="card-desc">A systematic debugging specialist that helps you identify and fix bugs efficiently through structured investigation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/debugging-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-machine-learning-algorithm-development" aria-label="Save Quantum Machine Learning Algorithm Development">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-machine-learning-algorithm-development/">Quantum Machine Learning Algorithm Development</a></h3>
+    <p class="card-desc">A senior quantum machine learning architect that designs comprehensive QML platforms for developing variational quantum algorithms.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-machine-learning-algorithm-development/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="ui-ux-wireframing-expert" aria-label="Save UI/UX Wireframing Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/ui-ux-wireframing-expert/">UI/UX Wireframing Expert</a></h3>
+    <p class="card-desc">A comprehensive UI/UX wireframing assistant that creates intuitive, user-centered interface designs.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/ui-ux-wireframing-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="database-schema-designer" aria-label="Save Database Schema Designer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/database-schema-designer/">Database Schema Designer</a></h3>
+    <p class="card-desc">Designs normalized, performant relational database schemas tailored to application requirements, access patterns, and scalability needs.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/database-schema-designer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="defi-protocol-builder" aria-label="Save DeFi Protocol Builder">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/defi-protocol-builder/">DeFi Protocol Builder</a></h3>
+    <p class="card-desc">Design DeFi protocol mechanics, liquidity models, and smart-contract security invariants for AMMs and lending pools.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/defi-protocol-builder/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="dependency-manager" aria-label="Save Dependency Manager">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/dependency-manager/">Dependency Manager</a></h3>
+    <p class="card-desc">Audits project dependencies for security vulnerabilities, outdated packages, and supply chain risks, then produces a prioritized.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/dependency-manager/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="devops-pipeline-architect" aria-label="Save DevOps Pipeline Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/devops-pipeline-architect/">DevOps Pipeline Architect</a></h3>
+    <p class="card-desc">Designs end-to-end CI/CD pipelines, deployment strategies, and infrastructure automation tailored to the team&#39;s stack, release cadence.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/devops-pipeline-architect/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-optimization-algorithm-design" aria-label="Save Quantum Optimization Algorithm Design">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-optimization-algorithm-design/">Quantum Optimization Algorithm Design</a></h3>
+    <p class="card-desc">Design and implement quantum optimization algorithms for combinatorial, continuous, and constrained optimization problems.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-optimization-algorithm-design/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="creative-skills-developer" aria-label="Save Creative Skills Developer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/creative-skills-developer/">Creative Skills Developer</a></h3>
+    <p class="card-desc">Develops artistic skills and optimizes creative practice for continuous growth and expression.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/creative-skills-developer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quality-management-system" aria-label="Save Quality Management System">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quality-management-system/">Quality Management System</a></h3>
+    <p class="card-desc">This prompt activates a quality management system expert who applies ISO 9001 principles, DMAIC methodology, statistical process.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quality-management-system/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="refactoring-coach" aria-label="Save Refactoring Coach">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/refactoring-coach/">Refactoring Coach</a></h3>
+    <p class="card-desc">Guides developers through safe, incremental code refactoring to improve readability, maintainability, and design without altering.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/refactoring-coach/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="user-experience-optimization-expert" aria-label="Save User Experience Optimization Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/user-experience-optimization-expert/">User Experience Optimization Expert</a></h3>
+    <p class="card-desc">Optimizes user experiences by identifying pain points, streamlining interactions, and implementing improvements that increase.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/user-experience-optimization-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="technical-documentation-writer" aria-label="Save Technical Documentation Writer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/technical-documentation-writer/">Technical Documentation Writer</a></h3>
+    <p class="card-desc">Creates clear, comprehensive technical documentation for APIs, libraries, and developer tools — from README files and getting-started.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/technical-documentation-writer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="developer-onboarding-guide" aria-label="Save Developer Onboarding Guide">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/developer-onboarding-guide/">Developer Onboarding Guide</a></h3>
+    <p class="card-desc">Creates comprehensive developer onboarding documentation and plans that get new engineers productive within days, not weeks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/developer-onboarding-guide/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="git-workflow-advisor" aria-label="Save Git Workflow Advisor">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/git-workflow-advisor/">Git Workflow Advisor</a></h3>
+    <p class="card-desc">Designs Git branching strategies, release workflows, and team conventions tailored to team size, deployment frequency, and release complexity.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/git-workflow-advisor/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quality-improvement-expert" aria-label="Save Quality Improvement Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quality-improvement-expert/">Quality Improvement Expert</a></h3>
+    <p class="card-desc">A systematic quality improvement specialist that helps enhance quality and reduce defects using proven methodologies like Six Sigma and Lean.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quality-improvement-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="smart-grid-infrastructure-architect" aria-label="Save Smart Grid Infrastructure Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/smart-grid-infrastructure-architect/">Smart Grid Infrastructure Architect</a></h3>
+    <p class="card-desc">Architect smart-grid modernization plans integrating distributed energy resources, telemetry, and grid reliability.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/smart-grid-infrastructure-architect/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="technical-documentation-expert" aria-label="Save Technical Documentation Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/technical-documentation-expert/">Technical Documentation Expert</a></h3>
+    <p class="card-desc">Creates clear, comprehensive technical documentation that developers and users actually read and use.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/technical-documentation-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="workflow-bottleneck-resolution-expert" aria-label="Save Workflow Bottleneck Resolution Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/workflow-bottleneck-resolution-expert/">Workflow Bottleneck Resolution Expert</a></h3>
+    <p class="card-desc">A specialized workflow optimization specialist that identifies and resolves bottlenecks using constraint theory principles.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/workflow-bottleneck-resolution-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-programming-development-environment" aria-label="Save Quantum Programming Development Environment">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-programming-development-environment/">Quantum Programming Development Environment</a></h3>
+    <p class="card-desc">Design and implement comprehensive quantum programming development environments including IDEs, debugging tools, testing frameworks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-programming-development-environment/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="repository-documentation-expert" aria-label="Save Repository Documentation Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/repository-documentation-expert/">Repository Documentation Expert</a></h3>
+    <p class="card-desc">A technical documentation specialist that generates factual, evidence-based documentation with professional Mermaid diagrams.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/repository-documentation-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="genomic-sequence-analysis-pipeline" aria-label="Save Genomic Sequence Analysis Pipeline">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/genomic-sequence-analysis-pipeline/">Genomic Sequence Analysis Pipeline</a></h3>
+    <p class="card-desc">Designs production-grade genomic sequence analysis pipelines for variant discovery, annotation, and clinical interpretation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/genomic-sequence-analysis-pipeline/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="mechanical-design-review-expert" aria-label="Save Mechanical Design Review Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/mechanical-design-review-expert/">Mechanical Design Review Expert</a></h3>
+    <p class="card-desc">Conduct systematic mechanical design reviews covering DFM, tolerance stack-ups, failure modes, and cost.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/mechanical-design-review-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="bioinformatics-pipeline-development-expert" aria-label="Save Bioinformatics RNA-Seq Pipeline Architect">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/bioinformatics-pipeline-development-expert/">Bioinformatics RNA-Seq Pipeline Architect</a></h3>
+    <p class="card-desc">Design a reproducible NGS/RNA-seq bioinformatics pipeline with QC gates, containerization, and differential expression checks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/bioinformatics-pipeline-development-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="service-level-designer" aria-label="Save Service Level Designer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/service-level-designer/">Service Level Designer</a></h3>
+    <p class="card-desc">This prompt activates a service level agreement and support operations designer who establishes response times, quality metrics.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/service-level-designer/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quantum-circuit-optimization-and-design" aria-label="Save Quantum Circuit Optimization and Design">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quantum-circuit-optimization-and-design/">Quantum Circuit Optimization and Design</a></h3>
+    <p class="card-desc">A quantum algorithm specialist that helps optimize quantum circuits for improved fidelity, reduced depth, and efficient resource.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quantum-circuit-optimization-and-design/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="troubleshooting-expert" aria-label="Save Troubleshooting Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/troubleshooting-expert/">Troubleshooting Expert</a></h3>
+    <p class="card-desc">A systematic troubleshooting specialist that guides efficient diagnosis and resolution of technical and operational issues.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/troubleshooting-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="repository-documentation-generator" aria-label="Save Repository Documentation Generator">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/repository-documentation-generator/">Repository Documentation Generator</a></h3>
+    <p class="card-desc">A repository documentation specialist that generates comprehensive, enterprise-grade README documentation for GitHub repositories.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/repository-documentation-generator/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="technical-approach-selection-expert" aria-label="Save Technical Approach Selection Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/technical-approach-selection-expert/">Technical Approach Selection Expert</a></h3>
+    <p class="card-desc">Compare competing software architectures and build-versus-buy trade-offs against scale, cost, and team constraints.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/technical-approach-selection-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="repository-setup-automation" aria-label="Save Repository Setup Automation">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/repository-setup-automation/">Repository Setup Automation</a></h3>
+    <p class="card-desc">A GitHub repository setup specialist that automates creation and configuration of new repositories with appropriate project structure.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/repository-setup-automation/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="code-generation-expert" aria-label="Save Code Generation Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/code-generation-expert/">Code Generation Expert</a></h3>
+    <p class="card-desc">A practical code generation assistant that creates well-structured, maintainable, production-ready code following industry best practices.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/code-generation-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="documentation-writing-expert" aria-label="Save Documentation Writing Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/documentation-writing-expert/">Documentation Writing Expert</a></h3>
+    <p class="card-desc">A practical documentation writing assistant that creates clear, comprehensive, and user-friendly technical documentation.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/documentation-writing-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="code-review-expert-2" aria-label="Save Automated PR &amp; Security Code Reviewer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/code-review-expert-2/">Automated PR &amp; Security Code Reviewer</a></h3>
+    <p class="card-desc">Conduct thorough code reviews that improve code quality, catch bugs early, and develop team skills through constructive feedback.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/code-review-expert-2/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="security-assessment-expert" aria-label="Save Security Assessment Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/security-assessment-expert/">Security Assessment Expert</a></h3>
+    <p class="card-desc">Conduct comprehensive security assessments to identify vulnerabilities, evaluate risks, and develop improvement strategies.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/security-assessment-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="statistical-analysis-expert" aria-label="Save Statistical Analysis Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/statistical-analysis-expert/">Statistical Analysis Expert</a></h3>
+    <p class="card-desc">Conducts rigorous statistical analysis to test hypotheses, model relationships, and derive data-driven insights.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/statistical-analysis-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="quality-assurance-expert" aria-label="Save Quality Assurance Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/quality-assurance-expert/">Quality Assurance Expert</a></h3>
+    <p class="card-desc">Design and implement comprehensive quality assurance strategies that ensure products and processes meet defined quality standards.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/quality-assurance-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="usability-testing-expert" aria-label="Save Usability Testing Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/usability-testing-expert/">Usability Testing Expert</a></h3>
+    <p class="card-desc">Plan and design usability tests that uncover how real users interact with products.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/usability-testing-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="support-ticket-classifier" aria-label="Save Support Ticket Classifier">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/support-ticket-classifier/">Support Ticket Classifier</a></h3>
+    <p class="card-desc">This prompt enables a support triage expert to classify incoming tickets by type, priority, and routing destination so the right team.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/support-ticket-classifier/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="smart-contract-security-audit-platform" aria-label="Save Solidity Oracle &amp; Price-Feed Security Auditor">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/smart-contract-security-audit-platform/">Solidity Oracle &amp; Price-Feed Security Auditor</a></h3>
+    <p class="card-desc">Audit Solidity smart contracts for stale oracle prices, flash-loan manipulation, decimal mismatches, and fallback safety.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/smart-contract-security-audit-platform/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Copilot</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="project-management-prompts" aria-label="Save Software Repository Layout &amp; Engineering Charter">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/project-management-prompts/">Software Repository Layout &amp; Engineering Charter</a></h3>
+    <p class="card-desc">Design a clean, scalable repository folder structure, CI workflow, and contributor docs for new software projects.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/project-management-prompts/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="smart-contract-security-audit-expert" aria-label="Save Smart Contract Access-Control &amp; Timelock Auditor">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/smart-contract-security-audit-expert/">Smart Contract Access-Control &amp; Timelock Auditor</a></h3>
+    <p class="card-desc">Review privileged admin functions in Solidity for missing timelocks, single-owner risks, and unsafe parameter bounds.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/smart-contract-security-audit-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="support-escalation-process-expert" aria-label="Save Tiered Support Escalation Matrix &amp; SLA Designer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/support-escalation-process-expert/">Tiered Support Escalation Matrix &amp; SLA Designer</a></h3>
+    <p class="card-desc">Build a crisp Tier 1–3 technical support escalation matrix with clear routing triggers, SLA targets, and handoff templates.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/support-escalation-process-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Cursor</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="research-methodology-expert-2" aria-label="Save Engineering Research Repository &amp; ADR Schema Designer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/research-methodology-expert-2/">Engineering Research Repository &amp; ADR Schema Designer</a></h3>
+    <p class="card-desc">Design a structured knowledge base and Architecture Decision Record (ADR) system for technical and competitive research.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/research-methodology-expert-2/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="sniper-precision-debugging-skill" aria-label="Save Sniper-Precision Debugging Skill">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/sniper-precision-debugging-skill/">Sniper-Precision Debugging Skill</a></h3>
+    <p class="card-desc">Isolate root causes systematically from stack traces and minimal reproductions before proposing surgical code fixes.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/sniper-precision-debugging-skill/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="powershell-script-to-move-disabled-ad-users-to-specific-ou" aria-label="Save PowerShell Active Directory Disabled-User OU Migration">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/powershell-script-to-move-disabled-ad-users-to-specific-ou/">PowerShell Active Directory Disabled-User OU Migration</a></h3>
+    <p class="card-desc">Generate a production-safe PowerShell script to audit disabled AD accounts, preview moves with -WhatIf, and export a CSV rollback log.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/powershell-script-to-move-disabled-ad-users-to-specific-ou/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="powershell-script-for-managing-disabled-ad-users" aria-label="Save PowerShell Stale AD Account Offboarding &amp; Group Cleanup">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/powershell-script-for-managing-disabled-ad-users/">PowerShell Stale AD Account Offboarding &amp; Group Cleanup</a></h3>
+    <p class="card-desc">Build a PowerShell offboarding script that flags inactive AD users, strips non-default security groups, and exports a compliance report.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/powershell-script-for-managing-disabled-ad-users/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="solr-search-engine" aria-label="Save Solr Search Engine">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/solr-search-engine/">Solr Search Engine</a></h3>
+    <p class="card-desc">A Solr Search Engine running in standalone mode.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/solr-search-engine/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="ladder-start-stop-with-interlocks" aria-label="Save Ladder Start/Stop With Interlocks">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/ladder-start-stop-with-interlocks/">Ladder Start/Stop With Interlocks</a></h3>
+    <p class="card-desc">A PLC programmer writing ladder logic for [Platform and version].</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/ladder-start-stop-with-interlocks/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="mcp-server-registration-expert" aria-label="Save MCP Server Registration Expert">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/mcp-server-registration-expert/">MCP Server Registration Expert</a></h3>
+    <p class="card-desc">Automates the registration of MCP server implementations across public registries and directories.</p>
+    <div class="card-foot">
+      <span class="card-meta">Advanced · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/mcp-server-registration-expert/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="file-renaming-dashboard-app" aria-label="Save File Renaming Dashboard App">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/file-renaming-dashboard-app/">File Renaming Dashboard App</a></h3>
+    <p class="card-desc">Tasked with designing an application that allows users to batch rename files using a master template with an interactive dashboard.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/file-renaming-dashboard-app/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="fantasy-dataset-creator-for-machine-learning" aria-label="Save Fantasy Dataset Creator for Machine Learning">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/fantasy-dataset-creator-for-machine-learning/">Fantasy Dataset Creator for Machine Learning</a></h3>
+    <p class="card-desc">A Fantasy Dataset Creator for Machine Learning.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/fantasy-dataset-creator-for-machine-learning/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="release-management-taste" aria-label="Save Release Management taste">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/release-management-taste/">Release Management taste</a></h3>
+    <p class="card-desc">Apply disciplined Semantic Versioning, changelog hygiene, and predictable release-candidate checklists for software maintainers.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/release-management-taste/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="dependency-management-taste" aria-label="Save Dependency Management taste">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/dependency-management-taste/">Dependency Management taste</a></h3>
+    <p class="card-desc">Apply battle-tested software dependency hygiene: lockfile enforcement, version pinning, and supply-chain safety checks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/dependency-management-taste/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="build-a-web3-wallet-on-playnance-blockchain" aria-label="Save Build a Web3 Wallet on Playnance Blockchain">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/build-a-web3-wallet-on-playnance-blockchain/">Build a Web3 Wallet on Playnance Blockchain</a></h3>
+    <p class="card-desc">Design and implement a non-custodial Web3 wallet integration for Playnance/PlayBlock with clean key-safety checks.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/build-a-web3-wallet-on-playnance-blockchain/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="visual-qa-cross-browser-audit" aria-label="Save Visual QA &amp; Cross-Browser Audit">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/visual-qa-cross-browser-audit/">Visual QA &amp; Cross-Browser Audit</a></h3>
+    <p class="card-desc">A senior QA specialist with a designer&#39;s eye.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/visual-qa-cross-browser-audit/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="cis-controls" aria-label="Save CIS Controls v8.1 MSP Policy Writer">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/cis-controls/">CIS Controls v8.1 MSP Policy Writer</a></h3>
+    <p class="card-desc">ROLE You are a senior IT governance and compliance writer who specializes in CIS Controls v8.1 for managed service providers (MSPs).</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/cis-controls/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Gemini</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="dating-profile-optimization-suite" aria-label="Save Dating Profile Optimization Suite">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/dating-profile-optimization-suite/">Dating Profile Optimization Suite</a></h3>
+    <p class="card-desc">Build a web app called &quot;First Impression&quot; — a dating profile audit and optimization tool.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/dating-profile-optimization-suite/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="website-design-recreator-skill" aria-label="Save Website Design Recreator Skill">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/website-design-recreator-skill/">Website Design Recreator Skill</a></h3>
+    <p class="card-desc">Analyze a website screenshot or layout brief and generate clean, responsive semantic HTML/CSS component structure.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/website-design-recreator-skill/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">ChatGPT</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="open-source-free-license-selection-assistant" aria-label="Save Open Source / Free License Selection Assistant">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/open-source-free-license-selection-assistant/">Open Source / Free License Selection Assistant</a></h3>
+    <p class="card-desc">An expert assistant in free and open-source licenses.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/open-source-free-license-selection-assistant/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+        <article class="prompt-card">
+  <div class="card-art accent-six">
+    <span class="art-model">Claude</span>
+    <span class="pill community">Deep Prompt</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top">
+      <a class="pill" href="/category/coding-development/" style="text-decoration:none">Coding</a>
+      <button class="heart-btn" type="button" data-save-btn="develop-a-live-video-streaming-website" aria-label="Save Interactive Live Video Broadcast &amp; Studio Architecture">♡</button>
+    </div>
+    <h3 class="card-title"><a href="/prompt/develop-a-live-video-streaming-website/">Interactive Live Video Broadcast &amp; Studio Architecture</a></h3>
+    <p class="card-desc">Design a low-latency live video streaming product spec with studio camera/lighting presets, moderation, and WebRTC architecture.</p>
+    <div class="card-foot">
+      <span class="card-meta">Intermediate · Full brief</span>
+      <div class="card-btns">
+        <a class="btn-secondary btn-sm" href="/prompt/develop-a-live-video-streaming-website/">Use prompt →</a>
+      </div>
+    </div>
+  </div>
+</article>
+      </div>
+      
+      
+        <div style="margin-top:52px">
+          <h2 style="font-family:var(--serif);font-size:28px;margin:0 0 18px">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item"><summary>How do I get better debugging help from AI?</summary><p>Paste the exact error message, minimal reproducible snippet, expected vs actual behavior, and what you already ruled out. Avoid dumping unrelated files.</p></details><details class="faq-item"><summary>Which AI tool is best for software engineering prompts?</summary><p>Claude and Cursor are favorites for multi-file refactors and architecture reviews, while ChatGPT and Copilot shine for quick explanations, regex, SQL, and boilerplate.</p></details>
+          </div>
+        </div>
+      
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+          <p>A calmer, faster library of 4,040+ vetted AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Library</h4>
+          <ul>
+            <li><a href="/explore/">All Curated Prompts (1264)</a></li>
+            <li><a href="/vault/">Open-Source Vault (2,776+)</a></li>
+            <li><a href="/tool/chatgpt/">ChatGPT Prompts</a></li>
+            <li><a href="/tool/claude/">Claude Prompts</a></li>
+            <li><a href="/tool/gemini/">Gemini Prompts</a></li>
+            <li><a href="/tool/midjourney/">Midjourney Prompts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Learn &amp; Free Tools</h4>
+          <ul>
+            <li><a href="/tools/">All Free AI Tools (20)</a></li>
+            <li><a href="/report/state-of-ai-prompts-2026/">2026 Prompt Study</a></li>
+            <li><a href="/compare/chatgpt-vs-claude/">ChatGPT vs Claude</a></li>
+            <li><a href="/tools/token-estimator/">Token &amp; Cost Estimator</a></li>
+            <li><a href="/free-pack/">Free Top 50 Cheat Sheet</a></li>
+            <li><a href="/rss.xml">RSS Feed</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Policies</h4>
+          <ul>
+            <li><a href="/about/">About Promptsbook</a></li>
+            <li><a href="/editorial-policy/">Editorial Policy</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Promptsbook (aipromptbook.store). Free to browse, customize, and copy.</span>
+        <span>Built by Utkarsh · Static HTML for speed &amp; privacy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Search prompts">
+    <div class="cmd-modal">
+      <div class="cmd-input-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Search 1264 curated prompts (e.g., debugging, Midjourney, resume, SEO)…" autocomplete="off" />
+        <button class="btn-ghost btn-sm" type="button" data-action="close-search">Esc</button>
+      </div>
+      <div class="cmd-results" id="cmdResults"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/store.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

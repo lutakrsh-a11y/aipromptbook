@@ -1,0 +1,67 @@
+{
+  "version": 4,
+  "generatedAt": "2026-12-27",
+  "total": 2776,
+  "shards": {
+    "writing-content": {
+      "url": "/vault-shards/writing-content.json",
+      "count": 60,
+      "bytes": 57210
+    },
+    "marketing": {
+      "url": "/vault-shards/marketing.json",
+      "count": 720,
+      "bytes": 2340841
+    },
+    "social-media": {
+      "url": "/vault-shards/social-media.json",
+      "count": 25,
+      "bytes": 25074
+    },
+    "business": {
+      "url": "/vault-shards/business.json",
+      "count": 67,
+      "bytes": 113005
+    },
+    "coding-development": {
+      "url": "/vault-shards/coding-development.json",
+      "count": 523,
+      "bytes": 988548
+    },
+    "education-study": {
+      "url": "/vault-shards/education-study.json",
+      "count": 132,
+      "bytes": 136846
+    },
+    "productivity": {
+      "url": "/vault-shards/productivity.json",
+      "count": 196,
+      "bytes": 239384
+    },
+    "image-generation": {
+      "url": "/vault-shards/image-generation.json",
+      "count": 544,
+      "bytes": 578794
+    },
+    "video-audio": {
+      "url": "/vault-shards/video-audio.json",
+      "count": 394,
+      "bytes": 394662
+    },
+    "research": {
+      "url": "/vault-shards/research.json",
+      "count": 72,
+      "bytes": 87533
+    },
+    "career-freelancing": {
+      "url": "/vault-shards/career-freelancing.json",
+      "count": 21,
+      "bytes": 21856
+    },
+    "finance": {
+      "url": "/vault-shards/finance.json",
+      "count": 22,
+      "bytes": 22460
+    }
+  }
+}

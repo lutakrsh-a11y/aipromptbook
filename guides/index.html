@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Engineering Guides &amp; Cheat Sheets | Promptsbook</title>
+  <meta name="description" content="Practical guides on writing better prompts for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video generation." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="en" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="en-US" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="en-GB" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="en-CA" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="en-AU" href="https://aipromptbook.store/guides/" />
+  <link rel="alternate" hreflang="x-default" href="https://aipromptbook.store/guides/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/assets/site.webmanifest" />
+  <meta name="theme-color" content="#4b245f" />
+  <meta property="og:site_name" content="Promptsbook" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_CA" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta property="og:title" content="Prompt Engineering Guides &amp; Cheat Sheets | Promptsbook" />
+  <meta property="og:description" content="Practical guides on writing better prompts for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video generation." />
+  <meta property="og:url" content="https://aipromptbook.store/guides/" />
+  <meta property="og:image" content="https://aipromptbook.store/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Prompt Engineering Guides &amp; Cheat Sheets | Promptsbook" />
+  <meta name="twitter:description" content="Practical guides on writing better prompts for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video generation." />
+  <meta name="twitter:image" content="https://aipromptbook.store/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" />
+  <link rel="alternate" type="application/rss+xml" title="Promptsbook RSS Feed" href="https://aipromptbook.store/rss.xml" />
+  <meta name="google-site-verification" content="ofJ6efc2Fbv_iydIsyaaPl7YXxArtbyFIy3OK352jIc" />
+  <meta name="msvalidate.01" content="572312DDDD7B9D7D9F2E5DA343FF4B0D" />
+  <meta name="google-adsense-account" content="ca-pub-2006187602554047" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2006187602554047" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aipromptbook.store/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://aipromptbook.store/guides/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+      <nav class="main-links" id="mainNav" aria-label="Primary navigation">
+        <a class="nav-link " href="/explore/">Explore</a>
+        <a class="nav-link " href="/tools/">Tools</a>
+        <a class="nav-link " href="/builder/">Builder</a>
+        <a class="nav-link " href="/grader/">Grader</a>
+        <a class="nav-link active" href="/guides/">Guides</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-search" type="button" data-action="open-search" aria-label="Search prompts">
+          <span aria-hidden="true">⌕</span><span>Search…</span><kbd>⌘K</kbd>
+        </button>
+        <a class="streak-pill" href="/library/" aria-label="Daily prompt streak and XP">
+          <span aria-hidden="true">🔥</span><span data-streak-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Toggle dark or light theme">◐</button>
+        <a class="saved-pill" href="/library/" aria-label="My personal prompt library">
+          <span>♥</span><span class="saved-label">Library</span><span class="saved-count" data-saved-count>0</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Guides</span></nav>
+      <h1>Prompt Engineering Guides</h1>
+      <p>Short, practical playbooks written to help you get sharper results on the first try — zero fluff, zero hype.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="guide-grid">
+        
+          <a class="guide-card" href="/guides/how-to-write-better-ai-prompts/">
+            <span class="pill orig">Prompt Engineering · 6 min read</span>
+            <h3>How to Write Better AI Prompts That Work on the First Try</h3>
+            <p>Most bad AI outputs aren&#39;t model failures — they&#39;re missing-context failures. Here is the clean 5-part formula behind every prompt in Promptsbook.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/chatgpt-vs-claude-vs-gemini-prompting/">
+            <span class="pill orig">Model Guides · 7 min read</span>
+            <h3>ChatGPT vs Claude vs Gemini: How to Prompt Each Model Better</h3>
+            <p>Copying the exact same prompt into ChatGPT, Claude, and Gemini works okay — but small structural tweaks unlock dramatically sharper results in each.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/midjourney-photography-prompt-guide/">
+            <span class="pill orig">Image Generation · 6 min read</span>
+            <h3>Midjourney &amp; AI Image Prompts: Lens, Light &amp; Composition Cheat Sheet</h3>
+            <p>Buzzwords like &#39;photorealistic hyperdetailed 8k&#39; barely move the needle anymore. Real photographic language gives you exact control over mood, depth, and taste.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/cursor-and-ai-coding-prompt-guide/">
+            <span class="pill orig">Coding · 6 min read</span>
+            <h3>How to Prompt Cursor, Copilot &amp; Coding Agents Without Breaking Your Repo</h3>
+            <p>The #1 failure mode in AI-assisted coding isn&#39;t syntax errors — it&#39;s an over-eager agent rewriting five unrelated files you never asked it to touch.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/ai-study-prompts-that-actually-work/">
+            <span class="pill orig">Education · 5 min read</span>
+            <h3>Active Recall Study Prompts: Turn Any AI Into a Real Tutor</h3>
+            <p>Cognitive science is clear: struggle and retrieval build memory, passive rereading doesn&#39;t. Here is how to flip AI from an answer machine into a real tutor.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/ai-video-prompting-sora-runway/">
+            <span class="pill orig">Video &amp; Audio · 5 min read</span>
+            <h3>AI Video Prompting Guide: Directing Sora &amp; Runway Like a Cinematographer</h3>
+            <p>Text-to-video breaks down when you cram five camera moves and three plot twists into a 6-second clip. Think in single, calm cinema shots.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-chatgpt-prompts-for-students/">
+            <span class="pill orig">Education · 6 min read</span>
+            <h3>Best ChatGPT Prompts for Students, Exams &amp; Active Recall (2026)</h3>
+            <p>The best study prompts stop ChatGPT from handing over easy answers — they force retrieval, expose weak concepts, and build lasting exam recall.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-claude-prompts-for-coding/">
+            <span class="pill orig">Coding · 6 min read</span>
+            <h3>Best Claude Prompts for Coding, Code Review &amp; Root-Cause Debugging</h3>
+            <p>Claude shines on complex engineering tasks when you separate context, file scope, do-not-touch rules, and verifiable done criteria.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-midjourney-prompts-logos-products/">
+            <span class="pill orig">Image Generation · 6 min read</span>
+            <h3>Best Midjourney Prompts for Logos, Icons &amp; Studio Product Photos</h3>
+            <p>Clean commercial imagery comes from restrained palettes, real materials, lens choice, and strict --no exclusions — never word soup.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-perplexity-prompts-deep-research/">
+            <span class="pill orig">Research · 5 min read</span>
+            <h3>Best Perplexity Prompts for Deep Research &amp; Source Verification</h3>
+            <p>Search-grounded AI is a research superpower when you force it to separate verified data, interpretation, caveats, and missing evidence.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-ai-prompts-for-digital-marketing/">
+            <span class="pill orig">Marketing · 7 min read</span>
+            <h3>Best AI Prompts for Digital Marketing, SEO &amp; Landing Pages</h3>
+            <p>Generic marketing prompts write generic ads. Feed real customer phrasing, objections, and proof points to unlock sharp conversion copy.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-ai-prompts-for-resumes-interviews/">
+            <span class="pill orig">Career · 6 min read</span>
+            <h3>Best AI Prompts for Resumes, Cover Letters &amp; Job Interviews</h3>
+            <p>Recruiters spot robotic buzzwords instantly. These prompts force concrete metrics, natural spoken answers, and calm negotiation scripts.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/excel-google-sheets-ai-formula-prompts/">
+            <span class="pill orig">Productivity · 6 min read</span>
+            <h3>Excel &amp; Google Sheets AI Formula Prompts (XLOOKUP, QUERY &amp; Cleanup)</h3>
+            <p>Stop wrestling with nested IF errors and broken regional commas. Give ChatGPT or Claude your exact sheet layout, edge cases, and Excel vs. Sheets syntax target.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/building-reusable-system-prompts-custom-instructions/">
+            <span class="pill orig">Prompt Engineering · 7 min read</span>
+            <h3>Building Reusable System Prompts &amp; Custom Instructions</h3>
+            <p>A single well-structured system prompt saves hours every week. Learn how to separate permanent rules from per-run [VARIABLES] so your prompts stay sharp.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/freelance-proposals-scoping-client-followup-prompts/">
+            <span class="pill orig">Career &amp; Freelancing · 6 min read</span>
+            <h3>Freelance Proposals, Scoping &amp; Client Follow-Up Prompts</h3>
+            <p>Most freelance proposals lose deals or invite scope creep because deliverables are fuzzy. Use these structured prompts to anchor on business outcomes and clear boundaries.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/geo-ai-search-content-optimization-prompts/">
+            <span class="pill orig">Marketing · 7 min read</span>
+            <h3>GEO &amp; AI-Search Content Optimization Prompts (ChatGPT, Perplexity &amp; AI Overviews)</h3>
+            <p>Generative Engine Optimization (GEO) rewards verifiable facts, clean structure, and primary data—not keyword stuffing. Here is how to audit and upgrade your pages.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/how-to-reduce-llm-api-costs-prompt-compression/">
+            <span class="pill orig">Coding &amp; Development · 6 min read</span>
+            <h3>How to Reduce LLM API Costs by 40–60% with Prompt Compression</h3>
+            <p>Every redundant sentence in a system prompt gets billed on every API call. Learn practical ways to cut tokens safely before scaling.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/best-ai-prompts-for-youtube-x-linkedin-threads/">
+            <span class="pill orig">Social Media · 6 min read</span>
+            <h3>Best AI Prompts for YouTube Scripts, X Threads &amp; LinkedIn Posts</h3>
+            <p>Great social prompts enforce short sentences, real specifics, and zero fluff—so posts sound like a practitioner, not a generic marketing bot.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/ai-prompt-engineering-checklist-2026/">
+            <span class="pill orig">Prompt Engineering · 5 min read</span>
+            <h3>The 2026 AI Prompt Engineering Checklist (8 Signals Before You Run)</h3>
+            <p>Stop guessing whether a prompt is ready. Run through these 8 concrete checks backed by our 2026 analysis of 4,040 vetted prompts.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+          <a class="guide-card" href="/guides/chatgpt-vs-gemini-for-coding-2026/">
+            <span class="pill orig">Coding &amp; Development · 6 min read</span>
+            <h3>ChatGPT vs Gemini for Coding Prompts (2026 Practical Guide)</h3>
+            <p>Same debugging prompt, different strengths. Lock file scope, test criteria, and output format so both models ship clean, minimal diffs.</p>
+            <span class="text-link">Read guide →</span>
+          </a>
+        
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="/"><span class="mark">P</span><span>promptsbook</span></a>
+          <p>A calmer, faster library of 4,040+ vetted AI prompts for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Library</h4>
+          <ul>
+            <li><a href="/explore/">All Curated Prompts (1264)</a></li>
+            <li><a href="/vault/">Open-Source Vault (2,776+)</a></li>
+            <li><a href="/tool/chatgpt/">ChatGPT Prompts</a></li>
+            <li><a href="/tool/claude/">Claude Prompts</a></li>
+            <li><a href="/tool/gemini/">Gemini Prompts</a></li>
+            <li><a href="/tool/midjourney/">Midjourney Prompts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Learn &amp; Free Tools</h4>
+          <ul>
+            <li><a href="/tools/">All Free AI Tools (20)</a></li>
+            <li><a href="/report/state-of-ai-prompts-2026/">2026 Prompt Study</a></li>
+            <li><a href="/compare/chatgpt-vs-claude/">ChatGPT vs Claude</a></li>
+            <li><a href="/tools/token-estimator/">Token &amp; Cost Estimator</a></li>
+            <li><a href="/free-pack/">Free Top 50 Cheat Sheet</a></li>
+            <li><a href="/rss.xml">RSS Feed</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Policies</h4>
+          <ul>
+            <li><a href="/about/">About Promptsbook</a></li>
+            <li><a href="/editorial-policy/">Editorial Policy</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Promptsbook (aipromptbook.store). Free to browse, customize, and copy.</span>
+        <span>Built by Utkarsh · Static HTML for speed &amp; privacy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Search prompts">
+    <div class="cmd-modal">
+      <div class="cmd-input-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Search 1264 curated prompts (e.g., debugging, Midjourney, resume, SEO)…" autocomplete="off" />
+        <button class="btn-ghost btn-sm" type="button" data-action="close-search">Esc</button>
+      </div>
+      <div class="cmd-results" id="cmdResults"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/store.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

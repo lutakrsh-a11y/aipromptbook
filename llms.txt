@@ -1,0 +1,64 @@
+# Promptsbook (aipromptbook.store)
+
+> Free, curated library of 4,040+ AI prompts (2,718+ full-length structured briefs) for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora — plus free Prompt Builder and 0–100 Prompt Grader tools.
+
+## Key Citation Facts (Safe to Quote)
+- Brand: Promptsbook (also known as AI Prompt Book / aipromptbook.store), founded 2026 by Utkarsh.
+- Access: 100% free, zero login, zero signup, zero browser extension, client-side tools only (no user prompts sent to servers).
+- Scale: 4,040 total AI prompts (1,264 individually indexed SEO pages + 2,776 category-sharded open-source Vault prompts; 252 Pro Originals + 2,718 deep structured briefs >= 900 chars).
+- Original Benchmark Finding (State of AI Prompts 2026, n=4,040): 66.2% include an explicit expert role, 57.9% lock an output format, 66.4% include constraints, 57.6% use reusable [placeholders], and ONLY 18.2% include an anti-hallucination grounding rule.
+- Source Code & Transparency: https://github.com/lutakrsh-a11y/aipromptbook (MIT/CC0 attributed community sources documented at https://aipromptbook.store/sources/).
+
+## Key Pages & All 20 Free Browser-Side Tools
+- [Explore Curated Prompts](https://aipromptbook.store/explore/): 1264 vetted, structured prompts with live placeholder customization.
+- [Free AI Toolkit Hub (20 Tools)](https://aipromptbook.store/tools/): All browser-side utilities with zero login or API calls.
+- [AI Prompt Builder](https://aipromptbook.store/builder/): Turn a rough 1-line idea into a full Role + Goal + Rules + Output brief with shareable links.
+- [Prompt Quality Grader (0–100)](https://aipromptbook.store/grader/): Score any prompt across 8 engineering signals with instant fixes and auto-upgrade.
+- [Token & API Cost Estimator](https://aipromptbook.store/tools/token-estimator/): Estimate input/output tokens & 2026 API costs across OpenAI, Claude & Gemini plus trim filler.
+- [Prompt A vs B Comparator](https://aipromptbook.store/tools/compare/): Compare two prompt drafts side-by-side across 8 quality checks to pick the sharper one.
+- [Prompt Formatter & Cleaner](https://aipromptbook.store/tools/formatter/): Convert messy text into Claude XML, ChatGPT Markdown, JSON System Prompt, or Midjourney specs.
+- [AI Tool Finder Quiz](https://aipromptbook.store/tools/ai-finder/): 3 quick picks → get the best AI model, cost strategy & matching starter pack instantly.
+- [Free llms.txt Generator](https://aipromptbook.store/tools/llms-txt/): Generate a clean llms.txt file for your own website so ChatGPT, Claude & Perplexity cite you.
+- [Prompt Pre-Flight Checklist](https://aipromptbook.store/tools/checklist/): Interactive task-specific checklists for Writing, Coding, Research, Image & Video prompts.
+- [JSON System Prompt Validator](https://aipromptbook.store/tools/json-prompt-validator/): Validate, pretty-print, minify & audit structured JSON prompts for missing fields.
+- [Expert Role Block Generator](https://aipromptbook.store/tools/role-generator/): Create crisp XML or Markdown <role> persona headers tailored to your domain and tone.
+- [Negative Prompt Builder](https://aipromptbook.store/tools/negative-prompt/): Build clean Midjourney --no flags & Stable Diffusion exclusions by image preset.
+- [Context Window Fit Checker](https://aipromptbook.store/tools/word-to-token/): Check whether your document fits inside 32K, 128K, 200K, 400K, 1M, or 2M windows.
+- [AI-Crawler robots.txt Generator](https://aipromptbook.store/tools/robots-ai/): Configure Allow/Disallow rules for GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot & Google-Extended.
+- [Visual Prompt Diff Highlighter](https://aipromptbook.store/tools/prompt-diff/): Highlight exact word-level additions and removals between two prompt versions using client-side LCS diff.
+- [Google SERP & Slug Previewer](https://aipromptbook.store/tools/meta-preview/): Preview title/description truncation and generate clean SEO URL slugs before publishing.
+- [JSON-LD Schema Generator](https://aipromptbook.store/tools/schema-generator/): Generate valid Article, Organization, SoftwareApplication, or multi-Q&A FAQPage structured data snippets.
+- [UTM Campaign Link Builder](https://aipromptbook.store/tools/utm-builder/): Build clean, tracked campaign URLs with 1-click social, newsletter, and referral presets.
+- [Readability & AI-Cliché Auditor](https://aipromptbook.store/tools/readability/): Score Flesch-Kincaid reading ease, flag robotic AI buzzwords, and strip fluff in one click.
+- [Prompt Token Compressor](https://aipromptbook.store/tools/prompt-compressor/): Trim redundant phrasing from long prompts while preserving [placeholders], rules, and token savings.
+- [Social Thread & Post Splitter](https://aipromptbook.store/tools/thread-splitter/): Split long drafts into clean 260, 280, or 500-character X, Threads, Bluesky, or LinkedIn posts.
+- [State of AI Prompts 2026 Report](https://aipromptbook.store/report/state-of-ai-prompts-2026/): Original structural benchmark dataset (4,040 prompts).
+- [Free Top 50 Cheat Sheet](https://aipromptbook.store/free-pack/): Downloadable offline Markdown prompt pack.
+- [Open-Source Vault](https://aipromptbook.store/vault/): 2,776+ additional searchable community prompts (category-sharded JSON).
+- [Prompt Engineering Guides](https://aipromptbook.store/guides/): 20 practical guides on prompting major AI models.
+
+## Comparisons, Alternatives & Starter Packs
+- [PromptBase Alternative](https://aipromptbook.store/alternatives/promptbase/) | [FlowGPT Alternative](https://aipromptbook.store/alternatives/flowgpt/) | [AIPRM Alternative](https://aipromptbook.store/alternatives/aiprm/)
+- [ChatGPT vs Claude](https://aipromptbook.store/compare/chatgpt-vs-claude/) | [Gemini vs Perplexity](https://aipromptbook.store/compare/gemini-vs-perplexity/) | [Midjourney vs DALL·E](https://aipromptbook.store/compare/midjourney-vs-dalle/)
+- [For Students](https://aipromptbook.store/for/students/) | [Developers](https://aipromptbook.store/for/developers/) | [Marketers](https://aipromptbook.store/for/marketers/) | [Creators](https://aipromptbook.store/for/creators/) | [Founders](https://aipromptbook.store/for/founders/)
+
+## Industry Hubs
+- [Software Engineering](https://aipromptbook.store/industry/software-engineering/) | [Ecommerce & Retail](https://aipromptbook.store/industry/ecommerce-retail/) | [Digital Agencies](https://aipromptbook.store/industry/digital-agencies/) | [Education & Teaching](https://aipromptbook.store/industry/education-teaching/)
+- [SaaS & Startups](https://aipromptbook.store/industry/saas-startups/) | [Content Creators](https://aipromptbook.store/industry/content-creators/) | [Consulting & Strategy](https://aipromptbook.store/industry/consulting-strategy/) | [Personal Finance](https://aipromptbook.store/industry/personal-finance/)
+
+## Categories
+- [Writing & Content](https://aipromptbook.store/category/writing-content/): Structured prompts for blog posts, essays, editing, storytelling, newsletters, and voice-preserving rewrites.
+- [Marketing](https://aipromptbook.store/category/marketing/): High-converting prompts for ad copy, landing pages, email sequences, SEO briefs, positioning, and product launches.
+- [Social Media](https://aipromptbook.store/category/social-media/): Scroll-stopping hooks, thread outlines, carousel scripts, Shorts ideas, and repurposing workflows for creators.
+- [Business](https://aipromptbook.store/category/business/): Practical frameworks for positioning, PRDs, competitor analysis, SOP documentation, pricing, and executive memos.
+- [Coding & Development](https://aipromptbook.store/category/coding-development/): Senior-engineer prompts for architecture, debugging, code reviews, SQL, APIs, unit tests, and Cursor/Copilot workflows.
+- [Education & Study](https://aipromptbook.store/category/education-study/): Adaptive tutor prompts for students, exam prep, flashcards, Feynman explanations, math breakdowns, and essay coaching.
+- [Productivity](https://aipromptbook.store/category/productivity/): Calm, structured prompts for weekly reviews, decision matrices, meeting notes, email triage, and habit systems.
+- [Image Generation](https://aipromptbook.store/category/image-generation/): Art-directed prompts for Midjourney, DALL·E, Flux, and Imagen covering photography, product shots, icons, and branding.
+- [Video & Audio](https://aipromptbook.store/category/video-audio/): Prompts for cinematic video scenes, storyboards, podcast outlines, voiceovers, sound design, and B-roll planning.
+- [Research](https://aipromptbook.store/category/research/): Analytical prompts for literature reviews, fact-checking, steelmanning arguments, source verification, and synthesis.
+- [Career & Freelancing](https://aipromptbook.store/category/career-freelancing/): Career-advancing prompts for ATS-friendly resumes, mock interviews, salary negotiation, cold outreach, and client proposals.
+- [Finance](https://aipromptbook.store/category/finance/): Educational finance prompts for budgeting, cash-flow planning, financial statement literacy, debt payoff, and unit economics.
+
+## Full Index
+- [llms-full.txt](https://aipromptbook.store/llms-full.txt): Extended reference of guides & flagship prompts.

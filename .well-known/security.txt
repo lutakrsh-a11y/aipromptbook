@@ -1,0 +1,5 @@
+Contact: mailto:hello@aipromptbook.store
+Canonical: https://aipromptbook.store/.well-known/security.txt
+Preferred-Languages: en
+Expires: 2027-12-31T23:59:59.000Z
+Policy: https://aipromptbook.store/privacy-policy/
