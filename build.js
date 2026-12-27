@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Promptsbook v2 Static Site Generator (zero npm dependencies!)
- * Builds 540+ SEO-ready HTML pages, sitemap.xml, robots.txt, ads.txt, llms.txt,
+ * Builds 1,350+ SEO-ready HTML pages, sitemap.xml, robots.txt, ads.txt, llms.txt,
  * prompts-index.json, and vault-index.json into ./dist
  */
 const fs = require('fs');
@@ -19,6 +19,15 @@ const vault = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vault.json'), 'ut
 const benchStats = fs.existsSync(path.join(ROOT, 'data/benchmark-stats.json'))
   ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/benchmark-stats.json'), 'utf8'))
   : null;
+const sigPct = (key, fallback) => {
+  const hit = (benchStats?.signalStats || []).find(s => s.key === key);
+  return hit ? hit.pct : fallback;
+};
+const rolePct = sigPct('hasRole', 62);
+const outputFormatPct = sigPct('hasOutputFormat', 50);
+const constraintsPct = sigPct('hasConstraints', 58.6);
+const placeholderPct = sigPct('hasPlaceholders', 49.8);
+const groundingPct = sigPct('hasGrounding', 10.8);
 
 const catMap = Object.fromEntries(categories.map(c => [c.slug, c]));
 const toolMap = Object.fromEntries(tools.map(t => [t.name.toLowerCase(), t]));
@@ -74,7 +83,7 @@ function copyDir(src, dst) {
   }
 }
 
-function headScripts() {
+function headScripts(noindex = false) {
   const out = [];
   if (cfg.analytics?.gscVerification) {
     out.push(`<meta name="google-site-verification" content="${esc(cfg.analytics.gscVerification)}" />`);
@@ -82,7 +91,7 @@ function headScripts() {
   if (cfg.analytics?.bingVerification) {
     out.push(`<meta name="msvalidate.01" content="${esc(cfg.analytics.bingVerification)}" />`);
   }
-  if (cfg.monetization?.adsensePublisherId) {
+  if (!noindex && cfg.monetization?.adsensePublisherId) {
     const pub = esc(cfg.monetization.adsensePublisherId);
     out.push(`<meta name="google-adsense-account" content="${pub}" />`);
     out.push(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${pub}" crossorigin="anonymous"></script>`);
@@ -92,6 +101,19 @@ function headScripts() {
     out.push(`<script async src="https://www.googletagmanager.com/gtag/js?id=${ga}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ga}');</script>`);
   }
   return out.join('\n  ');
+}
+
+function breadcrumbSchema(items) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, itemPath], i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name,
+      item: `${cfg.baseUrl}${itemPath}`,
+    })),
+  };
 }
 
 function adSlot(slotKey) {
@@ -115,6 +137,7 @@ function layout({
   schema = [],
   noindex = false,
   ogType = 'website',
+  scripts = [],
 }) {
   const canonical = `${cfg.baseUrl}${canonicalPath}`;
   const fullTitle = title.includes(cfg.siteName) ? title : `${title} | ${cfg.siteName}`;
@@ -122,6 +145,15 @@ function layout({
     ? schema.map(s => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n  ')
     : '';
   const ogImg = ogImageUrl();
+
+  const hreflangTags = noindex ? '' : [
+    `<link rel="alternate" hreflang="en" href="${esc(canonical)}" />`,
+    `<link rel="alternate" hreflang="en-US" href="${esc(canonical)}" />`,
+    `<link rel="alternate" hreflang="en-GB" href="${esc(canonical)}" />`,
+    `<link rel="alternate" hreflang="en-CA" href="${esc(canonical)}" />`,
+    `<link rel="alternate" hreflang="en-AU" href="${esc(canonical)}" />`,
+    `<link rel="alternate" hreflang="x-default" href="${esc(canonical)}" />`,
+  ].join('\n  ');
 
   return `<!doctype html>
 <html lang="en">
@@ -132,22 +164,31 @@ function layout({
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}" />
   <link rel="canonical" href="${esc(canonical)}" />
-  ${noindex ? '' : `<link rel="alternate" hreflang="en" href="${esc(canonical)}" />\n  <link rel="alternate" hreflang="x-default" href="${esc(canonical)}" />`}
+  ${hreflangTags}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="manifest" href="/assets/site.webmanifest" />
   <meta name="theme-color" content="#4b245f" />
   <meta property="og:site_name" content="${esc(cfg.siteName)}" />
   <meta property="og:type" content="${esc(ogType)}" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_CA" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta property="og:title" content="${esc(fullTitle)}" />
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonical)}" />
   <meta property="og:image" content="${esc(ogImg)}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(fullTitle)}" />
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${esc(ogImg)}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" />
   <link rel="alternate" type="application/rss+xml" title="${esc(cfg.siteName)} RSS Feed" href="${esc(cfg.baseUrl)}/rss.xml" />
-  ${headScripts()}
+  ${headScripts(noindex)}
   <link rel="stylesheet" href="/assets/styles.css" />
   ${jsonLd}
 </head>
@@ -204,7 +245,7 @@ function layout({
         <div class="footer-col">
           <h4>Learn &amp; Free Tools</h4>
           <ul>
-            <li><a href="/tools/">All Free AI Tools (16)</a></li>
+            <li><a href="/tools/">All Free AI Tools (20)</a></li>
             <li><a href="/report/state-of-ai-prompts-2026/">2026 Prompt Study</a></li>
             <li><a href="/compare/chatgpt-vs-claude/">ChatGPT vs Claude</a></li>
             <li><a href="/tools/token-estimator/">Token &amp; Cost Estimator</a></li>
@@ -242,14 +283,17 @@ function layout({
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="/assets/store.js" defer></script>
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js" defer></script>${scripts.length ? '\n  ' + scripts.map(s => `<script src="${esc(s)}" defer></script>`).join('\n  ') : ''}
 </body>
 </html>`;
 }
 
-function promptScore(raw = '', model = '') {
+function promptScore(raw = '', model = '', cat = '') {
   const low = raw.toLowerCase();
-  if (/midjourney|dall|sora|runway|imagen|flux/i.test(String(model || ''))) {
+  const isVisual = cat === 'image-generation' || cat === 'video-audio'
+    || /midjourney|dall|sora|runway|imagen|flux/i.test(String(model || ''))
+    || /--ar\s+\d+:\d+|--no\b/i.test(raw);
+  if (isVisual) {
     const visualChecks = [
       [18, /\b(portrait|product|subject|scene|wide shot|close[- ]up|editorial|landscape|interior|logo|icon|bottle|street|character|architecture|still life|macro|aerial|silhouette|composition|foreground|background)\b/i.test(raw)],
       [18, /\b(light|lighting|sunlight|golden hour|softbox|rim light|backlit|shadow|volumetric|ambient|neon|dusk|overcast|chiaroscuro|diffused|glow|motion|pan|dolly|tracking|handheld|slow[- ]mo|zoom|orbit|timelapse)\b/i.test(raw)],
@@ -488,10 +532,10 @@ const homeBody = `
     <span class="kicker">Quick Answers</span>
     <h2 style="font-family:var(--serif);font-size:30px;margin:8px 0 18px">Frequently Asked Questions</h2>
     <div class="faq-list">
-      <details class="faq-item"><summary>What is Promptsbook (AI Prompt Book)?</summary><p>Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 16 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p></details>
-      <details class="faq-item"><summary>Do I need an account, extension, or payment to copy prompts?</summary><p>No. Every prompt, live [placeholder] filler, custom folder, Anki CSV export, and all 16 browser-side tools work immediately with zero login, zero browser extension, and zero paywall. Bookmarks stay privately in your browser’s localStorage.</p></details>
-      <details class="faq-item"><summary>Which free prompt engineering tools are included?</summary><p>All 16 utilities run client-side: AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, A/B Comparator, Token &amp; API Cost Estimator, XML/Markdown/JSON Formatter, AI Tool Finder Quiz, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Meta Preview, JSON-LD Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Pre-Flight Checklist, and Context Window Checker.</p></details>
-      <details class="faq-item"><summary>What did the State of AI Prompts 2026 study find?</summary><p>Our structural benchmark of ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts found that 59.2% include an explicit expert role and 44.3% lock an output format, yet only 7% include an anti-hallucination grounding rule asking the AI to flag uncertain facts instead of guessing.</p></details>
+      <details class="faq-item"><summary>What is Promptsbook (AI Prompt Book)?</summary><p>Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 20 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.</p></details>
+      <details class="faq-item"><summary>Do I need an account, extension, or payment to copy prompts?</summary><p>No. Every prompt, live [placeholder] filler, custom folder, Anki CSV export, and all 20 browser-side tools work immediately with zero login, zero browser extension, and zero paywall. Bookmarks stay privately in your browser’s localStorage.</p></details>
+      <details class="faq-item"><summary>Which free prompt engineering tools are included?</summary><p>All 20 utilities run client-side: AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, A/B Comparator, Token &amp; API Cost Estimator, Prompt Token Compressor, Readability &amp; Cliché Auditor, Social Thread Splitter, UTM Link Builder, XML/Markdown/JSON Formatter, AI Tool Finder Quiz, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Meta Preview, JSON-LD Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Pre-Flight Checklist, and Context Window Checker.</p></details>
+      <details class="faq-item"><summary>What did the State of AI Prompts 2026 study find?</summary><p>Our structural benchmark of ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts found that ${rolePct}% include an explicit expert role and ${outputFormatPct}% lock an output format, yet only ${groundingPct}% include an anti-hallucination grounding rule asking the AI to flag uncertain facts instead of guessing.</p></details>
     </div>
   </div>
 </section>
@@ -528,10 +572,10 @@ writePage('index.html', layout({
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: [
-        { '@type': 'Question', name: 'What is Promptsbook (AI Prompt Book)?', acceptedAnswer: { '@type': 'Answer', text: `Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 16 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.` } },
-        { '@type': 'Question', name: 'Do I need an account, extension, or payment to copy prompts?', acceptedAnswer: { '@type': 'Answer', text: 'No. Every prompt, live placeholder filler, custom folder, Anki CSV export, and all 16 browser-side tools work immediately with zero login, zero browser extension, and zero paywall.' } },
-        { '@type': 'Question', name: 'Which free prompt engineering tools are included?', acceptedAnswer: { '@type': 'Answer', text: '16 browser-side tools including AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, Token Estimator, Formatter, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Preview, Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Checklist, A/B Comparator, AI Finder Quiz, and Context Window Checker.' } },
-        { '@type': 'Question', name: 'What did the State of AI Prompts 2026 study find?', acceptedAnswer: { '@type': 'Answer', text: `Analyzing ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts showed 59.2% include an explicit expert role and 44.3% lock an output format, while only 7% include an anti-hallucination grounding rule.` } },
+        { '@type': 'Question', name: 'What is Promptsbook (AI Prompt Book)?', acceptedAnswer: { '@type': 'Answer', text: `Promptsbook (aipromptbook.store) is a free, login-free library of ${grandTotal.toLocaleString()} vetted AI prompts (${deepCount.toLocaleString()} full-length Role + Goal + Rules briefs) and 20 browser-side prompt and SEO tools for ChatGPT, Claude, Gemini, Midjourney, Perplexity, Cursor, and Sora.` } },
+        { '@type': 'Question', name: 'Do I need an account, extension, or payment to copy prompts?', acceptedAnswer: { '@type': 'Answer', text: 'No. Every prompt, live placeholder filler, custom folder, Anki CSV export, and all 20 browser-side tools work immediately with zero login, zero browser extension, and zero paywall.' } },
+        { '@type': 'Question', name: 'Which free prompt engineering tools are included?', acceptedAnswer: { '@type': 'Answer', text: '20 browser-side tools including AI Prompt Builder, 0–100 Prompt Quality Grader, Visual Prompt Diff, Prompt Token Compressor, Readability Auditor, Thread Splitter, UTM Builder, Token Estimator, Formatter, llms.txt Generator, AI-Crawler robots.txt Generator, SERP Preview, Schema Generator, JSON Prompt Validator, Role Generator, Negative Prompt Builder, Checklist, A/B Comparator, AI Finder Quiz, and Context Window Checker.' } },
+        { '@type': 'Question', name: 'What did the State of AI Prompts 2026 study find?', acceptedAnswer: { '@type': 'Answer', text: `Analyzing ${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} vetted public prompts showed ${rolePct}% include an explicit expert role and ${outputFormatPct}% lock an output format, while only ${groundingPct}% include an anti-hallucination grounding rule.` } },
       ],
     },
   ],
@@ -705,6 +749,7 @@ for (const t of tools) {
     canonicalPath: `/tool/${t.slug}/`,
     nav: 'explore',
     body,
+    schema: [breadcrumbSchema([['Home', '/'], [t.name, `/tool/${t.slug}/`]])],
   }));
   addUrl(`/tool/${t.slug}/`, '0.85', 'weekly');
 }
@@ -729,7 +774,7 @@ for (const p of prompts) {
   const perpBase = 'https://www.perplexity.ai/search?q=';
   const isOriginal = p.origin === 'original';
 
-  const pScore = promptScore(p.text || '', p.model || '');
+  const pScore = promptScore(p.text || '', p.model || '', p.cat || '');
   const pToks = estTokens(p.text || '');
   const body = `
   <div id="promptMetaNode" data-slug="${esc(p.slug)}" data-title="${esc(p.title)}" data-model="${esc(p.model)}" data-cat="${esc(p.cat)}" data-cat-short="${esc(p.catShort)}" style="display:none"></div>
@@ -881,6 +926,7 @@ writePage('guides/index.html', layout({
   description: 'Practical guides on writing better prompts for ChatGPT, Claude, Gemini, Midjourney, Cursor, studying, and AI video generation.',
   canonicalPath: '/guides/',
   nav: 'guides',
+  schema: [breadcrumbSchema([['Home', '/'], ['Guides', '/guides/']])],
   body: `
   <section class="page-hero">
     <div class="container">
@@ -948,11 +994,14 @@ for (const g of guides) {
         '@type': 'Article',
         headline: g.title,
         description: g.description,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': `${cfg.baseUrl}/guides/${g.slug}/` },
+        image: ogImageUrl(),
         datePublished: g.datePublished,
         dateModified: TODAY,
         author: { '@type': 'Organization', name: cfg.siteName },
         publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.baseUrl },
       },
+      breadcrumbSchema([['Home', '/'], ['Guides', '/guides/'], [g.category, `/guides/${g.slug}/`]]),
     ],
   }));
   addUrl(`/guides/${g.slug}/`, '0.85', 'monthly');
@@ -1084,14 +1133,18 @@ const trustPages = [
         <li><strong>Server &amp; hosting logs:</strong> Our hosting provider (Netlify) may process standard technical request metadata (IP address, browser type, requested URL) to serve pages reliably and prevent abuse.</li>
       </ul>
       <h2>2. Cookies &amp; third-party advertising (Google AdSense)</h2>
-      <p>We may partner with third-party advertising vendors, including <strong>Google AdSense</strong>, to support keeping Promptsbook free. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.</p>
-      <p>Google's use of advertising cookies enables it and its partners to serve ads based on your visit to Promptsbook and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</p>
-      <h2>3. Analytics</h2>
+      <p>We partner with third-party advertising vendors, including <strong>Google AdSense</strong>, to support keeping Promptsbook free without paywalls or logins. Third-party vendors, including Google, use cookies or local identifiers to serve personalized or non-personalized ads based on your consent choices and visits to this website or other websites.</p>
+      <p><strong>Personalized vs. non-personalized ads:</strong> Where required by law or supported by our Google Consent Management Platform (CMP), you may choose between personalized ads (using interest cookies) and non-personalized ads (contextual ads only, which still use limited cookies or local storage for frequency capping and fraud prevention). You may also manage or opt out of personalized advertising via <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google Ad Center</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</p>
+      <h2>3. EEA, UK &amp; Swiss privacy rights (GDPR / UK GDPR)</h2>
+      <p>If you visit from the European Economic Area (EEA), the United Kingdom, or Switzerland, you have the right to access, rectify, erase, restrict, or object to processing of personal data (such as voluntary contact form submissions), and to withdraw or modify your cookie/advertising consent at any time. To revoke or update consent, reopen the consent banner via the privacy settings link (when shown in EEA/UK regions), clear site cookies/storage in your browser settings, or contact us directly.</p>
+      <h2>4. California &amp; US state privacy rights (CCPA / CPRA)</h2>
+      <p>California and eligible US state residents have the right to know what categories of personal information (if any) are collected, request deletion of voluntarily submitted contact data, and opt out of the "sale" or "sharing" of personal information for cross-context behavioral advertising. Promptsbook does not sell personal email lists or browser-local prompt libraries; you can opt out of ad personalization at any time using the opt-out links above or your browser's Global Privacy Control (GPC) signal.</p>
+      <h2>5. Analytics</h2>
       <p>We may use privacy-respecting analytics (such as Google Analytics) to understand which prompt categories and guides are most helpful. Analytics data is aggregated and used only to improve content quality.</p>
-      <h2>4. External links</h2>
+      <h2>6. External links</h2>
       <p>Promptsbook links to third-party AI tools (ChatGPT, Claude, Gemini, Perplexity, Midjourney) and open-source GitHub repositories. Their privacy policies apply once you leave our domain.</p>
-      <h2>5. Contact</h2>
-      <p>For privacy requests, email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>`,
+      <h2>7. Contact</h2>
+      <p>For privacy, GDPR, or CCPA/CPRA requests, email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>`,
   },
   {
     slug: 'terms',
@@ -1168,10 +1221,10 @@ function leadCaptureBand(pack = 'top-50', title = 'Get weekly deep AI prompts (f
 </div>`;
 }
 
-// 11) 404 Page
+// 11) 404 Page & PWA Offline Fallback Page (/offline/)
 writePage('404.html', layout({
   title: 'Page Not Found',
-  description: 'That page could not be found. Search 2,350+ AI prompts on Promptsbook.',
+  description: `That page could not be found. Search ${grandTotal.toLocaleString()}+ AI prompts on Promptsbook.`,
   canonicalPath: '/404.html',
   noindex: true,
   body: `
@@ -1188,21 +1241,80 @@ writePage('404.html', layout({
   </section>`,
 }));
 
+writePage('offline/index.html', layout({
+  title: 'You Are Offline',
+  description: 'You are currently offline. Revisit cached Promptsbook pages or your locally saved prompt library.',
+  canonicalPath: '/offline/',
+  noindex: true,
+  body: `
+  <section class="section" style="padding:90px 0;text-align:center">
+    <div class="container" style="max-width:560px">
+      <span class="kicker">Offline Mode</span>
+      <h1 style="font-family:var(--serif);font-size:clamp(34px,5.5vw,50px);margin:14px 0">You’re currently offline.</h1>
+      <p style="color:var(--muted);margin:0 auto 26px">Your saved prompts and folders are stored locally in your browser. Open any cached section below or reconnect to browse the full ${grandTotal.toLocaleString()}+ prompt library.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn-primary" href="/library/">Open My Library →</a>
+        <a class="btn-secondary" href="/explore/">Explore Prompts</a>
+        <a class="btn-ghost" href="/">Back Home</a>
+      </div>
+    </div>
+  </section>`,
+}));
+
+const toolCards = [
+  { href: '/builder/', icon: '✦', title: 'AI Prompt Builder', desc: 'Turn a rough 1-line idea into a full Role + Goal + Rules + Output brief with shareable links.' },
+  { href: '/grader/', icon: '◈', title: 'Prompt Quality Grader (0–100)', desc: 'Score any prompt across 8 engineering signals with instant fixes and auto-upgrade.' },
+  { href: '/tools/token-estimator/', icon: '◒', title: 'Token & API Cost Estimator', desc: 'Estimate input/output tokens & 2026 API costs across OpenAI, Claude & Gemini plus trim filler.' },
+  { href: '/tools/compare/', icon: '⇄', title: 'Prompt A vs B Comparator', desc: 'Compare two prompt drafts side-by-side across 8 quality checks to pick the sharper one.' },
+  { href: '/tools/formatter/', icon: '</>', title: 'Prompt Formatter & Cleaner', desc: 'Convert messy text into Claude XML, ChatGPT Markdown, JSON System Prompt, or Midjourney specs.' },
+  { href: '/tools/ai-finder/', icon: '⌕', title: 'AI Tool Finder Quiz', desc: '3 quick picks → get the best AI model, cost strategy & matching starter pack instantly.' },
+  { href: '/tools/llms-txt/', icon: '◉', title: 'Free llms.txt Generator', desc: 'Generate a clean llms.txt file for your own website so ChatGPT, Claude & Perplexity cite you.' },
+  { href: '/tools/checklist/', icon: '✓', title: 'Prompt Pre-Flight Checklist', desc: 'Interactive task-specific checklists for Writing, Coding, Research, Image & Video prompts.' },
+  { href: '/tools/json-prompt-validator/', icon: '{}', title: 'JSON System Prompt Validator', desc: 'Validate, pretty-print, minify & audit structured JSON prompts for missing fields.' },
+  { href: '/tools/role-generator/', icon: '◎', title: 'Expert Role Block Generator', desc: 'Create crisp XML or Markdown <role> persona headers tailored to your domain and tone.' },
+  { href: '/tools/negative-prompt/', icon: '⊘', title: 'Negative Prompt Builder', desc: 'Build clean Midjourney --no flags & Stable Diffusion exclusions by image preset.' },
+  { href: '/tools/word-to-token/', icon: '▤', title: 'Context Window Fit Checker', desc: 'Check whether your document fits inside 32K, 128K, 200K, 400K, 1M, or 2M windows.' },
+  { href: '/tools/robots-ai/', icon: '🤖', title: 'AI-Crawler robots.txt Generator', desc: 'Configure Allow/Disallow rules for GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot & Google-Extended.' },
+  { href: '/tools/prompt-diff/', icon: 'Δ', title: 'Visual Prompt Diff Highlighter', desc: 'Highlight exact word-level additions and removals between two prompt versions using client-side LCS diff.' },
+  { href: '/tools/meta-preview/', icon: '⌕', title: 'Google SERP & Slug Previewer', desc: 'Preview title/description truncation and generate clean SEO URL slugs before publishing.' },
+  { href: '/tools/schema-generator/', icon: '{ }', title: 'JSON-LD Schema Generator', desc: 'Generate valid Article, Organization, SoftwareApplication, or multi-Q&A FAQPage structured data snippets.' },
+  { href: '/tools/utm-builder/', icon: '⊶', title: 'UTM Campaign Link Builder', desc: 'Build clean, tracked campaign URLs with 1-click social, newsletter, and referral presets.' },
+  { href: '/tools/readability/', icon: '¶', title: 'Readability & AI-Cliché Auditor', desc: 'Score Flesch-Kincaid reading ease, flag robotic AI buzzwords, and strip fluff in one click.' },
+  { href: '/tools/prompt-compressor/', icon: '⤧', title: 'Prompt Token Compressor', desc: 'Trim redundant phrasing from long prompts while preserving [placeholders], rules, and token savings.' },
+  { href: '/tools/thread-splitter/', icon: '☰', title: 'Social Thread & Post Splitter', desc: 'Split long drafts into clean 260, 280, or 500-character X, Threads, Bluesky, or LinkedIn posts.' },
+];
+
+function toolRelatedStrip(currentHref) {
+  const idx = toolCards.findIndex(tc => tc.href === currentHref);
+  const rotated = idx >= 0
+    ? [...toolCards.slice(idx + 1), ...toolCards.slice(0, idx)]
+    : toolCards.filter(tc => tc.href !== currentHref);
+  const picks = rotated.slice(0, 6);
+  return `<nav class="tool-related" aria-label="Related free AI tools">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+      <strong style="font-size:14px">Related Free Tools</strong>
+      <a class="text-link" href="/tools/" style="font-size:13px">All ${toolCards.length} free tools →</a>
+    </div>
+    <div class="sample-chips">
+      ${picks.map(tc => `<a class="sample-chip" href="${tc.href}" style="text-decoration:none">${tc.icon} ${esc(tc.title)}</a>`).join('')}
+    </div>
+  </nav>`;
+}
+
+function toolSchema(name, url, bcItems) {
+  const arr = [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (Web Browser)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url }];
+  if (bcItems) arr.push(breadcrumbSchema(bcItems));
+  return arr;
+}
+
 // 12) Free Viral Tools: /builder/ and /grader/ (Engineering as Marketing!)
 writePage('builder/index.html', layout({
   title: 'Free AI Prompt Builder & Generator (ChatGPT, Claude, Gemini, Midjourney)',
   description: 'Turn any rough idea into a full-length, structured AI prompt with Role, Goal, Target Audience, Rules, Output Format, and Verification criteria — 100% free, shareable link, no login.',
   canonicalPath: '/builder/',
   nav: 'builder',
-  schema: [{
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Promptsbook Free AI Prompt Builder',
-    applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Any (Web Browser)',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    url: `${cfg.baseUrl}/builder/`,
-  }],
+  scripts: ['/assets/tools.js'],
+  schema: toolSchema('Promptsbook Free AI Prompt Builder', `${cfg.baseUrl}/builder/`, [['Home', '/'], ['Tools', '/tools/'], ['Prompt Builder', '/builder/']]),
   body: `
   <section class="page-hero">
     <div class="container">
@@ -1222,7 +1334,7 @@ writePage('builder/index.html', layout({
             <div class="form-field"><label for="bRole">Expert Role (optional)</label><input id="bRole" name="role" placeholder="e.g., senior conversion copywriter" /></div>
             <div class="form-field"><label for="bAud">Target Audience (optional)</label><input id="bAud" name="audience" placeholder="e.g., indie SaaS founders" /></div>
             <div class="form-field"><label for="bFmt">Output Format (optional)</label><input id="bFmt" name="format" placeholder="e.g., 3 hero variants + checklist" /></div>
-            <div class="form-field full"><label for="bRules">Extra Constraints / Must-NOTs (optional)</label><input id="bRules" name="rules" placeholder="e.g., Under 120 words, no buzzwords, keep Hindi/English friendly" /></div>
+            <div class="form-field full"><label for="bRules">Extra Constraints / Must-NOTs (optional)</label><input id="bRules" name="rules" placeholder="e.g., Under 120 words, no buzzwords, clear global English (US/UK/CA/AU)" /></div>
           </div>
           <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
             <button class="btn-primary" type="submit">Generate Full Prompt →</button>
@@ -1247,40 +1359,52 @@ writePage('builder/index.html', layout({
         </div>
       </div>
       ${leadCaptureBand('builder', 'Get fresh prompt frameworks every week', 'Liked the Builder? Join our free list for new Role + Goal + Rules packs and 4 instant Markdown downloads.')}
+      <div style="max-width:860px">${toolRelatedStrip('/builder/')}</div>
       ${adSlot('articleBottom')}
     </div>
-  </section>
-  <script src="/assets/tools.js" defer></script>`,
+  </section>`,
 }));
 addUrl('/builder/', '0.95', 'weekly');
 
 writePage('grader/index.html', layout({
   title: 'Free AI Prompt Quality Grader (Score Your Prompt 0–100)',
-  description: 'Paste any ChatGPT, Claude, Gemini, or coding prompt to score it 0–100 across 8 prompt-engineering criteria — with instant fixes and a 1-click auto-upgraded version.',
+  description: 'Paste any ChatGPT, Claude, Gemini, Midjourney, or coding prompt to score it 0–100 across engineering or visual criteria — with instant fixes and Builder handoff.',
   canonicalPath: '/grader/',
   nav: 'grader',
-  schema: [{
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Promptsbook AI Prompt Quality Grader',
-    applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Any (Web Browser)',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    url: `${cfg.baseUrl}/grader/`,
-  }],
+  scripts: ['/assets/tools.js'],
+  schema: toolSchema('Promptsbook AI Prompt Quality Grader', `${cfg.baseUrl}/grader/`, [['Home', '/'], ['Tools', '/tools/'], ['Prompt Grader', '/grader/']]),
   body: `
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Prompt Grader</span></nav>
       <span class="kicker">Free Viral Checker · Instant 0–100 Score</span>
       <h1>AI Prompt Quality Grader</h1>
-      <p>Paste any prompt below to score it out of 100 across Role, Task Clarity, Audience, Constraints, Output Format, Grounding, Placeholders, and Hidden-Reasoning Hygiene — plus get a 1-click upgraded brief.</p>
+      <p>Paste any prompt below to score it out of 100 across Role, Task Clarity, Audience, Constraints, Output Format, Grounding, Placeholders, and Hidden-Reasoning Hygiene (or visual camera/lighting rules for Midjourney &amp; Sora).</p>
     </div>
   </section>
   <section class="section">
     <div class="container">
       <div class="form-card" style="max-width:860px">
         <form id="graderForm">
+          <div class="form-grid" style="margin-bottom:14px">
+            <div class="form-field">
+              <label for="gMode">Grading Mode</label>
+              <select id="gMode" name="mode">
+                <option value="auto">Auto-detect (Text vs Visual)</option>
+                <option value="text">Text / Writing / Business</option>
+                <option value="image">Visual / Midjourney / Sora / DALL·E</option>
+                <option value="coding">Coding / Cursor / Debugging</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Try a 1-click sample</label>
+              <div class="sample-chips">
+                <button class="sample-chip" type="button" data-grader-sample="text">Writing sample</button>
+                <button class="sample-chip" type="button" data-grader-sample="image">Midjourney sample</button>
+                <button class="sample-chip" type="button" data-grader-sample="coding">Coding sample</button>
+              </div>
+            </div>
+          </div>
           <div class="form-field full">
             <label for="gPrompt">Paste your prompt to grade *</label>
             <textarea id="gPrompt" name="prompt" style="min-height:165px" placeholder="e.g., Write a blog post about AI tools for students" required></textarea>
@@ -1293,10 +1417,10 @@ writePage('grader/index.html', layout({
       </div>
       <div id="graderResult" style="display:none;max-width:860px;margin-top:26px"></div>
       ${leadCaptureBand('grader', 'Want prompts that already score 85+?', 'Download our 4 free Markdown prompt packs & get weekly high-scoring briefs — no spam, unsubscribe anytime.')}
+      <div style="max-width:860px">${toolRelatedStrip('/grader/')}</div>
       ${adSlot('articleBottom')}
     </div>
-  </section>
-  <script src="/assets/tools.js" defer></script>`,
+  </section>`,
 }));
 addUrl('/grader/', '0.95', 'weekly');
 
@@ -1351,6 +1475,7 @@ for (const a of altPages) {
     title: a.title,
     description: a.desc,
     canonicalPath: `/alternatives/${a.slug}/`,
+    schema: [breadcrumbSchema([['Home', '/'], ['Alternatives', '/explore/'], [a.name, `/alternatives/${a.slug}/`]])],
     body: `
     <section class="page-hero">
       <div class="container">
@@ -1395,6 +1520,7 @@ for (const au of audiences) {
     title: `Best Free AI Prompts for ${au.name} (2026)`,
     description: `${au.intro} Copy and customize free prompts for ChatGPT, Claude, and Gemini.`,
     canonicalPath: `/for/${au.slug}/`,
+    schema: [breadcrumbSchema([['Home', '/'], ['Explore', '/explore/'], [`For ${au.name}`, `/for/${au.slug}/`]])],
     body: `
     <section class="page-hero">
       <div class="container">
@@ -1423,7 +1549,7 @@ function makePackMd(title, subtitle, list) {
   return [
     `# ${title}`,
     `> ${subtitle}`,
-    `> Free offline edition from **https://aipromptbook.store** — ${grandTotal.toLocaleString()}+ total prompts, 16 free client-side tools (/tools/), and 0–100 Grader (/grader/).`,
+    `> Free offline edition from **https://aipromptbook.store** — ${grandTotal.toLocaleString()}+ total prompts, ${toolCards.length} free client-side tools (/tools/), and 0–100 Grader (/grader/).`,
     ``,
     ...list.map((p, i) => [
       `---`,
@@ -1454,6 +1580,7 @@ writePage('free-pack/index.html', layout({
   title: '4 Free AI Prompt Cheat Sheets — Top 50, Coding, Marketing & Study (.md)',
   description: 'Instant download of 4 free Markdown prompt packs (Top 50 All-Rounder, 25 Coding & Dev, 25 Marketing & SEO, 25 Study & Exam Prep) — zero login required.',
   canonicalPath: '/free-pack/',
+  schema: [breadcrumbSchema([['Home', '/'], ['Free Prompt Packs', '/free-pack/']])],
   body: `
   <section class="page-hero">
     <div class="container">
@@ -1529,6 +1656,7 @@ writePage('library/index.html', layout({
   description: 'Organize saved AI prompts into custom folders, view recently visited prompts, track your daily streak, and export/import JSON backups — 100% locally in your browser.',
   canonicalPath: '/library/',
   noindex: true,
+  scripts: ['/assets/library.js'],
   body: `
   <section class="page-hero">
     <div class="container">
@@ -1542,40 +1670,21 @@ writePage('library/index.html', layout({
     <div class="container" id="libraryApp">
       <div class="empty-state"><h3>Loading your local library…</h3></div>
     </div>
-  </section>
-  <script src="/assets/library.js" defer></script>`,
+  </section>`,
 }));
 
-// 17) Free AI Prompt Toolkit Hub (/tools/) + 6 Client-Side Free SEO Tools
-const toolCards = [
-  { href: '/builder/', icon: '✦', title: 'AI Prompt Builder', desc: 'Turn a rough 1-line idea into a full Role + Goal + Rules + Output brief with shareable links.' },
-  { href: '/grader/', icon: '◈', title: 'Prompt Quality Grader (0–100)', desc: 'Score any prompt across 8 engineering signals with instant fixes and auto-upgrade.' },
-  { href: '/tools/token-estimator/', icon: '◒', title: 'Token & API Cost Estimator', desc: 'Estimate input/output tokens & 2026 API costs across OpenAI, Claude & Gemini plus trim filler.' },
-  { href: '/tools/compare/', icon: '⇄', title: 'Prompt A vs B Comparator', desc: 'Compare two prompt drafts side-by-side across 8 quality checks to pick the sharper one.' },
-  { href: '/tools/formatter/', icon: '</>', title: 'Prompt Formatter & Cleaner', desc: 'Convert messy text into Claude XML, ChatGPT Markdown, JSON System Prompt, or Midjourney specs.' },
-  { href: '/tools/ai-finder/', icon: '⌕', title: 'AI Tool Finder Quiz', desc: '3 quick picks → get the best AI model, cost strategy & matching starter pack instantly.' },
-  { href: '/tools/llms-txt/', icon: '◉', title: 'Free llms.txt Generator', desc: 'Generate a clean llms.txt file for your own website so ChatGPT, Claude & Perplexity cite you.' },
-  { href: '/tools/checklist/', icon: '✓', title: 'Prompt Pre-Flight Checklist', desc: 'Interactive task-specific checklists for Writing, Coding, Research, Image & Video prompts.' },
-  { href: '/tools/json-prompt-validator/', icon: '{}', title: 'JSON System Prompt Validator', desc: 'Validate, pretty-print, minify & audit structured JSON prompts for missing fields.' },
-  { href: '/tools/role-generator/', icon: '◎', title: 'Expert Role Block Generator', desc: 'Create crisp XML or Markdown <role> persona headers tailored to your domain and tone.' },
-  { href: '/tools/negative-prompt/', icon: '⊘', title: 'Negative Prompt Builder', desc: 'Build clean Midjourney --no flags & Stable Diffusion exclusions by image preset.' },
-  { href: '/tools/word-to-token/', icon: '▤', title: 'Context Window Fit Checker', desc: 'Check whether your document fits inside 32K, 128K, 200K, 400K, 1M, or 2M windows.' },
-  { href: '/tools/robots-ai/', icon: '🤖', title: 'AI-Crawler robots.txt Generator', desc: 'Configure Allow/Disallow rules for GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot & Google-Extended.' },
-  { href: '/tools/prompt-diff/', icon: 'Δ', title: 'Visual Prompt Diff Highlighter', desc: 'Highlight exact word-level additions and removals between two prompt versions using client-side LCS diff.' },
-  { href: '/tools/meta-preview/', icon: '⌕', title: 'Google SERP & Slug Previewer', desc: 'Preview title/description truncation and generate clean SEO URL slugs before publishing.' },
-  { href: '/tools/schema-generator/', icon: '{ }', title: 'JSON-LD Schema Generator', desc: 'Generate valid Article, Organization, SoftwareApplication, or FAQPage structured data snippets.' },
-];
-
+// 17) Free AI Prompt Toolkit Hub (/tools/) + 18 Client-Side Free SEO Tools (20 Total with Builder & Grader)
 writePage('tools/index.html', layout({
-  title: '16 Free AI Prompt & SEO Tools — Builder, Grader, Diff, robots.txt, Schema & More',
-  description: '16 free login-free AI prompt & SEO tools: Builder, 0–100 Grader, Prompt Diff, Token Estimator, Formatter, robots.txt, SERP Preview, Schema Generator & more.',
+  title: '20 Free AI Prompt & SEO Tools — Builder, Grader, Diff, UTM, Compressor & More',
+  description: '20 free login-free AI prompt & SEO tools: Builder, 0–100 Grader, Prompt Diff, Token Compressor, Readability Auditor, Thread Splitter, UTM Builder, robots.txt, Schema Generator & more.',
   canonicalPath: '/tools/',
   nav: 'tools',
+  schema: [breadcrumbSchema([['Home', '/'], ['Free Tools', '/tools/']])],
   body: `
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Tools</span></nav>
-      <span class="kicker">16 Free Utilities · 100% Browser-Side · Zero Login</span>
+      <span class="kicker">20 Free Utilities · 100% Browser-Side · Zero Login</span>
       <h1>Free AI Prompt Toolkit</h1>
       <p>Fast, privacy-first utilities that process everything directly inside your browser — zero sign-ups, zero fake AI calls, zero data leaving your device.</p>
     </div>
@@ -1591,16 +1700,13 @@ writePage('tools/index.html', layout({
 }));
 addUrl('/tools/', '0.95', 'weekly');
 
-function toolSchema(name, url) {
-  return [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (Web Browser)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url }];
-}
-
 writePage('tools/token-estimator/index.html', layout({
   title: 'Free AI Token Counter & API Cost Estimator (OpenAI, Claude, Gemini 2026)',
   description: 'Estimate prompt tokens, detect filler phrase bloat, and compare API costs per 1M tokens across OpenAI, Claude, and Gemini — 100% free in your browser.',
   canonicalPath: '/tools/token-estimator/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Token & API Cost Estimator', `${cfg.baseUrl}/tools/token-estimator/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook Token & API Cost Estimator', `${cfg.baseUrl}/tools/token-estimator/`, [['Home', '/'], ['Tools', '/tools/'], ['Token Estimator', '/tools/token-estimator/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Token Estimator</span></nav><span class="kicker">Local Client-Side Estimator</span><h1>Prompt Token &amp; API Cost Estimator</h1><p>Estimate BPE tokens, trim wasteful filler phrases, and compare approximate 2026 API costs across OpenAI, Claude, and Gemini tiers. Always verify final billing on your provider’s official pricing page.</p></div></section>
   <section class="section"><div class="container" style="max-width:960px">
@@ -1618,7 +1724,8 @@ writePage('tools/token-estimator/index.html', layout({
     <div class="stat-grid-4" id="tokStats"></div>
     <table class="cmp-table"><thead><tr><th>Model Tier (2026 Range)</th><th>In / Out per 1M</th><th>Context</th><th>Est. / Call</th><th>Est. Total</th></tr></thead><tbody id="tokTableBody"></tbody></table>
     <p style="font-size:12.5px;color:var(--muted)">Note: Token counts use an honest client-side heuristic (~4.1 chars/token blended with word/symbol count); pricing figures are representative estimates, not live billing quotes.</p>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/token-estimator/')}
+  </div></section>`,
 }));
 addUrl('/tools/token-estimator/', '0.9', 'monthly');
 
@@ -1627,7 +1734,8 @@ writePage('tools/compare/index.html', layout({
   description: 'Compare two AI prompts side-by-side across 8 prompt-engineering criteria, token count, and clarity score to pick the winner before running.',
   canonicalPath: '/tools/compare/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Prompt A vs B Comparator', `${cfg.baseUrl}/tools/compare/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook Prompt A vs B Comparator', `${cfg.baseUrl}/tools/compare/`, [['Home', '/'], ['Tools', '/tools/'], ['Compare', '/tools/compare/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Compare</span></nav><span class="kicker">Free A/B Prompt Analyzer</span><h1>Prompt A vs Prompt B Comparator</h1><p>Paste two versions of a prompt to compare their structure, constraints, grounding rules, token weight, and score out of 100.</p></div></section>
   <section class="section"><div class="container" style="max-width:980px">
@@ -1637,7 +1745,8 @@ writePage('tools/compare/index.html', layout({
     </div>
     <button class="btn-primary" id="cmpRunBtn" type="button" style="margin-top:16px">Compare Both Prompts →</button>
     <div id="cmpResult" style="display:none;margin-top:24px"></div>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/compare/')}
+  </div></section>`,
 }));
 addUrl('/tools/compare/', '0.9', 'monthly');
 
@@ -1646,7 +1755,8 @@ writePage('tools/formatter/index.html', layout({
   description: 'Convert rough prompts cleanly into Claude XML tags, ChatGPT Markdown briefs, JSON system prompts, or Midjourney comma-separated descriptors.',
   canonicalPath: '/tools/formatter/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Prompt Formatter & Cleaner', `${cfg.baseUrl}/tools/formatter/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook Prompt Formatter & Cleaner', `${cfg.baseUrl}/tools/formatter/`, [['Home', '/'], ['Tools', '/tools/'], ['Formatter', '/tools/formatter/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Formatter</span></nav><span class="kicker">Multi-Model Syntax Converter</span><h1>Prompt Formatter &amp; Cleaner</h1><p>Convert any raw prompt into clean Claude XML, ChatGPT Markdown, JSON system-prompt schema, or Midjourney descriptors — stripping filler clichés automatically.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
@@ -1656,7 +1766,8 @@ writePage('tools/formatter/index.html', layout({
       <button class="btn-primary" type="submit" style="margin-top:16px">Format &amp; Clean →</button>
     </form></div>
     <div id="fmtResultWrap" class="prompt-box" style="display:none;margin-top:24px"><div class="prompt-box-head"><strong>Formatted Output</strong><div style="display:flex;gap:8px"><button class="btn-secondary btn-sm" id="fmtDlBtn" type="button">Download .txt</button><button class="btn-primary btn-sm" id="fmtCopyBtn" type="button">Copy</button></div></div><pre class="prompt-pre" id="fmtOutput"></pre></div>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/formatter/')}
+  </div></section>`,
 }));
 addUrl('/tools/formatter/', '0.9', 'monthly');
 
@@ -1665,7 +1776,8 @@ writePage('tools/ai-finder/index.html', layout({
   description: 'Answer 3 quick questions to find the best AI model (ChatGPT, Claude, Gemini, Perplexity, Cursor, Midjourney, or Sora) and starter prompt pack for your goal.',
   canonicalPath: '/tools/ai-finder/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook AI Tool Finder Quiz', `${cfg.baseUrl}/tools/ai-finder/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook AI Tool Finder Quiz', `${cfg.baseUrl}/tools/ai-finder/`, [['Home', '/'], ['Tools', '/tools/'], ['AI Finder', '/tools/ai-finder/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>AI Finder</span></nav><span class="kicker">3-Click Recommender</span><h1>Which AI Tool Fits Your Task?</h1><p>Pick your goal, preferred prompt depth, and budget — get a clear recommendation plus matching copy-ready starter prompts.</p></div></section>
   <section class="section"><div class="container" style="max-width:760px">
@@ -1675,7 +1787,8 @@ writePage('tools/ai-finder/index.html', layout({
       <div class="form-field"><label for="fnBudget">Budget</label><select id="fnBudget" name="budget"><option value="free">Free web tier only</option><option value="api">Paid / API volume</option></select></div>
     </div><button class="btn-primary" type="submit" style="margin-top:16px">Find My Best AI Tool →</button></form></div>
     <div id="finderResult" style="display:none;margin-top:24px"></div>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/ai-finder/')}
+  </div></section>`,
 }));
 addUrl('/tools/ai-finder/', '0.88', 'monthly');
 
@@ -1684,7 +1797,8 @@ writePage('tools/llms-txt/index.html', layout({
   description: 'Create a valid, structured llms.txt file for your website in seconds so ChatGPT Search, Claude, and Perplexity understand and cite your pages accurately.',
   canonicalPath: '/tools/llms-txt/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Free llms.txt Generator', `${cfg.baseUrl}/tools/llms-txt/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook Free llms.txt Generator', `${cfg.baseUrl}/tools/llms-txt/`, [['Home', '/'], ['Tools', '/tools/'], ['llms.txt Generator', '/tools/llms-txt/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>llms.txt Generator</span></nav><span class="kicker">GEO / AI-Search Utility</span><h1>Free llms.txt Generator</h1><p>Help ChatGPT Search, Perplexity, and Claude read your website cleanly. Fill your site details and download a ready-to-upload <code>llms.txt</code> file.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
@@ -1695,7 +1809,8 @@ writePage('tools/llms-txt/index.html', layout({
       <div class="form-field full"><label for="lmPages">Key Pages (one per line: Title | /path/ | short note)</label><textarea id="lmPages" name="pages" style="min-height:120px" placeholder="Pricing | /pricing/ | Simple monthly plans&#10;Docs | /docs/ | API guides and quickstart&#10;About | /about/ | Who builds this"></textarea></div>
     </div><button class="btn-primary" type="submit" style="margin-top:16px">Generate llms.txt →</button></form></div>
     <div id="llmsResultWrap" class="prompt-box" style="display:none;margin-top:24px"><div class="prompt-box-head"><strong>Generated llms.txt</strong><div style="display:flex;gap:8px"><button class="btn-secondary btn-sm" id="llmsDlBtn" type="button">Download llms.txt</button><button class="btn-primary btn-sm" id="llmsCopyBtn" type="button">Copy</button></div></div><pre class="prompt-pre" id="llmsOutput"></pre></div>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/llms-txt/')}
+  </div></section>`,
 }));
 addUrl('/tools/llms-txt/', '0.92', 'monthly');
 
@@ -1704,24 +1819,27 @@ writePage('tools/checklist/index.html', layout({
   description: 'Run a fast 6-point pre-flight check before hitting Enter in ChatGPT, Claude, Gemini, Midjourney, Cursor, or Sora.',
   canonicalPath: '/tools/checklist/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Prompt Pre-Flight Checklist', `${cfg.baseUrl}/tools/checklist/`),
+  scripts: ['/assets/toolkit.js'],
+  schema: toolSchema('Promptsbook Prompt Pre-Flight Checklist', `${cfg.baseUrl}/tools/checklist/`, [['Home', '/'], ['Tools', '/tools/'], ['Checklist', '/tools/checklist/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Checklist</span></nav><span class="kicker">Interactive Quality Gate</span><h1>Prompt Pre-Flight Checklist</h1><p>Check off 6 fast items before pasting your prompt — cut re-prompts in half on the first run.</p></div></section>
   <section class="section"><div class="container" style="max-width:740px">
     <div class="form-field" style="max-width:300px;margin-bottom:18px"><label for="chkType">Task Type</label><select id="chkType" style="height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 12px"><option value="writing">Writing &amp; Editing</option><option value="coding">Coding &amp; Debugging</option><option value="research">Research &amp; Fact-Check</option><option value="image">Image Generation</option><option value="video">AI Video Generation</option></select></div>
     <div id="chkList" style="display:grid;gap:10px"></div>
     <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn-primary btn-sm" href="/grader/">Grade Your Prompt (0–100) →</a><a class="btn-secondary btn-sm" href="/builder/">Build Full Prompt</a></div>
-  </div></section><script src="/assets/toolkit.js" defer></script>`,
+    ${toolRelatedStrip('/tools/checklist/')}
+  </div></section>`,
 }));
 addUrl('/tools/checklist/', '0.88', 'monthly');
 
-// 18) Growth Engine v3.0 — 4 Additional Free Tools (12 Total!)
+// 18) Growth Engine v3.0 — 4 Additional Free Tools
 writePage('tools/json-prompt-validator/index.html', layout({
   title: 'Free JSON System Prompt Validator & Formatter',
   description: 'Validate, pretty-print, minify, and audit structured JSON AI system prompts for missing role, task, rules, and output schema fields — free, private in your browser.',
   canonicalPath: '/tools/json-prompt-validator/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook JSON System Prompt Validator', `${cfg.baseUrl}/tools/json-prompt-validator/`),
+  scripts: ['/assets/tools-v3.js'],
+  schema: toolSchema('Promptsbook JSON System Prompt Validator', `${cfg.baseUrl}/tools/json-prompt-validator/`, [['Home', '/'], ['Tools', '/tools/'], ['JSON Validator', '/tools/json-prompt-validator/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>JSON Validator</span></nav><span class="kicker">Developer Utility</span><h1>JSON System Prompt Validator</h1><p>Paste any JSON prompt or tool config to check syntax validity plus essential fields (role, task, rules, output_format) locally in your browser.</p></div></section>
   <section class="section"><div class="container" style="max-width:880px">
@@ -1731,7 +1849,8 @@ writePage('tools/json-prompt-validator/index.html', layout({
     </div>
     <div id="jsonValStatus" style="margin-top:18px"></div>
     <div id="jsonOutWrap" class="prompt-box" style="display:none;margin-top:18px"><div class="prompt-box-head"><strong>Output JSON</strong><button class="btn-primary btn-sm" id="jsonCopyBtn" type="button">Copy JSON</button></div><pre class="prompt-pre" id="jsonValOut"></pre></div>
-  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+    ${toolRelatedStrip('/tools/json-prompt-validator/')}
+  </div></section>`,
 }));
 addUrl('/tools/json-prompt-validator/', '0.88', 'monthly');
 
@@ -1740,7 +1859,8 @@ writePage('tools/role-generator/index.html', layout({
   description: 'Build crisp, zero-fluff <role> or ## Role headers tailored to your domain, experience level, tone, and decision lens for Claude, ChatGPT & Gemini.',
   canonicalPath: '/tools/role-generator/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook AI Role Block Generator', `${cfg.baseUrl}/tools/role-generator/`),
+  scripts: ['/assets/tools-v3.js'],
+  schema: toolSchema('Promptsbook AI Role Block Generator', `${cfg.baseUrl}/tools/role-generator/`, [['Home', '/'], ['Tools', '/tools/'], ['Role Generator', '/tools/role-generator/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Role Generator</span></nav><span class="kicker">Instant Prompt Header</span><h1>Expert AI Role Generator</h1><p>Stop writing "You are a helpful assistant." Build a sharp, domain-anchored role header in 5 seconds.</p></div></section>
   <section class="section"><div class="container" style="max-width:820px">
@@ -1752,7 +1872,8 @@ writePage('tools/role-generator/index.html', layout({
       <div class="form-field"><label for="rgFmt">Syntax</label><select id="rgFmt" name="fmt"><option value="xml">Claude XML (&lt;role&gt;)</option><option value="md">Markdown (## Role)</option></select></div>
     </div><button class="btn-primary" type="submit" style="margin-top:16px">Generate Role Block →</button></form></div>
     <div id="roleGenWrap" class="prompt-box" style="display:none;margin-top:20px"><div class="prompt-box-head"><strong>Copy-Ready Role Block</strong><button class="btn-primary btn-sm" id="roleCopyBtn" type="button">Copy</button></div><pre class="prompt-pre" id="roleGenOut"></pre></div>
-  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+    ${toolRelatedStrip('/tools/role-generator/')}
+  </div></section>`,
 }));
 addUrl('/tools/role-generator/', '0.88', 'monthly');
 
@@ -1761,20 +1882,22 @@ writePage('tools/negative-prompt/index.html', layout({
   description: 'Build clean --no flags for Midjourney and comma-separated negative prompts for Stable Diffusion & Flux across photo, product, portrait, logo, interior & anime styles.',
   canonicalPath: '/tools/negative-prompt/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Negative Prompt Builder', `${cfg.baseUrl}/tools/negative-prompt/`),
+  scripts: ['/assets/tools-v3.js'],
+  schema: toolSchema('Promptsbook Negative Prompt Builder', `${cfg.baseUrl}/tools/negative-prompt/`, [['Home', '/'], ['Tools', '/tools/'], ['Negative Prompt Builder', '/tools/negative-prompt/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Negative Prompt Builder</span></nav><span class="kicker">Image AI Utility</span><h1>Negative Prompt Builder</h1><p>Pick a visual preset, toggle unwanted artifacts, and copy clean Midjourney <code>--no</code> flags or Stable Diffusion negative prompts.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
-    <div class="form-card" style="max-width:none">
+    <div class="form-card" style="max-width:none"><form id="negForm">
       <div class="form-grid">
         <div class="form-field"><label for="negPreset">Preset</label><select id="negPreset"><option value="photo">General Photorealistic</option><option value="product">Product Studio Shot</option><option value="portrait">Natural Portrait</option><option value="interior">Architecture / Interior</option><option value="logo">Logo / App Icon</option><option value="anime">Anime / Illustration</option></select></div>
         <div class="form-field"><label for="negExtra">Extra items to exclude (comma-separated)</label><input id="negExtra" placeholder="e.g., sunglasses, red background" /></div>
       </div>
       <div id="negCheckboxes" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"></div>
-    </div>
+    </form></div>
     <div class="prompt-box" style="margin-top:20px"><div class="prompt-box-head"><strong>Midjourney Flag Format</strong><button class="btn-primary btn-sm" id="negCopyMj" type="button">Copy --no</button></div><pre class="prompt-pre" id="negOutput"></pre></div>
     <div class="prompt-box" style="margin-top:14px"><div class="prompt-box-head"><strong>Stable Diffusion / ComfyUI Block</strong><button class="btn-secondary btn-sm" id="negCopySd" type="button">Copy Block</button></div><pre class="prompt-pre" id="negSdOutput"></pre></div>
-  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+    ${toolRelatedStrip('/tools/negative-prompt/')}
+  </div></section>`,
 }));
 addUrl('/tools/negative-prompt/', '0.9', 'monthly');
 
@@ -1783,24 +1906,27 @@ writePage('tools/word-to-token/index.html', layout({
   description: 'Check whether your essay, transcript, codebase, or PDF text fits cleanly inside 32K, 128K, 200K, 400K, 1M, or 2M token AI context windows.',
   canonicalPath: '/tools/word-to-token/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Context Window Fit Checker', `${cfg.baseUrl}/tools/word-to-token/`),
+  scripts: ['/assets/tools-v3.js'],
+  schema: toolSchema('Promptsbook Context Window Fit Checker', `${cfg.baseUrl}/tools/word-to-token/`, [['Home', '/'], ['Tools', '/tools/'], ['Context Checker', '/tools/word-to-token/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Context Checker</span></nav><span class="kicker">Long-Context Utility</span><h1>Context Window Fit Checker</h1><p>Paste any long document or transcript to see exact estimated tokens, reading time, pages, and how cleanly it fits across modern AI context windows.</p></div></section>
   <section class="section"><div class="container" style="max-width:900px">
     <div class="form-card" style="max-width:none"><div class="form-field full"><label for="ctxInput">Paste text to measure</label><textarea id="ctxInput" style="min-height:190px" placeholder="Paste your article, transcript, or notes…"></textarea></div></div>
     <div class="stat-grid-4" id="ctxStats"></div>
     <table class="cmp-table"><thead><tr><th>Context Window Tier</th><th>Token Limit</th><th>Usage %</th><th>Recommendation</th></tr></thead><tbody id="ctxTableBody"></tbody></table>
-  </div></section><script src="/assets/tools-v3.js" defer></script>`,
+    ${toolRelatedStrip('/tools/word-to-token/')}
+  </div></section>`,
 }));
 addUrl('/tools/word-to-token/', '0.88', 'monthly');
 
-// 18b) Growth Engine V4.0 — 4 Additional Free Client-Side Tools (16 Total!)
+// 18b) Growth Engine V4.0 — 4 Additional Free Client-Side Tools
 writePage('tools/robots-ai/index.html', layout({
   title: 'Free AI-Crawler robots.txt Generator (GPTBot, ClaudeBot, PerplexityBot)',
   description: 'Build a clean robots.txt file with per-bot Allow/Disallow rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, and CCBot — zero login.',
   canonicalPath: '/tools/robots-ai/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook AI-Crawler robots.txt Generator', `${cfg.baseUrl}/tools/robots-ai/`),
+  scripts: ['/assets/tools-v4.js'],
+  schema: toolSchema('Promptsbook AI-Crawler robots.txt Generator', `${cfg.baseUrl}/tools/robots-ai/`, [['Home', '/'], ['Tools', '/tools/'], ['robots.txt AI Generator', '/tools/robots-ai/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>robots.txt AI Generator</span></nav><span class="kicker">GEO / Technical SEO Utility</span><h1>AI-Crawler robots.txt Generator</h1><p>Choose whether AI search and training crawlers can access your site, add your sitemap URL, and copy or download a valid <code>robots.txt</code> file.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
@@ -1811,7 +1937,8 @@ writePage('tools/robots-ai/index.html', layout({
       </div>
     </form></div>
     <div class="prompt-box" style="margin-top:20px"><div class="prompt-box-head"><strong>Generated robots.txt</strong><div style="display:flex;gap:8px"><button class="btn-secondary btn-sm" id="robDlBtn" type="button">Download robots.txt</button><button class="btn-primary btn-sm" id="robCopyBtn" type="button">Copy</button></div></div><pre class="prompt-pre" id="robOut"></pre></div>
-  </div></section><script src="/assets/tools-v4.js" defer></script>`,
+    ${toolRelatedStrip('/tools/robots-ai/')}
+  </div></section>`,
 }));
 addUrl('/tools/robots-ai/', '0.9', 'monthly');
 
@@ -1820,7 +1947,8 @@ writePage('tools/prompt-diff/index.html', layout({
   description: 'Compare two prompt drafts side-by-side and highlight exact added and removed words directly in your browser using a fast LCS diff — private, instant, zero login.',
   canonicalPath: '/tools/prompt-diff/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook Visual Prompt Diff Tool', `${cfg.baseUrl}/tools/prompt-diff/`),
+  scripts: ['/assets/tools-v4.js'],
+  schema: toolSchema('Promptsbook Visual Prompt Diff Tool', `${cfg.baseUrl}/tools/prompt-diff/`, [['Home', '/'], ['Tools', '/tools/'], ['Prompt Diff', '/tools/prompt-diff/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Prompt Diff</span></nav><span class="kicker">Prompt Iteration Utility</span><h1>Visual Prompt Diff Highlighter</h1><p>Paste an original prompt and a revised version to see every word added or cut before deploying to production (analyzes up to 400 words per side instantly in your browser).</p></div></section>
   <section class="section"><div class="container" style="max-width:960px">
@@ -1830,7 +1958,8 @@ writePage('tools/prompt-diff/index.html', layout({
     </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn-primary" id="diffRunBtn" type="button">Highlight Diff →</button><a class="btn-secondary" href="/tools/compare/">Open 8-Signal A/B Score Compare</a></div>
     <div id="diffResultWrap" class="info-card" style="display:none;margin-top:22px;padding:22px"><div id="diffStats" style="font-size:13px;font-weight:700;color:var(--muted);margin-bottom:12px"></div><div id="diffOut" style="line-height:1.75;font-size:15px"></div></div>
-  </div></section><script src="/assets/tools-v4.js" defer></script>`,
+    ${toolRelatedStrip('/tools/prompt-diff/')}
+  </div></section>`,
 }));
 addUrl('/tools/prompt-diff/', '0.9', 'monthly');
 
@@ -1839,7 +1968,8 @@ writePage('tools/meta-preview/index.html', layout({
   description: 'Preview how your page title and meta description appear in Google Search, check truncation thresholds, and generate clean URL slugs — 100% free in your browser.',
   canonicalPath: '/tools/meta-preview/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook SERP Meta & Slug Previewer', `${cfg.baseUrl}/tools/meta-preview/`),
+  scripts: ['/assets/tools-v4.js'],
+  schema: toolSchema('Promptsbook SERP Meta & Slug Previewer', `${cfg.baseUrl}/tools/meta-preview/`, [['Home', '/'], ['Tools', '/tools/'], ['SERP Meta Preview', '/tools/meta-preview/']]),
   body: `
   <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>SERP Meta Preview</span></nav><span class="kicker">On-Page SEO Utility</span><h1>Google SERP &amp; Slug Previewer</h1><p>Dial in crisp titles (≤60 chars), click-worthy meta descriptions (≤155 chars), and clean lowercase slugs before publishing.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
@@ -1850,18 +1980,20 @@ writePage('tools/meta-preview/index.html', layout({
     </form></div>
     <div class="info-card" style="margin-top:20px;padding:22px"><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px">Google Snippet Preview</div><div id="mpPreview"></div></div>
     <div class="info-card" style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><span style="font-size:12.5px;color:var(--muted)">Suggested SEO Slug: </span><code id="mpSlugOut">/</code></div><button class="btn-secondary btn-sm" id="mpCopySlug" type="button">Copy Slug</button></div>
-  </div></section><script src="/assets/tools-v4.js" defer></script>`,
+    ${toolRelatedStrip('/tools/meta-preview/')}
+  </div></section>`,
 }));
 addUrl('/tools/meta-preview/', '0.88', 'monthly');
 
 writePage('tools/schema-generator/index.html', layout({
   title: 'Free JSON-LD Schema Markup Generator (Article, SoftwareApp, Org, FAQ)',
-  description: 'Generate valid Schema.org JSON-LD structured data for Article, Organization, SoftwareApplication, and FAQPage snippets in seconds — zero login, copy-ready.',
+  description: 'Generate valid Schema.org JSON-LD structured data for Article, Organization, SoftwareApplication, and multi-Q&A FAQPage snippets in seconds — zero login, copy-ready.',
   canonicalPath: '/tools/schema-generator/',
   nav: 'tools',
-  schema: toolSchema('Promptsbook JSON-LD Schema Generator', `${cfg.baseUrl}/tools/schema-generator/`),
+  scripts: ['/assets/tools-v4.js'],
+  schema: toolSchema('Promptsbook JSON-LD Schema Generator', `${cfg.baseUrl}/tools/schema-generator/`, [['Home', '/'], ['Tools', '/tools/'], ['JSON-LD Schema Generator', '/tools/schema-generator/']]),
   body: `
-  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>JSON-LD Schema Generator</span></nav><span class="kicker">Structured Data Utility</span><h1>JSON-LD Schema Generator</h1><p>Create clean, paste-ready Schema.org structured data for articles, organizations, free web tools, and FAQ snippets.</p></div></section>
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>JSON-LD Schema Generator</span></nav><span class="kicker">Structured Data Utility</span><h1>JSON-LD Schema Generator</h1><p>Create clean, paste-ready Schema.org structured data for articles, organizations, free web tools, and multi-question FAQ snippets.</p></div></section>
   <section class="section"><div class="container" style="max-width:860px">
     <div class="form-card" style="max-width:none"><form id="schForm"><div class="form-grid">
       <div class="form-field"><label for="schType">Schema Type</label><select id="schType" name="type"><option value="Article">Article</option><option value="SoftwareApplication">SoftwareApplication (Free Tool)</option><option value="Organization">Organization</option><option value="FAQPage">FAQPage</option></select></div>
@@ -1870,9 +2002,144 @@ writePage('tools/schema-generator/index.html', layout({
       <div class="form-field full"><label for="schDesc">Description / FAQ Answer *</label><textarea id="schDesc" name="desc" style="min-height:110px;font-family:var(--sans)" placeholder="Brief accurate summary…" required></textarea></div>
     </div><button class="btn-primary" type="submit" style="margin-top:16px">Generate JSON-LD →</button></form></div>
     <div id="schWrap" class="prompt-box" style="display:none;margin-top:20px"><div class="prompt-box-head"><strong>Copy-Ready &lt;script&gt; Snippet</strong><button class="btn-primary btn-sm" id="schCopyBtn" type="button">Copy Snippet</button></div><pre class="prompt-pre" id="schOut"></pre></div>
-  </div></section><script src="/assets/tools-v4.js" defer></script>`,
+    ${toolRelatedStrip('/tools/schema-generator/')}
+  </div></section>`,
 }));
 addUrl('/tools/schema-generator/', '0.9', 'monthly');
+
+// 18c) Growth Engine V5.0 — 4 Additional Free Client-Side Tools (20 Total!)
+writePage('tools/utm-builder/index.html', layout({
+  title: 'Free UTM Campaign Link Builder (GA4 & Attribution Presets)',
+  description: 'Build clean, accurately encoded UTM tracking URLs for Reddit, X, LinkedIn, newsletters, and YouTube with 1-click presets — 100% browser-side, zero login.',
+  canonicalPath: '/tools/utm-builder/',
+  nav: 'tools',
+  scripts: ['/assets/tools-v5.js'],
+  schema: toolSchema('Promptsbook UTM Campaign Link Builder', `${cfg.baseUrl}/tools/utm-builder/`, [['Home', '/'], ['Tools', '/tools/'], ['UTM Link Builder', '/tools/utm-builder/']]),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>UTM Link Builder</span></nav><span class="kicker">Growth &amp; Attribution Utility</span><h1>UTM Campaign Link Builder</h1><p>Generate clean, URL-encoded UTM links for newsletters, social posts, and partner referrals with one-click channel presets.</p></div></section>
+  <section class="section"><div class="container" style="max-width:860px">
+    <div class="form-card" style="max-width:none">
+      <div style="margin-bottom:14px">
+        <span style="display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:8px">1-Click Channel Presets</span>
+        <div class="sample-chips">
+          <button class="sample-chip" type="button" data-utm-preset="newsletter">Newsletter</button>
+          <button class="sample-chip" type="button" data-utm-preset="reddit">Reddit</button>
+          <button class="sample-chip" type="button" data-utm-preset="x">X / Twitter</button>
+          <button class="sample-chip" type="button" data-utm-preset="linkedin">LinkedIn</button>
+          <button class="sample-chip" type="button" data-utm-preset="youtube">YouTube</button>
+        </div>
+      </div>
+      <form id="utmForm"><div class="form-grid">
+        <div class="form-field full"><label for="utmUrl">Destination URL *</label><input id="utmUrl" name="url" type="url" value="https://aipromptbook.store/tools/" placeholder="https://example.com/landing-page/" required /></div>
+        <div class="form-field"><label for="utmSource">Campaign Source (utm_source) *</label><input id="utmSource" name="source" placeholder="e.g., newsletter, reddit, linkedin" required /></div>
+        <div class="form-field"><label for="utmMedium">Campaign Medium (utm_medium) *</label><input id="utmMedium" name="medium" placeholder="e.g., email, social, referral" required /></div>
+        <div class="form-field"><label for="utmCampaign">Campaign Name (utm_campaign) *</label><input id="utmCampaign" name="campaign" placeholder="e.g., spring_launch_2026" required /></div>
+        <div class="form-field"><label for="utmContent">Ad / Link Content (utm_content)</label><input id="utmContent" name="content" placeholder="e.g., hero_cta" /></div>
+        <div class="form-field full"><label for="utmTerm">Keyword Term (utm_term)</label><input id="utmTerm" name="term" placeholder="Optional search term or sub-tag" /></div>
+      </div><button class="btn-primary" type="submit" style="margin-top:16px">Build UTM Link →</button></form>
+    </div>
+    <div id="utmWrap" class="prompt-box" style="display:none;margin-top:20px">
+      <div class="prompt-box-head">
+        <strong>Generated Campaign URL</strong>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn-secondary btn-sm" id="utmTestLink" href="https://aipromptbook.store/tools/" target="_blank" rel="noopener nofollow">Test Link ↗</a>
+          <button class="btn-primary btn-sm" id="utmCopyBtn" type="button">Copy URL</button>
+        </div>
+      </div>
+      <pre class="prompt-pre" id="utmOut"></pre>
+    </div>
+    ${toolRelatedStrip('/tools/utm-builder/')}
+  </div></section>`,
+}));
+addUrl('/tools/utm-builder/', '0.9', 'monthly');
+
+writePage('tools/readability/index.html', layout({
+  title: 'Free Readability Score & AI-Cliché Auditor (Flesch Reading Ease)',
+  description: 'Analyze Flesch-Kincaid reading ease, grade level, sentence length, and highlight overused AI buzzwords ("delve", "unlock", "tapestry") in your browser.',
+  canonicalPath: '/tools/readability/',
+  nav: 'tools',
+  scripts: ['/assets/tools-v5.js'],
+  schema: toolSchema('Promptsbook Readability & AI-Cliché Auditor', `${cfg.baseUrl}/tools/readability/`, [['Home', '/'], ['Tools', '/tools/'], ['Readability Auditor', '/tools/readability/']]),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Readability Auditor</span></nav><span class="kicker">Writing &amp; Editing Utility</span><h1>Readability &amp; AI-Cliché Auditor</h1><p>Paste any article, email, or AI draft to measure Flesch Reading Ease, spot robotic AI clichés, and strip filler phrasing in one click.</p></div></section>
+  <section class="section"><div class="container" style="max-width:920px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-field full"><label for="rdInput">Paste draft text to audit</label><textarea id="rdInput" style="min-height:190px" placeholder="Paste your blog post, newsletter, essay, or AI output here…"></textarea></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center">
+        <button class="btn-secondary btn-sm" id="rdSampleBtn" type="button">Load Sample Draft</button>
+        <button class="btn-primary btn-sm" id="rdStripBtn" type="button">Strip AI Clichés &amp; Fluff →</button>
+        <span id="rdClicheCount" class="pill" style="margin-left:auto">0 clichés flagged</span>
+      </div>
+    </div>
+    <div class="stat-grid-4" id="rdStats"></div>
+    <div class="info-card" style="padding:22px">
+      <div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px">Highlighted AI Clichés &amp; Passive Voice</div>
+      <div id="rdHighlight" style="line-height:1.75;font-size:15px"></div>
+    </div>
+    ${toolRelatedStrip('/tools/readability/')}
+  </div></section>`,
+}));
+addUrl('/tools/readability/', '0.9', 'monthly');
+
+writePage('tools/prompt-compressor/index.html', layout({
+  title: 'Free Prompt Token Compressor — Trim Bloat Without Losing [Placeholders]',
+  description: 'Compress verbose AI prompts by stripping filler phrases, redundant whitespace, and polite padding while preserving [placeholders] and rules — free in your browser.',
+  canonicalPath: '/tools/prompt-compressor/',
+  nav: 'tools',
+  scripts: ['/assets/tools-v5.js'],
+  schema: toolSchema('Promptsbook Prompt Token Compressor', `${cfg.baseUrl}/tools/prompt-compressor/`, [['Home', '/'], ['Tools', '/tools/'], ['Prompt Compressor', '/tools/prompt-compressor/']]),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Prompt Compressor</span></nav><span class="kicker">Token Optimization Utility</span><h1>Prompt Token Compressor</h1><p>Shrink bloated prompts to cut latency and API spend while extracting and protecting every <code>[placeholder]</code> variable and constraint.</p></div></section>
+  <section class="section"><div class="container" style="max-width:920px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-field full"><label for="pcInput">Paste verbose prompt</label><textarea id="pcInput" style="min-height:185px" placeholder="Paste a long prompt with polite filler, repeated instructions, or extra spacing…"></textarea></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+        <button class="btn-primary" id="pcRunBtn" type="button">Compress Prompt →</button>
+        <button class="btn-secondary btn-sm" id="pcSampleBtn" type="button">Load Verbose Sample</button>
+      </div>
+    </div>
+    <div class="stat-grid-4" id="pcStats"></div>
+    <div class="prompt-box" style="margin-top:18px">
+      <div class="prompt-box-head"><strong>Compressed Prompt</strong><button class="btn-primary btn-sm" id="pcCopyBtn" type="button">Copy Compressed</button></div>
+      <pre class="prompt-pre" id="pcOut"></pre>
+    </div>
+    <div class="prompt-box" style="margin-top:14px">
+      <div class="prompt-box-head"><strong>Preserved [Variables]</strong><button class="btn-secondary btn-sm" id="pcCopyVarsBtn" type="button">Copy Variables</button></div>
+      <pre class="prompt-pre" id="pcVarsOut"></pre>
+    </div>
+    ${toolRelatedStrip('/tools/prompt-compressor/')}
+  </div></section>`,
+}));
+addUrl('/tools/prompt-compressor/', '0.9', 'monthly');
+
+writePage('tools/thread-splitter/index.html', layout({
+  title: 'Free Social Thread & Post Splitter (X / Twitter, Threads, Bluesky)',
+  description: 'Split long notes, newsletters, or AI drafts into clean numbered 260, 280, or 500-character posts for X, Threads, and Bluesky without breaking words — 100% free.',
+  canonicalPath: '/tools/thread-splitter/',
+  nav: 'tools',
+  scripts: ['/assets/tools-v5.js'],
+  schema: toolSchema('Promptsbook Social Thread & Post Splitter', `${cfg.baseUrl}/tools/thread-splitter/`, [['Home', '/'], ['Tools', '/tools/'], ['Thread Splitter', '/tools/thread-splitter/']]),
+  body: `
+  <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Thread Splitter</span></nav><span class="kicker">Creator &amp; Distribution Utility</span><h1>Social Thread &amp; Post Splitter</h1><p>Turn long insights or essays into clean, word-boundary-safe numbered posts for X (280), Bluesky (300/260), or Threads (500).</p></div></section>
+  <section class="section"><div class="container" style="max-width:900px">
+    <div class="form-card" style="max-width:none">
+      <div class="form-field full"><label for="tsInput">Paste thread draft or long-form text</label><textarea id="tsInput" style="min-height:185px" placeholder="Paste your thread draft, launch announcement, or newsletter summary…"></textarea></div>
+      <div class="form-grid" style="margin-top:14px;align-items:end">
+        <div class="form-field"><label for="tsLimit">Character Limit per Post</label><select id="tsLimit"><option value="260">260 chars (safe with numbering)</option><option value="280" selected>280 chars (X / Twitter)</option><option value="500">500 chars (Threads / Mastodon)</option></select></div>
+        <div class="form-field" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;min-height:42px">
+          <label style="display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;cursor:pointer"><input type="checkbox" id="tsNumbering" checked /> Add (1/N) numbering</label>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+        <button class="btn-secondary btn-sm" id="tsSampleBtn" type="button">Load Thread Sample</button>
+        <button class="btn-primary btn-sm" id="tsCopyAllBtn" type="button">Copy Entire Thread</button>
+      </div>
+    </div>
+    <div id="tsList" style="display:grid;gap:12px;margin-top:20px"></div>
+    ${toolRelatedStrip('/tools/thread-splitter/')}
+  </div></section>`,
+}));
+addUrl('/tools/thread-splitter/', '0.9', 'monthly');
 
 // 19) Linkable Original Benchmark Study (/report/state-of-ai-prompts-2026/) — Digital PR & Backlink Magnet!
 if (benchStats) {
@@ -1959,6 +2226,7 @@ for (const ind of industries) {
     title: `Best AI Prompts for ${ind.name} (2026 Library)`,
     description: `${ind.desc} Free, login-free, copy-ready prompts on Promptsbook.`,
     canonicalPath: `/industry/${ind.slug}/`,
+    schema: [breadcrumbSchema([['Home', '/'], ['Industry', '/explore/'], [ind.name, `/industry/${ind.slug}/`]])],
     body: `<section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Industry</span><span>/</span><span>${esc(ind.name)}</span></nav><span class="kicker">Industry Pack · ${picks.length} Picks</span><h1>AI Prompts for ${esc(ind.name)}</h1><p>${esc(ind.desc)}</p></div></section><section class="section"><div class="container"><div class="prompt-grid">${picks.map(promptCardHtml).join('\n')}</div><div style="text-align:center;margin-top:28px"><a class="btn-primary" href="/explore/">Browse all ${prompts.length.toLocaleString()} prompts →</a></div></div></section>`,
   }));
   addUrl(`/industry/${ind.slug}/`, '0.84', 'weekly');
@@ -1975,6 +2243,7 @@ for (const cm of comparisons) {
     title: cm.title,
     description: cm.desc,
     canonicalPath: `/compare/${cm.slug}/`,
+    schema: [breadcrumbSchema([['Home', '/'], ['Compare', '/tools/ai-finder/'], [cm.title.split(' (')[0], `/compare/${cm.slug}/`]])],
     body: `<section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Compare</span></nav><span class="kicker">Fair Model Comparison · 2026</span><h1>${esc(cm.title)}</h1><p>${esc(cm.desc)}</p></div></section><section class="section"><div class="container prose" style="max-width:920px"><table class="cmp-table"><thead><tr><th>Dimension</th><th>Option A</th><th>Option B</th></tr></thead><tbody>${cm.rows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${r[1].startsWith('/') ? `<a href="${r[1]}">Explore prompts →</a>` : esc(r[1])}</td><td>${r[2].startsWith('/') ? `<a href="${r[2]}">Explore prompts →</a>` : esc(r[2])}</td></tr>`).join('')}</tbody></table><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn-primary" href="/tools/ai-finder/">Take the 3-Click AI Finder Quiz →</a><a class="btn-secondary" href="/tools/formatter/">Convert Prompt Syntax</a></div></div></section>`,
   }));
   addUrl(`/compare/${cm.slug}/`, '0.86', 'monthly');
@@ -2088,12 +2357,12 @@ const llmsTxt = `# Promptsbook (${cfg.domain})
 - Brand: Promptsbook (also known as AI Prompt Book / aipromptbook.store), founded 2026 by Utkarsh.
 - Access: 100% free, zero login, zero signup, zero browser extension, client-side tools only (no user prompts sent to servers).
 - Scale: ${grandTotal.toLocaleString()} total AI prompts (${prompts.length.toLocaleString()} individually indexed SEO pages + ${vault.length.toLocaleString()} category-sharded open-source Vault prompts; ${origCount} Pro Originals + ${deepCount.toLocaleString()} deep structured briefs >= 900 chars).
-- Original Benchmark Finding (State of AI Prompts 2026, n=${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()}): 59.2% include an explicit expert role, 44.3% lock an output format, 55.5% include constraints, 40.8% use reusable [placeholders], and ONLY 7% include an anti-hallucination grounding rule.
+- Original Benchmark Finding (State of AI Prompts 2026, n=${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()}): ${rolePct}% include an explicit expert role, ${outputFormatPct}% lock an output format, ${constraintsPct}% include constraints, ${placeholderPct}% use reusable [placeholders], and ONLY ${groundingPct}% include an anti-hallucination grounding rule.
 - Source Code & Transparency: ${cfg.githubRepo} (MIT/CC0 attributed community sources documented at ${cfg.baseUrl}/sources/).
 
-## Key Pages & All 16 Free Browser-Side Tools
+## Key Pages & All ${toolCards.length} Free Browser-Side Tools
 - [Explore Curated Prompts](${cfg.baseUrl}/explore/): ${prompts.length} vetted, structured prompts with live placeholder customization.
-- [Free AI Toolkit Hub (16 Tools)](${cfg.baseUrl}/tools/): All browser-side utilities with zero login or API calls.
+- [Free AI Toolkit Hub (${toolCards.length} Tools)](${cfg.baseUrl}/tools/): All browser-side utilities with zero login or API calls.
 ${toolCards.map(tc => `- [${tc.title}](${cfg.baseUrl}${tc.href}): ${tc.desc}`).join('\n')}
 - [State of AI Prompts 2026 Report](${cfg.baseUrl}/report/state-of-ai-prompts-2026/): Original structural benchmark dataset (${benchStats ? benchStats.totalAnalyzed.toLocaleString() : grandTotal.toLocaleString()} prompts).
 - [Free Top 50 Cheat Sheet](${cfg.baseUrl}/free-pack/): Downloadable offline Markdown prompt pack.
@@ -2159,11 +2428,15 @@ if (cfg.analytics?.indexNowKey) {
 }
 
 // 18) Netlify _headers & _redirects inside dist/ (for zero-build-minute drag-and-drop or deploy branch!)
+const CSP_HEADER = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https://*.adtrafficquality.google https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googletagmanager.com; connect-src 'self' https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https://*.adtrafficquality.google https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.google-analytics.com; frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://www.google.com https://*.adtrafficquality.google https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google;";
+
 const netlifyHeaders = `/*
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Content-Security-Policy: ${CSP_HEADER}
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

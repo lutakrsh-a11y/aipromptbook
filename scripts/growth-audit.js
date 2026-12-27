@@ -12,10 +12,16 @@ let thinDesc = [];
 let lowScore = [];
 let dupDescMap = new Map();
 let dupDescs = 0;
+let dupTitleMap = new Map();
+let dupTitles = 0;
+let codeScraps = [];
 
-function score(raw = '', model = '') {
+function score(raw = '', model = '', cat = '') {
   const low = raw.toLowerCase();
-  if (/midjourney|dall|sora|runway|imagen|flux/i.test(String(model || ''))) {
+  const isVisual = cat === 'image-generation' || cat === 'video-audio'
+    || /midjourney|dall|sora|runway|imagen|flux/i.test(String(model || ''))
+    || /--ar\s+\d+:\d+|--no\b/i.test(raw);
+  if (isVisual) {
     return [
       [18, /\b(portrait|product|subject|scene|wide shot|close[- ]up|editorial|landscape|interior|logo|icon|bottle|street|character|architecture|still life|macro|aerial|silhouette|composition|foreground|background)\b/i.test(raw)],
       [18, /\b(light|lighting|sunlight|golden hour|softbox|rim light|backlit|shadow|volumetric|ambient|neon|dusk|overcast|chiaroscuro|diffused|glow|motion|pan|dolly|tracking|handheld|slow[- ]mo|zoom|orbit|timelapse)\b/i.test(raw)],
@@ -38,6 +44,44 @@ function score(raw = '', model = '') {
   ].reduce((s, [p, ok]) => s + (ok ? p : 0), 0);
 }
 
+function looksLikeCodeOrScrap(text = '', desc = '') {
+  const t = text.trim();
+  const d = (desc || '').trim();
+  if (/^---\s*\n[\s\S]*?\n---\s*(?:\n|$)/.test(t)) return 'yaml-frontmatter';
+  if (/^(import\s+[\w{},\s*]+from\s+['"]|pragma solidity|CREATE TABLE\s+\w+|module\.exports\s*=|\{\s*"[a-zA-Z_]+"\s*:)/.test(t)) return 'raw-code-or-json';
+  if (/Describe what this skill does and how the agent should use it|- Step 1: \.\.\./i.test(t)) return 'empty-skill-stub';
+  if (/^\s*<!DOCTYPE\b/i.test(t)) return 'raw-html-dump';
+  if (/^#\s*Taste\b/im.test(t)) return 'agent-taste-dump';
+  if (/(^|[^`])`\s*`([^`]|$)/.test(t) || /(^|[^`])`\s*`([^`]|$)/.test(d)) return 'empty-backtick-placeholder';
+  if (/\{\{|\{argument\b/i.test(t) || /\{\{|\{argument\b/i.test(d)) return 'unconverted-template-syntax';
+  if (/\\n/.test(t) || /\\n/.test(d)) return 'literal-newline-escape';
+  return '';
+}
+
+function detectBrokenTemplate(text = '', desc = '') {
+  const t = text.trim();
+  const d = (desc || '').trim();
+  if (/^\s*<!DOCTYPE\b/i.test(t)) return 'raw-html-dump';
+  if (/^#\s*Taste\b/im.test(t)) return 'agent-taste-dump';
+  if (/(^|[^`])`\s*`([^`]|$)/.test(t) || /(^|[^`])`\s*`([^`]|$)/.test(d)) return 'empty-backtick-placeholder';
+  if (/\{\{|\{argument\b/i.test(t) || /\{\{|\{argument\b/i.test(d)) return 'unconverted-template-syntax';
+  if (/\\n/.test(t) || /\\n/.test(d)) return 'literal-newline-escape';
+  return '';
+}
+
+function detectTruncatedDesc(desc = '') {
+  const d = (desc || '').trim();
+  if (!d) return 'empty-desc';
+  if (/\b(?:and|or|to|of|in|for|with|a|an|the|that|which|from|into|by|as|at|on)\s*\.$/i.test(d)) return 'dangling-ending';
+  if (/(\.\.\.|…)$/.test(d)) return 'ellipsis-truncation';
+  if ((d.match(/"/g) || []).length % 2 !== 0) return 'unclosed-straight-quote';
+  if ((d.match(/“/g) || []).length !== (d.match(/”/g) || []).length) return 'unclosed-curly-quote';
+  return '';
+}
+
+let brokenTemplates = [];
+let truncatedDescs = [];
+
 for (const c of cats) {
   const file = path.join(ROOT, 'data/prompts', `${c.slug}.json`);
   if (!fs.existsSync(file)) continue;
@@ -48,9 +92,30 @@ for (const c of cats) {
     const k = d.toLowerCase();
     if (dupDescMap.has(k)) dupDescs++;
     else dupDescMap.set(k, p.slug);
-    const sc = score(p.text || '', p.model || '');
-    if (sc < 40) lowScore.push({ slug: p.slug, score: sc, model: p.model });
+    const tk = (p.title || '').trim().toLowerCase();
+    if (dupTitleMap.has(tk)) dupTitles++;
+    else dupTitleMap.set(tk, p.slug);
+    const scrap = looksLikeCodeOrScrap(p.text || '', d);
+    if (scrap) codeScraps.push({ slug: p.slug, reason: scrap });
+    const bt = detectBrokenTemplate(p.text || '', d);
+    if (bt) brokenTemplates.push({ slug: p.slug, cat: c.slug, reason: bt });
+    const td = detectTruncatedDesc(d);
+    if (td) truncatedDescs.push({ slug: p.slug, cat: c.slug, reason: td, desc: d });
+    const sc = score(p.text || '', p.model || '', c.slug);
+    if (sc < 40) lowScore.push({ slug: p.slug, score: sc, model: p.model, cat: c.slug });
   }
+}
+
+// Audit data/vault.json for broken templates and low scores
+const vaultPath = path.join(ROOT, 'data/vault.json');
+const vault = fs.existsSync(vaultPath) ? JSON.parse(fs.readFileSync(vaultPath, 'utf8')) : [];
+let vaultBrokenTemplates = [];
+let vaultLowScore = [];
+for (const v of vault) {
+  const bt = detectBrokenTemplate(v.text || '', v.title || '');
+  if (bt) vaultBrokenTemplates.push({ id: v.id, title: v.title, cat: v.cat, reason: bt });
+  const sc = score(v.text || '', v.model || '', v.cat || '');
+  if (sc < 40) vaultLowScore.push({ id: v.id, score: sc, model: v.model, cat: v.cat });
 }
 
 // Check meta description lengths and inbound links on dist/
@@ -76,12 +141,35 @@ const report = {
   auditedAt: new Date().toISOString().slice(0, 10),
   totalHtmlPages: htmlCount,
   featuredPrompts: totalPrompts,
+  vaultPrompts: vault.length,
   thinDescriptionsCount: thinDesc.length,
   duplicateDescriptionsCount: dupDescs,
+  duplicateTitlesCount: dupTitles,
   lowScoreUnder40Count: lowScore.length,
+  codeScrapsCount: codeScraps.length,
+  brokenTemplatesCount: brokenTemplates.length,
+  truncatedDescCount: truncatedDescs.length,
+  vaultBrokenTemplatesCount: vaultBrokenTemplates.length,
+  vaultLowScoreCount: vaultLowScore.length,
   metaDescriptionLengthIssues: metaIssues,
   sampleRefreshTargets: lowScore.slice(0, 15),
+  sampleCodeScraps: codeScraps.slice(0, 15),
+  sampleBrokenTemplates: brokenTemplates.slice(0, 15),
+  sampleTruncatedDescs: truncatedDescs.slice(0, 15),
+  sampleVaultBrokenTemplates: vaultBrokenTemplates.slice(0, 15),
 };
 fs.mkdirSync(path.join(ROOT, 'growth-docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'growth-docs/GROWTH_HEALTH_LIVE.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
-console.log('✅ Growth Health Audit complete:', report.featuredPrompts, 'prompts | thin desc:', report.thinDescriptionsCount, '| dup desc:', report.duplicateDescriptionsCount, '| score<40:', report.lowScoreUnder40Count, '| meta issues:', report.metaDescriptionLengthIssues);
+console.log(
+  '✅ Growth Health Audit complete:',
+  report.featuredPrompts, 'prompts | thin desc:', report.thinDescriptionsCount,
+  '| dup desc:', report.duplicateDescriptionsCount,
+  '| dup titles:', report.duplicateTitlesCount,
+  '| score<40:', report.lowScoreUnder40Count,
+  '| code scraps:', report.codeScrapsCount,
+  '| broken tmpl:', report.brokenTemplatesCount,
+  '| trunc desc:', report.truncatedDescCount,
+  '| vault broken:', report.vaultBrokenTemplatesCount,
+  '| vault score<40:', report.vaultLowScoreCount,
+  '| meta issues:', report.metaDescriptionLengthIssues
+);

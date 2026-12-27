@@ -15,12 +15,29 @@ function mustExist(rel) {
   if (!fs.existsSync(path.join(DIST, rel))) fail(`Missing required file: ${rel}`);
 }
 
-['index.html', 'explore/index.html', 'vault/index.html', 'builder/index.html', 'grader/index.html',
- 'free-pack/index.html', 'downloads/promptsbook-top-50-prompts.md', 'guides/index.html', 'about/index.html',
+['index.html', 'explore/index.html', 'vault/index.html', 'library/index.html', 'offline/index.html',
+ 'builder/index.html', 'grader/index.html', 'tools/index.html',
+ 'tools/token-estimator/index.html', 'tools/compare/index.html', 'tools/formatter/index.html',
+ 'tools/ai-finder/index.html', 'tools/llms-txt/index.html', 'tools/checklist/index.html',
+ 'tools/json-prompt-validator/index.html', 'tools/role-generator/index.html',
+ 'tools/negative-prompt/index.html', 'tools/word-to-token/index.html',
+ 'tools/robots-ai/index.html', 'tools/prompt-diff/index.html',
+ 'tools/meta-preview/index.html', 'tools/schema-generator/index.html',
+ 'tools/utm-builder/index.html', 'tools/readability/index.html',
+ 'tools/prompt-compressor/index.html', 'tools/thread-splitter/index.html',
+ 'free-pack/index.html', 'downloads/promptsbook-top-50-prompts.md',
+ 'downloads/coding-dev-pack.md', 'downloads/marketing-seo-pack.md', 'downloads/study-exam-pack.md',
+ 'guides/index.html', 'about/index.html',
  'contact/index.html', 'privacy-policy/index.html', 'terms/index.html', 'editorial-policy/index.html',
  'sources/index.html', 'submit/index.html', '404.html', 'sitemap.xml', 'robots.txt', 'ads.txt',
  'llms.txt', 'llms-full.txt', 'rss.xml', 'prompts-index.json', 'vault-index.json',
  'assets/styles.css', 'assets/app.js', 'assets/tools.js'].forEach(mustExist);
+
+const guidesData = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/guides.json'), 'utf8'));
+if (guidesData.length < 16) fail(`Expected at least 16 guides in data/guides.json, found ${guidesData.length}`);
+for (const g of guidesData) {
+  mustExist(`guides/${g.slug}/index.html`);
+}
 
 const htmlFiles = [];
 function walk(dir) {
@@ -47,7 +64,7 @@ for (const f of htmlFiles) {
   else {
     const t = tMatch[1];
     if (titles.has(t) && rel !== '404.html') {
-      console.warn(`⚠️  Duplicate title: "${t}" (${titles.get(t)} & ${rel})`);
+      fail(`Duplicate <title>: "${t}" (${titles.get(t)} & ${rel})`);
     } else {
       titles.set(t, rel);
     }
@@ -63,8 +80,10 @@ for (const f of htmlFiles) {
   if (!cMatch) fail(`No canonical link in ${rel}`);
   else if (!isNoindex) {
     canonicalNonNoindex.add(cMatch[1]);
-    if (!html.includes('hreflang="en"') || !html.includes('hreflang="x-default"')) {
-      fail(`Missing hreflang tags in ${rel}`);
+    for (const lang of ['en', 'en-US', 'en-GB', 'en-CA', 'en-AU', 'x-default']) {
+      if (!html.includes(`hreflang="${lang}"`)) {
+        fail(`Missing hreflang="${lang}" tag in ${rel}`);
+      }
     }
   }
 
@@ -94,6 +113,17 @@ for (const f of htmlFiles) {
     checkedLinks++;
     if (!fs.existsSync(candidate1) && !fs.existsSync(candidate2)) {
       if (brokenLinks < 10) fail(`Broken internal link ${target} in ${rel}`);
+      brokenLinks++;
+    }
+  }
+
+  // Check local <script src="/assets/..."> and <img src="/assets/..."> references
+  const assetSrcRe = /<(?:script|img)\b[^>]*\bsrc="(\/assets\/[^"#?]*)/gi;
+  while ((m = assetSrcRe.exec(html)) !== null) {
+    const assetPath = m[1];
+    checkedLinks++;
+    if (!fs.existsSync(path.join(DIST, assetPath))) {
+      if (brokenLinks < 10) fail(`Broken local asset src ${assetPath} in ${rel}`);
       brokenLinks++;
     }
   }

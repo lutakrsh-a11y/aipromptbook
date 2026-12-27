@@ -1,12 +1,15 @@
 {
   "name": "aipromptbook",
   "version": "2.0.0",
-  "description": "Promptsbook (aipromptbook.store) — Fast, SEO-first static AI prompt library with 216+ curated prompts, interactive variable filler, guides, and AdSense-ready pages.",
+  "description": "Promptsbook (aipromptbook.store) — Fast, SEO-first static AI prompt library with 4,040+ curated & open-source prompts, 20 free client-side tools, interactive variable filler, guides, and AdSense-ready pages.",
   "private": true,
   "scripts": {
     "build": "node build.js",
     "serve": "npx --yes serve dist -l 4173",
-    "verify": "node scripts/verify.js"
+    "verify": "node scripts/verify.js",
+    "test": "node scripts/test-2.0.js",
+    "audit": "node scripts/growth-audit.js",
+    "e2e": "python3 scripts/e2e-playwright.py"
   },
   "engines": {
     "node": ">=18"
