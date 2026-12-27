@@ -475,7 +475,7 @@ const homeBody = `
         <h2>Build or grade any prompt in 10 seconds</h2>
         <p>Turn a rough one-line idea into a full Role + Goal + Rules + Output brief, or score your existing prompt out of 100 — 100% free, shareable, no login.</p>
       </div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
         <a class="btn-primary" href="/builder/">Open Prompt Builder →</a>
         <a class="btn-secondary" href="/grader/">Grade My Prompt (0–100)</a>
       </div>
@@ -930,6 +930,7 @@ for (const g of guides) {
           Browse <a href="/explore/" style="color:var(--plum);font-weight:700">${prompts.length} curated prompts</a> or search <a href="/vault/" style="color:var(--plum);font-weight:700">${vault.length.toLocaleString()}+ open-source prompts</a> ready to customize and copy.
         </div>
       </article>
+      ${leadCaptureBand('guide-' + g.slug, 'Want new playbooks & deep prompts by email?', 'Free weekly drop of tested ChatGPT, Claude, Gemini & SEO workflows — zero spam.')}
       ${adSlot('articleBottom')}
     </div>
   </section>`;
@@ -1114,9 +1115,11 @@ const trustPages = [
     desc: 'Get in touch with the Promptsbook team for prompt requests, bug reports, attribution fixes, or partnerships.',
     html: `
       <p>Have a suggestion, attribution request, sponsorship question, or found a broken prompt? Send a quick note below — or email us directly at <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p>
+      <div id="contactSentBanner" style="display:none;margin-top:16px;padding:14px 18px;border-radius:12px;background:rgba(27,127,85,.12);border:1px solid rgba(27,127,85,.3);color:#14613f;font-weight:600">Thanks — your message was received! We reply from hello@aipromptbook.store.</div>
       <div class="form-card" style="margin-top:20px">
         <form name="contact" method="POST" data-netlify="true" action="/contact/?sent=1">
           <input type="hidden" name="form-name" value="contact" />
+          <input type="hidden" name="lead_source" data-lead-source value="direct" />
           <div class="form-grid">
             <div class="form-field"><label for="cname">Name *</label><input id="cname" name="name" required /></div>
             <div class="form-field"><label for="cemail">Email *</label><input id="cemail" type="email" name="email" required /></div>
@@ -1145,6 +1148,24 @@ for (const tp of trustPages) {
     <section class="section"><div class="container prose">${tp.html}</div></section>`,
   }));
   addUrl(`/${tp.slug}/`, '0.5', 'monthly');
+}
+
+function leadCaptureBand(pack = 'top-50', title = 'Get weekly deep AI prompts (free)', sub = 'One calm email when we ship fresh Role + Goal + Rules packs. Zero spam, unsubscribe anytime.') {
+  return `<div class="form-card" style="max-width:860px;margin:40px auto 0;background:var(--plum-soft);border-color:transparent">
+  <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:24px;color:var(--plum)">${esc(title)}</h3>
+  <p style="margin:0 0 14px;color:var(--ink-soft);font-size:14px">${esc(sub)}</p>
+  <form name="newsletter" method="POST" data-netlify="true" action="/free-pack/?joined=1">
+    <input type="hidden" name="form-name" value="newsletter" />
+    <input type="hidden" name="pack_interest" value="${esc(pack)}" />
+    <input type="hidden" name="lead_source" data-lead-source value="direct" />
+    <input type="hidden" name="landing_page" data-lead-page value="" />
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <input type="email" name="email" placeholder="you@example.com" required style="flex:1;min-width:220px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)" />
+      <button class="btn-primary" type="submit">Join Free List →</button>
+      <a class="btn-secondary" href="/free-pack/" style="height:42px;display:inline-flex;align-items:center">4 Free Packs (.md)</a>
+    </div>
+  </form>
+</div>`;
 }
 
 // 11) 404 Page
@@ -1225,6 +1246,7 @@ writePage('builder/index.html', layout({
           <a class="btn-secondary btn-sm" id="builderOpenPerp" href="https://www.perplexity.ai/" target="_blank" rel="noopener nofollow">Open in Perplexity ↗</a>
         </div>
       </div>
+      ${leadCaptureBand('builder', 'Get fresh prompt frameworks every week', 'Liked the Builder? Join our free list for new Role + Goal + Rules packs and 4 instant Markdown downloads.')}
       ${adSlot('articleBottom')}
     </div>
   </section>
@@ -1270,6 +1292,7 @@ writePage('grader/index.html', layout({
         </form>
       </div>
       <div id="graderResult" style="display:none;max-width:860px;margin-top:26px"></div>
+      ${leadCaptureBand('grader', 'Want prompts that already score 85+?', 'Download our 4 free Markdown prompt packs & get weekly high-scoring briefs — no spam, unsubscribe anytime.')}
       ${adSlot('articleBottom')}
     </div>
   </section>
@@ -1388,59 +1411,92 @@ for (const au of audiences) {
           <a class="btn-primary" href="/explore/">Browse all ${prompts.length.toLocaleString()} prompts →</a>
           <a class="btn-secondary" href="/builder/">Build a custom prompt</a>
         </div>
+        ${leadCaptureBand('for-' + au.slug, `Free ${au.name} Prompt Drop`, `Get our top curated prompts for ${au.name.toLowerCase()} plus 4 free offline Markdown cheat sheets.`)}
       </div>
     </section>`,
   }));
   addUrl(`/for/${au.slug}/`, '0.85', 'weekly');
 }
 
-// 15) Free Lead Magnet Pack (/free-pack/ + downloadable /downloads/promptsbook-top-50-prompts.md)
+// 15) Free Lead Magnet Packs (/free-pack/ + 4 downloadable Markdown cheat sheets!)
+function makePackMd(title, subtitle, list) {
+  return [
+    `# ${title}`,
+    `> ${subtitle}`,
+    `> Free offline edition from **https://aipromptbook.store** — ${grandTotal.toLocaleString()}+ total prompts, 16 free client-side tools (/tools/), and 0–100 Grader (/grader/).`,
+    ``,
+    ...list.map((p, i) => [
+      `---`,
+      `## ${i + 1}. ${p.title}`,
+      `**Category:** ${p.catName} | **Best Tool:** ${p.model} | **Link:** ${cfg.baseUrl}/prompt/${p.slug}/`,
+      ``,
+      p.desc,
+      ``,
+      '```text',
+      p.text,
+      '```',
+      ``,
+    ].join('\n')),
+  ].join('\n');
+}
+
 const top50 = prompts.filter(p => p.origin === 'original').slice(0, 50);
-const packMd = [
-  `# Promptsbook — Top 50 Deep AI Prompts Cheat Sheet (2026)`,
-  `> Free offline edition from **https://aipromptbook.store** — ${grandTotal.toLocaleString()}+ total prompts, free Prompt Builder (/builder/), and 0–100 Grader (/grader/).`,
-  ``,
-  ...top50.map((p, i) => [
-    `---`,
-    `## ${i + 1}. ${p.title}`,
-    `**Category:** ${p.catName} | **Best Tool:** ${p.model} | **Link:** ${cfg.baseUrl}/prompt/${p.slug}/`,
-    ``,
-    p.desc,
-    ``,
-    '```text',
-    p.text,
-    '```',
-    ``,
-  ].join('\n')),
-].join('\n');
-writePage('downloads/promptsbook-top-50-prompts.md', packMd);
+const coding25 = prompts.filter(p => p.cat === 'coding-development').sort((a, b) => (b.origin === 'original') - (a.origin === 'original')).slice(0, 25);
+const marketing25 = prompts.filter(p => ['marketing', 'social-media'].includes(p.cat)).sort((a, b) => (b.origin === 'original') - (a.origin === 'original')).slice(0, 25);
+const study25 = prompts.filter(p => ['education-study', 'research'].includes(p.cat)).sort((a, b) => (b.origin === 'original') - (a.origin === 'original')).slice(0, 25);
+
+writePage('downloads/promptsbook-top-50-prompts.md', makePackMd('Promptsbook — Top 50 Deep AI Prompts Cheat Sheet (2026)', 'Our 50 highest-impact Role + Goal + Rules briefs across every category.', top50));
+writePage('downloads/coding-dev-pack.md', makePackMd('Promptsbook — Top 25 Coding & Debugging Prompts (2026)', 'Senior code reviews, root-cause debuggers, Cursor blueprints, SQL, tests & security checklists.', coding25));
+writePage('downloads/marketing-seo-pack.md', makePackMd('Promptsbook — Top 25 Marketing & SEO Prompts (2026)', 'Landing page teardowns, topical clusters, ad packs, positioning & launch playbooks.', marketing25));
+writePage('downloads/study-exam-pack.md', makePackMd('Promptsbook — Top 25 Study & Active Recall Prompts (2026)', 'Adaptive tutors, mock exams, Feynman breakdowns, flashcards & research synthesis.', study25));
 
 writePage('free-pack/index.html', layout({
-  title: 'Free Top 50 Pro AI Prompts Cheat Sheet (Instant Download)',
-  description: 'Download 50 deep, full-length AI prompts (Role + Goal + Rules + Output Format) for ChatGPT, Claude, Gemini, Midjourney & Cursor — 100% free Markdown cheat sheet.',
+  title: '4 Free AI Prompt Cheat Sheets — Top 50, Coding, Marketing & Study (.md)',
+  description: 'Instant download of 4 free Markdown prompt packs (Top 50 All-Rounder, 25 Coding & Dev, 25 Marketing & SEO, 25 Study & Exam Prep) — zero login required.',
   canonicalPath: '/free-pack/',
   body: `
   <section class="page-hero">
     <div class="container">
-      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Prompt Pack</span></nav>
-      <span class="kicker">Free Offline Download · 50 Full Briefs</span>
-      <h1>Top 50 Pro AI Prompts Cheat Sheet</h1>
-      <p>Keep our 50 highest-impact, full-length structured prompts (Role, Goal, Audience, Rules, Output Format &amp; Verification) right in Notion, Obsidian, or VS Code — 100% free.</p>
+      <nav class="breadcrumb"><a href="/">Home</a><span>/</span><span>Free Prompt Packs</span></nav>
+      <span class="kicker">4 Free Offline Downloads · Instant Access · No Login</span>
+      <h1>Free Pro AI Prompt Cheat Sheets</h1>
+      <p>Save our best full-length structured prompts (Role, Goal, Audience, Rules, Output Format &amp; Verification) right in Notion, Obsidian, or VS Code — 100% free.</p>
     </div>
   </section>
   <section class="section">
     <div class="container detail-layout">
       <div>
-        <div class="info-card" style="padding:28px">
-          <h2 style="font-family:var(--serif);margin:0 0 10px">Instant download (no login required)</h2>
-          <p style="color:var(--muted);margin:0 0 18px">Includes top structured prompts across Writing, Coding, Marketing, Study &amp; Exams, Research, Midjourney, Video, Career, Business, and Finance.</p>
-          <a class="btn-primary" href="/downloads/promptsbook-top-50-prompts.md" download="promptsbook-top-50-prompts.md">Download Top 50 Cheat Sheet (.md) →</a>
+        <div id="joinedBanner" style="display:none;margin-bottom:18px;padding:16px 20px;border-radius:12px;background:rgba(27,127,85,.12);border:1px solid rgba(27,127,85,.3);color:#14613f;font-weight:600">You’re on the list! Thanks for joining — download any of the 4 free packs below right away.</div>
+        <div style="display:grid;gap:14px">
+          <div class="info-card" style="padding:24px">
+            <h2 style="font-family:var(--serif);margin:0 0 8px">1. Top 50 All-Rounder Cheat Sheet</h2>
+            <p style="color:var(--muted);margin:0 0 14px">Our 50 best Pro Original briefs across Writing, Coding, Marketing, Study, Research, Image &amp; Video.</p>
+            <a class="btn-primary btn-sm" href="/downloads/promptsbook-top-50-prompts.md" download="promptsbook-top-50-prompts.md">Download Top 50 (.md) →</a>
+          </div>
+          <div class="info-card" style="padding:24px">
+            <h2 style="font-family:var(--serif);margin:0 0 8px">2. Coding &amp; Debugging Pack (25 Briefs)</h2>
+            <p style="color:var(--muted);margin:0 0 14px">Senior code reviews, root-cause debuggers, Cursor/Copilot specs, tests, SQL &amp; security checks.</p>
+            <a class="btn-secondary btn-sm" href="/downloads/coding-dev-pack.md" download="coding-dev-pack.md">Download Coding Pack (.md) →</a>
+          </div>
+          <div class="info-card" style="padding:24px">
+            <h2 style="font-family:var(--serif);margin:0 0 8px">3. Marketing &amp; SEO Pack (25 Briefs)</h2>
+            <p style="color:var(--muted);margin:0 0 14px">Landing page teardowns, SEO clusters, ad matrices, cold outreach &amp; social hooks.</p>
+            <a class="btn-secondary btn-sm" href="/downloads/marketing-seo-pack.md" download="marketing-seo-pack.md">Download Marketing Pack (.md) →</a>
+          </div>
+          <div class="info-card" style="padding:24px">
+            <h2 style="font-family:var(--serif);margin:0 0 8px">4. Study &amp; Active Recall Pack (25 Briefs)</h2>
+            <p style="color:var(--muted);margin:0 0 14px">Adaptive tutors, exam mock generators, Feynman explainers, essay outlines &amp; fact-checks.</p>
+            <a class="btn-secondary btn-sm" href="/downloads/study-exam-pack.md" download="study-exam-pack.md">Download Study Pack (.md) →</a>
+          </div>
         </div>
-        <div class="form-card" style="margin-top:20px">
+        <div class="form-card" style="margin-top:22px">
           <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:24px">Get new weekly deep prompts by email</h3>
           <p style="margin:0 0 16px;color:var(--muted);font-size:14px">Optional — one calm email when we ship fresh prompt packs &amp; guides. Zero spam, unsubscribe anytime.</p>
           <form name="newsletter" method="POST" data-netlify="true" action="/free-pack/?joined=1">
             <input type="hidden" name="form-name" value="newsletter" />
+            <input type="hidden" name="pack_interest" value="free-pack-hub" />
+            <input type="hidden" name="lead_source" data-lead-source value="direct" />
+            <input type="hidden" name="landing_page" data-lead-page value="" />
             <div style="display:flex;gap:10px;flex-wrap:wrap">
               <input type="email" name="email" placeholder="you@example.com" required style="flex:1;min-width:220px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper)" />
               <button class="btn-primary" type="submit">Join Free List →</button>
@@ -1452,7 +1508,8 @@ writePage('free-pack/index.html', layout({
         <div class="info-card">
           <h3>What’s inside</h3>
           <ul class="meta-list">
-            <li><span>Prompts</span><strong>50 Full Briefs</strong></li>
+            <li><span>Packs</span><strong>4 Free Cheat Sheets</strong></li>
+            <li><span>Prompts</span><strong>125 Curated Briefs</strong></li>
             <li><span>Format</span><strong>Clean Markdown (.md)</strong></li>
             <li><span>Works with</span><strong>Notion / Obsidian / Cursor</strong></li>
             <li><span>Price</span><strong>Free ($0)</strong></li>
@@ -1528,6 +1585,7 @@ writePage('tools/index.html', layout({
       <div class="tool-hub-grid">
         ${toolCards.map(tc => `<a class="tool-hub-card" href="${tc.href}"><div class="tool-hub-icon">${tc.icon}</div><h2 style="font-family:var(--serif);font-size:21px;margin:0">${esc(tc.title)}</h2><p style="margin:0;color:var(--muted);font-size:14px;flex:1">${esc(tc.desc)}</p><span class="text-link">Open tool →</span></a>`).join('')}
       </div>
+      ${leadCaptureBand('tools-hub', 'Get new free AI tools & prompt packs first', 'Join the free list for new browser-side utilities + 4 instant Markdown prompt cheat sheets.')}
     </div>
   </section>`,
 }));
@@ -1878,6 +1936,7 @@ if (benchStats) {
       <h2>How to cite this study</h2>
       <div class="source-callout">Promptsbook (2026). <em>The State of AI Prompts: Structural Analysis of ${benchStats.totalAnalyzed.toLocaleString()} Curated Prompts.</em> Available at <a href="${cfg.baseUrl}/report/state-of-ai-prompts-2026/">${cfg.baseUrl}/report/state-of-ai-prompts-2026/</a>.</div>
       <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-primary" href="/grader/">Test Your Own Prompt (0–100) →</a><a class="btn-secondary" href="/builder/">Build a Grounded Prompt</a></div>
+      ${leadCaptureBand('report-2026', 'Get the 2026 grounded prompt pack free', 'One calm email for future benchmark updates & fresh Role + Grounding prompt briefs.')}
     </div></section>`,
   }));
   addUrl('/report/state-of-ai-prompts-2026/', '0.92', 'monthly');

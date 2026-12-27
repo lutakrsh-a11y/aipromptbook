@@ -63,6 +63,18 @@
     }
     toast('Prompt copied (+10 XP) — ready to paste!');
     window.PBStore?.awardXP?.(10, 'copy');
+    showPostCopyLeadStrip();
+  }
+
+  function showPostCopyLeadStrip() {
+    if (document.getElementById('postCopyStrip')) return;
+    const actions = document.querySelector('.prompt-actions');
+    if (!actions) return;
+    const bar = document.createElement('div');
+    bar.id = 'postCopyStrip';
+    bar.style.cssText = 'margin:12px 18px 16px;padding:12px 16px;border-radius:10px;background:var(--plum-soft);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px';
+    bar.innerHTML = `<span style="color:var(--ink)"><strong>Copied!</strong> Want 4 free offline prompt packs (.md) in Notion or Obsidian?</span><a class="btn-primary btn-sm" href="/free-pack/?utm_source=postcopy">Get Free Packs →</a>`;
+    actions.insertAdjacentElement('afterend', bar);
   }
 
   // Theme toggle
@@ -438,6 +450,28 @@
   }
 
   updateSavedUI();
+
+  // Attribution tracking (UTM / referrer stored in sessionStorage only — zero cookies/third-party scripts)
+  try {
+    const qp = new URLSearchParams(location.search);
+    const utm = qp.get('utm_source');
+    if (utm) sessionStorage.setItem('pb_lead_src', utm.slice(0, 60));
+    else if (!sessionStorage.getItem('pb_lead_src') && document.referrer) {
+      const host = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (host && host !== location.hostname) sessionStorage.setItem('pb_lead_src', `ref:${host}`.slice(0, 60));
+    }
+    const srcVal = sessionStorage.getItem('pb_lead_src') || 'direct';
+    document.querySelectorAll('[data-lead-source]').forEach(el => { el.value = srcVal; });
+    document.querySelectorAll('[data-lead-page]').forEach(el => { el.value = location.pathname; });
+    if (qp.get('joined') === '1') {
+      const jb = document.getElementById('joinedBanner');
+      if (jb) jb.style.display = 'block';
+    }
+    if (qp.get('sent') === '1') {
+      const sb = document.getElementById('contactSentBanner');
+      if (sb) sb.style.display = 'block';
+    }
+  } catch {}
 
   // Record Recently Viewed + populate folder picker on prompt detail pages
   const metaNode = document.getElementById('promptMetaNode');

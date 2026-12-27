@@ -48,7 +48,9 @@ test('All 16 free tools + benchmark report + /library/ + /free-pack/ + vault sha
     'industry/software-engineering/index.html', 'industry/saas-startups/index.html',
     'library/index.html', 'free-pack/index.html', 'sw.js',
     'vault-shards/manifest.json', 'vault-shards/marketing.json', 'vault-shards/coding-development.json',
-    'downloads/promptsbook-top-50-prompts.md', 'llms-full.txt', 'rss.xml',
+    'downloads/promptsbook-top-50-prompts.md', 'downloads/coding-dev-pack.md',
+    'downloads/marketing-seo-pack.md', 'downloads/study-exam-pack.md',
+    'llms-full.txt', 'rss.xml',
   ].forEach(p => assert.strictEqual(fs.existsSync(path.join(DIST, p)), true, `Missing ${p}`));
 });
 
@@ -107,6 +109,15 @@ test('prompts-index.json stays lean (< 500 KB) for instant Cmd+K search', () => 
   assert.ok(size < 500 * 1024, `prompts-index.json too large: ${size} bytes`);
   const arr = JSON.parse(fs.readFileSync(path.join(DIST, 'prompts-index.json'), 'utf8'));
   assert.ok(arr.length >= 1200, `Expected 1200+ featured prompts, got ${arr.length}`);
+});
+
+test('Lead-gen Netlify newsletter form has attribution fields & confirmation banner', () => {
+  const fp = fs.readFileSync(path.join(DIST, 'free-pack/index.html'), 'utf8');
+  assert.ok(fp.includes('name="newsletter"'), 'Missing newsletter form');
+  assert.ok(fp.includes('data-netlify="true"'), 'Missing Netlify form attribute');
+  assert.ok(fp.includes('data-lead-source'), 'Missing lead_source attribution field');
+  assert.ok(fp.includes('data-lead-page'), 'Missing landing_page attribution field');
+  assert.ok(fp.includes('id="joinedBanner"'), 'Missing ?joined=1 confirmation banner');
 });
 
 console.log(`\n✅ Passed ${passed}/${passed} AI Prompt Book 2.0 tests!`);

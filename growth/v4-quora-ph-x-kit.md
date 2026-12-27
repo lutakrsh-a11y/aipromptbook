@@ -437,3 +437,15 @@ Add one short constraint to fix most everyday errors:
 > *"Use ONLY verified facts or the source material provided above. If a detail is missing or uncertain, write `[uncertain]` instead of guessing. Never invent statistics, URLs, or citations."*
 
 *Disclosure: I published the full breakdown of all 4,040 prompts (free, no email wall) in* [The State of AI Prompts (2026)](https://aipromptbook.store/report/state-of-ai-prompts-2026/).
+
+---
+
+## 4. UTM Lead-Attribution Links (Track Which Channel Brings Real Leads!)
+
+Use these tagged links when posting manually so **Netlify Dashboard → Forms → `newsletter`** automatically records `lead_source`:
+
+- **Product Hunt:** `https://aipromptbook.store/?utm_source=producthunt` (or `https://aipromptbook.store/free-pack/?utm_source=producthunt`)
+- **X (Twitter):** `https://aipromptbook.store/report/state-of-ai-prompts-2026/?utm_source=x` (and `/free-pack/?utm_source=x`)
+- **Quora:** `https://aipromptbook.store/grader/?utm_source=quora` (or whichever tool matches the answer + `?utm_source=quora`)
+
+*All leads appear live inside Netlify (`heroic-druid-14f1ee`) → **Forms → newsletter** — zero extra cost, zero cookies, zero third-party scripts.*
