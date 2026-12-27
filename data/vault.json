@@ -3098,7 +3098,7 @@
   {
     "id": "v259",
     "title": "Community-Led Expansion Revenue Architecture & Champion Network",
-    "cat": "coding-development",
+    "cat": "marketing",
     "model": "ChatGPT",
     "source": "AICMO (Apache-2.0)",
     "sourceUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
@@ -5018,7 +5018,7 @@
   {
     "id": "v419",
     "title": "Video & Podcast Content Syndication Network Architecture",
-    "cat": "coding-development",
+    "cat": "marketing",
     "model": "Claude",
     "source": "AICMO (Apache-2.0)",
     "sourceUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
@@ -7201,8 +7201,8 @@
   },
   {
     "id": "v601",
-    "title": "CRM First-Party Data Retargeting Architecture & Account-Matched",
-    "cat": "coding-development",
+    "title": "CRM First-Party Data Retargeting & Account-Matched Strategy",
+    "cat": "marketing",
     "model": "ChatGPT",
     "source": "AICMO (Apache-2.0)",
     "sourceUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
@@ -29113,7 +29113,7 @@
   },
   {
     "id": "v2427",
-    "title": "[McDonald’s Big Mac with layers",
+    "title": "Commercial Burger Macro Shot (Falling Sesame Seeds)",
     "cat": "video-audio",
     "model": "Sora",
     "source": "AgriciDaniel/claude-prompts (MIT)",
@@ -29725,7 +29725,7 @@
   },
   {
     "id": "v2478",
-    "title": "[SHOT LENGTH / AR / FPS]",
+    "title": "Cinematic Video Shot Blueprint (Length, Motion & Mood)",
     "cat": "video-audio",
     "model": "Runway",
     "source": "AgriciDaniel/claude-prompts (MIT)",
@@ -30925,7 +30925,7 @@
   },
   {
     "id": "v2578",
-    "title": "[Setting] + [Time of Day/Lighting] +",
+    "title": "Structured Video Prompt Formula (Setting, Camera & Subject)",
     "cat": "video-audio",
     "model": "Runway",
     "source": "AgriciDaniel/claude-prompts (MIT)",
@@ -32245,7 +32245,7 @@
   },
   {
     "id": "v2688",
-    "title": "[Starbucks caramel coffee with cream",
+    "title": "Iced Caramel Coffee Commercial Photo (Golden Backdrop)",
     "cat": "image-generation",
     "model": "Midjourney",
     "source": "AgriciDaniel/claude-prompts (MIT)",
@@ -33109,7 +33109,7 @@
   },
   {
     "id": "v2760",
-    "title": "[Omni Reference] photorealistic shot",
+    "title": "Candid Sunlit Car Portrait (Omni Reference Shot)",
     "cat": "video-audio",
     "model": "Sora",
     "source": "AgriciDaniel/claude-prompts (MIT)",
