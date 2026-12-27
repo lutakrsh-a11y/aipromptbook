@@ -2,7 +2,7 @@
 
 Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) across **3 channels only**: Product Hunt, X (Twitter), and Quora.
 
-> **Fact-check alignment:** All metrics and URLs below match the V4.0 static build in `dist/` (`4,040` prompts total, `2,476` deep structured briefs, `1,264` indexed prompt pages + `2,776` Vault prompts, `252` Pro originals, `16` browser-side utilities on `/tools/` — including `/builder/`, `/grader/`, `/tools/compare/`, `/tools/prompt-diff/`, `/tools/robots-ai/`, `/tools/meta-preview/`, and `/tools/schema-generator/`).
+> **Fact-check alignment:** All metrics and URLs below match the V5.0 static build (`4,040` prompts total, `2,718` deep structured briefs, `1,264` indexed prompt pages + `2,776` Vault prompts, `252` Pro originals, `16` guides, `20` browser-side utilities on `/tools/` — including `/builder/`, `/grader/`, `/tools/compare/`, `/tools/prompt-diff/`, `/tools/robots-ai/`, `/tools/meta-preview/`, `/tools/schema-generator/`, `/tools/utm-builder/`, `/tools/readability/`, `/tools/prompt-compressor/`, and `/tools/thread-splitter/`).
 
 ---
 
@@ -12,9 +12,9 @@ Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) acro
 
 - **Name:** `Promptsbook`
 - **Tagline (59 / 60 chars):**
-  `Free, login-free AI prompt library + 16 browser-side tools.`
-- **Description (256 / 260 chars):**
-  `Browse 4,040 vetted AI prompts (2,476 full Role+Goal+Rules briefs) with live [placeholder] fillers and one-click copy. Grade prompts 0–100, diff versions, estimate tokens, generate robots.txt/llms.txt/Schema — 100% free, zero logins, zero extensions.`
+  `Free, login-free AI prompt library + 20 browser-side tools.`
+- **Description (255 / 260 chars):**
+  `Browse 4,040 vetted AI prompts (2,718 full Role+Goal+Rules briefs) with live [placeholder] fillers and one-click copy. Grade prompts 0–100, diff & compress drafts, check readability, build UTMs & Schema — 100% free, zero logins.`
 - **Topics:** Artificial Intelligence, Productivity, Developer Tools, Prompt Engineering *(pick top 3 allowed on launch day)*
 - **Pricing:** Free (100% free, ad-supported static site; no paid tier)
 - **Primary URL:** `https://aipromptbook.store/`
@@ -27,9 +27,9 @@ Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) acro
 > So I built the opposite: a plain, fast, static site (`aipromptbook.store`) with zero accounts, zero paywalls, and zero extensions.
 >
 > What’s inside right now:
-> - **4,040 curated prompts** (`1,264` indexed pages + `2,776` category-sharded Vault prompts), including **2,476 full-length briefs** structured around Role, Goal, Rules, Output Format, and Verification — combining 252 original briefs with attributed CC0/MIT community collections.
-> - **16 browser-side tools** — nothing leaves your device, no fake AI wrapper calls. The favorites are the **Prompt Quality Grader** (`/grader/`, scores any prompt 0–100 with a model-aware visual/text rubric), **Prompt Builder** (`/builder/`, shareable links), and **Visual Prompt Diff** (`/tools/prompt-diff/`). There’s also a token/API cost estimator, A vs B comparator, XML/Markdown formatter, `llms.txt` & AI-crawler `robots.txt` generators, SERP meta previewer, JSON-LD schema generator, negative prompt builder, and JSON prompt validator.
-> - **Original 2026 research** (`/report/state-of-ai-prompts-2026/`): I analyzed all 4,040 prompts structurally. The stat that surprised me most: **only 7% of public AI prompts include an anti-hallucination grounding rule.** Most have a role or action verb; almost none tell the model what to do when it doesn’t know something.
+> - **4,040 curated prompts** (`1,264` indexed pages + `2,776` category-sharded Vault prompts), including **2,718 full-length briefs** structured around Role, Goal, Rules, Output Format, and Verification — combining 252 original briefs with attributed CC0/MIT community collections.
+> - **20 browser-side tools** — nothing leaves your device, no fake AI wrapper calls. The favorites are the **Prompt Quality Grader** (`/grader/`, scores any prompt 0–100 with a model-aware visual/text rubric), **Prompt Builder** (`/builder/`, shareable links), **Prompt Compressor** (`/tools/prompt-compressor/`), and **Visual Prompt Diff** (`/tools/prompt-diff/`). There’s also a token/API cost estimator, A vs B comparator, XML/Markdown formatter, `llms.txt` & AI-crawler `robots.txt` generators, SERP meta previewer, JSON-LD schema generator, UTM builder, readability checker, thread splitter, negative prompt builder, and JSON prompt validator.
+> - **Original 2026 research** (`/report/state-of-ai-prompts-2026/`): I analyzed all 4,040 prompts structurally. The stat that surprised me most: **only 18.2% of public AI prompts include an anti-hallucination grounding rule.** Most have a role or action verb; almost none tell the model what to do when it doesn’t know something.
 >
 > **How it stays free:** Static HTML built in Node with zero runtime server costs, supported by lightweight ads once approved — no subscriptions, no gating behind email captures.
 >
@@ -44,15 +44,15 @@ Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) acro
 1. **Slide 1 — Hero / Positioning**
    *Caption:* `4,040 vetted AI prompts. Zero logins, zero extensions, zero paywalls. Search, fill [placeholders], and copy in one click.`
 2. **Slide 2 — Live `[Placeholder]` Filler & Deep Briefs**
-   *Caption:* `2,476 full Role + Goal + Rules + Output briefs. Fill bracketed variables inline before copying into ChatGPT, Claude, or Gemini.`
+   *Caption:* `2,718 full Role + Goal + Rules + Output briefs. Fill bracketed variables inline before copying into ChatGPT, Claude, or Gemini.`
 3. **Slide 3 — Prompt Quality Grader (0–100)**
    *Caption:* `Paste any prompt to score it 0–100 across 8 engineering signals, see exact fixes, and copy an auto-upgraded brief.`
 4. **Slide 4 — Prompt Builder + Shareable Links**
    *Caption:* `Turn a rough one-line idea into a structured brief with grounding rules and share it with a #p= link — no database required.`
-5. **Slide 5 — 16 Client-Side Utilities**
-   *Caption:* `Everything runs locally in your browser: Token & API Cost Estimator, A vs B Comparator, XML/Markdown Formatter, llms.txt & Negative Prompt builders.`
+5. **Slide 5 — 20 Client-Side Utilities**
+   *Caption:* `Everything runs locally in your browser: Token Estimator, Prompt Compressor, Readability Checker, Thread Splitter, UTM Builder, Formatter, llms.txt & Negative Prompt builders.`
 6. **Slide 6 — State of AI Prompts 2026 Report**
-   *Caption:* `Original analysis of 4,040 public prompts: 59.2% set a role, 44.3% lock an output format, and only 7% include an anti-hallucination rule.`
+   *Caption:* `Original analysis of 4,040 public prompts: 66.2% set a role, 57.9% lock an output format, and only 18.2% include an anti-hallucination rule.`
 
 ### 3 Q&A Reply Templates
 
@@ -60,7 +60,7 @@ Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) acro
 > No paywall plans — keeping the prompt library and tools login-free is the whole point of the site. Because it’s pre-rendered static HTML with client-side JS tools, hosting costs are basically zero. It’s designed to be ad-supported (lightweight display ads, never blocking copy/paste) rather than subscription-gated. If you want an offline backup, the Top 50 pack is also free to download as Markdown at `https://aipromptbook.store/free-pack/`.
 
 #### Template B — "Does the Grader / Token Estimator send my prompts to an API or store them?"
-> No. All 16 utilities on `/tools/` (including `/grader/`, `/builder/`, and `/tools/prompt-diff/`) run 100% client-side in your browser using deterministic rules and local JavaScript — no LLM calls, no prompt logging, and no account. Your saved bookmarks stay in your own browser’s `localStorage`.
+> No. All 20 utilities on `/tools/` (including `/grader/`, `/builder/`, `/tools/prompt-compressor/`, and `/tools/prompt-diff/`) run 100% client-side in your browser using deterministic rules and local JavaScript — no LLM calls, no prompt logging, and no account. Your saved bookmarks stay in your own browser’s `localStorage`.
 
 #### Template C — "Where do the 4,040 prompts come from? Do you credit creators?"
 > Every prompt is either one of our **252 original structured briefs** or curated from permissively licensed open-source repositories (**CC0-1.0 / MIT**, such as `f/prompts.chat`, `AgriciDaniel/claude-prompts`, and `SoraEase/sora-prompt`) with attribution listed on `/sources/`. We deduplicate, filter for clean English, normalize `[placeholders]`, and audit structural signals — which is how we produced the 2026 study.
@@ -71,15 +71,15 @@ Copy-ready launch assets for **Promptsbook** (`https://aipromptbook.store`) acro
 
 > **Formatting rules:** Every single post and thread tweet below is **<=260 characters**, written in plain builder English, with **zero hashtag spam**. Put outbound links in the final tweet of threads (or only when directly useful) to protect reach.
 
-### Thread 1 — The 7% Grounding Study (Publish Day 1)
+### Thread 1 — The 18.2% Grounding Study (Publish Day 1)
 
-**1/7** *(234 chars)*
+**1/7** *(237 chars)*
 I analyzed 4,040 public AI prompts to see what separates reliable outputs from confident nonsense.
 
-59.2% set an expert role.
-44.3% lock an output format.
+66.2% set an expert role.
+57.9% lock an output format.
 
-Only 7% include an anti-hallucination grounding rule.
+Only 18.2% include an anti-hallucination grounding rule.
 
 Here is the full breakdown:
 
@@ -87,14 +87,14 @@ Here is the full breakdown:
 Signals across all 4,040 prompts:
 
 - No CoT bloat: 95.3%
-- Action verb: 61.9%
-- Full length (900+ chars): 61.3%
-- Expert role: 59.2%
-- Constraints: 55.5%
-- Audience / goal: 50.5%
-- Format lock: 44.3%
-- [Placeholders]: 40.8%
-- Grounding: 7%
+- Action verb: 68.0%
+- Full length (900+ chars): 67.3%
+- Constraints: 66.4%
+- Expert role: 66.2%
+- Audience / goal: 60.2%
+- Format lock: 57.9%
+- [Placeholders]: 57.6%
+- Grounding: 18.2%
 
 **3/7** *(226 chars)*
 Look at the gap between style and truth.
@@ -114,17 +114,17 @@ Adding one line fixes a shocking share of that:
 
 "Use ONLY verified facts or the text I provided. Mark uncertain claims as [uncertain]. Never invent stats, URLs, or citations."
 
-It costs ~25 tokens. Average prompt length in the dataset is ~394 tokens.
+It costs ~25 tokens. Average prompt length in the dataset is ~406 tokens.
 
 **6/7** *(231 chars)*
 Category mix of the 4,040 prompts studied:
 
-- Coding & Dev: 20.7% (829)
-- Marketing: 16.7% (668)
-- Video & Audio: 14.6% (587)
-- Image Gen: 13.1% (524)
-- Productivity: 8.4% (336)
-- Education: 6.5% (259)
+- Marketing: 21.1% (853)
+- Image Gen: 18.0% (727)
+- Coding & Dev: 15.8% (639)
+- Video & Audio: 12.1% (488)
+- Productivity: 7.7% (310)
+- Education: 6.4% (257)
 
 Everything else is under 5%.
 
@@ -198,7 +198,7 @@ It also outputs an auto-upgraded brief you can copy immediately. Reply with your
 
 | Day | Asset | Format |
 |---|---|---|
-| **Day 1** | Thread 1 (7% grounding study) | 7-tweet thread |
+| **Day 1** | Thread 1 (18.2% grounding study) | 7-tweet thread |
 | **Day 2** | Single Post 1 — `/builder/` tool | Single post |
 | **Day 3** | Single Post 2 — Anti-robotic writing quick win | Single post |
 | **Day 4** | Single Post 3 — `/tools/token-estimator/` tool | Single post |
@@ -427,9 +427,9 @@ Start with a small preset of 5–8 targeted exclusions that match your subject (
 Because **persona framing doesn't enforce truthfulness.** Assigning a role ("Act as a senior researcher") nudges tone, vocabulary, and structure — not whether the model stops when it lacks evidence.
 
 In a structural analysis of **4,040 public AI prompts** I ran for 2026:
-- **59.2%** assigned an explicit expert role.
-- **55.5%** included rules or constraints.
-- **Only 7%** included an actual anti-hallucination or grounding rule.
+- **66.2%** assigned an explicit expert role.
+- **66.4%** included rules or constraints.
+- **Only 18.2%** included an actual anti-hallucination or grounding rule.
 
 Without an explicit grounding rule, a language model optimizes for a complete, fluent answer. If a statistic, quote, or citation isn't in its context, it tends to fill the gap with something plausible-sounding.
 

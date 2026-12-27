@@ -1,86 +1,21 @@
 {
   "auditedAt": "2026-12-27",
-  "totalHtmlPages": 1349,
+  "totalHtmlPages": 1358,
   "featuredPrompts": 1264,
+  "vaultPrompts": 2776,
   "thinDescriptionsCount": 0,
   "duplicateDescriptionsCount": 0,
-  "lowScoreUnder40Count": 102,
+  "duplicateTitlesCount": 0,
+  "lowScoreUnder40Count": 0,
+  "codeScrapsCount": 0,
+  "brokenTemplatesCount": 0,
+  "truncatedDescCount": 0,
+  "vaultBrokenTemplatesCount": 0,
+  "vaultLowScoreCount": 0,
   "metaDescriptionLengthIssues": 0,
-  "sampleRefreshTargets": [
-    {
-      "slug": "incident-timeline-writer",
-      "score": 38,
-      "model": "Claude"
-    },
-    {
-      "slug": "trend-identification-expert",
-      "score": 38,
-      "model": "Claude"
-    },
-    {
-      "slug": "swot-analysis-expert",
-      "score": 23,
-      "model": "Claude"
-    },
-    {
-      "slug": "cozy-ankara-night-capturing-a-realistic-bedroom-scene",
-      "score": 38,
-      "model": "Gemini"
-    },
-    {
-      "slug": "3d-cartoon-animation-baby-bunny-adventure",
-      "score": 20,
-      "model": "Gemini"
-    },
-    {
-      "slug": "blockchain-supply-chain-transparency-platform",
-      "score": 20,
-      "model": "Claude"
-    },
-    {
-      "slug": "blockchain-digital-identity-management-platform",
-      "score": 20,
-      "model": "Claude"
-    },
-    {
-      "slug": "calendar-optimization-expert",
-      "score": 10,
-      "model": "Claude"
-    },
-    {
-      "slug": "smart-contract-security-audit-platform",
-      "score": 20,
-      "model": "Claude"
-    },
-    {
-      "slug": "project-management-prompts",
-      "score": 10,
-      "model": "Claude"
-    },
-    {
-      "slug": "smart-contract-security-audit-expert",
-      "score": 10,
-      "model": "Claude"
-    },
-    {
-      "slug": "support-escalation-process-expert",
-      "score": 38,
-      "model": "Claude"
-    },
-    {
-      "slug": "research-methodology-expert-2",
-      "score": 38,
-      "model": "Claude"
-    },
-    {
-      "slug": "superhuman-lab",
-      "score": 37,
-      "model": "Claude"
-    },
-    {
-      "slug": "ai-powered-drug-discovery-optimization-expert",
-      "score": 38,
-      "model": "Claude"
-    }
-  ]
+  "sampleRefreshTargets": [],
+  "sampleCodeScraps": [],
+  "sampleBrokenTemplates": [],
+  "sampleTruncatedDescs": [],
+  "sampleVaultBrokenTemplates": []
 }

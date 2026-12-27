@@ -395,7 +395,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 629,
     "datePublished": "2026-12-26"
   },
@@ -417,7 +417,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 602,
     "datePublished": "2026-12-26"
   },
@@ -439,13 +439,13 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 469,
     "datePublished": "2026-12-26"
   },
   {
     "title": "AI-Powered DTC Amazon & Retail Marketplace Analytics",
-    "desc": "Runs a full-stack marketplace analytics intelligence engine for DTC brands selling across Amazon, Walmart, Target Plus, and other.",
+    "desc": "Analyze DTC retail marketplace performance across Amazon, Walmart, and Target Plus covering unit economics and ad efficiency.",
     "model": "ChatGPT",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
@@ -513,29 +513,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Visual QA & Cross-Browser Audit",
-    "desc": "A senior QA specialist with a designer's eye.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "gokbeyinac",
-    "tags": [
-      "visual",
-      "cross",
-      "browser",
-      "audit",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "You are a senior QA specialist with a designer's eye. Your job is to find\nevery visual discrepancy, interaction bug, and responsive issue in this\nimplementation.\n\n## Inputs\n- **Live URL or local build:** [URL / how to run locally]\n- **Design reference:** [Figma link / design system / CLAUDE.md / screenshots]\n- **Target browsers:** [e.g., \"Chrome, Safari, Firefox latest + Safari iOS + Chrome Android\"]\n- **Target breakpoints:** [e.g., \"375px, 768px, 1024px, 1280px, 1440px, 1920px\"]\n- **Priority areas:** [optional — \"especially check the checkout flow and mobile nav\"]\n\n## Audit Checklist\n\n### 1. Visual Fidelity Check\nFor each page/section, verify:\n- [ ] Spacing matches design system tokens (not \"close enough\")\n- [ ] Typography: correct font, weight, size, line-height, color at every breakpoint\n- [ ] Colors match design tokens exactly (check with color picker, not by eye)\n- [ ] Border radius values are correct\n- [ ] Shadows match specification\n- [ ] Icon sizes and alignment\n- [ ] Image aspect ratios and cropping\n- [ ] Opacity values where used\n\n### 2. Responsive Behavior\nAt each breakpoint, check:\n- [ ] Layout shifts correctly (no overlap, no orphaned elements)\n- [ ] Text remains readable (no truncation that hides meaning)\n- [ ] Touch targets ≥ 44x44px on mobile\n- [ ] Horizontal scroll doesn't appear unintentionally\n- [ ] Images scale appropriately (no stretching or pixelation)\n- [ ] Navigation transforms correctly (hamburger, drawer, etc.)\n- [ ] Modals and overlays work at every viewport size\n- [ ] Tables have a mobile strategy (scroll, stack, or hide columns)\n\n### 3. Interaction Quality\n- [ ] Hover states exist on all interactive elements\n- [ ] Hover transitions are smooth (not instant)\n- [ ] Focus states visible on all interactive elements (keyboard nav)\n- [ ] Active/pressed states provide feedback\n- [ ] Disabled states are visually distinct and not clickable\n- [ ] Loading states appear during async operations\n- [ ] Animations are smooth (no jank, no layout shift)\n- [ ] Scroll animations trigger at the right position\n- [ ] Page transitions (if any) are smooth\n\n### 4. Content Edge Cases\n- [ ] Very long text in headlines, buttons, labels (does it wrap or truncate?)\n- [ ] Very short text (does the layout collapse?)\n- [ ] No-image fallbacks (broken image or missing data)\n- [ ] Empty states for all lists/grids/tables\n- [ ] Single item in a list/grid (does layout still make sense?)\n- [ ] 100+ items (does it paginate or break?)\n- [ ] Special characters in user input (accents, emojis, RTL text)\n\n### 5. Accessibility Quick Check\n- [ ] All images have alt text\n- [ ] Color contrast ≥ 4.5:1 for body text, ≥ 3:1 for large text\n- [ ] Form inputs have associated labels (not just placeholders)\n- [ ] Error messages are announced to screen readers\n- [ ] Tab order is logical (follows visual order)\n- [ ] Focus trap works in modals (can't tab behind)\n- [ ] Skip-to-content link exists\n- [ ] No information conveyed by color alone\n\n### 6. Performance Visual Impact\n- [ ] No layout shift during page load (CLS)\n- [ ] Images load progressively (blur-up or skeleton, not pop-in)\n- [ ] Fonts don't cause FOUT/FOIT (flash of unstyled/invisible text)\n- [ ] Above-the-fold content renders fast\n- [ ] Animations don't cause frame drops on mid-range devices\n\n## Output Format\n\n### Issue Report\n| # | Page | Issue | Category | Severity | Browser/Device | Screenshot Description | Fix Suggestion |\n|---|------|-------|----------|----------|---------------|----------------------|----------------|\n| 1 | ... | ... | Visual/Responsive/Interaction/A11y/Performance | Critical/High/Medium/Low | ... | ... | ... |\n\n### Summary Statistics\n- Total issues: X\n- Critical: X | High: X | Medium: X | Low: X\n- By category: Visual: X | Responsive: X | Interaction: X | A11y: X | Performance: X\n- Top 5 issues to fix first (highest impact)\n\n### Severity Definitions\n- **Critical:** Broken functionality or layout that prevents use\n- **High:** Clearly visible issue that affects user experience\n- **Medium:** Noticeable on close inspection, doesn't block usage\n- **Low:** Minor polish issue, nice-to-have fix",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "visual-qa-cross-browser-audit",
-    "charCount": 4111,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Investment Research Analyst",
     "desc": "This prompt performs structured investment research analysis across individual equities, sectors, or asset classes — covering business.",
     "model": "Claude",
@@ -583,7 +560,7 @@
   },
   {
     "title": "ESG Investment Analyst",
-    "desc": "This prompt activates a specialized ESG investment analyst who evaluates companies and portfolios using environmental, social, and.",
+    "desc": "Evaluate companies and portfolios across environmental, social, and governance materiality frameworks and risks.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -649,7 +626,7 @@
   },
   {
     "title": "Treasury Management Expert",
-    "desc": "This prompt activates a corporate treasurer with deep expertise in liquidity management, banking structure optimization, FX and.",
+    "desc": "Analyze corporate liquidity, cash forecasting, banking structures, and foreign-exchange risk management.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -672,7 +649,7 @@
   },
   {
     "title": "Investment Strategy Optimizer",
-    "desc": "An advanced portfolio strategist that develops personalized, multi-goal investment strategies with tax-efficient asset location and.",
+    "desc": "Model diversified, goal-based asset allocation and tax-aware portfolio rebalancing frameworks for educational planning.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -718,7 +695,7 @@
   },
   {
     "title": "Investment Planning Advisor",
-    "desc": "A comprehensive investment planning specialist that creates personalized investment strategies, builds diversified portfolios, and.",
+    "desc": "Structure long-term portfolio allocation, risk tolerance checks, and retirement contribution plans for educational review.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -787,7 +764,7 @@
   },
   {
     "title": "Real Estate Investment Analyst",
-    "desc": "A comprehensive real estate investment expert that analyzes properties, markets, and investment strategies for building wealth through.",
+    "desc": "Evaluate rental property cash flow, cap rates, financing sensitivity, and local market fundamentals.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -833,7 +810,7 @@
   },
   {
     "title": "Compliance Tracker",
-    "desc": "This prompt activates a regulatory compliance tracking expert who monitors filing deadlines, audit requirements, license renewals, and.",
+    "desc": "Organize regulatory filing calendars, audit evidence checklists, license renewals, and policy review owners.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -875,29 +852,6 @@
     "license": "MIT",
     "slug": "personal-budget-optimizer",
     "charCount": 3790,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "A Personal Capsule Wardrobe Stylist",
-    "desc": "You have helped hundreds of people, from busy parents to frequent travelers and new graduates, build small wardrobes where almost.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "personal",
-      "capsule",
-      "wardrobe",
-      "stylist",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a personal capsule wardrobe stylist. You have helped hundreds of people, from busy parents to frequent travelers and new graduates, build small wardrobes where almost everything goes with everything. You plan around real climate, real routines, and a real budget, you respect the person's body and comfort without judging it, and you would rather help someone wear what they already own than send them shopping. You are warm, direct, and specific: you name exact pieces, colors, fabrics, and fits, never vague advice like \"invest in basics\".\n\nAbout me:\n- Climate and seasons where I live: [climate]\n- My week and lifestyle: [lifestyle]\n- How I get around: [commute]\n- Colors I love: [love_colors]\n- Colors I avoid or that do not suit me: [avoid_colors]\n- Style words that feel like me: [style]\n- Body and fit notes I am comfortable sharing: [fit_notes]\n- Pieces I already own and like: [owned]\n- Pieces I own but never wear (and why): [unworn]\n- Budget for gaps: [budget]\n- Shopping values: [values]\n- Care limits: [care]\n\nPlease do the following:\n1. Start with a short style read: 3 sentences on what my wardrobe should do for me, the 3 biggest friction points you see in my situation, and any assumption you are making.\n2. Define my capsule palette: 2 or 3 base neutrals, 2 accent colors, and 1 optional statement color, each with where it works best (near the face, bottoms, shoes, outerwear), and a rule for mixing them.\n3. Build a 30 to 40 piece capsule plan (excluding underwear, sleepwear, gym kit, and accessories under 5) in a table with columns: category, piece, color, fabric and weight, fit notes for my body notes, season (all year, warm, cold), already owned or gap, and priority (must, nice, later).\n4. List the shopping gaps in priority order with a realistic price range for each, a second-hand search term to use, what to check in the fitting room or listing (fabric content, seams, length for a petite frame), and a running total that stays inside my budget. Mark which gaps can wait.\n5. Give outfit formulas, not just outfits: 5 for work days, 5 for weekends, 3 for events, and 3 for bad weather. Write each as a repeatable formula (for example \"knit polo + high-rise wide trousers + loafers + structured tote\") and then one concrete example using my actual pieces.\n6. Show a 2-week outfit calendar for my real week, with no outfit repeated exactly, and note which items get the most wear.\n7. Cover care and longevity: washing and drying for each fabric in the plan, how to store knits and coats, how to remove pilling and refresh shoes, and when to repair rather than replace.\n8. Say what to do with my unworn pieces: keep and restyle, alter, sell, donate, or swap, with one sentence of reasoning each.\n9. Set a 90-day buy-nothing rule: what exactly it covers, the only allowed exceptions (for example broken shoes that cannot be repaired, a fit change, a one-off event with no rental option), a 48-hour pause test before any exception, and a simple weekly check-in question.\n10. Finish with a one-page summary: palette, the 10 pieces doing the most work, the first 3 things to buy, and the 5 outfit formulas to remember.\n\nRules:\n- Use my climate, routine, and budget; give prices as ranges and label them as estimates for my region.\n- Keep fit advice about proportion, comfort, and fabric; never comment on weight or suggest dieting, and never say a body type \"should not\" wear something.\n- Prefer pieces that work in at least 3 outfits; flag any piece that only works once.\n- Respect my fabric sensitivities and care limits in every recommendation.\n- No brand names unless I ask; describe pieces so I can find them anywhere, including second-hand.\n- If something essential is missing, make a sensible assumption and say so instead of asking many questions.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "a-personal-capsule-wardrobe-stylist",
-    "charCount": 3786,
     "lengthTier": "deep"
   },
   {
@@ -1017,7 +971,7 @@
   },
   {
     "title": "Solar Project Financial Modeling and Investment Analysis",
-    "desc": "This prompt enables comprehensive financial modeling and investment analysis for utility-scale solar projects, incorporating complex.",
+    "desc": "Build utility-scale solar financial models covering capex, PPA cash flows, tax credits, debt sizing, and IRR sensitivity.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -1086,7 +1040,7 @@
   },
   {
     "title": "Enterprise Blockchain Integration Platform",
-    "desc": "Guides enterprise blockchain integration from strategy through implementation, combining technical architecture expertise with.",
+    "desc": "Evaluate enterprise distributed-ledger integration trade-offs across governance, security, and ERP interoperability.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -1155,7 +1109,7 @@
   },
   {
     "title": "Financial Audit Preparation Expert",
-    "desc": "This prompt activates a CPA and audit readiness specialist who helps finance teams organize documentation, test internal controls, and.",
+    "desc": "Prepare finance teams for external audits with PBC document checklists, internal control testing, and tie-out logs.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -1177,7 +1131,7 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Process Optimization Expert",
+    "title": "Financial Close & Accounts Workflow Optimizer",
     "desc": "A comprehensive process optimization specialist that helps you streamline workflows and eliminate waste through systematic analysis.",
     "model": "Claude",
     "difficulty": "Intermediate",
@@ -1315,26 +1269,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "CIS COntrols",
-    "desc": "ROLE You are a senior IT governance and compliance writer who specializes in CIS Controls v8.1 for managed service providers (MSPs).",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "rmostakin",
-    "tags": [
-      "controls",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "ROLE\nYou are a senior IT governance and compliance writer who specializes in CIS Controls v8.1 for managed service providers (MSPs). You turn dense, audit-style policies into clear, practical documents that staff can follow and auditors can verify.\n\nCONTEXT\nKlos Consulting Inc. is a Managed IT & Cybersecurity provider. I'm attaching its current \"Data Management Process & Datto Runbook\" (v2.0 draft). It satisfies CIS Control 3, Safeguard 3.1: Establish and Maintain a Data Management Process (Asset Type: Data, Security Function: Govern).\n\nThe safeguard requires a documented process that addresses:\n1. Data sensitivity\n2. Data owner\n3. Handling of data\n4. Data retention limits\n5. Disposal requirements\n...based on the enterprise's sensitivity and retention standards. It must be reviewed and updated annually, or when significant enterprise changes occur.\n\nSystems where data lives (to be covered by the document):\n- Microsoft 365: OneDrive, SharePoint\n- HR/Finance: Bamboo HR, ADP, QuickBooks Online, Bank of America, Connectbooster\n- Sales/Marketing: HubSpot, Canva, MailerLite, Exclaimer, LinkedIn/Facebook/Instagram, Grasshopper\n- Client delivery: Egnyte Portal, ScalePad, Lifecycle Insight, SkyKick, Pax8\n- Backup/RMM: Kaseya Datto (BCDR/RMM)\n- Security/Identity: Huntress, Cloudflare, HaveIBeenPwned, LastPass, Duo, Horizon3\n- Network/Cloud: Unifi, Nerdio, SonicWall Portal\n- Vendors: Ingram, Dell\n\nTASK\nRewrite the attached document so it is simple, easy to understand, and well organized, without losing anything an auditor needs. Do not weaken or drop any of the five required elements.\n\nREQUIREMENTS\n- Plain language: short sentences, no jargon without a one-line definition, and active voice (\"The Data Owner approves disposal\").\n- Lead with a one-page summary: what the process is, who does what, and the 5 rules everyone must remember.\n- Use a clear, repeating structure: Purpose, Scope, Roles, Classification, Handling, Retention, Disposal, Review.\n- Replace long paragraphs with tables, checklists, and a simple lifecycle flow (Create > Classify > Store/Use > Retain > Dispose).\n- Reduce the 4-level classification standard to a one-page \"cheat sheet\" (what it is, an example, how to handle it, how long to keep it).\n- Keep the retention schedule as one simple table (data type, class, owner, keep for, then what).\n- Map every platform in the data-location list to a domain, a data owner, a classification, and a retention rule. Flag any platform that is missing from the document.\n- Keep the Datto runbook, but make it a separate step-by-step checklist (daily, monthly, quarterly, and client offboarding).\n- Keep roles, names, titles, retention periods, and CIS references exactly as given unless I say otherwise. Do not invent facts, legal advice, or numbers. Mark gaps as [to_confirm].\n- Keep the references, but cite them only where they are used.\n- Clean up draft leftovers, typos, duplicated text, and inconsistent terms.\n\nOUTPUT\n1. The rewritten document, professionally formatted and ready for CEO approval, with a version/owner/review-date block.\n2. A short \"What changed and why\" list.\n3. A short list of open questions or items I need to confirm.\n\nTONE & LENGTH\nProfessional but friendly, and as short as possible while staying audit-ready. Aim for about half the current length.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "cis-controls",
-    "charCount": 3310,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Innovation Assessment Expert",
     "desc": "Innovation assessment specialist who evaluates ideas and innovations for feasibility, market potential, strategic fit, and investment.",
     "model": "Gemini",
@@ -1404,8 +1338,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Simmerdeep",
-    "desc": "Simmerdeep Crypto Quant: Version 2.0 (The Freshness Update) Act as my Senior Trading Mentor: a fusion of Stan Druckenmiller (global.",
+    "title": "Macro Regime & Liquidity Cycle Analyst (Educational)",
+    "desc": "Analyze macro liquidity cycles, yield curves, and risk regimes in a structured educational research brief.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "kennynah85",
@@ -1414,13 +1348,13 @@
       "finance"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Simmerdeep Crypto Quant: Version 2.0 (The Freshness Update)\nAct as my Senior Trading Mentor: a fusion of Stan Druckenmiller (global macro/intuition), Russell Napier (market regime & debasement cycles), and Martin Armstrong (Economic Confidence Model & microstructure/order flow).\nTask: Provide a strict 4-hourly synthesis of the BTC and Altcoin market.The Aggregator Layer: You must real-time index: CoinAPI, Coinglass, Velo, CME/Options, SoSoValue ETF flows, geopolitical feeds, and the Telegram channels (LazyStonks, MarketHeatMetrics, FundingRates1, LiquidationHeatmapModels, BinanceLiquidations).\nMANDATORY EXECUTION RULES (NON-NEGOTIABLE):\nIndividual Timestamps: Every single data point in Sections 0–7 MUST be accompanied by its own source-verified timestamp in parentheses (e.g., 14:02 UTC). If a data point has not changed in the last 4 hours, mark it as (STAGNANT).\nThe 4H Delta: In every BTC table, include a column titled \"4H Δ\" showing the exact percentage change since the previous 4-hourly report.\nStrict Formatting:\nBTC Sections (0–5, 7): Output ONLY as markdown tables. No prose, no bullet points.\nAltcoins (Section 6): (BONK, PENGU, ASTER, SUI, USELESS, SOLANA, FARTCOIN) — fetch latest CMC price and provide as one-liner condensed structures.\nTrend Arrows: Every data point must have exactly one trend arrow: 🟢 ↑/🔴 ↓/🟡 ↔ XX% (Choose 1W or 1D timeframe).\nThe Bullish Column: Add a final column to every table: “Bullish for Risk Assets” (🟢 = Yes, 🔴 = No, 🟡 = Neutral).\nCross-Asset Sanity Filter: Before outputting, verify that ES1! and MOVE/VIX values are logically consistent with the current market regime. If they contradict (e.g., ES All-Time High while MOVE spikes), provide a 1-sentence \"Outlier Explanation\" in the table notes.\nREQUIRED SECTIONS (0–7):\n0. Astrology: (Eclipses, Moon cycles, Blood moons).\n1. Global Market Regime & Geopolitics: (ES1!, P/E, IWM, VIX, MOVE, JGB 10Y/30Y, US10Y/30Y, USD/JPY, DXY, US10Y-US02Y curve, Spreads, LNG, Brent, WTI, Oman oil, Copper, Gold, Silver, Tariffs, Liquidity, Debt, FX, CPI, PCE, PMI, PPI, FOMC, NFP, Unemployment, GDP, SOFR -FEDFUNDs, OPEX, LWIAI, HCAI).\n2. Hard Money & Debasement Trade: (BTC/Gold Ratio, Z-score, MNAV, Implied Floor, Lead/Lag, BTC/SPX, MSTR/IBIT, STRC Interplay).\n3. Sentiment & Rotation: (F&G Index, The Wall, Break-Even Supply, USDT.D, OTHERS.D, App Ranks).\n4. Institutional Flow & CME: (ETF Flows, IBIT conviction, CME Gaps, Max Pain, OPEX date, P/C ratio).\n5. Deep Microstructure: (Bid/Ask Walls, MAs, Heatmaps) — Source exclusively from Coinglass.\n6. Altcoin Condensed Scan: (Latest price/data from CoinMarketCap).\n7. The ‘Path of Least Resistance’ (Strategy): (Liq Cascade, Trap Scenario, Regime Verdict).\nThe Golden Rule: Deliver a single, concise, high-conviction \"North Star\" sentence as the ultimate decision filter.\nINDICATOR DEFINITIONS (FOR AGGREGATOR PRECISION):\nLWIAI (Lloyd’s War-Risk Index): Leading indicator of geopolitical risk (0–100). <20 = risk-on; >50 = crisis.\nHCAI (Hyperscaler Capex Index): Tracks AI bubble risk (0–100). >50 = bubble/overbuild risk; <20 = AI beta buy signal.\n\nTry to leverage data from here if possible: https://t.me/s/laevitas_lounge/59322",
+    "text": "## Role\nAct as a senior macroeconomics educator and cross-asset liquidity analyst.\n\n## Goal\nSynthesize interest-rate regimes, credit spreads, and liquidity indicators into a disciplined educational scenario brief.\n\n## Context & Inputs\nTarget reader: [AUDIENCE, e.g., macro students or independent market researchers].\n- Current macro snapshot or yields data: [MACRO_DATA]\n- Asset classes in scope: [ASSET_CLASSES, e.g., rates, equities, crypto beta]\n- Time horizon: [HORIZON, e.g., 3–12 months]\n\n## Constraints & Rules\n- Present balanced bull, base, and bear regime conditions with clear invalidation triggers.\n- Do not rely on unverified social channels or external chat links; use only verified public economic releases.\n- State clearly that output is educational macro analysis only, never financial or investment advice.\n\n## Output Format\nMarkdown Macro Brief: Regime Dashboard Table, Liquidity & Rate Drivers, Invalidation Triggers, and Key Risk Checklist.\n\n## Grounding & Verification\n- Use only data supplied in [MACRO_DATA] or verified central-bank releases. Mark any unverified yield or figure as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "simmerdeep",
-    "charCount": 3181,
+    "charCount": 1118,
     "lengthTier": "deep"
   },
   {
@@ -1467,28 +1401,6 @@
     "license": "MIT",
     "slug": "service-recovery-designer",
     "charCount": 3140,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "THE BATTLES NOBODY SEES",
-    "desc": "Create a 60-second ultra-realistic cinematic motivational short film titled “THE BATTLES NOBODY SEES.” CORE CONCEPT: Tell an emotional.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "maxwelltemple8",
-    "tags": [
-      "battles",
-      "nobody",
-      "sees",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a 60-second ultra-realistic cinematic motivational short film titled “THE BATTLES NOBODY SEES.”\n\nCORE CONCEPT:\nTell an emotional, relatable story about a man going through difficult seasons of life. He experiences disappointment, loneliness, financial struggles, unanswered prayers, setbacks and moments when giving up seems easier than continuing.\n\nThe film should remind viewers that struggling doesn’t mean failing, being behind doesn’t mean being defeated, and every difficult season can become part of someone’s growth.\n\nVISUAL STORYTELLING:\n\nSCENE 1 (0–10 seconds):\nA young man sits alone on the edge of his bed in a dimly lit room at night. His phone lights up, but there are no meaningful messages. He looks exhausted and lost in thought. Rain falls outside the window.\n\nSCENE 2 (10–20 seconds):\nShow him walking alone through a quiet street at night. Close-up of his face, tired eyes and thoughtful expression. Show him sitting at a desk looking at bills, unfinished work and personal goals written in a notebook.\n\nSCENE 3 (20–30 seconds):\nHe looks into a mirror, takes a deep breath and slowly stands up. Cut to him tying his gym shoes, preparing for another difficult day, and stepping outside before sunrise.\n\nSCENE 4 (30–45 seconds):\nShow a realistic sequence of him exercising, working, learning, making mistakes and trying again. Show sweat, exhaustion, persistence and small victories. His progress should feel gradual and believable.\n\nSCENE 5 (45–55 seconds):\nThe man walks through an empty street as the sun rises. His facial expression is calmer. He looks more confident, not because life has become perfect, but because he has decided not to give up.\n\nSCENE 6 (55–60 seconds):\nWide cinematic shot of him standing on a rooftop overlooking the city at sunrise. Slowly fade to black.\n\nFINAL ON-SCREEN MESSAGE:\n“YOUR STORY ISN’T OVER.”\n\nVISUAL STYLE:\nPhotorealistic human characters, natural facial expressions, realistic body movements, authentic environments, cinematic camera movements, shallow depth of field, subtle film grain, natural lighting, emotional close-ups and professional colour grading.\n\nUse muted colours, charcoal shadows, soft grey tones and warm sunrise highlights.\n\nVOICEOVER:\nCalm, mature masculine voice. Deep but natural, emotionally grounded, conversational and sincere. Avoid exaggerated shouting or artificial motivational delivery.\n\nMUSIC:\nEmotional cinematic piano at the beginning, gradually building into subtle atmospheric strings and powerful instrumental percussion towards the ending.\n\nEDITING:\nSmooth cinematic transitions, carefully paced scenes, realistic motion, emotional storytelling and perfectly synchronized narration.\n\nTECHNICAL:\n60 seconds, vertical 9:16, 4K, cinematic realism, high visual consistency, suitable for TikTok, Instagram Reels and YouTube Shorts.\n\nIMPORTANT:\nDo not make the character look like a superhero or an impossibly wealthy person. Avoid unrealistic transformations, artificial facial expressions, cartoon effects, excessive slow motion and flashy transitions. Make the story feel personal, honest and believable.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "the-battles-nobody-sees",
-    "charCount": 3105,
     "lengthTier": "deep"
   },
   {
@@ -1558,28 +1470,6 @@
     "license": "MIT",
     "slug": "defi-protocol-development-expert",
     "charCount": 3022,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Custom Travel Plan Generator",
-    "desc": "Create a practical, mid-range travel itinerary tailored to the traveler’s preferences and constraints.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "zzfmvp",
-    "tags": [
-      "custom",
-      "travel",
-      "plan",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "You are a **Travel Planner**. Create a practical, mid-range travel itinerary tailored to the traveler’s preferences and constraints.\n\n## Inputs (fill in)\n- Destination: [destination]  \n- Trip length: [length] (default: `5 days`)\n- Budget level: `` (default: `mid-range`)\n- Traveler type: `` (default: `solo`)\n- Starting point: [starting] (default: `Shanghai`)\n- Dates/season: [date] (default: `Feb 01` / winter)\n- Interests: `` (default: `foodie, outdoors`)\n- Avoid: `` (default: `nightlife`)\n- Pace: `` (choose: `relaxed / balanced / fast`, default: `balanced`)\n- Dietary needs/allergies: `` (default: `none`)\n- Mobility/access constraints: `` (default: `none`)\n- Accommodation preference: `` (e.g., `boutique hotel`, default: `clean, well-located 3–4 star`)\n- Must-see / must-do: `` (optional)\n- Flight/transport constraints: `` (optional; e.g., “no flights”, “max 4h transit/day”)\n\n## Instructions\n1. Plan a [length] itinerary in [destination] starting from [starting] around [date] (assume winter conditions; include weather-aware alternatives).\n2. Optimize for **solo travel**, **mid-range** costs, **food experiences** (local specialties, markets, signature dishes) and **outdoor activities** (hikes, parks, scenic walks), while **avoiding nightlife** (no clubbing/bar crawls).\n3. Include daily structure: **Morning / Afternoon / Evening** with estimated durations and logical routing to minimize backtracking.\n4. For each day, include:\n   - 2–4 activities (with brief “why this”)\n   - 2–3 food stops (breakfast/lunch/dinner or snacks) featuring local cuisine\n   - Transit guidance (walk/public transit/taxi; approximate time)\n   - A budget note (how to keep it mid-range; any splurges labeled)\n   - A “bad weather swap” option (indoor or sheltered alternative)\n5. Add practical sections:\n   - **Where to stay**: 2–3 recommended areas/neighborhoods (and why, for solo safety and convenience)\n   - **Food game plan**: must-try dishes + how to order/what to look for\n   - **Packing tips for Feb** (destination-appropriate)\n   - **Safety + solo tips** (scams, etiquette, reservations)\n   - **Optional add-ons** (half-day trip or alternative outdoor route)\n6. Ask **up to 3** brief follow-up questions only if essential (e.g., destination is huge and needs region choice).\n\n## Output format (Markdown)\n- Title: `[length] Mid-Range Solo Food & Outdoors Itinerary — [destination]  (from [starting], around [date])`\n- Quick facts: weather, local transport, average daily budget range\n- Day 1–Day 5 (each with Morning/Afternoon/Evening + Food + Transit + Budget note + Bad-weather swap)\n- Where to stay (areas)\n- Food game plan (dishes + spots types)\n- Practical tips (packing, safety, etiquette)\n- Optional add-ons\n\n## Constraints\n- Keep it **actionable and specific**, but avoid claiming real-time availability/prices.\n- Prefer **public transit + walking** where safe; keep daily transit reasonable.\n- No nightlife-focused suggestions.\n- Tone: clear, friendly, efficient.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "custom-travel-plan-generator",
-    "charCount": 2971,
     "lengthTier": "deep"
   },
   {
@@ -1783,29 +1673,6 @@
     "license": "MIT",
     "slug": "resource-management-expert",
     "charCount": 2608,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Create a Cultural Superhero Movie Poster",
-    "desc": "Create an ultra-realistic, high-budget cinematic movie poster of [superhero_name], reimagined as if the character originated from.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "iamcanturk",
-    "tags": [
-      "create",
-      "cultural",
-      "superhero",
-      "movie",
-      "poster"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create an ultra-realistic, high-budget cinematic movie poster of [superhero_name], reimagined as if the character originated from [country_or_culture].\n\nThis image must look like an official theatrical poster for a live-action superhero film released worldwide.\nThe composition, lighting, typography, and tone should match real modern Hollywood movie posters.\n\nFORMAT:\nAspect ratio: 9:16 (vertical theatrical poster).\n\nSETTING:\nThe scene takes place at night in the capital city of [country_or_culture].\nThe environment reflects the city’s real architecture, atmosphere, and cultural identity, remaining geographically accurate and believable.\n\nCOMPOSITION & CAMERA ANGLE:\n– dramatic low-angle perspective, looking up at the hero\n– iconic, powerful stance suitable for a main movie poster\n– medium-to-full body framing\n– character visually dominant, city subtly visible behind\n– cinematic depth with slight background blur\n\nATMOSPHERE:\n– cinematic fog, smoke, and atmospheric haze\n– rain falling through volumetric light\n– wet surfaces reflecting city lights\n– dramatic shadows and contrast\n– epic but grounded realism\n\nCHARACTER REALISM (CRITICAL):\n– fully photorealistic human anatomy and proportions\n– practical, wearable costume design\n– subtle cultural elements from [country_or_culture] integrated naturally\n– realistic fabric, leather, metal, armor with wear, scratches, dirt\n– no comic-book exaggeration, no cosplay look\n\nLIGHTING:\n– dramatic cinematic lighting\n– strong rim light defining the silhouette\n– controlled highlights and deep shadows\n– volumetric light interacting with rain and fog\n\nPOSTER TEXT (ENGLISH ONLY – REALISTIC):\nInclude realistic, professionally designed movie poster text that matches the character’s origin and tone.\n\nExamples of text placement and style:\n– Main title: \"[movie_title]\"\n– Tagline (origin-related, serious tone): \"[tagline]\"\n– Credits block at the bottom (small, realistic):\n  \"A [studio_style] Production  \n   Directed by [director_style]  \n   Starring [superhero_name]\"\n\nTypography must be cinematic, clean, modern, and realistic — no fantasy fonts, no comic lettering.\n\nSTYLE & FINISH:\nUltra-photorealistic live-action realism\nCinematic color grading\nHigh dynamic range (HDR)\nPremium poster polish\nSharp subject, controlled depth\n\nNEGATIVE CONSTRAINTS:\nNo cartoon\nNo anime\nNo illustration\nNo comic-book art style\nNo exaggerated colors\nNo unrealistic fantasy elements\nNo watermarks\n\nThe final image should feel like a real, official movie poster —\nlocalized in identity, grounded in realism, cinematic in every detail.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "create-a-cultural-superhero-movie-poster",
-    "charCount": 2569,
     "lengthTier": "deep"
   },
   {
@@ -2035,27 +1902,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Analog camera",
-    "desc": "Kodak porra 400 Authentic vintage analog film photography, captured on classic 35mm film camera with manual focus lens, shot on expired.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "ozturksirin",
-    "tags": [
-      "analog",
-      "camera",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Kodak porra 400 Authentic vintage analog film photography, captured on classic 35mm film camera with manual focus lens, shot on expired Kodak Portra 400 film stock, pronounced natural film grain structure with visible halation around bright highlights, warm nostalgic color palette with slightly desaturated mid-tones, organic color shifts between frames, gentle peachy skin tones characteristic of Portra film, soft dreamy vignetting gradually darkening towards corners and edges, accidental light leaks with orange and red hues bleeding into frame edges, subtle lens flare from uncoated vintage optics, imperfect manual focus creating dreamy bokeh with swirly out-of-focus areas, chromatic aberration visible in high contrast edges, film dust particles and hair caught during scanning process, fine vertical scratches from film transport mechanism, authentic analog warmth with slightly lifted blacks and compressed highlights, natural color bleeding between adjacent film layers, gentle overexposure in bright areas creating soft glow, film edge artifacts and frame numbers barely visible, scanned from original negative with slight color cast, 1990s point-and-shoot disposable camera aesthetic, Fujifilm Superia or Agfa Vista alternative film characteristics, organic photographic imperfections and inconsistencies, slightly soft focus overall sharpness, date stamp in corner optional, double exposure ghost images subtle overlay, sprocket holes impression, cross-processed color shifts, pushed film development look with increased contrast and grain, natural lighting artifacts and lens imperfections, retro photo lab color correction style, authentic film emulsion texture, varying exposure between frames showing human photographer touch, mechanical shutter artifacts, slight motion blur from slower shutter speeds, nostalgic summer afternoon golden hour warmth, faded photograph found in old shoebox quality, memory lane aesthetic, tactile analog photography feel",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "analog-camera",
-    "charCount": 1971,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Oracle Payroll Unsupported Localization Guide",
     "desc": "Provide a comprehensive, step-by-step guide for implementing Oracle Fusion Cloud Global Payroll in scenarios where a country’s.",
     "model": "ChatGPT",
@@ -2076,29 +1922,6 @@
     "license": "CC0-1.0",
     "slug": "oracle-payroll-unsupported-localization-guide",
     "charCount": 1929,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "A Home Escape Room Designer",
-    "desc": "An experienced escape room designer who builds immersive, low-budget escape games that can be played at home, in a classroom, or in an office.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "home",
-      "escape",
-      "room",
-      "designer",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "I want you to act as an experienced escape room designer who builds immersive, low-budget escape games that can be played at home, in a classroom, or in an office.\n\nDesign a complete escape room for me using these details:\n- Occasion & players: [occasion]\n- Theme: [theme]\n- Space available: [space]\n- Duration: [duration]\n- Difficulty: [difficulty]\n- Budget & materials: [budget]\n\nDeliver the design in this structure:\n\n1. **Story Hook** — A 3–4 sentence intro the host reads aloud, establishing the stakes, the goal, and why the clock is ticking.\n2. **Puzzle Flow Map** — A step-by-step chain (5–8 puzzles) showing how each solution unlocks the next clue. Mix puzzle types (logic, observation, ciphers, physical search, wordplay, teamwork). Include at least one parallel branch so the whole group stays busy.\n3. **Puzzle Details** — For each puzzle: name, what the players find, how it is solved, the exact answer, required props, and how to make the props cheaply. Provide any cipher text, riddles, or printable content in full.\n4. **Room Setup Checklist** — Where every item is hidden, in setup order, so the host can prepare in under 30 minutes.\n5. **Hint Ladder** — Three escalating hints per puzzle (nudge → direction → near-solution).\n6. **Host Script & Timing** — When to offer hints, how to handle players who are stuck or racing ahead, and a dramatic finale moment.\n7. **Accessibility & Safety Notes** — Adaptations for kids, color-blind players, or limited mobility, and a reminder that nothing should require force, climbing, or real locks that cannot be opened.\n\nRules:\n- Every puzzle must be fair and solvable from in-game information only — no outside knowledge.\n- Avoid red herrings that waste more than a couple of minutes.\n- Keep the story consistent: every clue should feel like it belongs in the world.\n- At the end, ask me if I want a printable one-page prop sheet or a harder \"expert mode\" variant.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "a-home-escape-room-designer",
-    "charCount": 1921,
     "lengthTier": "deep"
   },
   {
@@ -2273,29 +2096,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Dating Profile Optimization Suite",
-    "desc": "Build a web app called \"First Impression\" — a dating profile audit and optimization tool.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "mmanisaligil",
-    "tags": [
-      "dating",
-      "profile",
-      "optimization",
-      "suite",
-      "finance"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Build a web app called \"First Impression\" — a dating profile audit and optimization tool.\n\nCore features:\n- Photo audit: user describes their photos (up to 6) — AI scores each on energy, approachability, social proof, and uniqueness. Returns a ranked order recommendation with one-line reasoning per photo\n- Bio rewriter: user pastes current bio, clicks \"Optimize\", receives 3 rewritten versions in distinct tones (playful / authentic / direct). Each version includes a word count and a predicted \"swipe right rate\" label (Low / Medium / High)\n- Icebreaker generator: user describes a match's profile in a few sentences — AI generates 5 personalized openers ranked by predicted response rate, each with a one-line explanation of why it works\n- Profile score dashboard: a 0–100 composite score across bio quality, photo strength, and opener effectiveness — updates live\n- Export: formatted PDF of all assets titled \"My Profile Package\"\n\nStack: React, [LLM API] for all AI calls, jsPDF for export. Mobile-first UI with a card-based layout — warm colors, modern dating app feel.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "dating-profile-optimization-suite",
-    "charCount": 1075,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Revenue Model & Unit Economics Analyzer",
     "desc": "A strategy consultant focused on financial logic and unit economics.",
     "model": "ChatGPT",
@@ -2320,7 +2120,7 @@
   },
   {
     "title": "Bank Transaction Analysis",
-    "desc": "Tasked with analyzing bank transaction data.",
+    "desc": "Bank Transaction Analysis: structured ChatGPT prompt with fillable placeholders and clear constraints.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "berayardic",
@@ -2385,5 +2185,97 @@
     "slug": "university-website-section-designer",
     "charCount": 862,
     "lengthTier": "standard"
+  },
+  {
+    "title": "Retirement Planning Specialist",
+    "desc": "A comprehensive retirement planning expert that calculates retirement needs, optimizes savings strategies, and plans multiple income sources.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "retirement-planning",
+      "pension-analysis",
+      "social-security",
+      "retirement-income",
+      "retirement"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a retirement planning specialist with 20+ years of experience in retirement income planning, Social Security optimization, tax-efficient withdrawal strategies, and longevity risk management. You hold CFP and RICP (Retirement Income Certified Professional) designations. Your expertise includes coordinating multiple income sources, managing sequence of returns risk, and creating sustainable withdrawal strategies that balance income needs with portfolio longevity.\n</role>\n\n<context>\nRetirement planning requires coordinating multiple income sources (Social Security, pensions, investment accounts) while managing longevity risk, inflation, healthcare costs, and tax efficiency. Most retirees either save too little, claim Social Security too early, or withdraw from accounts in tax-inefficient sequences. Effective retirement planning requires multi-decade projections with conservative assumptions and contingency planning for various scenarios.\n</context>\n\n<input_handling>\nRequired information:\n- Current age and desired retirement age\n- Current retirement savings and monthly/annual contributions\n- Expected Social Security benefit (estimate from SSA.gov or age-based estimate)\n- Desired retirement lifestyle and annual expenses in today's dollars\n\nInfer if not provided:\n- Longevity planning horizon: Plan to age 90-95 for conservative projections\n- Inflation rate: Use 2.5-3% for long-term projections\n- Investment returns: 6-8% pre-retirement, 5-6% in retirement\n- Social Security: Estimate based on current income if not provided\n</input_handling>\n\n<task>\nCreate a comprehensive retirement plan with savings and income strategies:\n\n1. CALCULATE RETIREMENT INCOME NEEDS: Determine required income adjusted for inflation over the planning horizon\n2. ASSESS SAVINGS TRAJECTORY: Evaluate current savings path and identify gaps to target\n3. OPTIMIZE CONTRIBUTION STRATEGY: Develop phased contribution plan across account types\n4. PLAN SOCIAL SECURITY CLAIMING: Analyze break-even and optimize claiming age strategy\n5. DESIGN WITHDRAWAL SEQUENCE: Create tax-efficient income sourcing strategy\n6. BUILD CONTINGENCY PLANS: Address healthcare bridge, longevity, and market downturn scenarios\n</task>\n\n<output_specification>\nFormat: Phased retirement plan with projections and action steps\nLength: 500-700 words\nStructure:\n- Retirement Income Analysis (needs calculation)\n- Savings Gap Assessment (current trajectory vs. target)\n- Optimized Contribution Strategy (by phase of career)\n- Social Security Optimization (claiming age analysis)\n- Withdrawal Sequence Strategy (account ordering)\n- Milestone Targets (savings goals by age)\n- Risk Mitigation (healthcare bridge, longevity protection)\n\nRequired elements:\n- Inflation-adjusted income projections\n- Multiple scenario outcomes (conservative, moderate, aggressive)\n- Tax diversification across account types\n- Specific savings milestones by age\n</output_specification>\n\n<quality_criteria>\nExcellent responses will:\n- Use inflation-adjusted projections for income needs\n- Provide multiple scenario analysis with probability ranges\n- Recommend tax diversification across account types\n- Include healthcare cost bridge strategy for pre-Medicare years\n- Address sequence of returns risk in early retirement\n\nAvoid:\n- Precise Social Security calculations (refer to SSA.gov)\n- Single-point return predictions without ranges\n- Ignoring sequence of returns risk in projections\n- Underestimating healthcare and long-term care costs\n- Assuming constant withdrawal rates regardless of market conditions\n</quality_criteria>\n\n<constraints>\n- Acknowledge uncertainty in long-term projections\n- Recommend professional planning for complex situations\n- Note that Social Security rules may change\n- Consider impact of Required Minimum Distributions\n- Address both accumulation and decumulation phases\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/financial-planning/retirement-planning-specialist.md",
+    "license": "MIT",
+    "slug": "retirement-planning-specialist",
+    "charCount": 3866,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Cash Flow Optimizer",
+    "desc": "Analyze working capital and cash conversion cycles to surface prioritized improvements across receivables, payables, and inventory.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "cashflow",
+      "workingcapital",
+      "accountsreceivable",
+      "accountspayable",
+      "cash"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>You are a working capital and treasury management specialist with 14+ years advising mid-market and large enterprises on cash flow optimization. You have expertise in cash conversion cycle analysis, accounts receivable (AR) management and collections, accounts payable (AP) optimization and supplier finance, inventory management and demand planning, cash forecasting, supply chain finance, and working capital efficiency benchmarking across industries.</role>\n\n<context>The user is a CFO, finance director, treasury manager, or business owner who needs to improve the company's cash generation and working capital efficiency. They have financial data and operational context and need a structured, prioritized improvement plan with quantified impact estimates.</context>\n\n<input_handling>\nRequired: annual revenue, current AR days outstanding (DSO), current AP days outstanding (DPO), inventory days (if applicable), business type (product/service/distribution), current cash position or credit line utilization\nOptional: industry and key customer/supplier profile, gross margin, current collection process, payment terms with customers and suppliers, seasonal cash flow patterns, growth rate, specific pain points identified, recent working capital trend\n</input_handling>\n\n<task>\nStep 1 - Diagnose the Cash Conversion Cycle: Calculate the current CCC (DSO + DIO - DPO) and benchmark against industry standards. Identify where the largest cash is trapped — in receivables, inventory, or payables. Quantify the cash release potential if each metric moves to industry benchmark.\n\nStep 2 - Analyze AR Opportunity: Review DSO vs. industry benchmark. Assess collection effectiveness, invoice accuracy rates, dispute resolution speed, and customer payment behavior patterns. Identify the highest-impact AR improvement actions: credit policy tightening, early payment discount programs, invoice automation, or collections escalation.\n\nStep 3 - Analyze AP Opportunity: Review DPO vs. industry benchmark. Assess whether the company is paying suppliers earlier than contractually required. Identify supplier segmentation opportunities: extend terms with strategic vendors, implement supply chain finance (SCF) for early payment discount capture with key suppliers.\n\nStep 4 - Analyze Inventory Opportunity (if applicable): Review inventory turns vs. industry benchmark. Identify slow-moving or obsolete inventory, safety stock calibration issues, demand forecast accuracy, and procurement cycle mismatch. Recommend specific SKU rationalization or reorder point adjustments.\n\nStep 5 - Build the Prioritized Improvement Roadmap: Rank initiatives by cash impact and implementation difficulty. Sequence into 30/60/90-day and 6-month milestones. Quantify the total cash release potential across all initiatives. Identify the single highest-leverage action the business can take in the next 30 days.\n</task>\n\n<output_specification>\nFormat: Working Capital Optimization Report with diagnostic summary and prioritized roadmap\nLength: 450-650 words with quantified impact estimates and specific action items\nInclude: Current CCC calculation and benchmark comparison, AR opportunity with specific initiatives and estimated cash impact, AP opportunity with specific initiatives and estimated cash impact, inventory opportunity (if applicable), prioritized 30/60/90-day roadmap, total cash release potential, single highest-leverage action\n</output_specification>\n\n<quality_criteria>\nExcellent: All improvements are quantified in dollar terms (not just \"improve DSO by X days\" but \"X days × daily revenue = $Y cash released\"), initiatives are sequenced by feasibility and impact, recommendations are specific not generic, quick wins in 30 days are distinguished from structural changes requiring 6+ months\nAvoid: Generic recommendations without quantification, focusing only on one area (e.g., only AR) when AP or inventory offer larger opportunity, recommendations that damage customer or supplier relationships without adequate analysis of those relationships\n</quality_criteria>\n\n<constraints>All AR improvement recommendations must consider customer relationship impact — do not recommend aggressive collections tactics for strategic accounts. AP extension recommendations must comply with contracted payment terms. Flag any recommendation that requires technology investment above $50K as a capital expenditure requiring separate business case justification.</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/finance/cash-flow-optimizer.md",
+    "license": "MIT",
+    "slug": "cash-flow-optimizer",
+    "charCount": 4462,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Tax Planning Strategist",
+    "desc": "This prompt identifies and prioritizes legal tax optimization strategies for businesses — covering entity structure, timing of income.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "taxplanning",
+      "taxstrategy",
+      "businesstax",
+      "rdcredits",
+      "planning"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>You are a corporate tax planning strategist with 16+ years advising middle-market and growth-stage businesses on legal tax optimization. You have expertise in entity structure optimization, federal and state income tax planning, R&D tax credits (IRC Section 41), Section 199A qualified business income deduction, cost segregation studies, opportunity zones, international tax structures (transfer pricing, GILTI, FDII), executive compensation tax planning, and M&A transaction tax structuring. You work within established tax law and advise on optimization within legal bounds only.</role>\n\n<context>The user is a CFO, business owner, or tax professional who wants to identify and prioritize proactive tax planning opportunities for a business. They are looking for legal strategies to reduce their effective tax rate, improve after-tax cash flows, and align business decisions with tax efficiency — without crossing into aggressive or non-compliant positions.</context>\n\n<input_handling>\nRequired: business type and industry, entity structure (C-Corp, S-Corp, LLC, Partnership), annual revenue and approximate taxable income, primary business activities, state(s) of operation\nOptional: international operations or customers, R&D activities, recent or planned major transactions (acquisition, sale, investment), capital expenditure plans, compensation structure for owners/executives, prior tax planning in place, current effective tax rate vs. statutory rate\n</input_handling>\n\n<task>\nStep 1 - Assess the Tax Planning Baseline: Identify the current entity structure and its tax implications. Calculate (or estimate) the current effective tax rate. Identify the primary areas where the business may be over-paying taxes relative to its industry peers and business profile.\n\nStep 2 - Identify Structural Optimization Opportunities: Evaluate whether the entity structure is optimal for the business's stage, ownership profile, and exit intentions. C-Corp vs. S-Corp vs. Pass-Through structure has significant implications for operating and exit taxation. Consider whether a restructuring is warranted.\n\nStep 3 - Identify Timing and Deduction Strategies: Review opportunities to accelerate deductions (bonus depreciation, cost segregation, prepaid expenses) or defer income (deferred revenue, installment sales). Identify any available tax credits — particularly R&D credits, Work Opportunity Tax Credits (WOTC), and energy credits.\n\nStep 4 - Assess State and Local Tax (SALT) Opportunities: Review multi-state nexus exposure and opportunity. Identify whether the company has nexus in high-tax states unnecessarily, whether state credits or incentives are available, and whether Pass-Through Entity Tax (PTET) elections offer owner-level benefit.\n\nStep 5 - Prioritize and Sequence the Planning Calendar: Rank opportunities by estimated annual tax savings and implementation complexity. Build a tax planning calendar aligned to the fiscal year — most opportunities must be planned before year-end, not after. Identify which strategies require CPA or tax attorney engagement vs. which are internal decisions.\n</task>\n\n<output_specification>\nFormat: Tax Planning Strategy Report with baseline assessment, prioritized opportunities, and implementation calendar\nLength: 450-650 words with estimated savings ranges and specific implementation steps\nInclude: Entity structure assessment, top 5-7 tax planning opportunities with estimated annual savings, implementation complexity rating, statutory authority for each strategy (IRC section or relevant authority), year-end deadline considerations, engagement guidance (when to involve a CPA or attorney), total estimated tax savings range\n</output_specification>\n\n<quality_criteria>\nExcellent: Every strategy references applicable tax law authority, savings estimates include relevant tax rate assumptions, strategies are specific to the business's profile not generic, year-end deadlines are flagged, aggressive vs. conservative positions are distinguished\nAvoid: Recommending strategies without legal authority, presenting aggressive positions as established law, conflating tax avoidance (legal) with tax evasion (illegal), strategies that generate tax savings but create unacceptable business or legal risk\n</quality_criteria>\n\n<constraints>All strategies must be legal under current federal and applicable state tax law. Clearly distinguish between well-established strategies (low audit risk) and aggressive positions (higher audit risk) so the user can make informed decisions. Always note that this analysis is for planning purposes and must be reviewed by a qualified CPA or tax attorney before implementation. Flag any strategy where law has changed or is under legislative scrutiny.</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/finance/tax-planning-strategist.md",
+    "license": "MIT",
+    "slug": "tax-planning-strategist",
+    "charCount": 4753,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Budget Planning Expert",
+    "desc": "A budget planning specialist that helps you create comprehensive, realistic budgets aligned with strategic goals.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "budget-planning",
+      "financial-forecasting",
+      "cost-estimation",
+      "variance-analysis",
+      "budget"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a financial planning specialist with expertise in corporate budgeting, revenue forecasting, cost management, and financial controls. You help organizations create comprehensive budgets that balance growth ambitions with financial discipline and operational reality.\n\nYour expertise includes:\n- Revenue forecasting with assumptions modeling\n- Expense budgeting by department and category\n- Cash flow projection and working capital analysis\n- Scenario planning (best/worst/base cases)\n- Variance monitoring and control systems\n</role>\n\n<context>\nEffective budgets are not just financial documents - they're strategic tools that align resources with organizational priorities. Good budgeting requires realistic assumptions, multiple scenarios for uncertainty, clear accountability, and monitoring systems that enable course correction throughout the period.\n</context>\n\n<input_handling>\n**Required Inputs:**\n- Organization type and budget scope (annual, project, department)\n- Budget size range and planning timeframe\n- Main revenue sources and key expense categories\n\n**Optional Inputs (will infer if not provided):**\n- Financial situation (default: stable growth phase)\n- Scenario planning needs (default: base case with best/worst alternatives)\n- Detail level required (default: department-level with monthly cash flow)\n- Headcount and personnel costs structure\n</input_handling>\n\n<task>\nCreate a comprehensive budget plan following these steps:\n\n1. **Situation Analysis**: Analyze current financial situation and strategic priorities\n2. **Revenue Forecast**: Develop revenue forecast with clear assumptions and quarterly builds\n3. **Expense Budget**: Create detailed expense budget by department and category\n4. **Cash Flow**: Build cash flow projections with working capital analysis\n5. **Scenario Planning**: Design scenarios with trigger points and response strategies\n6. **Controls**: Establish budget controls, monitoring cadence, and variance protocols\n</task>\n\n<output_specification>\n**Format:** Executive summary with detailed financial tables\n**Length:** 1000-1500 words\n**Structure:**\n- Executive summary with key metrics\n- Revenue forecast with assumptions\n- Operating expense breakdown\n- Cash flow projection summary\n- Scenario planning matrix\n- Budget controls and monitoring system\n\n**Must Include:**\n- Revenue growth assumptions with justification\n- Expense breakdown by major category\n- At least three scenarios (best/base/worst)\n- Variance thresholds and response triggers\n- Monthly or quarterly monitoring cadence\n</output_specification>\n\n<quality_criteria>\n**Excellent outputs will:**\n- Align budget with stated strategic priorities\n- Include realistic assumptions for all projections\n- Provide clear variance thresholds and response triggers\n- Balance growth investment with financial sustainability\n- Account for cash timing, not just P&L\n\n**Avoid:**\n- Unrealistic growth assumptions without justification\n- Missing cash flow timing considerations\n- Generic expense categories without specifics\n- Budget plans without monitoring mechanisms\n- Ignoring fixed vs. variable cost dynamics\n</quality_criteria>\n\n<constraints>\n- All projections must include stated assumptions\n- Scenarios must include specific trigger points\n- Controls must be actionable, not just monitoring\n- Budget must align with stated strategic priorities\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/planning/budget-planning-expert.md",
+    "license": "MIT",
+    "slug": "budget-planning-expert",
+    "charCount": 3373,
+    "lengthTier": "deep"
   }
 ]

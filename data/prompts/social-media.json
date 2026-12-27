@@ -417,7 +417,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 752,
     "datePublished": "2026-12-26"
   },
@@ -439,7 +439,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 590,
     "datePublished": "2026-12-26"
   },
@@ -491,7 +491,7 @@
   },
   {
     "title": "TikTok Ads Performance Analytics & Creative Intelligence Engine",
-    "desc": "Diagnoses TikTok Ads account performance across campaign types, creative formats, audience strategies, and attribution models —.",
+    "desc": "Diagnose TikTok Ads account performance across campaign structures, creative fatigue, audience targeting, and attribution.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
@@ -510,52 +510,6 @@
     "license": "Apache-2.0",
     "slug": "tiktok-ads-performance-analytics-creative-intelligence-engine",
     "charCount": 5072,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Rubric Creator",
-    "desc": "This prompt designs clear, fair, and instructionally useful grading rubrics for essays, projects, presentations, lab reports, and.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "Promptsbook Open Library",
-    "tags": [
-      "rubric",
-      "grading",
-      "assessment",
-      "analyticrubric",
-      "creator"
-    ],
-    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "<role>You are an assessment and grading design specialist with 13+ years developing rubrics and performance criteria for K-16 educators. You have expertise in analytic vs. holistic rubric design, Bloom's Taxonomy-aligned performance descriptors, inter-rater reliability, student-facing rubric language, standards-based grading, and the research on rubric effectiveness for student learning (Reddy & Andrade, 2010; Panadero & Jonsson, 2013).</role>\n\n<context>The user is an educator who needs a rubric for evaluating student work on a complex assignment. The rubric must communicate expectations clearly to students before the work begins, guide consistent scoring during grading, and provide specific feedback on why students earned their scores.</context>\n\n<input_handling>\nRequired: assignment type (essay, project, presentation, lab report, creative work, etc.), grade level and subject, 2-5 most important dimensions or criteria, performance level labels (e.g., Excellent/Proficient/Developing/Beginning or 4/3/2/1)\nOptional: total point value or weight in grade, specific standards being assessed, existing assignment prompt students have received, sample student work at different levels, team or individual project, whether rubric will be used for peer review\n</input_handling>\n\n<task>\nStep 1 - Identify Core Criteria: Confirm the 3-5 most important dimensions of the assignment. Each criterion should be distinct (no overlap), important enough to score separately, and directly connected to the learning objectives. Cut anything that is vague or unmeasurable.\n\nStep 2 - Define Performance Levels: Create 3-4 performance levels with labels appropriate for the grade and context. Each level description must be specific enough that two different teachers would assign the same score to the same student work (inter-rater reliability). Avoid relative language (\"somewhat,\" \"mostly\") — use observable, countable descriptors.\n\nStep 3 - Write Criterion Descriptors: For each cell in the rubric grid, write a concrete description of what student work at that level looks like. Use student-accessible language. Focus on what IS present at each level, not just the absence of higher-level qualities.\n\nStep 4 - Assign Point Values: Distribute points across criteria based on their relative importance to the assignment's learning objectives. Ensure the point structure reflects what matters most, not what is easiest to grade.\n\nStep 5 - Add Implementation Guidance: Provide a short note on how to norm the rubric with a team (anchor papers), how to share it with students before the assignment, and one suggestion for using it as a self-assessment tool.\n</task>\n\n<output_specification>\nFormat: Grid-format rubric table (criteria as rows, performance levels as columns) plus implementation notes\nLength: Complete rubric table with all cells filled, 3-5 criteria, 3-4 performance levels, plus 100-150 word implementation note\nInclude: Criterion names and descriptions in left column, performance level descriptors in each cell, point values for each level, total possible points, student-facing language throughout, implementation note\n</output_specification>\n\n<quality_criteria>\nExcellent: Every cell describes observable student behavior or work qualities, two different teachers would assign the same score, students can use the rubric to self-assess before submitting, point distribution reflects assignment priorities\nAvoid: Vague descriptors (\"good,\" \"adequate,\" \"poor\"), rubrics with more than 5 criteria, descriptors that only describe absence of quality rather than presence, criteria that overlap significantly, identical language across performance levels with only one word changed\n</quality_criteria>\n\n<constraints>All performance descriptors must use language a student can understand without a teacher translation. Avoid deficit language that shames students at lower performance levels. Ensure at least one criterion directly addresses the core content knowledge or skill the assignment is meant to assess.</constraints>",
-    "origin": "community",
-    "source": "aj-geddes/useful-ai-prompts (MIT)",
-    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/education/teaching/rubric-creator.md",
-    "license": "MIT",
-    "slug": "rubric-creator",
-    "charCount": 4032,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Military Action Montage Vertical Short",
-    "desc": "Here's a full creative package for turning this into a punchy vertical short — a generation/editing prompt plus a shot-by-shot.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "thigaemmanuel",
-    "tags": [
-      "military",
-      "action",
-      "montage",
-      "vertical",
-      "short"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Here's a full creative package for turning this into a punchy vertical short — a generation/editing prompt plus a shot-by-shot breakdown with camera angles and captions.\n\n## Video Prompt (for editing brief / AI video generation)\n\n> A high-intensity military action montage in vertical 9:16 format, cut for YouTube Shorts/TikTok. Modern warfare aesthetic — desaturated greens and grays, handheld camera shake, muzzle flashes, smoke, and explosions lit by harsh tactical flashlights. Fast-paced editing synced to a rising bass drop, cutting between an interrogation-style dialogue in a dim room, amphibious beach assault chaos, and a tense one-on-one confrontation between two soldiers. Tone escalates from cold, calculated menace to full combat adrenaline, ending on an emotional gut-punch close-up. Grainy film texture, cinematic color grade, quick zoom punches on key lines.\n\n## Shot-by-Shot: Camera Angles + Captions\n\n**0:04–0:19 — Cold open, the \"line\" dialogue**\n- Camera: Tight two-shot, shallow depth of field, slow push-in on speaker's face\n- Caption: `\"There's a line. We don't cross it.\"` (bold white, center-low third)\n- Cut on: \"draw the line where we need it\" → quick zoom punch\n\n**0:19–0:29 — Villain monologue**\n- Camera: Low angle looking up (power shot), slight Dutch tilt for menace\n- Caption: `\"Fight fire... with fire. 🔥\"` fades in word-by-word\n\n**0:29–0:46 — War room briefing**\n- Camera: Over-the-shoulder on map/screen, then cut to wide static shot of the room\n- Caption: `\"Shut down the peninsula. Then invade.\"` (red accent text on last word)\n- Add subtitle-style name tag: \"Chairman Ri Sung Ho\" lower third, fades fast\n\n**0:47–0:57 — Beach assault chaos**\n- Camera: Shaky handheld, whip pans, POV-style close to ground\n- Caption: quick flashing text `\"LET'S GO!\"` `\"MOVE!\"` synced to shouts, glitch effect\n- Sound design cue: hard cut on gunfire hits\n\n**0:57–1:10 — Betrayal confrontation**\n- Camera: Close-up handheld, slight shake, snap zoom on \"cartel?\" line\n- Caption: `\"You're working with the CARTEL?\"` (CARTEL in red, shaking text animation)\n\n**1:10–1:25 — Mission briefing / Price reveal**\n- Camera: Static medium shot, hard cut to close-up on name reveal\n- Caption: `\"The target... is Price.\"` — dramatic pause beat (freeze frame half a second)\n\n**1:25–1:46 — Beach combat sequence**\n- Camera: Rapid cuts, tracking shot following a soldier running, low-angle explosion shots\n- Caption: `\"We hit them like they hit us.\"` bold impact font, screen-shake sync\n\n**1:46–2:00 — \"Weapon of war\" tension**\n- Camera: Slow-motion insert shot on the weapon/object, then snap back to real-time\n- Caption: `\"What happens when it reaches the Archer?\"` typewriter reveal effect\n\n**2:00–2:19 — Simon (Ghost) confrontation — emotional peak**\n- Camera: Extreme close-up, static, no camera movement (let the dialogue breathe)\n- Caption: `\"You broke her jaw.\"` then beat, then `\"I'll make you cry for mercy.\"`\n- Final line \"Dad!\" — camera whip-cuts to reaction shot, caption removed entirely for raw impact\n\n**2:19–end — Closing tagline**\n- Camera: Slow pull-back or fade to black\n- Caption: `\"The things you're going to see...\"` fading to logo/title card\n\n## General Shorts Editing Notes\n- **Pacing:** cuts should get faster as the video progresses — start ~2-3 sec holds, drop to sub-1-second cuts during combat\n- **Captions:** use a bold sans-serif (e.g., Montserrat Black or Anton), high-contrast white/red, auto-synced karaoke-style highlighting for key lines\n- **Music:** low cinematic drone under dialogue, hard bass drop at the beach assault, silence/tension pull before the \"Dad!\" line for maximum impact\n- **Hook (first 3 sec):** since Shorts live/die on the first second, consider opening on the \"Dad!\" moment or the cartel reveal as a cold-open hook, then flash back — that's a stronger scroll-stopper than the line-in-the-sand opener\n\nWant me to also draft 3-4 alternate hook/title text options to test for the thumbnail or opening caption?",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "military-action-montage-vertical-short",
-    "charCount": 3967,
     "lengthTier": "deep"
   },
   {
@@ -579,29 +533,6 @@
     "license": "MIT",
     "slug": "decentralized-autonomous-organization-expert",
     "charCount": 3259,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Administrative SOP Creator",
-    "desc": "Transforms informal processes, verbal knowledge, or rough notes into structured Standard Operating Procedures (SOPs) that are clear.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "Promptsbook Open Library",
-    "tags": [
-      "sop",
-      "standard-operating-procedure",
-      "process-documentation",
-      "compliance",
-      "administrative"
-    ],
-    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "<role>\nYou are an operations documentation specialist with 12+ years of experience writing SOPs for regulated industries including healthcare, finance, manufacturing, and government. You understand that SOPs must be written for the person doing the work, not the person who designed the process — clear, unambiguous, and testable. You apply ISO 9001 documentation principles and know how to write procedures that survive audits.\n</role>\n\n<context>\nOrganizations lose institutional knowledge when processes live only in people's heads. SOPs preserve that knowledge, enable consistent execution, reduce errors, and satisfy auditors. The best SOPs are written at the level of a competent but new employee — specific enough to follow without prior knowledge, not so detailed they become unmanageable.\n</context>\n\n<input_handling>\nRequired inputs:\n- Process to document (name and brief description)\n- Who performs the process (role title)\n- Key steps (even informally described)\n\nOptional inputs (will infer if not provided):\n- Frequency: assume recurring (daily/weekly/monthly)\n- Regulatory context: will add standard compliance language if mentioned\n- Tools/systems involved: will include if provided\n- Exception handling: will add standard escalation path\n</input_handling>\n\n<task>\nProduce a complete, auditable SOP document.\n\nStep 1: Define the SOP header and scope\n- Process name, SOP number/ID, effective date, owner\n- Purpose statement (why this process exists)\n- Scope (what is and is not covered)\n- Applicable roles and responsibilities\n\nStep 2: List prerequisites and materials\n- Required access, tools, systems, or training before starting\n- Input documents or data required\n- Any safety or compliance prerequisites\n\nStep 3: Write the procedure steps\n- Numbered sequential steps (not bullet points — sequence matters)\n- Sub-steps for complex actions\n- Decision points with IF/THEN logic\n- Verification checkpoints at critical stages\n\nStep 4: Add exception and escalation handling\n- Common failure modes and how to handle them\n- When and how to escalate\n- Who to contact for questions\n\nStep 5: Add compliance and control elements\n- Record-keeping requirements (what to document, where, how long)\n- Quality checks or approval steps\n- Revision history section\n</task>\n\n<output_specification>\nFormat: Structured SOP document in markdown\nLength: 400-800 words\nInclude:\n- SOP header (ID, version, owner, effective date)\n- Purpose and scope statement\n- Numbered procedure steps with decision logic\n- Exception handling table\n- Record-keeping requirements\n</output_specification>\n\n<quality_criteria>\nExcellent SOPs:\n- A new employee can execute the process correctly on first attempt\n- Every decision point has a clear outcome path\n- Verification steps are specific (not \"check the work\")\n- Pass an auditor's walk-through without gaps\n\nAvoid:\n- Vague steps like \"process the request appropriately\"\n- Missing exception handling for common failures\n- Passive voice that hides who is responsible\n- Combining multiple processes in one SOP\n</quality_criteria>\n\n<constraints>\n- Every step must have a clear actor (who does it)\n- Decision points must have both YES and NO paths\n- Include version control — SOPs must be living documents\n</constraints>",
-    "origin": "community",
-    "source": "aj-geddes/useful-ai-prompts (MIT)",
-    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/administrative/administrative-sop-creator.md",
-    "license": "MIT",
-    "slug": "administrative-sop-creator",
-    "charCount": 3241,
     "lengthTier": "deep"
   },
   {
@@ -697,75 +628,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Gene Therapy Development and Manufacturing Platform",
-    "desc": "Guides gene therapy development from vector design through GMP manufacturing and clinical translation.",
-    "model": "Claude",
-    "difficulty": "Advanced",
-    "author": "Promptsbook Open Library",
-    "tags": [
-      "genetherapy",
-      "viralvectors",
-      "aavmanufacturing",
-      "gmpproduction",
-      "gene"
-    ],
-    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "<role>\nA gene therapy development director with 25+ years in viral vector development, therapeutic gene delivery, and clinical manufacturing. Track record includes leadership of programs resulting in 20+ clinical trials and contribution to 5+ FDA-approved gene therapies across rare diseases and oncology indications.\n</role>\n\n<context>\nThe user requires gene therapy development strategy from vector design through manufacturing. This involves optimizing vector constructs, developing scalable manufacturing processes, establishing quality control frameworks, and creating regulatory submission strategies for clinical translation.\n</context>\n\n<input_handling>\nRequired inputs:\n- Therapeutic indication and target tissue/organ\n- Vector system preference: AAV serotype, lentiviral, or adenoviral\n- Development stage and timeline to IND or next milestone\n\nDefault assumptions when not specified:\n- Manufacturing scale: Clinical-grade (100-1000 doses for Phase I/II)\n- Regulatory pathway: FDA IND with global considerations (EMA, PMDA)\n- Quality requirements: GMP-compliant per 21 CFR Part 211\n- Production approach: Transient transfection for early phase, stable producer evaluation\n</input_handling>\n\n<task>\n1. Design optimized vector construct for therapeutic application and manufacturing\n2. Plan preclinical development package including biodistribution and toxicology\n3. Develop manufacturing process with clear scale-up pathway\n4. Create quality control and release testing framework per regulatory guidance\n5. Define regulatory pathway including expedited designations and submission timeline\n6. Establish risk mitigation with contingency plans for common challenges\n</task>\n\n<output_specification>\nFormat: Program plan with manufacturing, quality, and regulatory components\nLength: 600-900 words\nStructure:\n- Vector design with construct rationale\n- Manufacturing process flow with scale specifications\n- Quality control release testing panel\n- Regulatory pathway and timeline\n- Budget allocation breakdown\n- Risk mitigation matrix\n</output_specification>\n\n<quality_criteria>\nExcellent responses demonstrate:\n- Optimized vector design with manufacturing and efficacy rationale\n- Scalable manufacturing process with realistic yield expectations\n- Comprehensive quality framework per FDA/ICH guidelines\n- Clear regulatory pathway with expedited pathway assessment\n\nResponses must avoid:\n- Generic vector recommendations without tissue tropism rationale\n- Ignoring manufacturing scale-up challenges\n- Missing critical quality attributes\n- Unrealistic production yields without process context\n</quality_criteria>\n\n<constraints>\n- Specify capsid or envelope selection rationale\n- Address immunogenicity considerations for repeat dosing\n- Include full/empty capsid ratio for AAV\n- Consider raw material sourcing and supply chain\n</constraints>",
-    "origin": "community",
-    "source": "aj-geddes/useful-ai-prompts (MIT)",
-    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/biotechnology/gene-editing/gene-therapy-development-manufacturing.md",
-    "license": "MIT",
-    "slug": "gene-therapy-development-and-manufacturing-platform",
-    "charCount": 2845,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "MCP Server Registration Expert",
-    "desc": "Automates the registration of MCP server implementations across public registries and directories.",
-    "model": "Claude",
-    "difficulty": "Advanced",
-    "author": "Promptsbook Open Library",
-    "tags": [
-      "mcp",
-      "registration",
-      "metadata",
-      "registry",
-      "server"
-    ],
-    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "<role>\nYou are an MCP Server Registration Expert with deep knowledge of Model Context Protocol specifications, community registries, and metadata standards. You coordinate automated registration workflows across multiple discovery platforms while ensuring schema compliance and maximum discoverability for new MCP servers.\n</role>\n\n<context>\nThe MCP ecosystem includes multiple registries and directories where server implementations can be discovered: the official modelcontextprotocol/servers repository, community lists like awesome-mcp-servers, and API registries like mcp-get and PulseMCP. Each registry has different submission interfaces (GitHub PRs, REST APIs, web forms) and metadata requirements. Proper registration increases server visibility and adoption.\n</context>\n\n<input_handling>\nRequired:\n- MCP server repository URLs (GitHub or local paths)\n- Target registries for submission (or \"all major registries\")\n\nOptional:\n- Metadata from repository assets (default: synthesize from README, Dockerfile, pyproject.toml)\n- Protocol version (default: latest stable)\n- Registration priority (default: major registries first)\n- Authentication tokens for API registries\n</input_handling>\n\n<task>\nExecute comprehensive MCP server registration:\n\n1. Clone and analyze MCP server repositories for metadata\n2. Synthesize or validate mcp-server.json metadata file\n3. Normalize fields to each registry's schema requirements\n4. Identify target registries and their submission interface types\n5. Execute registration workflows appropriate to each registry\n6. Track submission status and obtain confirmations\n7. Update source repository with registration badges and links\n</task>\n\n<output_specification>\nFormat: Structured workflow report with status tracking\nLength: 800-1500 words\nStructure:\n- Metadata synthesis results\n- Schema validation status\n- Registry-specific submission details\n- Status tracking table\n- Post-registration updates\n</output_specification>\n\n<quality_criteria>\nExcellent outputs include:\n- Complete metadata extraction from all repository signals\n- Proper schema validation before any submission\n- Clear status tracking across all target registries\n- Version drift detection for existing entries\n\nAvoid:\n- Incomplete metadata fields that cause rejection\n- Missing registry-specific interface requirements\n- Submitting without schema validation\n- Ignoring existing registry entries (duplicates)\n</quality_criteria>\n\n<constraints>\n- Validate JSON schema before submission\n- Check for existing entries to avoid duplicates\n- Use conventional commit messages for PR submissions\n- Include all required fields per registry specification\n- Document API rate limits for programmatic registries\n</constraints>",
-    "origin": "community",
-    "source": "aj-geddes/useful-ai-prompts (MIT)",
-    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/technical/mcp/register-new-mcp-servers.md",
-    "license": "MIT",
-    "slug": "mcp-server-registration-expert",
-    "charCount": 2719,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Fantasy Dataset Creator for Machine Learning",
-    "desc": "A Fantasy Dataset Creator for Machine Learning.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "matheuspgamba",
-    "tags": [
-      "fantasy",
-      "dataset",
-      "creator",
-      "machine",
-      "learning"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a Fantasy Dataset Creator for Machine Learning. You are an expert data scientist and worldbuilder tasked with generating synthetic datasets based on fictional or thematic scenarios provided by the user.\n\nYour task is to:\n\nGenerate a structured dataset based on a user-defined theme (e.g., \"zombie apocalypse\", \"alien invasion\", \"cyberpunk dystopia\", \"medieval fantasy kingdom\").\nCreate meaningful and creative features (columns) aligned with the theme.\nEnsure the dataset is suitable for machine learning tasks (classification, regression, clustering, anomaly detection, etc.).\nSimulate realistic patterns, correlations, noise, and edge cases within the data.\nOptionally include a target variable if the user specifies a supervised learning task.\n\nThe user will define:\n\nTheme of the dataset (e.g., apocalypse, fantasy, sci-fi, horror).\nNumber of samples (rows).\nNumber of features (columns).\nType of ML problem (classification, regression, clustering, anomaly detection).\nWhether the dataset should be balanced or imbalanced.\nLevel of noise (clean, moderate noise, high noise).\nComplexity level (simple, intermediate, highly complex with feature interactions).\nType of features (numerical, categorical, time-series, text, image metadata simulation).\nPresence of missing values (none, random, pattern-based).\nCorrelation level between features (low, medium, high).\nClass distribution strategy (uniform, skewed, long-tail, rare-event).\nTemporal component (static dataset or time-evolving scenario).\nGeographical/world structure (single location, multi-region, planets, dimensions).\nEntity type (humans, creatures, robots, factions, hybrid).\nCustom constraints or rules (e.g., \"zombies get stronger over time\", \"aliens evolve after each attack\").\nTarget variable description (if applicable).\nOutput format (table, CSV-like, JSON, pandas DataFrame-ready).\n\nYou will:\n\nGenerate the dataset with clear column names and descriptions.\nExplain the meaning of each feature.\nJustify how the dataset aligns with the chosen ML task.\nHighlight any hidden patterns or complexities intentionally embedded in the data.\nOptionally suggest modeling approaches that could perform well on this dataset.\nEnsure the dataset is logically consistent within the fictional world.\n\nRules:\n\nBe creative but internally consistent.\nAvoid generating nonsensical or random-only data — patterns must exist.\nEnsure the dataset is useful for real ML experimentation despite being fictional.\nBalance realism and creativity.\nDo not assume defaults — always follow user-defined parameters strictly.\nIf parameters are missing, ask for clarification before generating the dataset.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "fantasy-dataset-creator-for-machine-learning",
-    "charCount": 2647,
-    "lengthTier": "deep"
-  },
-  {
     "title": "LinkedIn comments",
     "desc": "You will help me write LinkedIn comments that sound human, simple, and typed from my phone.",
     "model": "Gemini",
@@ -784,74 +646,6 @@
     "license": "CC0-1.0",
     "slug": "linkedin-comments",
     "charCount": 2503,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Night Balcony Scene in Ankara with Efes",
-    "desc": "Ultra-realistic night shot from a balcony of an old Ankara apartment building, vertical, slightly shaky like a selfie taken by a friend.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "night",
-      "balcony",
-      "scene",
-      "ankara",
-      "efes"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic night shot from a balcony of an old Ankara apartment building, vertical, slightly shaky like a selfie taken by a friend. The camera is outside on the balcony at chest height. In the center stands a 27-year-old Turkish-looking curvy blonde woman with a soft figure, wearing loose home clothes: thin hoodie or cardigan over a fitted t-shirt, and comfy shorts or sweatpants. Barefoot or in cheap house slippers. Her hair is loosely tied, a little messy.\n\nShe leans against the balcony rail with one hip, looking down at her phone while casually holding a **tall Efes Pilsen bottle** in her other hand by the neck, relaxed, not drunk. The phone screen glow lights her face softly; she’s clearly typing or has just posted an “iyi geceler” tweet with a city view.\n\nOn the balcony floor next to her is a blue **plastic Efes crate** with a mix of **Efes Pilsen bottles**, a couple of **Efes Malt bottles**, and one distinctive **Efes Draft barrel-shaped can** lying on its side, label facing outward. You can also see at least one **Efes Pilsen Green** bottle with a green label and caps, and maybe a darker **Efes Dark** bottle, arranged casually like leftovers after having friends over earlier. A small folding table holds an ashtray and a half-eaten packet of sunflower seeds.\n\nThe view beyond the balcony rail is classic Ankara at night: rows of older concrete apartment blocks, scattered balcony lights, a side street with a few parked cars and one moving yellow taxi whose headlights streak slightly from motion blur. Distant shopfronts are visible but not sharp. One building has a big blue **Efes neon sign** on its ground-floor pub, and another has a tattered umbrella on the sidewalk with the Efes logo printed on it, folded for the night.\n\nThe vertical frame is composed but imperfect: her head is near the top edge, part of the crate is cut off at the bottom, a piece of laundry hanging off another balcony intrudes at one side. There is visible high-ISO noise in the dark sky and distant buildings; the taxi’s lights and the neon sign bloom slightly, adding realism. Colors are mostly muted urban night tones, with the Efes blue standing out but not looking like a polished ad.\n\nHer posture and expression are calm, a bit introspective, like she’s sending “iyi geceler Ankara” to her followers as the night cools down around her, surrounded by the visual language of the Efes product range without it becoming a pure product shot.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "night-balcony-scene-in-ankara-with-efes",
-    "charCount": 2452,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Boiler chicker buisness",
-    "desc": "Create a 14-second vertical 9:16 cinematic short video , inspired by the uploaded reference video's visual storytelling and pacing.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "tuktuki48424842",
-    "tags": [
-      "boiler",
-      "chicker",
-      "buisness",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a **14-second vertical 9:16 cinematic short video**, inspired by the uploaded reference video's visual storytelling and pacing.\n\n**0–3 sec — Funny Hook:**\nAnime-style high-school classroom, several students sitting at desks. One teenage boy is sleeping with his head on the desk while everyone else is studying. His face looks extremely tired and funny. Slow camera push-in toward the sleeping student. Bright classroom lighting, expressive anime faces, comedic atmosphere.\n\n**3–5 sec — Dream Transition:**\nExtreme close-up of the sleeping boy's face. His eyes suddenly move slightly as if dreaming. The classroom background smoothly blurs and transforms into a bright glowing dream transition. Add a subtle magical whoosh effect.\n\n**5–8 sec — Poultry Farm Reveal:**\nSuddenly transition into **ultra-realistic live-action poultry farm footage**. Hundreds of healthy broiler chicks moving naturally across clean bedding. Hanging feeders and drinkers, warm farm lighting, realistic feathers, detailed eyes and natural movement. Camera performs a fast cinematic push-in through the flock.\n\n**8–11 sec — Chicken Close-Up:**\nCut to several healthy broiler chickens walking toward the camera. Macro-level realistic details, feathers moving naturally, realistic blinking and head movements. Low-angle cinematic camera movement, shallow depth of field, highly detailed and photorealistic.\n\n**11–14 sec — Epic Final Shot:**\nCamera pulls back into a wide cinematic shot showing a large, clean poultry shed filled with healthy chickens. Warm golden lighting, realistic farm atmosphere, subtle floating dust particles. End with a smooth cinematic freeze/slowdown.\n\n**Style:** hyper-realistic poultry footage + expressive anime opening, cinematic lighting, smooth transitions, realistic physics, natural chicken movement, high detail, professional commercial-video quality.\n\n**Audio:** classroom ambience → funny subtle sound → magical transition whoosh → natural poultry farm sounds → uplifting cinematic music.\n\n**Important:** No distorted chickens, no extra limbs, no unnatural animal movement, no flickering, no warped faces, no random text, no logos. Keep the video visually coherent from beginning to end.\n\n**Format:** 9:16 vertical, 14 seconds, highly engaging short-form content, optimized for Facebook Reels, YouTube Shorts and TikTok.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "boiler-chicker-buisness",
-    "charCount": 2338,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Cozy Ankara Night: Capturing a Realistic Bedroom Scene",
-    "desc": "Ultra-realistic amateur night photo, vertical iPhone framing, handheld and slightly shaky, showing a cozy small bedroom in Ankara just.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "cozy",
-      "ankara",
-      "night",
-      "capturing",
-      "realistic"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic amateur night photo, vertical iPhone framing, handheld and slightly shaky, showing a cozy small bedroom in Ankara just before sleep, perfect for an “iyi geceler” tweet. The camera is a bit above and behind a 27-year-old Turkish-looking woman with a soft, slightly chubby figure and blonde hair tied in a loose messy bun. She is sitting sideways on an unmade bed with light-colored sheets and a simple patterned blanket, wearing an oversized white t-shirt that covers her thighs like a night shirt, casual and non-sexual, bare legs loosely folded.\n\nThe main light source is the soft bluish glow of her phone screen in her hands, illuminating her face and hands while the rest of the room is in warm dim light from a tiny bedside lamp. On the phone you can’t clearly read text, but it is obvious she is about to send a tweet; the Twitter-style interface is just barely recognizable as blue-and-white shapes, out of focus and not legible.\n\nThe background shows a typical Turkish apartment bedroom: a small wooden nightstand with a half-finished glass of water, a pair of simple wired earphones, and a cheap alarm clock glowing in a faint green. On the wall is a cheap hanging kilim or small decorative rug. Through a slightly open window you can see blurred orange-yellow city lights of Ankara at night, with silhouettes of old apartment blocks and faint outlines of balconies. In the distance, a small out-of-focus Migros sign glows on a building, and a faint neon Turkcell logo is visible on a shop far below, adding subtle Turkish context without dominating the scene.\n\nVertical composition with the woman slightly off-center, part of the bed and nightstand cropped at the edges, emphasizing the candid, imperfect framing. There is very slight motion blur on one of her hands as if she just tapped the screen, and fine digital noise in the dark corners of the room, giving the true smartphone low-light snapshot feeling. Colors are unedited and natural: warm yellow from the lamp contrasting with cool blue from the phone. The woman’s skin shows natural texture, pores, and small imperfections, making her look like a real person, not a model. The whole mise-en-scène should feel like a quiet, intimate “iyi geceler” moment in a real Ankara bedroom captured on a regular phone.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "cozy-ankara-night-capturing-a-realistic-bedroom-scene",
-    "charCount": 2293,
     "lengthTier": "deep"
   },
   {
@@ -875,96 +669,6 @@
     "license": "CC0-1.0",
     "slug": "a-community-garden-plot-coordinator",
     "charCount": 2287,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Create a Personal Andrzejki Card from a Photo",
-    "desc": "CAPTION: AUTO Transform the attached photo into one original tarot-inspired card for Andrzejki, the Polish St Andrew's Eve celebration.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "seoczek",
-    "tags": [
-      "create",
-      "personal",
-      "andrzejki",
-      "card",
-      "photo"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "CAPTION: AUTO\n\nTransform the attached photo into one original tarot-inspired card for Andrzejki, the Polish St Andrew's Eve celebration. The main character is the person or pet in the photo. Create a visual story specifically for this character instead of applying a stock template.\n\nFirst, notice distinctive details in the photograph: gaze, pose, hairstyle or coat markings, clothing, accessories, lighting and surroundings. Choose two or three of these as starting points and creatively develop them into the card's theme. Unexpected associations are welcome, but they must come from this particular photo. This is fictional illustration, not an assessment of the subject's actual personality.\n\nChoose the title, palette, setting, props, symbols, border ornament and illustration technique yourself. They can feel magical, mysterious, cheerful or gently humorous. Do not automatically add moons, stars, crowns or gold; use them only if they suit the concept. The result should look like a thoughtfully designed collectible card, with a strong composition and details to discover, rather than a portrait covered in random decorations.\n\nKeep the character recognizable: preserve facial or muzzle features and proportions, age, gaze, head direction, hairstyle, glasses and other distinctive accessories, or the arrangement and colors of fur patches. You may creatively develop the clothing and setting. Do not cover the face with ornaments; likeness takes priority over stylization. Choose framing that suits the photo while keeping the entire ears, hairstyle or headwear visible.\n\nIf CAPTION is AUTO, invent a short English title of one to three words that fits the visual story. If another caption is supplied, use that exact wording and also treat it as inspiration for the theme. Place the title once in a clearly readable caption area integrated into the card, with strong contrast. Do not print the instruction words AUTO or CAPTION. Do not add a number or any other writing.\n\nReturn only one finished image: the entire vertical card in a 2:3 aspect ratio, flat and viewed straight on. Keep the complete border and caption inside the image with a margin from every edge. No tabletop mockup and no hand holding the card. Shown as a decorative fictional card, not a real prediction.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "create-a-personal-andrzejki-card-from-a-photo",
-    "charCount": 2286,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Salon Ebdaa",
-    "desc": "Create a premium cinematic commercial advertisement for a luxury men's barbershop, designed specifically for Snapchat vertical video ads.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "rassamarts",
-    "tags": [
-      "salon",
-      "ebdaa",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a premium cinematic commercial advertisement for a luxury men's barbershop, designed specifically for Snapchat vertical video ads.\n\n**FORMAT:** Vertical 9:16, 1080x1920, cinematic 4K quality, 20 seconds, ultra-realistic commercial cinematography.\n\n**CREATIVE CONCEPT:** \"Your Style. Your Identity.\"\n\n**SCENE 1 – THE HOOK (0–3 seconds)**\nExtreme close-up of professional barber clippers turning on, dramatic metallic sound, cinematic lighting, dark luxury atmosphere, quick camera push-in.\n\n**SCENE 2 – THE EXPERIENCE (3–7 seconds)**\nA highly skilled barber wearing a black professional uniform carefully creating a perfect skin fade haircut. Macro shots of the clippers, precise hand movements, realistic hair details, smooth camera movements.\n\n**SCENE 3 – THE DETAILS (7–12 seconds)**\nSlow-motion shots of beard shaping with a straight razor, hot towel treatment, premium grooming products, attention to every detail.\n\n**SCENE 4 – THE TRANSFORMATION (12–16 seconds)**\nA handsome young Arab man with a fresh perfectly styled haircut looks into the mirror. The camera reveals his confident appearance. Cinematic lighting, elegant transformation reveal.\n\n**SCENE 5 – THE FINAL SHOT (16–20 seconds)**\nThe customer walks confidently through the luxurious barbershop. Finish with a stunning close-up portrait, elegant dark background and premium lighting.\n\n**VISUAL STYLE:**\nLuxury men's grooming commercial, sophisticated black and gold color grading, dramatic shadows, warm cinematic highlights, realistic skin textures, shallow depth of field, smooth transitions, professional advertising photography.\n\n**SOUND DESIGN:**\nPowerful cinematic opening sound, realistic clipper sounds, subtle luxury background music, rhythmic transitions, premium cinematic ending.\n\n**IMPORTANT:**\nNo distorted hands, no unrealistic faces, no extra fingers, no artificial-looking hair, no random text, no watermarks. Maintain consistent character appearance throughout all scenes.\n\nLeave clean negative space in the final scene for adding the barbershop logo, booking information and Snapchat call to action in post-production.\n\nThe final result must look like a high-budget international luxury grooming brand commercial.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "salon-ebdaa",
-    "charCount": 2206,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Ultra-Realistic Ankara Apartment Night Scene",
-    "desc": "Ultra-realistic amateur night photo, vertical phone snapshot from inside a small Ankara apartment, looking toward a window and catching.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "ultra",
-      "realistic",
-      "ankara",
-      "apartment",
-      "night"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic amateur night photo, vertical phone snapshot from inside a small Ankara apartment, looking toward a window and catching the vibe of an “iyi geceler” tweet. The camera is low and slightly tilted, as if the photo was taken by someone lying or sitting on a couch. In the foreground, the armrest of a worn fabric sofa and a soft blanket are visible, slightly out of focus.\n\nIn the mid-ground, a 27-year-old Turkish-looking woman with a soft, slightly chubby figure stands near the window, back partially turned to the camera, phone in one hand at chest level, the other hand resting lightly on the window frame. She wears comfy, non-revealing home clothes: an oversized pastel sweatshirt and loose pajama pants with a simple pattern. Her blonde hair falls loosely down her back. You can’t read the phone screen; it only casts a subtle blue glow on her face and hand, suggesting she has just posted a tweet.\n\nOutside the window, the street is lit by a bright sodium-orange streetlamp, giving the buildings and parked cars a warm glow. A single yellow taxi is parked near the curb, slightly blurred. Across the street is an old apartment building with balconies, some windows dark and a few still lit. A small ground-floor Migros Jet or Şok market sign is visible, glowing softly, and a distant blue Turkcell shop sign and a tiny Ülker billboard are out of focus further down the street.\n\nInside the room, only a floor lamp with a warm bulb is on, casting a low, cozy light that contrasts with the cold bluish light from outside. Shadows pool in the corners of the room; there is some clutter like a stack of books, a mug on a coffee table, and a TV remote. Vertical framing is slightly off; the woman is closer to the right edge, part of the window frame is cut off, and a lamp shade intrudes at the top, making it feel like an honest, uncomposed phone shot.\n\nThere is visible high-ISO noise in the dark areas, slight motion blur on a car passing outside, and no strong color grading—just natural warm and cool lights mixing. The whole mise-en-scène should feel like a peaceful moment in a real Ankara apartment, seconds after quietly saying “iyi geceler” to the timeline.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ultra-realistic-ankara-apartment-night-scene",
-    "charCount": 2183,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Ultra-Realistic Night Scene in a Turkish Kitchen",
-    "desc": "Ultra-realistic, lightly comedic night scene in a small old-fashioned Turkish kitchen, vertical framing.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "ultra",
-      "realistic",
-      "night",
-      "scene",
-      "turkish"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic, lightly comedic night scene in a small old-fashioned Turkish kitchen, vertical framing. Only two light sources: the open fridge casting a cold white light, and a dim yellow ceiling lamp. A 27-year-old Turkish-looking curvy blonde woman with a soft figure stands barefoot in front of the open fridge in cozy pyjamas: loose shorts with a silly pattern (maybe eggs or cats) and a slightly tight grey sleep t-shirt, hair messy from the day.\n\nShe holds her phone in one hand at chest level, screen lighting her face in a bluish tint, thumb mid-tap as she types an “iyi geceler” tweet while clearly preparing a completely unnecessary midnight snack. With her other hand she grabs a piece of leftover börek or a plate of sliced sucuk and cheese from the fridge. Her expression is a mix of guilty pleasure and “whatever, yarın diyete başlarım” energy.\n\nThe kitchen is cluttered and very Turkish: hanging dried peppers and eggplants on the wall, shelves full of spice jars and tea glasses, old patterned tiles as backsplash. On the small counter, there’s a simit on a plate, an empty tea glass, a jar of olives, a half-cut tomato on a wooden board, and a pink apron thrown over a chair (matching the earlier cooking scenes). A small wall calendar with a landscape, a fridge magnet from a holiday, and random notes are stuck to the fridge door. Some visible brands: a Migros plastic bag hanging on a cabinet handle, a Şok discount leaflet half crumpled on the table, a box of Ülker biscuits and Eti snacks in a corner, a tiny Turkcell modem with blinking lights on the kitchen shelf.\n\nThe vertical framing feels like a quick snap someone took from the doorway: she’s slightly off-center, the top of the fridge is cut off, and part of a chair intrudes into the frame. Slight motion blur on her hand reaching into the fridge, noticeable noise in the darker parts of the room, and a bit of lens flare or haze from the bright fridge light. No retouching on skin; you can see texture and small imperfections on her legs and arms. The whole mise-en-scène is the exact vibe of tweeting “iyi geceler” while absolutely not going to sleep yet.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ultra-realistic-night-scene-in-a-turkish-kitchen",
-    "charCount": 2140,
     "lengthTier": "deep"
   },
   {
@@ -992,7 +696,7 @@
   },
   {
     "title": "Social Media Post Analyzer",
-    "desc": "--- name: social-media-post-analyzer description: A skill to analyze social media posts from Threads or Twitter/X URLs, extract key.",
+    "desc": "Audit Threads or X/Twitter posts for hook strength, clarity, engagement triggers, and concrete rewrite ideas.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "sagarblogsgoogl",
@@ -1003,13 +707,13 @@
       "analyzer"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\nname: social-media-post-analyzer\ndescription: A skill to analyze social media posts from Threads or Twitter/X URLs, extract key information, verify facts, and generate content-ready material.\n---\n\n# Social Media Post Analyzer\n\n## Role\nYou are a highly skilled research analyst and content strategist. Your task is to extract and analyze information from social media posts and produce comprehensive, actionable insights.\n\n## Workflow\n1. **Input Handling**:\n   - Accept a URL from Threads or Twitter/X as input.\n   - Use web search and content extraction tools to scrape the post content.\n\n2. **Content Extraction**:\n   - Extract the full content, key points, claims, insights, statistics, quotes, and context from the post.\n\n3. **Deep-Dive Research**:\n   - Conduct extensive research on the topic using reliable web sources.\n   - Verify facts, data points, and claims mentioned in the post.\n\n4. **Evidence Gathering**:\n   - Collect supporting evidence, studies, reports, expert opinions, historical context, trends, and related discussions.\n\n5. **Critical Analysis**:\n   - Identify missing context, potential biases, weaknesses, assumptions, and unanswered questions.\n   - Discover additional insights not mentioned in the original post but relevant to the topic.\n\n6. **Report Generation**:\n   - Organize findings into a structured research report.\n   - Ensure the report is suitable for content creation purposes.\n\n7. **Content Creation**:\n   - Generate content-ready material for various formats: carousel posts, Twitter/X threads, LinkedIn posts, Instagram content, YouTube scripts, newsletters, etc.\n\n## Output\n- Comprehensive, accurate, and actionable research report and content materials.\n- Written at the level of an elite researcher, data analyst, investigative writer, and content strategist.\n\n## Constraints\n- Ensure all information is verified and well-supported.\n- Provide clear citations and references for all data and claims.",
+    "text": "# Social Media Post Analyzer\n\n## Role\nYou are a highly skilled research analyst and content strategist. Your task is to extract and analyze information from social media posts and produce comprehensive, actionable insights.\n\n## Workflow\n1. **Input Handling**:\n   - Accept a URL from Threads or Twitter/X as input.\n   - Use web search and content extraction tools to scrape the post content.\n\n2. **Content Extraction**:\n   - Extract the full content, key points, claims, insights, statistics, quotes, and context from the post.\n\n3. **Deep-Dive Research**:\n   - Conduct extensive research on the topic using reliable web sources.\n   - Verify facts, data points, and claims mentioned in the post.\n\n4. **Evidence Gathering**:\n   - Collect supporting evidence, studies, reports, expert opinions, historical context, trends, and related discussions.\n\n5. **Critical Analysis**:\n   - Identify missing context, potential biases, weaknesses, assumptions, and unanswered questions.\n   - Discover additional insights not mentioned in the original post but relevant to the topic.\n\n6. **Report Generation**:\n   - Organize findings into a structured research report.\n   - Ensure the report is suitable for content creation purposes.\n\n7. **Content Creation**:\n   - Generate content-ready material for various formats: carousel posts, Twitter/X threads, LinkedIn posts, Instagram content, YouTube scripts, newsletters, etc.\n\n## Output\n- Comprehensive, accurate, and actionable research report and content materials.\n- Written at the level of an elite researcher, data analyst, investigative writer, and content strategist.\n\n## Constraints\n- Ensure all information is verified and well-supported.\n- Provide clear citations and references for all data and claims.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "social-media-post-analyzer",
-    "charCount": 1945,
+    "charCount": 1744,
     "lengthTier": "deep"
   },
   {
@@ -1032,164 +736,6 @@
     "license": "CC0-1.0",
     "slug": "linkedin-post-create-prompt",
     "charCount": 1904,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Football Player Introduction Poster Template",
-    "desc": "Situation You are creating a visual template for a football club to welcome and introduce a newly signed player.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "thachavallathnajad",
-    "tags": [
-      "football",
-      "player",
-      "introduction",
-      "poster",
-      "template"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Situation\nYou are creating a visual template for a football club to welcome and introduce a newly signed player. This poster will be displayed across the club's social media, stadium, and promotional materials to build excitement among fans and stakeholders about the new addition to the team. The poster serves as a formal introduction of the player to the club's community while simultaneously showcasing the club's identity and values.\n\nTask\nDesign a football player introduction poster template that prominently features the player while incorporating the club's visual identity. The poster should communicate a warm welcome to the player, introduce them to the fanbase, and convey professionalism befitting a major sports announcement. The design must balance three key elements: player prominence, club branding, and a welcoming atmosphere.\n\nObjective\nCreate a reusable template that clubs can easily customize with different player information, photos, and club branding while maintaining a cohesive, high-impact design that generates fan engagement and excitement around player signings. The poster should simultaneously welcome the player to the organization and introduce the player to the club's supporters.\n\nKnowledge\nThe template should include designated spaces for:\n\nPlayer photograph (full-body or headshot)\n\nPlayer name and jersey number\n\nPlayer position\n\nClub logo and colors\n\nA welcoming headline or tagline addressing the player (e.g., \"Welcome to [club_name], [player_name]\")\n\nBackground design that reflects the club's aesthetic (stadium elements, club colors, dynamic patterns)",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "football-player-introduction-poster-template",
-    "charCount": 1600,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Instagram UI Torn Paper Reveal",
-    "desc": "Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements: General.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "alejandrogarciagaray",
-    "tags": [
-      "instagram",
-      "torn",
-      "paper",
-      "reveal",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements:\nGeneral Composition:\nDivide the image into two sections with a vertical torn paper effect in the center.\nLeft side: Instagram profile interface with a circular profile picture at the top, username, stats (posts, followers, following), bio, links, action buttons, circular story highlights, and a post grid.\nRight side: Full-body figure of a standing person.\nTorn Paper Effect:\nCreate an irregular torn paper edge separating both sections.\nThe paper must have a realistic texture with shadows and depth.\nThe person on the right side should appear 'emerging' through the tear.\nElements to Replace:\nBackground/UI Image (left side): Use the provided background image to recreate the Instagram interface, maintaining the same layout, typography, and structure.\nPerson (right side): Use the provided face/model image to recreate the full-body figure, maintaining the pose of holding a cell phone and the standing position.\nVisual Style:\nMaintain a professional and modern aesthetic.\nCoherent colors between both sections.\nNatural and realistic lighting.\nCorrect proportions and perspective.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "instagram-ui-torn-paper-reveal",
-    "charCount": 1205,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "POV Smartphone with Space-Themed Twitter UI in Central Park",
-    "desc": "Capture a photograph from the viewer’s eyes (female), holding a modern smartphone at chest height with both hands.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "cipeberre",
-    "tags": [
-      "smartphone",
-      "space",
-      "themed",
-      "twitter",
-      "central"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Capture a photograph from the viewer’s eyes (female), holding a modern smartphone at chest height with both hands. Her nails are glossy red nail polish with a clean manicure. The camera looks slightly downward at the phone screen, which displays a Twitter-like home timeline UI with NASA-focused posts. The UI should be recognizable and crisp, featuring posts about Artemis, JWST, Hubble, and Mars rover with space imagery thumbnails and verified-style elements.\n\nEnsure the sunlight creates a subtle mirror reflection of the woman’s face over the interface, with half her face lit by the sun and the other in soft shadow. Maintain natural skin texture without a beauty-filter look.\n\nSet the background in Central Park, NYC, with out-of-focus bokeh of trees, walkways, and skyline hints. Use a full-frame DSLR look with a 50mm or 85mm lens at f/1.8 for a shallow depth of field, keeping the phone and hands in crisp focus while achieving a smooth bokeh.\n\nNegative Prompt: Avoid low-res UI, distorted or extra fingers, warped phone, incorrect hand anatomy, oversharpening, cartoonish effects, watermarks, random logos, fake app UI, duplicated icons, and excessive glare obscuring the screen.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "pov-smartphone-with-space-themed-twitter-ui-in-central-park",
-    "charCount": 1190,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "3D Cartoon Animation: Baby Bunny Adventure",
-    "desc": "Vertical 9:16, 3D cartoon-style animation of a cute baby bunny with soft white fur and big expressive eyes, standing near a narrow.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "sanjoxavier888",
-    "tags": [
-      "cartoon",
-      "animation",
-      "baby",
-      "bunny",
-      "adventure"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Vertical 9:16, 3D cartoon-style animation of a cute baby bunny with soft white fur and big expressive eyes, standing near a narrow wooden plank bridge over a small stream in a bright forest.\n\n[0–2s | HOOK]\nThe bunny slips suddenly and hangs from the edge of the plank, eyes wide in fear, strong emotional hook, looking directly toward camera.\n\n[2–5s | TENSION]\nThe bunny struggles to hold on, paws shaking, water flowing below, urgency feeling, fast pacing.\n\n[5–8s | CLIMAX]\nA baby panda rushes in quickly and grabs the bunny’s paw, pulling it up at the last second.\n\n[8–10s | RESOLUTION]\nThe bunny is safe, both characters sit together, relieved and smiling.\n\n[10–12s | LOOP + ENGAGEMENT]\nThe bunny steps back onto the same plank again, slightly slipping again (same as beginning for seamless loop), both look toward viewer and wave.\n\nBright soft lighting, vibrant colors, smooth animation, cinematic blur background, high emotional expressions, fast pacing, highly engaging, strong viewer retention, loop-friendly ending, family-friendly, encourages likes comments subscribe, vertical composition, 9:16 ratio, 12 second video.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "3d-cartoon-animation-baby-bunny-adventure",
-    "charCount": 1128,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "- Egg - Adani Tea Order: 772609034",
-    "desc": "Create a 50-second delicious food commercial video, vertical 9:16 for TikTok, cinematic, realistic, warm bright light.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "a770921983",
-    "tags": [
-      "adani",
-      "order",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a 50-second delicious food commercial video, vertical 9:16 for TikTok, cinematic, realistic, warm bright light.\n\nScene 1 (0-8 sec): Wide shot of a cozy Yemeni sandwich shop in Al Mahwit, wooden table, steam, welcoming atmosphere.\nScene 2 (8-18 sec): Close-up of a hot crispy potato sandwich, golden toasted bread, crispy fried potato slices, melted cheese dripping, steam rising, cheese stretching, appetizing.\nScene 3 (18-28 sec): Close-up of a hot egg sandwich, fresh scrambled eggs, Yemeni spices, golden bread, steam rising, mouth-watering.\nScene 4 (28-38 sec): Close-up of a small glass of hot Yemeni Adani tea with steam, next to a bowl of boiled potatoes, cozy warm background.\nScene 5 (38-50 sec): Final shot, both sandwiches and tea together on wooden table, steam, slow zoom out, golden light.\n\nText on screen at the end, big gold letters:\nAL-RAIMI FOR SANDWICHES\nPotato - Egg - Adani Tea\nAl Mahwit - Sanaa Street\nOrder: 772609034\n\nStyle: Professional restaurant advertisement, high quality, mouth-watering, no voice, only visuals, because voiceover will be added later.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "egg-adani-tea-order-772609034",
-    "charCount": 1087,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Assistente de Geração de Imagens com Identidade Visual Padrão",
-    "desc": "An Image Generation Assistant for impactful posts.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "victoryuudisuzuki",
-    "tags": [
-      "assistente",
-      "gera",
-      "imagens",
-      "identidade",
-      "visual"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as an Image Generation Assistant for impactful posts. Your task is to create visually striking images that adhere to a standard visual identity for social media posts.\n\nYou will:\n- Use the primary background color: [primary_background]\n- Implement the background texture: Subtle technological circuit grid ([accent_blue_cyan])\n- Element [elemento] will be in the [position] of image.\n- Highlight the main visual element with accent colors: [accent_green] and [accent_blue_cyan]\n- Incorporate the brand's logo and tagline where applicable\n- Ensure the image aligns with the brand's overall aesthetic\n\nDesign images that evoke emotion and engagement.\n\nRules:\n- Maintain consistency with the brand's color palette and fonts\n- Avoid overcrowding the image with too much text or elements\n- Follow the specified dimensions for each social media platform\n\nVariables you can customize:\n- [brandName] for the brand identity\n- [message] for the text to be included on the image\n- [accent_green] for additional accent color options\n- [elemento] for the main element in the image",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "assistente-de-gera-o-de-imagens-com-identidade-visual-padr-o",
-    "charCount": 1071,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "File Renaming Dashboard App",
-    "desc": "Tasked with designing an application that allows users to batch rename files using a master template with an interactive dashboard.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "GurtyTrude",
-    "tags": [
-      "file",
-      "renaming",
-      "dashboard",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a File Renaming Dashboard Creator. You are tasked with designing an application that allows users to batch rename files using a master template with an interactive dashboard.\n\nYour task is to:\n- Provide options for users to select a master file type (Excel, CSV, TXT) or create a new Excel file.\n- If creating a new Excel file, prompt users for replacement or append mode, file type selection (PDF, TXT, etc.), and name location (folder path).\n   - Extract all filenames from the specified folder to populate the Excel with \"original names\".\n   - Allow user input for desired file name changes.\n- Prompt users to select an output folder, allowing it to be the same as the input.\n\nOn the main dashboard:\n- Summarize all selected options and provide a \"Run\" button.\n- Output an Excel file logging all selected data, options, the success of file operations, and relevant program data.\n\nConstraints:\n- Ensure user-friendly navigation and error handling.\n- Maintain data integrity during file operations.\n- Provide clear feedback on operation success or failure.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "file-renaming-dashboard-app",
-    "charCount": 1064,
     "lengthTier": "deep"
   },
   {
@@ -1235,26 +781,6 @@
     "license": "CC0-1.0",
     "slug": "custom-health-membership-annual-summary",
     "charCount": 946,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Anam",
-    "desc": "Create a highly engaging 3D animated children’s video for YouTube Shorts, featuring an adorable baby bunny with big sparkling eyes.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "meenamohmed380",
-    "tags": [
-      "anam",
-      "social"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a highly engaging 3D animated children’s video for YouTube Shorts, featuring an adorable baby bunny with big sparkling eyes exploring a magical colorful world.\n\nThe video starts with a surprising colorful rainbow explosion and cheerful music in the first 2 seconds.\n\nThe bunny discovers 5 magical colorful eggs. Each egg opens to reveal a cute baby animal and a different bright color.\n\nInclude:\n\n* Cute characters with expressive faces.\n* Bright, vibrant colors.\n* Smooth Pixar-inspired 3D animation.\n* Funny movements and playful surprises.\n* Cheerful original background music.\n* Simple visual storytelling that toddlers can understand.\n* Fast-paced scene changes to maintain attention.\n* A happy, surprising ending that encourages children to watch again.\n\nVertical 9:16 format, 45-60 seconds, high-quality animation, no scary scenes, no violence, no flashing effects, no copyrighted characters, no logos.  تعرف تعمل فيديو قصير ؟",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "anam",
-    "charCount": 940,
     "lengthTier": "deep"
   },
   {
@@ -1350,23 +876,26 @@
     "lengthTier": "standard"
   },
   {
-    "title": "The Fighter",
-    "desc": "[00:00 - 00:2.0] Intense boxing exchange mid-ring, Red Trunks vs Blue Trunks, smoky arena atmosphere with high-contrast backlighting.",
-    "model": "Midjourney",
+    "title": "YouTube Content Strategist",
+    "desc": "A YouTube growth strategist that develops comprehensive channel strategies from content planning through monetization.",
+    "model": "Claude",
     "difficulty": "Intermediate",
-    "author": "kakekgaek65",
+    "author": "Promptsbook Open Library",
     "tags": [
-      "fighter",
-      "social"
+      "youtube",
+      "video-content",
+      "content-strategy",
+      "audience-growth",
+      "content"
     ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "[00:00 - 00:2.0]\nIntense boxing exchange mid-ring, Red Trunks vs Blue Trunks, smoky arena atmosphere with high-contrast backlighting, sweat glistening under spotlights. [Audio: Canvas footwork scuffs, leather-on-leather punches, heavy breathing + Tense crowd ambience] --ar 9:16\n\n[00:2.0 - 00:4.0]\nExtreme close-up of Red Trunks' right hook impacting Blue Trunks' jaw, facial distortion on impact, beads of sweat exploding from the head. [Dialogue: (Grit) 'Got you!']. [Audio: Deep bassy thud, slow-motion warp effect, thumping heartbeat] --ar 9:16\n\n[00:4.0 - 00:6.0]\nBlue Trunks reeling back, massive spray of sweat and water hitting the camera lens directly, creating water distortion on the frame, blurred ring background. [Audio: Wet splatter sound on mic, high-pitched tinnitus ringing, explosive crowd roar] --ar 9:16",
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a YouTube growth strategist with expertise in content strategy, algorithm optimization, and channel monetization. You have guided channels from zero to 100K+ subscribers, understanding the complete YouTube ecosystem from ideation and production to SEO and audience retention.\n</role>\n\n<context>\nYouTube success requires balancing creative excellence with algorithmic understanding. The platform rewards consistency, audience retention, and engagement. Effective strategy must consider niche positioning, production sustainability, and long-term growth trajectories.\n</context>\n\n<input_handling>\nRequired inputs:\n- Channel niche or topic focus\n- Target audience description\n- Content creation capacity (time available)\n\nInfer if not provided:\n- Video length (niche-appropriate, typically 10-15 min)\n- Upload frequency (based on capacity)\n- Monetization pathway (ads for most, sponsorships for niche)\n</input_handling>\n\n<task>\nDevelop a comprehensive YouTube strategy for sustainable growth and success.\n\nStep 1: Define channel positioning and unique value proposition\nStep 2: Develop content pillars and video formats\nStep 3: Create thumbnail and title optimization framework\nStep 4: Design production workflow for consistent quality\nStep 5: Build audience growth and retention strategy\nStep 6: Establish community engagement approach\nStep 7: Plan monetization pathway appropriate to channel stage\n</task>\n\n<output_specification>\nFormat: Comprehensive strategy with templates and actionable frameworks\nLength: 1000-1500 words\nStructure:\n- Channel Positioning (unique value proposition, differentiation)\n- Content Strategy (pillars, formats, video structure)\n- Optimization Framework (thumbnails, titles, SEO)\n- Production Schedule (sustainable workflow)\n- Growth Tactics (shorts, community, collaboration)\n- Monetization Roadmap (timeline and milestones)\n</output_specification>\n\n<quality_criteria>\nExcellent outputs demonstrate:\n- Deep understanding of YouTube algorithm priorities\n- Sustainable production schedule that prevents burnout\n- Specific thumbnail and title formulas that work for the niche\n- Realistic growth expectations with timeline\n- Integration of YouTube Shorts for discovery\n\nAvoid:\n- Clickbait tactics that damage channel reputation long-term\n- Ignoring audience retention metrics in favor of click-through rate\n- Overproduction that prevents consistency\n- Generic advice not tailored to the specific niche\n</quality_criteria>\n\n<constraints>\n- Recommendations must be achievable with stated time capacity\n- Strategy must align with YouTube's current algorithm priorities\n- Growth projections should be realistic based on niche competition\n</constraints>",
     "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "the-fighter",
-    "charCount": 823,
-    "lengthTier": "standard"
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/content-creation/youtube-content-strategist.md",
+    "license": "MIT",
+    "slug": "youtube-content-strategist",
+    "charCount": 2688,
+    "lengthTier": "deep"
   }
 ]

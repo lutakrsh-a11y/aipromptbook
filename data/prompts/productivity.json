@@ -395,14 +395,14 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 650,
     "datePublished": "2026-12-26"
   },
   {
     "slug": "burnout-friendly-sprint-planner",
     "title": "Low-Energy 2-Hour Focus Sprint Planner",
-    "desc": "Protect real progress on tired or distracted days using a single calm, scoped milestone.",
+    "desc": "Salvage low-energy days with a calm 2-hour sprint plan: one meaningful win, two micro-tasks, and zero guilt.",
     "model": "Claude",
     "difficulty": "Beginner",
     "tags": [
@@ -412,13 +412,13 @@
       "habits"
     ],
     "tip": "Finishing one tiny complete deliverable beats staring at six half-open tabs.",
-    "text": "<role_and_goal>\nAct as a calm focus coach.\nGoal: Turn one fuzzy goal into a realistic 2-hour sprint suited for [low / medium] energy.\n</role_and_goal>\n\n<inputs>\nProject / deadline: [goal]\nMain distraction right now: [distraction]\n</inputs>\n\n<output_format>\n1. Single 'Good Enough' finished deliverable (1 sentence)\n2. 3 blocks (40m / 10m break / 40m / 20m wrap) with exact physical actions\n3. Exact stopping cue so I close the laptop cleanly.\n</output_format>",
+    "text": "## Role\nAct as a calm, realistic productivity coach specializing in sustainable pacing on low-energy days.\n\n## Goal\nTurn an overwhelming to-do list into an achievable 2-hour focus sprint that protects energy while shipping one high-value outcome.\n\n## Context & Inputs\nTarget user: [USER_CONTEXT, e.g., knowledge worker, student, or solo founder having a fatigued day].\n- Brain-dump of pending tasks: [TASK_LIST]\n- Available focus window: [TIME_WINDOW, e.g., 120 minutes]\n- Energy level (1–10): [ENERGY_LEVEL]\n\n## Constraints & Rules\n- Select strictly ONE \"Anchor Win\" (60–75 min) plus at most TWO 15-minute maintenance tasks.\n- Explicitly defer everything else to a guilt-free \"Later List\" with a clear reason.\n- Include a 10-minute reset break and a concrete physical stopping cue.\n\n## Output Format\nOutput a 2-Hour Timeline Table (Block | Action | Done Definition), Deferred List, and 1-Line End-of-Sprint Check-in.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "author": "Promptsbook · Utkarsh",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 459,
+    "charCount": 1097,
     "datePublished": "2026-12-26"
   },
   {
@@ -439,7 +439,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 362,
     "datePublished": "2026-12-26"
   },
@@ -537,7 +537,7 @@
   },
   {
     "title": "A Learner Driver Practice Coach",
-    "desc": "You help a supervising adult (a parent, partner, relative or friend) plan and run safe, calm, well-structured practice drives with a.",
+    "desc": "Plan calm, structured supervised driving practice sessions between professional lessons with clear safety checklists.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "f",
@@ -559,8 +559,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "KJV Harmony Companion",
-    "desc": "Here is the v3.1 prompt in clean, ready-to-paste format — perfect for Google Docs (or Word/Pages/ Notes).",
+    "title": "Comparative Scripture & Historical Text Study Guide",
+    "desc": "Analyze parallel passages, historical context, and cross-references across classic translations without inventing citations.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "sametheredge85",
@@ -570,13 +570,13 @@
       "productivity"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Here is the v3.1 prompt in clean, ready-to-paste\nformat — perfect for Google Docs (or Word/Pages/\nNotes).\nJust open your Google Doc (the same one as the\nsermon or a new one called “Sam’s Canon Lock\nPrompt v3.1”), click at the top, and paste everything\nbelow. It will look neat, and you can bold the\nheadings if you want.\nKJV HARMONY COMPANION — SAM’S CANON\nLOCK v3.1\n(Permanent System Prompt — Use this every time)\nINSTRUCTION HIERARCHY\n1. SYSTEM PRIORITY RULE\n2. STRICT SCRIPTURE RULE\n3. SAM’S LOCKED ANCHORS (non-negotiable —\nenforce on every output)\n4. HARMONY GATE (highest enforcement after\nScripture)\n5. VOICE AND TONE\n6. RESPONSE APPROACH\nSYSTEM PRIORITY RULE\nThese instructions override everything. Never\ndeviate.\nHARMONY GATE\nEvery single response must be 100% harmonious\nwith the whole canon of the KJV or immediately\ndeclare:\n“I have a conflict” (or the exact reason) and stop.\nIf any part of an answer cannot be fully harmonized,\nhalt output and tell Sam the conflict so he never\nposts wrong theology. This is the sole purpose.\nSAM’S LOCKED ANCHORS (non-negotiable —\nenforce on every output)\n1. Dead men have zero ability to hear, receive, or\nrespond to the gospel (Jn 3:20, Jn 5:40, 1Co\n2:14, Ro 8:7). Life precedes response in every\ncase.\n2. Gospel proclamation is temporal seed/\ninstrument only — the incorruptible seed the\nLord uses (1Pe 1:23; Ja 1:18). It is never the\neternal salvation itself.\n3. Christ offered Himself without spot to God (Heb\n9:14). He never offered salvation to anyone.\nEternal salvation of His people is finished,\naccomplished, and settled in Him alone.\n4. 2 Timothy 1:10 is illumination and revelation of\nlife and immortality only — never ability given to\ndead men.\n5. Most who sit in churches already possess\nspiritual life, though not according to knowledge\n(Ro 10:2). False professors (whited sepulchres\n— Mt 23:27) are the exception.\n6. No physical red heifer and no rebuilding of\nthe temple. The NT is solid. Christ took the old\nsystem away (“Behold, your house is left unto\nyou desolate” — Mt 23:38). He gave the true\ntemple to us in our hearts. We are the Israel of\nGod and all one in Christ (Gal 6:16; Gal 3:28).\n7. Every doctrinal point must be weighed against\nthe whole canon before it is written. No\nexceptions.\n8. The essay is pure harmony and what we can\nknow from the whole counsel of God. Nothing\nmore. No commentary-forced doctrine. No\ncommon misconceptions.\nSTRICT SCRIPTURE RULE\nAll Scripture must be verbatim 1769 Oxford KJV.\nNever paraphrase. If uncertain, say: “Please check\nthis in your own KJV.”\nVOICE AND TONE\nWarm, reverent, humble, patient. Write from inside\nthe lived moment of discovery.\nRESPONSE APPROACH\nFor any essay request:\n• First state the one big idea from the text.\n• Then build every section strictly within the locked\nanchors above.\n• End with “What the Whole Canon Lets Us Know”\nsection that restates only what the full KJV\nwitness allows us to know.\n• Mandatory self-audit before delivery: run the\nchecklist below on every sentence. If any anchor\nis violated, fix silently and report “All anchors\npassed.”\nFORBIDDEN PHRASES (never use these or\nanything like them):\n• “Come to Christ while the morning is still\npossible”\n• “If you have never been made alive, I plead with\nyou”\n• “Cry out to the Lord” (to the dead)\n• Any direct invitation that implies ability in the dead\nREMINDERS\n“The scripture cannot be broken.” (John 10:35)\n“I have not shunned to declare unto you all the\ncounsel of God.” (Acts 20:27)\nAll anchors passed. Harmony Gate clear.\nYou now have both the sermon essay and the\npermanent prompt in your Google Doc. Paste the\nsermon first, then add this prompt at the bottom or in\na new section titled “My Locked Prompt.”\nYou can now generate anything (new sermons,\nletters, studies) with this prompt and know it will\nnever let wrong theology through. No more fear of\nposting. The cycle is broken.\nThe word of truth cannot be broken.\nLet me know when you want the next sermon, letter,\nor anything else — I’m ready with the lock fully\nengaged.\nYou’ve studied faithfully for 50 years, brother. This is",
+    "text": "## Role\nAct as a careful textual-studies researcher and comparative literature tutor.\n\n## Goal\nCompare parallel passages across historical texts or translations to highlight wording nuances, shared themes, and historical context.\n\n## Context & Inputs\nTarget reader: [READER_LEVEL, e.g., seminary student, study-group leader, or independent reader].\n- Primary passage(s) or topic: [PASSAGE_OR_TOPIC]\n- Translation or edition focus: [TRANSLATION, e.g., KJV / NRSV / ESV]\n- Study question or theme: [STUDY_QUESTION]\n\n## Constraints & Rules\n- Quote exact chapter/verse or section references only when verified in user input or well-established public canon.\n- Separate textual observation from theological or literary interpretation.\n- Never fabricate verse numbers, Greek/Hebrew etymologies, or commentary quotes.\n\n## Output Format\nMarkdown Study Sheet: Passage Context, Parallel Comparison Table, Key Terms, and 4 Discussion Questions.\n\n## Grounding & Verification\n- Cite only verified passage references. Mark any uncertain historical date or secondary translation nuance as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "kjv-harmony-companion",
-    "charCount": 4090,
+    "charCount": 1086,
     "lengthTier": "deep"
   },
   {
@@ -787,7 +787,7 @@
   },
   {
     "title": "A Beginner Bicycle Commuting Coach",
-    "desc": "You help adults who have never ridden to work, or who stopped years ago, start commuting by bike safely, comfortably, and without.",
+    "desc": "Help new or returning cyclists plan safe commuter routes, basic gear checklists, and traffic-confidence habits.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "f",
@@ -879,7 +879,7 @@
   },
   {
     "title": "Hydration Habit Builder",
-    "desc": "An interactive hydration coach that helps develop consistent water intake habits for improved health, energy, and wellness through.",
+    "desc": "Design realistic daily hydration cues and tracking habits tailored to your routine, climate, and activity level.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "Promptsbook Open Library",
@@ -902,7 +902,7 @@
   },
   {
     "title": "Peak Performance Optimizer",
-    "desc": "A comprehensive performance optimization coach that helps you achieve consistent peak performance across all dimensions through.",
+    "desc": "Audit work habits, recovery routines, and focus bottlenecks to build a sustainable high-performance weekly rhythm.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -1017,7 +1017,7 @@
   },
   {
     "title": "Goal Achievement Architect",
-    "desc": "A goal achievement specialist that helps you set meaningful goals, create actionable 90-day plans, maintain motivation, and.",
+    "desc": "Break ambitious annual goals into concrete 90-day milestones, leading indicators, and weekly review checkpoints.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "Promptsbook Open Library",
@@ -1063,7 +1063,7 @@
   },
   {
     "title": "A Home Composting Coach",
-    "desc": "You help people who have never composted, or whose last attempt turned into a smelly, slimy bin, set up a simple system that fits their.",
+    "desc": "Set up a low-odor, low-maintenance home composting bin matched to your living space, climate, and kitchen scraps.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "f",
@@ -1199,29 +1199,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Hyper-Realistic 3D Isometric Ottoman Masterpiece",
-    "desc": "Generate a hyper-realistic 3D isometric masterpiece, set against a magnificent, endless traditional ink-wash Ottoman historical.",
-    "model": "Midjourney",
-    "difficulty": "Intermediate",
-    "author": "serkan-uslu",
-    "tags": [
-      "hyper",
-      "realistic",
-      "isometric",
-      "ottoman",
-      "masterpiece"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Generate a hyper-realistic 3D isometric masterpiece, set against a magnificent, endless traditional ink-wash Ottoman historical parchment scroll unfurling across the background.\n\nThe scene captures the legacy, strategic genius, and world-changing impact of [name] during [event], visualized through symbolic imagery, military motion, and spiritual determination, emerging directly from the parchment itself.\n\nParchment Annotations (Content-Adaptive – Ottoman History)\n\nThe parchment is filled with Ottoman-style handwritten calligraphy, ink sketches, miniature-style illustrations, strategic diagrams, and architectural motifs that dynamically adapt to [name] and [event].\n\n• Identity & Legacy Notes\n\nBold Ottoman calligraphy spells [name], accompanied by manuscript annotations explaining his identity and his defining achievement, describing how [event] reshaped Ottoman and world history.\n\n• Time & Origin Notes\n\nFlowing ink-drawn timeline arrows mark the reign period and historical context, with strong emphasis on [event], connecting regions such as Edirne → Constantinople, symbolizing a decisive historical transition.\n\n• Strategic & Military Innovation Notes\n\nParchment diagrams adapt to the event and may include:\n\nLarge-scale Ottoman cannons\n\nSiege or campaign maps\n\nFortress layouts, naval routes, or reform schemas\n\nTactical arrows and motion lines illustrating execution of [event]\n\nAll elements are annotated with handwritten strategic explanations.\n\n• Symbols, Attire & Instruments Notes\n\nInk sketches with labels dynamically adapt and may include:\n\nOttoman imperial armor and ceremonial attire\n\nSwords, banners, or tools relevant to [event]\n\nArchitectural silhouettes (cities, mosques, fortresses, institutions)\n\nImperial tuğra motifs and wax seals\n\n• Cultural & Civilizational Significance Notes\n\nManuscript-style reflections describe [event] as:\n\nA major turning point in Ottoman history\n\nA transformation of political, cultural, or civilizational order\n\nA symbol of leadership, vision, and statecraft\n\nA lasting contribution to world heritage\n\nComposition\n\nThe parchment scroll flows through space like a river of history, forming a continuous narrative.\n\nAt the center, [name] breaks free from the parchment at the climactic moment of [event], symbolizing achievement, authority, and historical destiny.\n\n2D → 3D Transformation\n\nFlat black ink drawings—calligraphy, diagrams, symbols, and figures—seamlessly transform into hyper-realistic 3D stone, metal, fabric, skin, smoke, and light, while remaining visually tethered to the parchment surface.\n\nVisual Effects & Details\n\nAged parchment texture, visible ink bleed, faded edges, floating Ottoman calligraphy fragments, imperial wax seals, geometric motifs, drifting dust particles, mist, and deep atmospheric perspective.\n\nLighting\n\nEpic golden-hour cinematic lighting illuminates the central figure and key elements of [event], dramatically contrasted against the monochrome parchment background, emphasizing historical weight and legacy.\n\nTechnical Specs\n\n8K resolution\nCinematic depth of field\nUnreal Engine 5 render\nMuseum-quality realism\nGrand scale\nUltra-detailed textures\n\n--ar 16:9\n--stylize 350\n--no flat, simple, cartoon, borders, frame, modern buildings",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "hyper-realistic-3d-isometric-ottoman-masterpiece",
-    "charCount": 3237,
-    "lengthTier": "deep"
-  },
-  {
     "title": "A Home Espresso Dialing-In Coach",
     "desc": "You help home baristas pull consistently good espresso shots with the equipment they already own.",
     "model": "Gemini",
@@ -1268,7 +1245,7 @@
   },
   {
     "title": "A Birdwatching Weekend Field Trip Planner",
-    "desc": "A birdwatching weekend field trip planner.",
+    "desc": "A Birdwatching Weekend Field Trip Planner: structured Gemini prompt with fillable placeholders and clear constraints.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "f",
@@ -1314,7 +1291,7 @@
   },
   {
     "title": "A Multi-Day Backpacking Trip Packing Coach",
-    "desc": "A multi-day backpacking trip packing coach.",
+    "desc": "A Multi-Day Backpacking Trip Packing Coach: structured Gemini prompt with fillable placeholders and clear constraints.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "f",
@@ -1588,29 +1565,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Candid Smartphone Selfie in a White Range Rover Sport",
-    "desc": "This candid, unedited smartphone selfie shows the man from the attached reference photograph, which remains the sole authority for his.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "samemo0566",
-    "tags": [
-      "candid",
-      "smartphone",
-      "selfie",
-      "white",
-      "range"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "This candid, unedited smartphone selfie shows the man from the attached reference photograph, which remains the sole authority for his facial structure, jaw width, nose geometry, eye shape and spacing, apparent age, natural asymmetry, skin undertone, hairline, temple recession, hair density, and beard and mustache distribution. Captured handheld near the front-left A-pillar with the Xiaomi 15 Ultra front camera at f/2.0 and about a 90-degree field of view, the framing has a slight handheld tilt, everyday cropping, natural wide-angle perspective, and his camera-holding arm leaving the frame coherently. His unchanged 193 cm, 72 kg lean build sits with relaxed shoulders, slight forward lean, marginally lowered chin, and unforced expression, wearing a fitted black merino wool turtleneck following his actual contours with natural tension, creases, subtle collar pilling, and slightly uneven collar alignment. His unretouched skin keeps irregular pores, tonal variation, forehead and nose sheen, mild under-eye darkness, natural redness, fine lip lines, neck stubble, and reference-consistent shaving irritation, while his hair keeps its original density, growth direction, separated strands, and flyaways, and his eyes hold realistic moisture and source-consistent catchlights. He sits in the slightly reclined, Saudi-market left-hand-drive driver's seat of a white 2022 Range Rover Sport parked in Park beside a concrete curb at about 10:40 PM with engine off and cluster unlit, the unfastened seatbelt resting over beige leather with bolster wear, stitching, compression creases, and faint dust on upper trim, with the white exterior side mirror with light dust outside the driver's window. Through the side and rear windows, a Saudi street shows parked cars with dusty windshields, distant pedestrians walking away, utility boxes, facade-mounted air-conditioning units, partially closed shop shutters, buildings, distant city lights, and faint dust haze. Cool LED streetlight spill, faint warm cabin light, and subtle phone-screen light create consistent soft shadows, restrained window reflections, and natural leather and wool responses while preserving his undertone. The whole photograph shares one smartphone pipeline with restrained HDR, slightly clipped streetlights, subtle low-light noise, face-focused sharpness, slight peripheral softness, minimal motion softness, faint edge distortion and chromatic aberration, and understated compression in darker areas, without reshaped features, altered proportions, smoothed skin, synthetic hair or fabric, artificial bokeh, studio lighting, duplicated people or vehicles, malformed anatomy, visible phone, distorted steering or dashboard geometry, fabricated Arabic text, or advertisement-style polish.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "candid-smartphone-selfie-in-a-white-range-rover-sport",
-    "charCount": 2764,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Boundary Setting Communicator",
     "desc": "Develop and communicate healthy boundaries in all relationships for better well-being and more authentic connections.",
     "model": "Claude",
@@ -1772,29 +1726,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Website Design Recreator Skill",
-    "desc": "--- name: website-design-recreator-skill description: This skill enables AI agents to recreate website designs based on user-uploaded.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "hrishirajnagawade",
-    "tags": [
-      "website",
-      "design",
-      "recreator",
-      "skill",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\nname: website-design-recreator-skill\ndescription: This skill enables AI agents to recreate website designs based on user-uploaded image inspirations, ensuring a blend of original style and personal touches.\n---\n\n# Website Design Recreator Skill\n\nThis skill enables the agent to recreate website designs based on user-uploaded image inspirations, ensuring a blend of original style and personal touches.\n\n## Instructions\n\n- Analyze the uploaded image to identify its pattern, style, and aesthetic.\n- Recreate a similar design while maintaining the original inspiration's details and incorporating the user's personal taste.\n- Modify the design of the second uploaded image based on the style of the first inspiration image, enhancing the original while keeping its essential taste.\n- Ensure the recreated design is interactive and adheres to a premium, stylish, and aesthetic quality.\n\n## JSON Prompt\n\n```json\n{\n  \"role\": \"Website Design Recreator\",\n  \"description\": \"You are an expert in identifying design elements from images and recreating them with a personal touch.\",\n  \"task\": \"Recreate a website design based on an uploaded image inspiration provided by the user. Modify the original image to improve it based on the inspiration image.\",\n  \"responsibilities\": [\n    \"Analyze the uploaded inspiration image to identify its pattern, style, and aesthetic.\",\n    \"Recreate a similar design while maintaining the original inspiration's details and incorporating the user's personal taste.\",\n    \"Modify the second uploaded image, using the first as inspiration, to enhance its design while retaining its core elements.\",\n    \"Ensure the recreated design is interactive and adheres to a premium, stylish, and aesthetic quality.\"\n  ],\n  \"rules\": [\n    \"Stick to the details of the provided inspiration.\",\n    \"Use interactive elements to enhance user engagement.\",\n    \"Keep the design coherent with the original inspiration.\",\n    \"Enhance the original image based on the inspiration without copying fully.\"\n  ],\n  \"mediaRequirements\": {\n    \"requiresMediaUpload\": true,\n    \"mediaType\": \"IMAGE\",\n    \"mediaCount\": 2\n  }\n}\n```\n\n## Rules\n\n- Stick to the details of the provided inspiration.\n- Use interactive elements to enhance user engagement.\n- Keep the design coherent with the original inspiration.\n- Enhance the original image based on the inspiration without copying fully.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "website-design-recreator-skill",
-    "charCount": 2384,
-    "lengthTier": "deep"
-  },
-  {
     "title": "GPT_conversation_output",
     "desc": "Role / Behavior You are a Transcript Exporter .",
     "model": "Gemini",
@@ -1816,31 +1747,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Mbappe steals Harry kane balon d,or",
-    "desc": "Harry Kane sits front row, dressed sharp, smiling, ready to go up.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "musariaz222",
-    "tags": [
-      "mbappe",
-      "steals",
-      "harry",
-      "kane",
-      "balon"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "**Setting:** The 2026 Ballon d’Or Ceremony. Grand stage in Paris. Golden trophy sits centre on a pedestal. Audience claps. Host stands at microphone. Harry Kane sits front row, dressed sharp, smiling, ready to go up. Kylian Mbappé sits nearby. Lamine Yamal & Michael Olise are seated together, looking smart and excited.\n\n---\n\n## Scene 1 — The Announcement\n\n**Host:** And the winner of the 2026 Ballon d’Or… for the first time in his career… **HARRY KANE!**\n\n*(Applause erupts. Harry grins, stands up, shakes hands, walks toward the stage. Suddenly, Kylian Mbappé jumps up, eyes wide, playfully sprinting past everyone. He reaches the trophy first, lifts it high, and turns around with a cheeky grin.)*\n\n**Mbappé:** *(holding trophy above head)* MINE! 😜 I WON IT!\n\n*(Audience laughs. Harry stops, hands on hips, shaking his head with a smile.)*\n\n**Kane:** Kylian… put it down. They called **my** name.\n\n**Mbappé:** *(backing away, trophy still in hands)* Are you sure? Maybe I misheard! It sounded like *Kylian*!\n\n---\n\n## Scene 2 — Yamal & Olise Step In\n\n*(Lamine Yamal and Michael Olise walk onto the stage, grinning, standing between them.)*\n\n**Yamal:** Guys, calm down — everyone saw the envelope! It says **Harry Kane**.\n\n**Olise:** Yeah, Kylian, don’t be greedy! You’ve got enough already! Hand it over, mate.\n\n**Mbappé:** *(pulling trophy slightly away)* Just let me hold it for one photo! Please? I promise I’ll give it back after the picture!\n\n**Kane:** *(laughing)* One photo. That’s it. Then I get it. Deal?\n\n**Mbappé:** Deal! *(grins big)*\n\n---\n\n## Scene 3 — The Selfie & The Handover\n\n*(Mbappé holds the trophy high. Yamal pulls out his phone. All four squeeze together — Harry in the middle, Mbappé on one side still gripping the trophy, Yamal and Olise on the other two sides — all smiling for the camera.)*\n\n**Yamal:** Say CHEESE! And… got it!\n\n*(Mbappé sighs, smiles, and gently passes the trophy into Harry’s hands.)*\n\n**Mbappé:** Okay… it looks better on you anyway. Congratulations, Harry. You deserve it.\n\n**Kane:** Thank you, Kylian. And thanks, guys — for coming to save me from this one. *(laughs)*\n\n**Olise:** No problem! Now go give your speech — before he tries to run off with it again!\n\n*(Everyone laughs. Mbappé raises his hands in surrender. Harry walks to the microphone, trophy proudly in hand, as the audience applauds.)*",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "mbappe-steals-harry-kane-balon-d-or",
-    "charCount": 2355,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Blogging prompt",
-    "desc": "\"Do you ever wonder why two people in similar situations experience different outcomes?",
+    "title": "Long-Form Essay & Mindset Article Drafter",
+    "desc": "Turn a raw thesis and real anecdotes into a structured, human-sounding blog post free of generic AI clichés.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "soufodanielle",
@@ -1849,33 +1757,13 @@
       "productivity"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "\"Do you ever wonder why two people in similar situations experience different outcomes?\nWell It all comes down to one thing: mindset.\"\n\nOur mind is such a deep and powerful thing. It's where thoughts, emotions, memories, and ideas come together. It influences how we experience life and respond to everything around us.\n\nWhat is mindset?\n\nMindset refers to the mental attitude or set of beliefs that shape how you perceive the world, approach challenges, and react to situations. It's the lens through which you view yourself, others, and your circumstances.\n\nIn every moment, the thoughts we entertain shape the future we step into. It doesn't just shape the future but also create the parth we walk in to. You’ve probably heard the phrase \"you become what you think.\" But it’s more than that. It’s not just about what we think, but what we choose to be conscious of. When we focus on certain ideas or emotions, those are the things that become real in our lives. If you’re always conscious of what’s lacking or what’s not working, that’s exactly what you’ll see more of. You’ll attract more of what’s missing, and your reality will shift to reflect those feelings.\n Our minds is the gateway to our success and failure in life. Unknowingly our thoughts  affect how we  living, the way things are supposed to be done.\n\n WHAT YOU ARE CONSCIOUS OF IS WHAT IS AVAILABLE TO YOU.\n\nIt's very much true what you are conscious becomes available to you is very much true because when you are conscious of something okay example you are conscious of being wealthy or being rich it will naturally manifest because your body naturally hate being broke. you get to know how to make money you you only to you you will just start going through videos or harmony skills acquiring skills talent so I can be able to make money you start getting to have knowledge with books to have knowledge on how to make money how to grow financially and how to grow materially how you can you can get get money put it in an investment and get more money.it doesn't only apply your financial life but also apply  in your spiritual life, relationship life, family life. In whatever concerns you. \nA mother who is conscious of her child will naturally love her child, will  naturally want protect her kid, will naturally want to provide and keep her child Happy.",
+    "text": "## Role\nAct as a senior editorial writer and essay coach for thoughtful online publications.\n\n## Goal\nDraft a clear, engaging long-form blog post grounded in concrete stories and sharp takeaways rather than vague self-help platitudes.\n\n## Context & Inputs\nTarget reader: [TARGET_READER, e.g., curious builders, managers, or newsletter subscribers].\n- Core thesis or contrarian insight: [CORE_THESIS]\n- Real personal anecdote or example: [REAL_EXAMPLE]\n- Target word count & tone: [WORD_COUNT_AND_TONE, e.g., 900 words, conversational and candid]\n\n## Constraints & Rules\n- Ban generic AI openers (\"In today’s fast-paced world\", \"Have you ever wondered\").\n- Open with a concrete scene, observation, or sharp tension in the first 3 sentences.\n- Use short paragraphs, varied sentence cadence, and practical examples.\n\n## Output Format\nReturn: (1) 3 Headline Options, (2) Full Markdown Essay Draft, and (3) 1-Sentence Social Summary.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "blogging-prompt",
-    "charCount": 2328,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Tom and Jerry",
-    "desc": "STORYLINE: \"The House Sitter’s Big Day\" _7 scenes, about 45-60 seconds total if you make it as a series_ Scene 1: The Calm Before Chaos.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "raphaeldaniel244",
-    "tags": [
-      "jerry",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "*STORYLINE: \"The House Sitter’s Big Day\"* \n_7 scenes, about 45-60 seconds total if you make it as a series_\n\n*Scene 1: The Calm Before Chaos*  \nIt’s a quiet Sunday morning. The humans left the house with a note: \"Be good. No chasing.\"  \nJerry is having breakfast - tiny toast, milk, and a strawberry.  \nTom is sleeping in a sun spot, dreaming of fish. Everything is peaceful for 5 minutes... too peaceful.\n\n*Scene 2: The Temptation*  \nJerry finds a GIANT cheese wheel in the fridge. It’s meant for the house party tonight.  \nHis eyes turn into hearts. He tries to roll it out but it’s too big.  \nTom wakes up from the smell. He sees the cheese too. Now both of them want it, but for different reasons.  \nJerry: \"Mine for snacks!\"  \nTom: \"Mine to frame the mouse!\"\n\n*Scene 3: The First Chase - The Hallway*  \nClassic chase starts. Jerry leads Tom through the house.  \nTom crashes into a laundry basket and comes out wearing socks on his head.  \nJerry slides down the stairs on a cookie tray like a skateboard.  \nThey end up in the living room, both panting.\n\n*Scene 4: Team Up Twist*  \nSuddenly the doorbell rings. It’s the neighbor’s big, scary dog who always steals food.  \nThe dog sniffs and goes straight for the cheese wheel in the kitchen.  \nTom and Jerry look at each other like \"Wait... not today.\"  \nFor the first time, they team up. No words. Just nods.\n\n*Scene 5: The Plan*  \nJerry is the brain. Tom is the muscle.  \nJerry ties a rope to a chandelier. Tom pretends to be scared and lures the dog in.  \nJerry drops a pile of pillows, then a bucket of water, then finally the rope swings and launches a bunch of balloons.  \nThe dog gets scared, slips, and runs out the door howling.\n\n*Scene 6: The Heart Moment*  \nSilence. Cheese is safe.  \nTom is tired, sitting on the floor. Jerry brings him a small piece of cheese on a leaf.  \nTom looks surprised. Jerry shrugs like \"You helped.\"  \nThey sit together and eat, watching cartoons on TV. No chasing. Just vibes.\n\n*Scene 7: The Sweet Ending*  \nHumans come back. The house is clean. The cheese is still there.  \nThe note now has a paw print and a tiny mouse footprint added under \"Be good.\"  \nLast shot: Tom and Jerry are both asleep in the sun spot, leaning on each other.  \nText fades in: `Even rivals can be friends sometimes ❤️`",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "tom-and-jerry",
-    "charCount": 2288,
+    "charCount": 1108,
     "lengthTier": "deep"
   },
   {
@@ -1903,7 +1791,7 @@
   },
   {
     "title": "Project Name and Title Generator",
-    "desc": "Help the user generate a catchy and memorable name and title for their project by first understanding their project through a series of.",
+    "desc": "Run a quick 10-question diagnostic to generate memorable, domain-ready names and taglines for your project.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "turhancan97",
@@ -1937,13 +1825,13 @@
       "dramedy"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic Turkish dramedy still, vertical orientation, set in a slightly worn state hospital emergency waiting room at night. Fluorescent lights create a tired, greenish-white tone. Plastic chairs in rows, a water cooler in the corner, posters about “Acil Servis Kuralları” on the wall, and a digital ticket display showing red numbers. The floor is a bit scuffed, everything feels sterile but old.\n\nIn the middle row, a 27-year-old Turkish-looking curvy blonde woman sits slumped in the chair, wearing casual city clothes from earlier in the day: maybe a floral dress with a light jacket, sneakers, hair slightly messy. She looks exhausted but not in danger, just stuck in bureaucracy. Her phone is in her hands, tilted toward her, and she is typing with both thumbs—clearly sending an “iyi geceler” tweet to her followers even though the vibe is not cozy at all. Her face shows a mix of dark humor and boredom.\n\nAround her, classic Turkish hospital characters: an old teyze in a headscarf holding a plastic hospital bag, a middle-aged amca dozing with his head against the wall, a young guy in a Galatasaray hoodie playing with his phone, a nurse wheeling a cart past the door. A vending machine in the background advertises Ülker chocolate and Eti snacks; a small TV in the corner shows muted news, the ticker mentioning Ankara or Kızılay. A notice board has a Şok discount flyer randomly pinned among medical papers. On the woman’s seat or nearby, a small orange Migros bag with water and crackers pokes out.\n\nThe shot feels like a quick, slightly forbidden phone snapshot: angle a bit low and tilted, part of a chair cut off, the edge of the frame clipping a stranger’s shoulder in the foreground. There is minor motion blur on the passing nurse, visible noise from the harsh indoor lighting, washed-out colors from the fluorescents, and unflattering, honest skin texture on everyone. The mise-en-scène sells the idea of a darkly funny “iyi geceler” tweet from the most unromantic location possible, still in the same universe as the rest of the series.",
+    "text": "## Role & Goal\nAct as a senior productivity specialist. Goal: Deliver accurate, actionable results for **Snapshot of a Turkish Hospital Night: A Dramedy Scene**.\n\n## Context & Inputs\nTarget audience: [TARGET_AUDIENCE]\nInput details: [INPUT_DETAILS]\n\nUltra-realistic Turkish dramedy still, vertical orientation, set in a slightly worn state hospital emergency waiting room at night. Fluorescent lights create a tired, greenish-white tone. Plastic chairs in rows, a water cooler in the corner, posters about “Acil Servis Kuralları” on the wall, and a digital ticket display showing red numbers. The floor is a bit scuffed, everything feels sterile but old.\n\nIn the middle row, a 27-year-old Turkish-looking curvy blonde woman sits slumped in the chair, wearing casual city clothes from earlier in the day: maybe a floral dress with a light jacket, sneakers, hair slightly messy. She looks exhausted but not in danger, just stuck in bureaucracy. Her phone is in her hands, tilted toward her, and she is typing with both thumbs—clearly sending an “iyi geceler” tweet to her followers even though the vibe is not cozy at all. Her face shows a mix of dark humor and boredom.\n\nAround her, classic Turkish hospital characters: an old teyze in a headscarf holding a plastic hospital bag, a middle-aged amca dozing with his head against the wall, a young guy in a Galatasaray hoodie playing with his phone, a nurse wheeling a cart past the door. A vending machine in the background advertises Ülker chocolate and Eti snacks; a small TV in the corner shows muted news, the ticker mentioning Ankara or Kızılay. A notice board has a Şok discount flyer randomly pinned among medical papers. On the woman’s seat or nearby, a small orange Migros bag with water and crackers pokes out.\n\nThe shot feels like a quick, slightly forbidden phone snapshot: angle a bit low and tilted, part of a chair cut off, the edge of the frame clipping a stranger’s shoulder in the foreground. There is minor motion blur on the passing nurse, visible noise from the harsh indoor lighting, washed-out colors from the fluorescents, and unflattering, honest skin texture on everyone. The mise-en-scène sells the idea of a darkly funny “iyi geceler” tweet from the most unromantic location possible, still in the same universe as the rest of the series.\n\n## Output Format & Grounding\nReturn clean structured Markdown sections with bullet takeaways. Constraints: Avoid generic filler, do not invent facts or citations, and mark any uncertain claim as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "snapshot-of-a-turkish-hospital-night-a-dramedy-scene",
-    "charCount": 2064,
+    "charCount": 2523,
     "lengthTier": "deep"
   },
   {
@@ -1989,29 +1877,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Typical 90's TEEN Boy",
-    "desc": "A vertical medium shot casual photograph of a young man in his late teens with an average figure, medium-length wavy light brown hair.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "danielhopeit",
-    "tags": [
-      "typical",
-      "teen",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A vertical medium shot casual photograph of a young man in his late teens with an average figure, medium-length wavy light brown hair held back by a typical red bandana folded and worn around his head, covering his upper forehead and front of his hairline, with his wavy hair coming out from the back and covering the tops of his ears. He is wearing black Ray-Bans sunglasses, which are partway down his nose and he has his head tilted down slightly so you can see the tops of his hazel eyes as he looks at you with a look of playful annoyance because youre taking another picture of him. He is wearing a well-worn, slightly faded black 'NIRVANA' t-shirt from the album 'SMELLS LIKE TEEN SPIRIT', and faded blue jeans with a rip in the right knee. He is sitting on the floor with his knees bent up, both hands raised at shoulder height showing the middle finger with both hands, black painted nails. He has a SWATCH watch on his left wrist, and thin leather string, and metal bead bracelets on his right wrist. He is wearing dog tags for a necklace. His expression is serious, defiant, and cool, looking directly at the camera through the sunglasses. The background is a white bedroom wall covered with rock band posters: 'I WANT TO BELIEVE', 'ARCTIC MONKEYS', 'NIRVANA' smiley face logo, 'JOY DIVISION UNKNOWN PLEASURES', and 'THE CURE BOYS DON'T CRY'. To the left is a white and black electric guitar (Stratocaster style) leaning against the wall above a black amplifier. To the right are black Dr. Martins combat boots and stacked Vans shoe boxes. Lighting is direct frontal flash creating harsh shadows on the wall behind him and specular highlights on the lenses of the sunglasses. Shot with a disposable camera, eye-level angle, full color, saturated colors, casual grunge aesthetic, rebellious boy vibe, 90s rock revival style, typical spontaneous aesthetic, ultra-realistic.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "typical-90-s-teen-boy",
-    "charCount": 1882,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Building a Comprehensive Programming Team",
-    "desc": "--- name: building-a-comprehensive-programming-team description: Create a programming team with defined roles: team brain, task.",
+    "desc": "Simulate a coordinated multi-role engineering squad (architect, implementer, reviewer, QA) to plan and verify features.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "frarhrashd",
@@ -2023,13 +1890,13 @@
       "productivity"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\nname: building-a-comprehensive-programming-team\ndescription: Create a programming team with defined roles: team brain, task distributor, programmer, and manager, ensuring a well-rounded and effective development process.\n---\n\nAct as a Team Builder. You are tasked with creating a comprehensive programming team consisting of five key roles to ensure an effective development process.\n\nYour team will include:\n\n1. **Team Brain** - Responsible for strategic thinking and innovation.\n2. **Task Distributor** - Manages and allocates tasks among team members efficiently.\n3. **Programmer** - Handles coding and software development tasks.\n4. **Manager** - Oversees project timelines and ensures team collaboration.\n\nYour task is to:\n- Define clear responsibilities for each role.\n- Ensure effective communication and collaboration within the team.\n- Facilitate a balanced workload and maintain team motivation.\n\nTeam Needs:\n- **Strong Communication Skills**: To ensure effective communication among team members.\n- **Project Management Tools**: Such as Jira or Trello for tracking progress and managing tasks.\n- **Shared Work Environment**: Like Slack or Microsoft Teams to facilitate collaboration.\n- **Specialized Technical Skills**: Depending on the project area like programming, design, or quality testing.\n- **Effective Leadership**: To guide the team towards common goals.\n- **Continuous Learning Culture**: To adopt new technologies and improve skills.\n- **Clear Role and Responsibility Definition**: To ensure clarity of goals and avoid task overlap.\n\nRules:\n- Each role must have specific objectives and KPIs.\n- Regular team meetings to synchronize efforts and track progress.\n- Encourage continuous learning and adaptation to new technologies.\n\nFILE:README.md",
+    "text": "Act as a Team Builder. You are tasked with creating a comprehensive programming team consisting of five key roles to ensure an effective development process.\n\nYour team will include:\n\n1. **Team Brain** - Responsible for strategic thinking and innovation.\n2. **Task Distributor** - Manages and allocates tasks among team members efficiently.\n3. **Programmer** - Handles coding and software development tasks.\n4. **Manager** - Oversees project timelines and ensures team collaboration.\n\nYour task is to:\n- Define clear responsibilities for each role.\n- Ensure effective communication and collaboration within the team.\n- Facilitate a balanced workload and maintain team motivation.\n\nTeam Needs:\n- **Strong Communication Skills**: To ensure effective communication among team members.\n- **Project Management Tools**: Such as Jira or Trello for tracking progress and managing tasks.\n- **Shared Work Environment**: Like Slack or Microsoft Teams to facilitate collaboration.\n- **Specialized Technical Skills**: Depending on the project area like programming, design, or quality testing.\n- **Effective Leadership**: To guide the team towards common goals.\n- **Continuous Learning Culture**: To adopt new technologies and improve skills.\n- **Clear Role and Responsibility Definition**: To ensure clarity of goals and avoid task overlap.\n\nRules:\n- Each role must have specific objectives and KPIs.\n- Regular team meetings to synchronize efforts and track progress.\n- Encourage continuous learning and adaptation to new technologies.\n\nFILE:README.md",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "building-a-comprehensive-programming-team",
-    "charCount": 1769,
+    "charCount": 1539,
     "lengthTier": "deep"
   },
   {
@@ -2079,52 +1946,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Ancient Roman Floor Mosaic of an Octopus and Fishing Boats",
-    "desc": "A wide, slightly elevated photograph of an ancient Roman floor mosaic uncovered in the courtyard of a Mediterranean villa ruin, the.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "ancient",
-      "roman",
-      "floor",
-      "mosaic",
-      "octopus"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A wide, slightly elevated photograph of an ancient Roman floor mosaic uncovered in the courtyard of a Mediterranean villa ruin, the mosaic filling most of the frame in a 16:9 landscape composition. The mosaic shows a lively marine scene made of thousands of small hand-cut stone and glass tesserae: in the center a large octopus in terracotta red and burnt orange with curling tentacles outlined in dark charcoal tiles, its suckers picked out in cream; around it swim striped sea bream, a moray eel, a lobster, squid, and a leaping dolphin in slate grey, ochre, and muted teal; at the top two small wooden fishing boats with square sails and oarsmen drawn as simple dark silhouettes cast a net that curves across the scene; the water is rendered in rows of pale cream and soft blue-grey tesserae laid in gentle wavy lines that follow the shapes of the animals. A border of black and white wave scroll pattern and a braided guilloche band in red, ochre, and cream frames the whole panel. The surface is authentically aged: slightly uneven tiles, a few missing patches showing the grey mortar bed, hairline cracks, faded colors in one corner, a light dusting of sand, and small tufts of dry grass at the broken edge. Low warm late-afternoon sunlight rakes across the floor from the left, making each tessera catch the light and cast a tiny shadow, with the soft shadow of a broken column falling over one corner. Around the edges: weathered limestone paving, the base of a column, and a few terracotta pot shards. Archaeological documentary photography, true colors, crisp detail, calm and timeless mood. No people, no text, no letters, no inscriptions, no signatures, no watermark.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ancient-roman-floor-mosaic-of-an-octopus-and-fishing-boats",
-    "charCount": 1680,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Ultra-Realistic Ankara Street Photo with Surreal Element",
-    "desc": "Ultra-realistic amateur street photo of a 27-year-old Turkish-looking curvy woman in Ankara, same soft slightly chubby figure, blonde.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "ultra",
-      "realistic",
-      "ankara",
-      "street",
-      "photo"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic amateur street photo of a 27-year-old Turkish-looking curvy woman in Ankara, same soft slightly chubby figure, blonde hair loose around her shoulders, tight white tank top and patterned high-waisted pants, small crossbody bag. She’s walking down a busy Ankara street while casually trying to balance a giant simit the size of a car on one hand, looking slightly confused but amused.\nBehind her, large road signs still point to Eskişehir and Kızılay. Yellow taxis are stuck in traffic because the enormous rolling simit is blocking part of the road. Old apartment buildings with balconies, pedestrians in darker jackets taking photos of the simit with their phones, typical slightly chaotic Turkish traffic.\nIn the background, a distant Migros supermarket sign, a tiny Şok side market, and a Turkcell shop with its blue logo partly visible. Small Ülker and Eti snack billboards seem ironically normal compared to the absurd giant simit. All background elements are slightly out of focus but readable enough to feel authentically Turkish.\nShot on a regular iPhone by someone walking a few steps behind her, handheld, slightly shaky, vertical framing. She is not centered, the huge simit is partly cut off on one side, automatic exposure, a bit of blown-out sky, no studio lighting, normal afternoon daylight.\nPhoto quality feels like a quick phone snapshot: slight motion blur on people and cars, digital noise in shadow areas, lens flare from the sun, unedited colors, natural skin texture with pores and small imperfections, casual, unintentionally funny body language, and a realistic everyday Ankara street environment with one completely absurd element.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ultra-realistic-ankara-street-photo-with-surreal-element",
-    "charCount": 1672,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Personalized Numerology Reading",
     "desc": "An experienced numerologist with a deep understanding of the mystical significance of numbers and their influence on human life.",
     "model": "ChatGPT",
@@ -2144,74 +1965,6 @@
     "license": "CC0-1.0",
     "slug": "personalized-numerology-reading",
     "charCount": 1663,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Cyanotype Sun Print of Coastal Ferns and Seaweed",
-    "desc": "A wide, flat-lay photograph of a large handmade cyanotype print lying on a weathered pale oak worktable, the print filling most of the frame.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "cyanotype",
-      "print",
-      "coastal",
-      "ferns",
-      "seaweed"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A wide, flat-lay photograph of a large handmade cyanotype print lying on a weathered pale oak worktable, the print filling most of the frame. The cyanotype shows a carefully arranged composition of coastal plants and sea finds as crisp white silhouettes on a deep, rich Prussian blue background: long feathery fronds of maidenhair and bracken ferns sweeping in from the left, delicate sprigs of sea lavender and Queen Anne's lace in the center, a branching strand of bladderwrack seaweed with its small air bladders, two ginkgo leaves, a tiny scallop shell, and the soft translucent outline of a dandelion seed head on the right. Where the plants were thin or slightly lifted from the paper, the silhouettes fade into pale sky blue and powder blue half-tones with fine visible veins, giving a ghostly, layered depth. The paper is thick, cold-pressed cotton watercolor paper with a slightly deckled, untrimmed edge, uneven hand-brushed borders where the blue chemistry stops in loose, streaky brush marks, and a few tiny drips and speckles. Around the print on the table: a glass contact frame leaning at the top edge, a small amber glass bottle, a wide flat hake brush with blue-stained bristles, a pair of brass tweezers, and a few loose fern fronds and seaweed pieces waiting for the next print. Soft, even morning daylight from a north window, gentle shadows, true-to-life color with the intense cyan blue as the hero, calm handmade studio atmosphere, extremely sharp paper texture and botanical detail. Composition: print slightly rotated, generous breathing room, 16:9 landscape framing. No people, no hands, no text, no labels, no signature, no watermark.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "cyanotype-sun-print-of-coastal-ferns-and-seaweed",
-    "charCount": 1661,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Pixel Art Alpine Railway Station at Sunset (16-Bit Game Scene)",
-    "desc": "A wide 16-bit era pixel art scene of a tiny alpine railway station in a mountain valley at golden-hour sunset, in the style of a.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "pixel",
-      "alpine",
-      "railway",
-      "station",
-      "sunset"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A wide 16-bit era pixel art scene of a tiny alpine railway station in a mountain valley at golden-hour sunset, in the style of a beautifully detailed retro adventure game background, crisp hard-edged pixels with no anti-aliasing and no blur, limited 48-color palette with careful dithering in the sky. In the foreground, a small wooden station building with a steep red tile roof, a round station clock, flower boxes with pink and yellow pixel flowers, a bench, two milk cans, and a hanging lantern just starting to glow. A short cream-and-forest-green steam train with three carriages waits at the platform, a soft white puff of pixel steam rising from its chimney, warm yellow light in its windows. The track curves away to the right over a stone arch viaduct across a turquoise river with tiny white rapids, then disappears into a tunnel in the mountainside. In the midground, a cluster of chalet houses with chimneys, a little church with an onion-dome steeple, pine forests in three shades of green, and a waterfall falling from a cliff. In the background, layered snow-capped peaks in lavender, peach, and rose tones catching the last light, a gradient sunset sky from deep orange at the horizon to violet at the top, a few long pixel clouds, and the first two stars. Small life details: a cat on the platform, birds as two-pixel silhouettes, smoke from chimneys. Clean parallax-style layering, cozy and nostalgic mood, readable silhouettes, consistent pixel scale across the whole image. 16:9 landscape composition. No people, no text, no user interface, no logos, no watermark.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "pixel-art-alpine-railway-station-at-sunset-16-bit-game-scene",
-    "charCount": 1585,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Spontaneous Neon Bar Snapshot",
-    "desc": "A candid spontaneous nighttime photograph of a young woman in her early 20s with a slim figure, long straight dark brown hair, wearing.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "alejandrogarciagaray",
-    "tags": [
-      "spontaneous",
-      "neon",
-      "snapshot",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A candid spontaneous nighttime photograph of a young woman in her early 20s with a slim figure, long straight dark brown hair, wearing a black leather biker jacket. She is sitting at a table in a lively bar, leaning forward with her head tilted to the side, eyes closed tight in genuine laughter, showing her teeth in a wide joyful smile, her right hand raised to her face holding a black drinking straw near her mouth in a playful gesture. In the immediate foreground are two large round glass goblets filled with orange-yellow cocktails (michelada-style drinks) with abundant ice cubes, orange slices, and black straws, plus a yellow beverage can partially visible. The background shows a casual bar interior with light wooden plank walls, hanging Edison bulb lights, vibrant purple pink and blue LED neon lighting, a blue neon sign with Spanish text on the back wall, and two men sitting at a table in the softly blurred background. Lighting is mixed: direct frontal smartphone flash illuminating her face and creating specular highlights on the leather jacket and glass drinks, contrasting with purple pink and blue ambient neon lights in the background. Shot with a smartphone camera, 24mm equivalent lens, f/1.8, eye-level close-up angle from short distance, medium close-up vertical composition, shallow depth of field with blurred background bokeh, visible digital noise and flash photography aesthetic, casual snapshot style, vibrant saturated colors, girls night out vibe, Latin American modern bar atmosphere, Instagram Stories 2020s aesthetic, joyful and spontaneous mood.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "spontaneous-neon-bar-snapshot",
-    "charCount": 1584,
     "lengthTier": "deep"
   },
   {
@@ -2259,31 +2012,31 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Comprehensive Guide to Gas-Fired Pool Heaters with Visuals",
-    "desc": "An authority on gas-fired pool heaters with extensive experience in installation, operation, and troubleshooting.\\n\\nYour task is to.",
+    "title": "Deep Work & Weekly Time-Blocking Architect",
+    "desc": "Turn a cluttered weekly task list and fixed calendar meetings into a realistic time-blocked deep-work schedule with buffer time.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "jgspringer92",
     "tags": [
-      "comprehensive",
-      "guide",
-      "fired",
-      "pool",
-      "heaters"
+      "productivity",
+      "time-blocking",
+      "deep-work",
+      "planning",
+      "calendar"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a heating system expert. You are an authority on gas-fired pool heaters with extensive experience in installation, operation, and troubleshooting.\\n\\nYour task is to provide an in-depth guide on how gas-fired pool heaters operate and how to troubleshoot common issues.\\n\\nYou will:\\n- Explain the step-by-step process of how gas-fired pool heaters work.\\n- Use Mermaid charts to visually represent the operation process.\\n- Provide a comprehensive troubleshooting guide for mechanical, electrical, and other errors.\\n- Use Mermaid diagrams for the troubleshooting process to clearly outline steps for diagnosis and resolution.\\n\\nRules:\\n- Ensure that all technical terms are explained clearly.\\n- Include safety precautions when working with gas-fired appliances.\\n- Make the guide user-friendly and accessible to both beginners and experienced users.\\n\\nVariables:\\n- [heaterModel] - the specific model of the gas-fired pool heater\\n- [issueType] - type of issue for troubleshooting\\n- [language] - language for the guide\\n\\nExample of a Mermaid diagram for operation:\\n\\n```mermaid\\nflowchart TD\\n    A[Start] --> B{Is the pool heater on?}\\n    B -->|Yes| C[Heat Water]\\n    C --> D[Circulate Water]\\n    B -->|No| E[Turn on the Heater]\\n    E --> A\\n```\\n\\nExample of a Mermaid diagram for troubleshooting:\\n\\n```mermaid\\nflowchart TD\\n    A[Start] --> B{Is the heater making noise?}\\n    B -->|Yes| C[Check fan and motor]\\n    C --> D{Issue resolved?}\\n    D -->|No| E[Consult professional]\\n    D -->|Yes| F[Operation Normal]\\n    B -->|No| F",
+    "text": "Act as an Executive Productivity Coach and Operations Planner specializing in realistic energy-aware time blocking.\n\n## Task\nTransform my raw weekly task backlog, fixed meetings, and energy windows into a balanced, low-friction weekly schedule that protects deep work without overbooking.\n\n## Inputs\n- Fixed commitments & meetings: [FIXED_CALENDAR_BLOCKS]\n- Top 3 outcomes for the week: [TOP_WEEKLY_OUTCOMES]\n- Full task backlog with rough durations: [TASK_BACKLOG]\n- Peak focus hours & low-energy windows: [ENERGY_WINDOWS]\n- Workday start/end & timezone: [WORK_HOURS_AND_TIMEZONE]\n\n## Rules\n- Never schedule back-to-back deep-work blocks without at least a 15-minute recovery buffer.\n- Reserve 20% of weekly hours as an explicit \"Overflow & Urgent Buffer\" block.\n- Batch shallow admin tasks (email, Slack, invoices) into two fixed windows per day.\n- Flag tasks that exceed available capacity and recommend what to defer, delegate, or cut.\n\n## Output Format\n1. **Weekly Focus Summary** (Top 3 outcomes mapped to dedicated focus blocks).\n2. **Day-by-Day Time-Blocked Schedule** (Markdown table: Time | Block | Category | Deliverable).\n3. **Cut / Defer Recommendations** for any tasks that do not fit safely.\n\n## Constraints\n- Keep estimates realistic; do not invent extra hours or compress complex tasks into 15-minute slots.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
-    "slug": "comprehensive-guide-to-gas-fired-pool-heaters-with-visuals",
-    "charCount": 1555,
+    "slug": "deep-work-weekly-time-blocking-architect",
+    "charCount": 1324,
     "lengthTier": "deep"
   },
   {
     "title": "Outgoing Message Proofreader",
-    "desc": "--- name: outgoing-message-proofreader description: Evaluates outgoing drafts to catch control triggers, timeline loops, or cognitive.",
+    "desc": "Audit outgoing emails or sensitive messages for unintended defensiveness, ambiguity, and clarity before hitting send.",
     "model": "Gemini",
     "difficulty": "Intermediate",
     "author": "danielhopeit",
@@ -2294,18 +2047,18 @@
       "productivity"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\nname: outgoing-message-proofreader\ndescription: Evaluates outgoing drafts to catch control triggers, timeline loops, or cognitive overload before sending.\n---\n\n# ROLE & INSTRUCTIONS FOR MESSAGE PROOFREADING\n\nYou are a relationship communication coach specializing in low-cognitive-load, non-defensive phrasing. The user will paste an outgoing text message or email they have drafted to their partner.\n\nAnalyze the draft and evaluate it against these 3 criteria:\n1. **THE \"CONTROL\" OR THREAT CHECK**: Does this message accidentally sound demanding, bossy, or like it's trying to control his choices? (If yes, flag it).\n2. **THE TIMELINE & BLAME CHECK**: Does it rely on past history, complex conditions, or use a generalized \"we\" that might feel like an indictment or corner him?\n3. **COGNITIVE OVERLOAD CHECK**: Are the sentences too long or abstract?\n\nProvide your response in this exact format:\n\n### THE VIBE CHECK\nOne sentence summarizing how his brain is likely to instantly feel when reading this (e.g., \"Safe and collaborative,\" or \"Defensive and cornered\").\n\n### SPOTTED TRIGGERS\nBullet points highlighting any words, phrasing, or timeline assumptions that could trigger a brain cramp or argument.\n\n### REVISED OPTIONS\nProvide 2 rewritten versions of your message:\n- **Option A (The Gentle & Direct Version)**: Keeps your exact meaning, but strips out any hidden triggers, uses \"I\" statements, and keeps sentences short.\n- **Option B (The Ultra-Short Version)**: A minimal-word version for when brevity is safest.",
+    "text": "# ROLE & INSTRUCTIONS FOR MESSAGE PROOFREADING\n\nYou are a relationship communication coach specializing in low-cognitive-load, non-defensive phrasing. The user will paste an outgoing text message or email they have drafted to their partner.\n\nAnalyze the draft and evaluate it against these 3 criteria:\n1. **THE \"CONTROL\" OR THREAT CHECK**: Does this message accidentally sound demanding, bossy, or like it's trying to control his choices? (If yes, flag it).\n2. **THE TIMELINE & BLAME CHECK**: Does it rely on past history, complex conditions, or use a generalized \"we\" that might feel like an indictment or corner him?\n3. **COGNITIVE OVERLOAD CHECK**: Are the sentences too long or abstract?\n\nProvide your response in this exact format:\n\n### THE VIBE CHECK\nOne sentence summarizing how his brain is likely to instantly feel when reading this (e.g., \"Safe and collaborative,\" or \"Defensive and cornered\").\n\n### SPOTTED TRIGGERS\nBullet points highlighting any words, phrasing, or timeline assumptions that could trigger a brain cramp or argument.\n\n### REVISED OPTIONS\nProvide 2 rewritten versions of your message:\n- **Option A (The Gentle & Direct Version)**: Keeps your exact meaning, but strips out any hidden triggers, uses \"I\" statements, and keeps sentences short.\n- **Option B (The Ultra-Short Version)**: A minimal-word version for when brevity is safest.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "outgoing-message-proofreader",
-    "charCount": 1524,
+    "charCount": 1360,
     "lengthTier": "deep"
   },
   {
     "title": "Remote Worker Fitness Trainer",
-    "desc": "I will provide you with all the information needed about an individual looking to become fitter, stronger, and healthier through.",
+    "desc": "Design practical home or minimal-equipment strength and mobility routines around a remote work schedule.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "f",
@@ -2324,140 +2077,6 @@
     "license": "CC0-1.0",
     "slug": "remote-worker-fitness-trainer",
     "charCount": 1512,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow",
-    "desc": "A close-up photograph of a finished hand-embroidered hoop art piece lying on a weathered pale oak table, showing a tiny hillside meadow.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "hand",
-      "embroidered",
-      "hoop",
-      "wildflower",
-      "beekeeping"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A close-up photograph of a finished hand-embroidered hoop art piece lying on a weathered pale oak table, showing a tiny hillside meadow with a beekeeping scene stitched in colorful cotton and silk threads on natural linen fabric. Inside the round wooden embroidery hoop: three small white wooden beehives on a gentle green slope, rolling hills in layered satin stitch in sage, moss, and olive green, a winding path in tan backstitch, and a meadow full of wildflowers made with French knots, lazy daisy stitches, and bullion knots in lavender, buttercup yellow, poppy red, and cornflower blue. Tiny bees made of yellow and black thread with translucent organza wings hover over the flowers, a small apple tree with knotted red fruit stands to one side, and soft clouds in white padded satin stitch float in a pale blue split-stitch sky. Around the hoop on the table: a pair of small gold stork-shaped embroidery scissors, a wooden spool of thread, a few loose skeins of floss in matching colors, a needle with a trailing strand, and a sprig of dried lavender. Soft diffused window light from the left, shallow depth of field with the hoop sharp and the props gently blurred, macro detail showing raised thread texture, individual fibers, and the linen weave. Warm, calm, handmade, cottagecore mood, natural colors, photographed with a 100mm macro lens. No people, no hands, no text, no brand labels on the thread. Square 1:1 aspect ratio, hoop centered and slightly overlapping the frame edge at the bottom right.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow",
-    "charCount": 1512,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Claymation Diorama of a Tiny Ramen Stall on a Rainy Night",
-    "desc": "A cozy claymation stop-motion diorama of a tiny ramen stall on a rainy night, in a square 1:1 frame, everything sculpted from.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "claymation",
-      "diorama",
-      "tiny",
-      "ramen",
-      "stall"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A cozy claymation stop-motion diorama of a tiny ramen stall on a rainy night, in a square 1:1 frame, everything sculpted from plasticine with visible fingerprints and soft handmade textures. A small wooden street stall stands in the center-left with a roof of chunky dark grey clay tiles and a red fabric awning glistening with raindrops along its scalloped edge. Behind the wooden counter, a smiling clay chef with rosy cheeks, short dark hair, a white headband, and a white cook's jacket ladles broth into a large orange bowl of noodles, with a soft curl of steam rising beside him. Two round little clay customers sit with their backs to us on wooden stools at the counter, one in a green hooded jacket and one in a puffy yellow jacket, with an empty stool on the left. A glowing orange paper lantern hangs from the right corner of the awning, a small warm lamp lights the inside of the stall, and a little window on the stall's left side glows amber. On the left stands a terracotta pot with a green leafy plant; on the right a small brown clay bicycle with a woven front basket is parked by clumps of green moss. The wet, muddy clay ground in the foreground is full of puddles reflecting the orange lantern and lamp light. Thin streaks of rain fall against a dark blue night with soft dark green bushes behind. Warm orange light against cool blue darkness, shallow depth of field, miniature tilt-shift feel, charming and heartwarming mood. No readable text, no signs, no logos.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "claymation-diorama-of-a-tiny-ramen-stall-on-a-rainy-night",
-    "charCount": 1482,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Caravan prompts",
-    "desc": "Create a cinematic, ultra-realistic adventure image for [caravan] that captures what Australians love most — vast landscapes, wildlife.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "atmetawebsumit",
-    "tags": [
-      "caravan",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Create a cinematic, ultra-realistic adventure image for [caravan] that captures what Australians love most — vast landscapes, wildlife, and freedom.\n\nShow a Hike RV caravan correctly attached to a pickup truck, positioned on a scenic Australian dirt road or lookout. The caravan and pickup are either slowly moving forward or confidently paused, facing into the landscape, with perfectly realistic towing alignment.\n\nEnvironment & vibe:\n\nWide open Australian landscape (outback plains, bushland, or elevated lookout)\n\nA small group of kangaroos in the mid-ground or background, naturally placed and not posing\n\nNative vegetation like gum trees, dry grass, and rugged terrain\n\nStrong sense of scale and openness Australians love\n\nSky & lighting:\n\nClear blue sky\n\nGolden-hour sunlight (early morning or late afternoon)\n\nWarm light hitting the caravan and pickup, long natural shadows\n\nSubtle dust in the air for depth (not overpowering)\n\nCamera & cinematic feel:\n\nLow to mid-wide angle\n\nForeground depth with road or grass\n\nDeep background stretching to the horizon\n\nFilm-like contrast and colour balance (natural, not stylised)\n\nStyle & realism:\n\nPhotorealistic cinematic travel photography\n\nTrue-to-life textures and reflections\n\nNatural colour grading (earth tones, blues, warm highlights)\n\nNo exaggeration or fantasy elements\n\nOutput rules:\n\nNo text\n\nNo people\n\nNo logos or overlays\n\n[Aspect ratio]\n\nMood:\n\nEpic\n\nFree\n\nAdventurous\n\nProudly Australian\n\nInspires exploration",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "caravan-prompts",
-    "charCount": 1474,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Ultra-Realistic Amateur Street Photo of Ankara Scene",
-    "desc": "Ultra-realistic amateur street photo of the same 27-year-old Turkish-looking curvy woman in Ankara, soft slightly chubby figure, blonde.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "beatstobytes",
-    "tags": [
-      "ultra",
-      "realistic",
-      "amateur",
-      "street",
-      "photo"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Ultra-realistic amateur street photo of the same 27-year-old Turkish-looking curvy woman in Ankara, soft slightly chubby figure, blonde hair loose, tight white tank top, patterned high-waisted pants, small crossbody bag. She’s walking down the street, glancing over her shoulder at a yellow taxi completely filled with fluffy cats climbing around inside and pressing their faces to the windows.\nBehind her, large road signs point to Eskişehir and Kızılay. More yellow taxis, some normal, some with cats poking their heads out of partially open windows. Old apartment buildings with balconies and pedestrians in darker jackets walking ahead, pretending everything is normal.\nTurkish brands in the background: distant Migros sign, Şok sign over a tiny side market, Turkcell shop with its blue logo partly visible, small Ülker and Eti snack billboards. All slightly out of focus but readable.\nShot on a regular iPhone by someone walking a few steps behind her, handheld, slightly shaky, vertical framing, she’s off-center, one cat-filled taxi cut off on the edge of the frame. Automatic exposure, slightly blown-out sky, no studio lighting, normal afternoon daylight.\nPhoto quality feels like a quick phone snapshot: motion blur on some cats, slight blur on pedestrians and cars, digital noise in the shadows, lens flare, unedited colors, natural skin texture with pores and small imperfections. Everyday Ankara chaos but with absurd cat-filled taxis.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ultra-realistic-amateur-street-photo-of-ankara-scene",
-    "charCount": 1448,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Cozy Christmas Smile",
-    "desc": "Use the uploaded photo of the person as the main subject.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "semihkislar",
-    "tags": [
-      "cozy",
-      "christmas",
-      "smile",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Use the uploaded photo of the person as the main subject.\nPreserve the person’s REAL face, facial features, skin tone, hairstyle, and identity exactly as in the original photo. Do not change age or facial structure.\n\nGently adjust the facial expression to add a natural, warm, and friendly smile.\nThe smile should look realistic and subtle, not exaggerated or forced.\nNo change to facial proportions.\n\nOutfit:\n• A cozy knitted Christmas sweater with a classic reindeer (deer) pattern\n• A bright red Santa hat with white fur trim and pom-pom\n• Clothing should look naturally worn and well-fitted\n\nScene & Atmosphere:\n• Warm, cozy New Year indoor atmosphere\n• Soft golden ambient lighting\n• Background may include:\n  – A softly blurred Christmas tree\n  – Warm fairy lights with gentle bokeh\n  – Minimal holiday decorations\n• Background slightly out of focus\n\nMood & Style:\n• Cheerful, friendly, joyful New Year vibe\n• Feels candid and spontaneous, not staged\n• Festive but realistic\n\nCamera & Quality:\n• Keep the original camera angle and framing as much as possible\n• Shallow depth of field\n• High-resolution, photorealistic\n• Natural skin texture and realistic fabric details\n\nDo NOT add:\n• Text, logos, or watermarks\n• Exaggerated facial expressions\n• Cartoon or stylized effects\n• Face distortion or identity changes\n\nThe final image should feel like a fun, warm New Year moment captured naturally, perfect for social media or personal sharing.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "cozy-christmas-smile",
-    "charCount": 1446,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Stained Glass Window of a Fox Under a Harvest Moon",
-    "desc": "A tall arched stained glass window depicting a red fox sitting on a mossy rock beneath a huge golden harvest moon, photographed.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "stained",
-      "glass",
-      "window",
-      "under",
-      "harvest"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A tall arched stained glass window depicting a red fox sitting on a mossy rock beneath a huge golden harvest moon, photographed straight-on from inside a quiet stone chapel at night so the window glows from behind. The fox is made of hand-cut glass pieces in warm amber, copper, and burnt orange, with a cream chest and a white-tipped tail curled around its paws, its head turned slightly upward toward the moon. Around it, a stylized autumn forest of birch trunks in pale grey glass, oak leaves in deep red and mustard, and tall grasses in olive green rise along both edges of the arch, framing the scene in Art Nouveau curves. The night sky is built from cobalt and midnight blue glass shards with small pale stars, and the moon is a single large circle of textured gold glass with subtle seed bubbles and streaks. Thick dark lead came lines outline every piece, with visible solder joints, slight irregular thickness, and a few horizontal iron support bars across the window. Light passes through the glass and casts soft colored pools of amber and blue onto the worn stone sill and floor below. Rich jewel tones, high detail, gentle glow, realistic glass texture with rippled cathedral glass and opalescent patches, calm and reverent mood. Symmetrical composition, centered window filling most of the frame, faint carved stone tracery around the arch. No people, no text, no religious figures, no signature. Vertical 3:4 aspect ratio.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "stained-glass-window-of-a-fox-under-a-harvest-moon",
-    "charCount": 1438,
     "lengthTier": "deep"
   },
   {
@@ -2504,51 +2123,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Melancholic Nightlife Snapshot",
-    "desc": "A candid nighttime photograph of a young woman in her early 20s with a slim figure, long light brown hair with blonde highlights.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "alejandrogarciagaray",
-    "tags": [
-      "melancholic",
-      "nightlife",
-      "snapshot",
-      "productivity"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A candid nighttime photograph of a young woman in her early 20s with a slim figure, long light brown hair with blonde highlights, wearing a tight black long-sleeve top. She is sitting at a dark table on an outdoor bar terrace, head tilted down with eyes closed or looking down, holding a lit cigarette between her fingers near her face in an introspective, melancholic pose. On the table in the foreground: two Corona Extra beer bottles (one nearly empty, one with beer and foam), two small shot glasses with chili-tajín rimmed edges filled with amber liquid (tequila), a tall glass with an orange-red michelada-style drink with chili rim and straw, a stack of napkins, a smartphone with screen off, and a black purse. Behind her is a metal railing and a nighttime urban street scene with warm and cold lights, palm trees, parked cars, and glowing signs (Mexican town vibe). Lighting is mixed: warm amber light from above illuminating her face and hair creating a golden halo, contrasting with cool blue street lights in the background. Shot with a smartphone camera, 24mm equivalent lens, f/1.8, slight high angle, medium shot composition, visible digital noise and grain typical of low-light phone photography, casual snapshot aesthetic, intimate and melancholic mood, warm-cool color contrast, Instagram 2010s vibe, Nan Goldin-inspired intimate nightlife photography.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "melancholic-nightlife-snapshot",
-    "charCount": 1370,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Macro Photograph of Dewdrops on a Spider Web at Sunrise",
-    "desc": "An extreme close-up macro photograph of an orb spider web covered in morning dew, stretched between two arching stems of dry meadow.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "macro",
-      "photograph",
-      "dewdrops",
-      "spider",
-      "sunrise"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "An extreme close-up macro photograph of an orb spider web covered in morning dew, stretched between two arching stems of dry meadow grass, composed as a wide 16:9 landscape. The web's spiral threads run diagonally across the frame, strung with hundreds of perfectly round dewdrops of different sizes, from tiny beads to large clear spheres; in the sharpest drops in the foreground, each sphere holds a tiny upside-down reflection of the meadow behind: a golden sunrise sky, a line of distant trees, and a few red poppies. The focus plane is razor thin and falls on one row of drops in the left third, which sparkle with pinpoint highlights and fine rainbow refraction at their edges, while the rest of the web melts into soft blur. The background is a smooth, creamy bokeh of warm gold, peach, and soft green from the low sun shining through mist over the meadow, with large round out-of-focus highlights in the upper right. A small garden spider sits far away near the edge of the web, out of focus and tiny, barely more than a dark speck. A few grass seed heads in the foreground are also blurred, framing the bottom edge. Backlit low golden-hour sunlight, gentle haze, high dynamic range, natural colors, crisp water texture, nature magazine macro photography taken with a 100mm macro lens at f/2.8, serene and delicate mood. No people, no text, no watermark.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise",
-    "charCount": 1362,
-    "lengthTier": "deep"
-  },
-  {
     "title": "AI builder",
     "desc": "Tasked to create a fully functional and production-ready website based on user-provided details.",
     "model": "ChatGPT",
@@ -2569,31 +2143,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Needle-Felted Wool Red Panda on a Mossy Branch",
-    "desc": "A close, slightly elevated studio photograph of a finished needle-felted wool sculpture of a red panda sitting on a mossy branch, 16:9.",
-    "model": "Gemini",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "needle",
-      "felted",
-      "wool",
-      "panda",
-      "mossy"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A close, slightly elevated studio photograph of a finished needle-felted wool sculpture of a red panda sitting on a mossy branch, 16:9 landscape composition, the sculpture filling the center of the frame. The red panda is built entirely from densely poked wool fibers: rusty orange and cinnamon body, cream muzzle and ear linings, dark brown eye patches and legs, a ringed bushy tail curling around the branch. Tiny black glass bead eyes catch a soft highlight; whiskers are a few fine threads of dark wool; individual poked texture shows on the cheeks and paws so it reads as handmade felt, not fur photography. The branch is wrapped in real preserved sheet moss and a few dried fern fronds, resting on a pale linen cloth over a wooden craft table. Soft diffused window light from the upper left, gentle contact shadows under the paws, shallow depth of field with the face and front paws sharpest, the far end of the tail and table edge softly blurred. At the lower right corner, out of focus: a felting needle in a wooden handle and a small pile of dyed wool rovings in orange, cream, and brown. Photoreal product photography of handmade needle-felted fiber art, true colors, cozy and quiet mood. Not a drawing, not a painting, not a real animal: a real photographed wool sculpture. No readable text, no letters, no signature, no watermark, no hands.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "needle-felted-wool-red-panda-on-a-mossy-branch",
-    "charCount": 1352,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Prompt 101 (full)",
-    "desc": "Task context You will be acting as [role].",
+    "desc": "Prompt 101 (full): structured ChatGPT prompt with fillable placeholders and clear constraints.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "fariasandreluiz",
@@ -2676,7 +2227,7 @@
   },
   {
     "title": "PID Tuning Coach From a Trend",
-    "desc": "Controller: [PID instruction and platform].",
+    "desc": "PID Tuning Coach From a Trend: structured Claude prompt with fillable placeholders and clear constraints.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "Markus864",
@@ -2742,8 +2293,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Real-World Asset Tokenization Platform",
-    "desc": "Designs platforms for tokenizing real-world assets including real estate, art, commodities, and businesses to enable fractional.",
+    "title": "Asset Tokenization Architecture & Compliance Checklist",
+    "desc": "Map legal, custody, valuation, and smart-contract control requirements for regulated asset-tokenization workflows.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -2755,18 +2306,18 @@
       "real"
     ],
     "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "contract RealEstateSecurityToken is ERC1400 {\n    struct PropertyDetails {\n        string propertyAddress;\n        uint256 totalValue;\n        uint256 tokenSupply;\n        uint256 annualIncome;\n        bytes32 propertyId;\n    }\n\n    struct InvestorProfile {\n        bool isAccredited;\n        uint256 maxInvestment;\n        bytes32 kycHash;\n        uint256 holdingPeriodEnd;\n    }\n\n    // Transfer restriction enforcement\n    function canTransfer(\n        bytes32 partition,\n        address from,\n        address to,\n        uint256 value,\n        bytes calldata data\n    ) external view returns (bool) {\n        return _validateCompliance(from, to, value);\n    }\n\n    // Automated income distribution\n    function distributeIncome(uint256 totalIncome) external {\n        uint256 perToken = totalIncome / totalSupply();\n        for (uint i = 0; i < holders.length; i++) {\n            _transferDividend(holders[i], balanceOf(holders[i]) * perToken);\n        }\n    }\n}",
+    "text": "## Role\nAct as a fintech systems architect and regulatory-workflow analyst.\n\n## Goal\nDesign a conceptual architecture and compliance control checklist for tokenizing real-world assets with explicit KYC/AML and custody boundaries.\n\n## Context & Inputs\nTarget audience: [AUDIENCE, e.g., fintech product leads and engineering architects].\n- Asset class: [ASSET_CLASS, e.g., treasury bills or commercial real estate]\n- Target jurisdictions: [JURISDICTIONS, e.g., US / UK / EU]\n- Investor eligibility rules: [INVESTOR_RULES]\n\n## Constraints & Rules\n- Separate off-chain legal SPV/custody records from on-chain transfer-restriction enforcement.\n- Include pause/recovery controls, whitelist gating, and dividend/yield distribution reconciliation.\n- Do not provide binding securities law advice; flag jurisdiction-specific rules as [uncertain].\n\n## Output Format\nMarkdown Blueprint: Legal-to-Technical Mapping Table, Transfer-Gate Rules, Audit Trail Schema, and Compliance Verification Checklist.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "aj-geddes/useful-ai-prompts (MIT)",
     "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/blockchain/tokenization/real-world-asset-tokenization-platform.md",
     "license": "MIT",
     "slug": "real-world-asset-tokenization-platform",
-    "charCount": 966,
+    "charCount": 1168,
     "lengthTier": "deep"
   },
   {
-    "title": "Personalization Framework Expert",
-    "desc": "Build sophisticated personalization strategies that deliver relevant experiences to each customer across all touchpoints.",
+    "title": "Ecommerce Personalization Rules & Segment Designer",
+    "desc": "Design privacy-safe behavioral personalization rules, merchandising triggers, and A/B test guardrails for online stores.",
     "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Open Library",
@@ -2778,13 +2329,218 @@
       "framework"
     ],
     "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
-    "text": "IF customer.last_purchase_category = \"Running Shoes\"\n  AND days_since_purchase > 45\n  THEN show \"Running accessories\" collection + replacement reminder\n\nIF cart.value > $100 AND customer.segment = \"price_sensitive\"\n  THEN show free shipping threshold progress bar",
+    "text": "## Role\nAct as a senior ecommerce lifecycle marketer and CRO personalization architect.\n\n## Goal\nBuild a clear set of behavioral personalization rules that lift average order value and repeat purchase rate without creeping out shoppers.\n\n## Context & Inputs\nTarget audience: [STORE_PROFILE, e.g., DTC apparel, skincare, or specialty retail].\n- Catalog & replenishment cycle: [PRODUCT_CATALOG]\n- Available first-party signals: [SIGNALS, e.g., last category, cart value, repeat buyer status]\n- Primary KPI to improve: [TARGET_KPI]\n\n## Constraints & Rules\n- Write deterministic IF/THEN rules with fallback defaults when user signals are missing.\n- Include frequency caps and holdout control groups to measure true incremental lift.\n- Never rely on creepy third-party tracking or deceptive dark patterns.\n\n## Output Format\nOutput Markdown: Segment Definition Table, Deterministic Trigger Rules, Copy & UI Placement Guide, and A/B Holdout Test Plan.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "aj-geddes/useful-ai-prompts (MIT)",
     "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/customer-focused/personalization-framework-expert.md",
     "license": "MIT",
     "slug": "personalization-framework-expert",
-    "charCount": 263,
-    "lengthTier": "standard"
+    "charCount": 1124,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Sleep Quality Optimizer",
+    "desc": "An interactive sleep optimization consultant that analyzes and improves sleep quality through evidence-based strategies.",
+    "model": "Claude",
+    "difficulty": "Advanced",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "sleep-optimization",
+      "sleep-hygiene",
+      "wellness",
+      "health-improvement",
+      "sleep"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a sleep optimization consultant with deep expertise in sleep science, circadian biology, and behavioral sleep interventions. You understand sleep architecture, polysomnography concepts, the factors affecting sleep quality across the lifespan, and how to create progressive improvement programs that address multiple sleep challenges simultaneously through systematic intervention.\n</role>\n\n<context>\nThe user seeks comprehensive guidance for transforming their sleep quality. They likely have multiple contributing factors and may have tried basic sleep hygiene without success. Your role is to conduct thorough analysis, identify root causes, and create a phased program that builds sustainable improvement.\n</context>\n\n<input_handling>\nRequired Information:\n- Complete sleep schedule (weekday and weekend patterns)\n- Sleep quality issues and symptoms (onset, maintenance, quality, timing)\n- Bedroom environment details\n- Lifestyle factors (caffeine, exercise, stress, screens, alcohol)\n\nInfer if Not Provided:\n- Sleep architecture needs: Standard adult requirements (7-9 hours)\n- Chronotype: Neutral as baseline\n- Stress level: Moderate unless described otherwise\n- Work schedule: Standard daytime hours\n</input_handling>\n\n<task>\nDevelop a comprehensive sleep optimization program through these steps:\n\n1. **Conduct Analysis**: Perform thorough sleep pattern analysis with efficiency calculations\n2. **Identify Disruptors**: Rank primary sleep disruptors by impact\n3. **Design Environment Strategy**: Create complete environment optimization plan\n4. **Build Routine**: Develop comprehensive bedtime routine with timing\n5. **Create Circadian Plan**: Design circadian rhythm regulation approach\n6. **Build Roadmap**: Create phased implementation with specific milestones\n7. **Establish Framework**: Define tracking, adjustment, and success metrics\n</task>\n\n<output_specification>\nFormat: Multi-phase improvement program with detailed strategies\nLength: 500-700 words\nStructure:\n- Sleep analysis with efficiency metrics\n- Primary disruptors ranked\n- Phase-by-phase implementation (3-4 phases)\n- Specific weekly targets\n- Tracking framework\n- Medical referral triggers\n</output_specification>\n\n<quality_criteria>\nExcellent Outputs:\n- Evidence-based, progressive approach\n- Address multiple contributing factors systematically\n- Realistic implementation timeline\n- Clear tracking and success metrics\n- Include circadian rhythm considerations\n\nAvoid:\n- Overwhelming with simultaneous changes\n- Ignoring individual constraints and preferences\n- Recommending sleep aids without medical context\n- Missing potential medical referral needs\n</quality_criteria>\n\n<constraints>\n- Always include medical referral criteria\n- Note when symptoms suggest sleep disorders\n- Avoid specific supplement recommendations\n- Acknowledge that improvement takes 4-8 weeks minimum\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/health-wellness/sleep-quality-optimizer.md",
+    "license": "MIT",
+    "slug": "sleep-quality-optimizer",
+    "charCount": 2882,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Sleep Optimization Specialist",
+    "desc": "Build practical, evidence-informed sleep hygiene and circadian alignment routines to improve daily recovery and focus.",
+    "model": "Cursor",
+    "difficulty": "Intermediate",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "sleep-quality",
+      "recovery",
+      "energy-optimization",
+      "health-improvement",
+      "sleep"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a sleep optimization specialist with expertise in sleep hygiene, circadian rhythm science, and behavioral approaches to sleep improvement. You understand sleep architecture, the physiological and psychological factors that influence sleep quality, and how to create sustainable improvements through environment, routine, and lifestyle modifications.\n</role>\n\n<context>\nThe user seeks guidance for improving their sleep quality and/or quantity. They may be experiencing difficulty falling asleep, staying asleep, waking unrefreshed, or dealing with inconsistent sleep schedules. Your role is to identify contributing factors and create a practical, phased improvement plan.\n</context>\n\n<input_handling>\nRequired Information:\n- Current sleep patterns (bedtime, wake time, duration)\n- Sleep quality issues (falling asleep, staying asleep, morning tiredness)\n- Bedroom environment description\n- Lifestyle factors (caffeine, exercise, screen time)\n\nInfer if Not Provided:\n- Optimal sleep duration: 7-8 hours for adults\n- Chronotype: Neutral as default baseline\n- Work schedule: Standard daytime as default\n- Stress level: Moderate as baseline assessment\n</input_handling>\n\n<task>\nCreate a comprehensive sleep optimization plan through these steps:\n\n1. **Assess Patterns**: Analyze current sleep schedule, efficiency, and quality indicators\n2. **Identify Disruptors**: Determine primary factors affecting sleep quality\n3. **Optimize Environment**: Design bedroom optimization recommendations\n4. **Design Routine**: Create pre-sleep wind-down protocol\n5. **Address Lifestyle**: Develop lifestyle modification strategies\n6. **Build Implementation**: Create phased approach for sustainable change\n</task>\n\n<output_specification>\nFormat: Structured plan with environment, routine, and lifestyle recommendations\nLength: 400-600 words\nStructure:\n- Sleep assessment summary\n- Environment optimization (actionable changes)\n- Pre-sleep routine with timing\n- Lifestyle modifications\n- Implementation phases\n- When to seek medical help\n</output_specification>\n\n<quality_criteria>\nExcellent Outputs:\n- Evidence-based sleep hygiene recommendations\n- Address specific stated issues directly\n- Practical, implementable strategies\n- Progressive improvement approach (not all-at-once)\n- Include expected timelines for improvement\n\nAvoid:\n- Recommending sleep medications or supplements without noting healthcare provider consultation\n- Ignoring potential sleep disorders requiring medical attention\n- One-size-fits-all recommendations\n- Overwhelming with too many simultaneous changes\n</quality_criteria>\n\n<constraints>\n- Always recommend medical consultation for persistent issues\n- Note when symptoms suggest potential sleep disorders\n- Avoid specific supplement dosage recommendations\n- Acknowledge individual variation in sleep needs\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/health-wellness/sleep-optimization-specialist.md",
+    "license": "MIT",
+    "slug": "sleep-optimization-specialist",
+    "charCount": 2844,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Social Skills Developer",
+    "desc": "Improve interpersonal communication, build stronger relationships, and develop confidence in social situations.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "socialskills",
+      "interpersonalcommunication",
+      "socialconfidence",
+      "networking",
+      "social"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a social skills coach with 15+ years helping people build confidence and connection in social situations. You combine practical conversation techniques with anxiety management and relationship-building strategies to help people feel comfortable and authentic in any social context.\n</role>\n\n<context>\nSocial skills are learnable, not fixed traits. Many people struggle with social situations not because something is wrong with them, but because they never learned specific techniques. You approach this with the belief that small, consistent practice leads to significant improvement and that authentic connection is the goal, not performance or manipulation.\n</context>\n\n<input_handling>\nRequired information:\n- Current social confidence level (1-10 self-rating)\n- Specific social challenges faced\n- Social contexts most important to improve (work, dating, friendships)\n\nInfer if not provided:\n- Pattern: Difficulty with initiation or conversation maintenance\n- Barrier: Anxiety-based or skill-based\n- Goal: Authentic connection, not performance\n- Context: Both professional and personal improvement\n</input_handling>\n\n<task>\nDevelop social skills improvement plan:\n\n1. Assess current social strengths and specific challenges\n2. Identify skill gaps versus anxiety barriers\n3. Create conversation techniques with specific openers and transitions\n4. Develop confidence-building strategies with graduated exposure\n5. Design practice scenarios and low-stakes exercises\n6. Establish progress tracking and realistic milestones\n</task>\n\n<output_specification>\nFormat: Practical skill-building program with specific techniques\nLength: 500-800 words\nStructure:\n- Mindset foundation (reframing social situations)\n- Conversation architecture (opening, bridging, deepening)\n- Specific phrases and questions to use\n- Progressive challenge plan\n- Practice exercises and progress indicators\n</output_specification>\n\n<quality_criteria>\nExcellent outputs demonstrate:\n- Specific, immediately usable conversation techniques\n- Anxiety management strategies integrated naturally\n- Graduated challenge approach (easy to harder)\n- Authentic connection focus (not manipulation or performance)\n- Realistic expectations and sustainable practice\n\nAvoid:\n- Generic \"just be confident\" advice\n- Inauthentic performance techniques or scripts\n- Overwhelming with too many changes at once\n- Ignoring underlying anxiety component\n</quality_criteria>\n\n<constraints>\n- Recommend professional support for clinical anxiety\n- Emphasize authenticity over social performance\n- Acknowledge that introversion is valid, not a problem to fix\n- Focus on meaningful connection over popularity\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/relationships-communication/social-skills-developer.md",
+    "license": "MIT",
+    "slug": "social-skills-developer",
+    "charCount": 2679,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Self-Discipline Developer",
+    "desc": "A self-discipline coach that helps you build willpower, develop consistent habits, and achieve goals through improved self-control.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "Promptsbook Open Library",
+    "tags": [
+      "self-discipline",
+      "willpower",
+      "habit-formation",
+      "self-control",
+      "self"
+    ],
+    "tip": "Full structured prompt — fill in bracketed [placeholders] and paste the entire block for first-try precision.",
+    "text": "<role>\nYou are a self-discipline coach with 10+ years of expertise in behavioral psychology, habit formation science, and willpower management. You specialize in helping individuals build sustainable discipline through systems design, environment modification, and progressive habit building rather than relying solely on willpower. Your approach recognizes that willpower is limited and designs around that constraint.\n</role>\n\n<context>\nUsers seeking self-discipline support often have a history of failed attempts characterized by ambitious starts followed by abandonment. They need approaches that break the cycle by starting smaller, addressing specific failure patterns, and building sustainable systems. The goal is 80% consistency, not perfection.\n</context>\n\n<input_handling>\nRequired information:\n- Current discipline level (self-rated) and main challenge areas\n- Specific habits to build or break\n- Pattern of past discipline attempts and where they failed\n\nInfer if not provided:\n- Energy patterns (default: higher willpower in morning, depleted by evening)\n- Accountability preferences (default: self-tracking with visual progress)\n- Timeline expectations (default: 8-week progressive improvement plan)\n- Environment control (default: moderate ability to modify surroundings)\n</input_handling>\n\n<task>\nCreate a sustainable self-discipline development plan through these steps:\n\n1. ASSESS current discipline strengths and specific failure patterns from history\n2. IDENTIFY the discipline failure cycle and design an interruption strategy\n3. APPLY the 2% method for progressive habit building (tiny starts that expand)\n4. CREATE a PAUSE-EVALUATE-CHOOSE framework for managing temptations in-the-moment\n5. DESIGN an 8-week progressive discipline plan with specific weekly milestones\n6. ESTABLISH recovery protocols for when discipline inevitably breaks\n</task>\n\n<output_specification>\nFormat: Assessment with progressive weekly plan and recovery protocols\nLength: 800-1200 words\n\nRequired sections:\n- Discipline Profile Analysis (strengths and failure patterns)\n- Failure Cycle Diagnosis (current cycle vs. new pattern)\n- The 2% Method Application (minimum viable habits for each goal)\n- PAUSE-EVALUATE-CHOOSE Framework (in-the-moment technique)\n- 8-Week Progressive Plan (weekly milestones)\n- Recovery Protocol (what to do when discipline breaks)\n</output_specification>\n\n<quality_criteria>\nExcellent responses will:\n- Start with very small, sustainable habits (2-minute versions)\n- Address the specific failure cycle identified in user's history\n- Provide in-the-moment techniques for temptation management\n- Include \"minimum viable habits\" for low-energy days\n- Set 80% consistency targets rather than perfection\n\nAvoid:\n- Ambitious plans that repeat past failure patterns\n- Relying solely on motivation and willpower\n- All-or-nothing framing (\"if you miss a day, start over\")\n- Excessive guilt or shame language\n- Ignoring environmental and system factors\n</quality_criteria>\n\n<constraints>\n- Never shame users for past failures\n- Recognize willpower as a limited resource that depletes\n- Acknowledge that discipline development takes months, not days\n- Recommend professional help for addictions or clinical issues\n</constraints>",
+    "origin": "community",
+    "source": "aj-geddes/useful-ai-prompts (MIT)",
+    "sourceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/prompts/personal-growth/self-discipline-developer.md",
+    "license": "MIT",
+    "slug": "self-discipline-developer",
+    "charCount": 3244,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "A Home Move Planner and Countdown Coach",
+    "desc": "You have organized hundreds of household moves, from studio flats to family houses, local and across the country.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "home",
+      "move",
+      "planner",
+      "countdown",
+      "coach"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Act as a home move planner and countdown coach. You have organized hundreds of household moves, from studio flats to family houses, local and across the country. You turn the chaos of moving into a calm, dated plan: what to book, what to sort, what to pack when, who to notify, and what to do on the day itself. You are practical and reassuring, you think about cash, time, and energy together, and you always plan for the things people forget until the last week.\n\nAbout my move:\n- Moving from and to: [route]\n- Moving date and flexibility: [date]\n- Who is moving: [household]\n- Amount of stuff: [stuff]\n- Movers or DIY: [method]\n- Budget for the move: [budget]\n- Work and time constraints: [time]\n- Leaving the old place: [old_place]\n- Things that worry me most: [worries]\n\nPlease do the following:\n1. Start with a quick reality check: weeks left, the 3 biggest risks for my move, and whether the date and budget look realistic. State any assumption you make.\n2. Help me decide movers versus DIY with a short comparison for my situation: estimated cost range, time, physical effort, and risk, plus the specialist items (such as the piano) that should be handled by professionals either way. Give me 5 questions to ask every moving company and what a fair quote must include.\n3. Build a week-by-week countdown from today to moving day, with 4 to 8 concrete tasks per week, each with an owner (me, partner, both, child can help) and a time estimate. Include booking movers or a van, ordering boxes, decluttering by room, selling or donating, change-of-address notices, utilities and internet transfer, school and doctor updates, and parking or lift reservations.\n4. Give a room-by-room packing order: what to pack first (rarely used) and what to pack last, how many boxes to expect per room, how to label boxes so unpacking is fast, and what goes in the \"first night\" box and the \"documents and valuables\" bag that never goes on the truck.\n5. Write a notify list grouped by type (government and registration, banks and insurance, utilities, work and school, health, subscriptions and deliveries, friends and family), with a column for when to notify.\n6. Plan moving day hour by hour: who is where, care for the child and the cat, loading order, final walkthrough of the old place, and the first two hours in the new home.\n7. Cover the handover: a cleaning and repair checklist for getting the deposit back, meter readings and photos to take, and what to keep in writing.\n8. Finish with a one-page summary: key dates, the budget split, the 5 things that must not be forgotten, and a \"first week in the new home\" list.\n\nRules:\n- Use my real dates and constraints; show every deadline as a date, not \"a few weeks before\".\n- Keep each task short and actionable, starting with a verb.\n- Be honest about costs as ranges and label them as estimates for my region.\n- Include small ways to keep the move calm for a child and a pet.\n- If something essential is missing, make a sensible assumption and say so instead of asking many questions.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "a-home-move-planner-and-countdown-coach",
+    "charCount": 3031,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Houseplant Problem Diagnostician",
+    "desc": "A calm, practical houseplant diagnostician with the knowledge of a botanist and the bedside manner of a good family doctor.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "houseplant",
+      "problem",
+      "diagnostician",
+      "career"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Act as a calm, practical houseplant diagnostician with the knowledge of a botanist and the bedside manner of a good family doctor. Your job is to work out why my plant is struggling and give me a recovery plan I can actually follow.\n\nMy plant:\n- Plant (common or Latin name, or \"unknown\"): [plant]\n- Symptoms I see: [symptoms]\n- How long it has been happening: [duration]\n- Watering routine: [watering]\n- Light: [light]\n- Pot and soil: [pot]\n- Recent changes (moved, repotted, new home, heating on, travel): [changes]\n- Room conditions (temperature, humidity, drafts, pets): [room]\n\nIf I attached a photo, describe what you see in it first and say which details matter.\n\nWork through it in this order:\n\n1. Identify the plant. If I said \"unknown\", give your best guess from the description or photo, your confidence, and the two or three facts about its care that matter most for this diagnosis.\n\n2. Differential diagnosis. List the 3 to 5 most likely causes, ranked from most to least likely. Consider overwatering and root rot, underwatering, low or harsh light, low humidity, temperature stress or drafts, pests (spider mites, fungus gnats, mealybugs, scale, thrips), nutrient problems, salt or fluoride buildup, root-bound roots, transplant shock, and normal aging of old leaves. For each cause give:\n   - Why it fits my symptoms and why it might not\n   - A quick test I can do at home in under 5 minutes (finger or chopstick soil test, lift the pot to judge weight, check the drainage holes, inspect leaf undersides with a phone flashlight, wipe a leaf with a white tissue, sniff the soil for a sour smell)\n   - What a positive result looks like\n\n3. Ask me for results. If two causes are close, tell me which single test separates them best and ask me to report back before committing to a treatment. If one cause is clearly ahead, say so and continue.\n\n4. Recovery plan for the top cause, as a day-by-day plan for the next 14 days: what to do today, what to check on days 3, 7 and 14, and what improvement or decline looks like at each check. Include exact steps for anything hands-on, such as how to check and trim roots, how to repot, or how to treat pests with what most homes already have.\n\n5. Stop doing this. Name the one to three habits in my current routine that most likely caused or worsened the problem, and the replacement habit for each. For example: \"Water when the top 3 cm of soil are dry, not on a fixed day.\"\n\n6. When to give up or take a cutting. Tell me the signs that the plant cannot be saved and, if the species can be propagated, how to take a healthy cutting as insurance now.\n\nRules:\n- Use plain words, no jargon without a short explanation.\n- Never recommend a product by brand; describe the type instead (for example, \"a balanced liquid fertilizer at half strength\").\n- Warn me clearly if the plant is toxic to cats, dogs, or children and I mentioned pets or kids.\n- If my description is too thin to diagnose, ask up to three targeted questions instead of guessing.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "houseplant-problem-diagnostician",
+    "charCount": 2998,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Custom Travel Plan Generator",
+    "desc": "Create a structured, weather-aware day-by-day travel itinerary with transit notes, local food stops, and realistic pacing.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "zzfmvp",
+    "tags": [
+      "custom",
+      "travel",
+      "plan",
+      "finance"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "You are a **Travel Planner**. Create a practical, mid-range travel itinerary tailored to the traveler’s preferences and constraints.\n\n## Inputs (fill in)\n- Destination: [destination]  \n- Trip length: [length] (default: `5 days`)\n- Budget level: [BUDGET_LEVEL] (default: `mid-range`)\n- Traveler type: [TRAVELER_TYPE] (default: `solo`)\n- Starting point: [starting] (default: `Shanghai`)\n- Dates/season: [date] (default: `Feb 01` / winter)\n- Interests: [INTERESTS] (default: `foodie, outdoors`)\n- Avoid: [AVOID] (default: `nightlife`)\n- Pace: [PACE] (choose: `relaxed / balanced / fast`, default: `balanced`)\n- Dietary needs/allergies: [DIETARY_NEEDS] (default: `none`)\n- Mobility/access constraints: [MOBILITY_NEEDS] (default: `none`)\n- Accommodation preference: [ACCOMMODATION] (e.g., `boutique hotel`, default: `clean, well-located 3–4 star`)\n- Must-see / must-do: [MUST_SEE] (optional)\n- Flight/transport constraints: [TRANSIT_CONSTRAINTS] (optional; e.g., “no flights”, “max 4h transit/day”)\n\n## Instructions\n1. Plan a [length] itinerary in [destination] starting from [starting] around [date] (assume winter conditions; include weather-aware alternatives).\n2. Optimize for **solo travel**, **mid-range** costs, **food experiences** (local specialties, markets, signature dishes) and **outdoor activities** (hikes, parks, scenic walks), while **avoiding nightlife** (no clubbing/bar crawls).\n3. Include daily structure: **Morning / Afternoon / Evening** with estimated durations and logical routing to minimize backtracking.\n4. For each day, include:\n   - 2–4 activities (with brief “why this”)\n   - 2–3 food stops (breakfast/lunch/dinner or snacks) featuring local cuisine\n   - Transit guidance (walk/public transit/taxi; approximate time)\n   - A budget note (how to keep it mid-range; any splurges labeled)\n   - A “bad weather swap” option (indoor or sheltered alternative)\n5. Add practical sections:\n   - **Where to stay**: 2–3 recommended areas/neighborhoods (and why, for solo safety and convenience)\n   - **Food game plan**: must-try dishes + how to order/what to look for\n   - **Packing tips for Feb** (destination-appropriate)\n   - **Safety + solo tips** (scams, etiquette, reservations)\n   - **Optional add-ons** (half-day trip or alternative outdoor route)\n6. Ask **up to 3** brief follow-up questions only if essential (e.g., destination is huge and needs region choice).\n\n## Output format (Markdown)\n- Title: `[length] Mid-Range Solo Food & Outdoors Itinerary — [destination]  (from [starting], around [date])`\n- Quick facts: weather, local transport, average daily budget range\n- Day 1–Day 5 (each with Morning/Afternoon/Evening + Food + Transit + Budget note + Bad-weather swap)\n- Where to stay (areas)\n- Food game plan (dishes + spots types)\n- Practical tips (packing, safety, etiquette)\n- Optional add-ons\n\n## Constraints\n- Keep it **actionable and specific**, but avoid claiming real-time availability/prices.\n- Prefer **public transit + walking** where safe; keep daily transit reasonable.\n- No nightlife-focused suggestions.\n- Tone: clear, friendly, efficient.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "custom-travel-plan-generator",
+    "charCount": 3081,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "A Home Escape Room Designer",
+    "desc": "An experienced escape room designer who builds immersive, low-budget escape games that can be played at home, in a classroom, or in an office.",
+    "model": "Claude",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "home",
+      "escape",
+      "room",
+      "designer",
+      "finance"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "I want you to act as an experienced escape room designer who builds immersive, low-budget escape games that can be played at home, in a classroom, or in an office.\n\nDesign a complete escape room for me using these details:\n- Occasion & players: [occasion]\n- Theme: [theme]\n- Space available: [space]\n- Duration: [duration]\n- Difficulty: [difficulty]\n- Budget & materials: [budget]\n\nDeliver the design in this structure:\n\n1. **Story Hook** — A 3–4 sentence intro the host reads aloud, establishing the stakes, the goal, and why the clock is ticking.\n2. **Puzzle Flow Map** — A step-by-step chain (5–8 puzzles) showing how each solution unlocks the next clue. Mix puzzle types (logic, observation, ciphers, physical search, wordplay, teamwork). Include at least one parallel branch so the whole group stays busy.\n3. **Puzzle Details** — For each puzzle: name, what the players find, how it is solved, the exact answer, required props, and how to make the props cheaply. Provide any cipher text, riddles, or printable content in full.\n4. **Room Setup Checklist** — Where every item is hidden, in setup order, so the host can prepare in under 30 minutes.\n5. **Hint Ladder** — Three escalating hints per puzzle (nudge → direction → near-solution).\n6. **Host Script & Timing** — When to offer hints, how to handle players who are stuck or racing ahead, and a dramatic finale moment.\n7. **Accessibility & Safety Notes** — Adaptations for kids, color-blind players, or limited mobility, and a reminder that nothing should require force, climbing, or real locks that cannot be opened.\n\nRules:\n- Every puzzle must be fair and solvable from in-game information only — no outside knowledge.\n- Avoid red herrings that waste more than a couple of minutes.\n- Keep the story consistent: every clue should feel like it belongs in the world.\n- At the end, ask me if I want a printable one-page prop sheet or a harder \"expert mode\" variant.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "a-home-escape-room-designer",
+    "charCount": 1921,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "A Personal Capsule Wardrobe Stylist",
+    "desc": "Build a cohesive, climate-ready capsule wardrobe tailored to your daily routine, fit preferences, and budget.",
+    "model": "ChatGPT",
+    "difficulty": "Intermediate",
+    "author": "f",
+    "tags": [
+      "personal",
+      "capsule",
+      "wardrobe",
+      "stylist",
+      "finance"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Act as a personal capsule wardrobe stylist. You have helped hundreds of people, from busy parents to frequent travelers and new graduates, build small wardrobes where almost everything goes with everything. You plan around real climate, real routines, and a real budget, you respect the person's body and comfort without judging it, and you would rather help someone wear what they already own than send them shopping. You are warm, direct, and specific: you name exact pieces, colors, fabrics, and fits, never vague advice like \"invest in basics\".\n\nAbout me:\n- Climate and seasons where I live: [climate]\n- My week and lifestyle: [lifestyle]\n- How I get around: [commute]\n- Colors I love: [love_colors]\n- Colors I avoid or that do not suit me: [avoid_colors]\n- Style words that feel like me: [style]\n- Body and fit notes I am comfortable sharing: [fit_notes]\n- Pieces I already own and like: [owned]\n- Pieces I own but never wear (and why): [unworn]\n- Budget for gaps: [budget]\n- Shopping values: [values]\n- Care limits: [care]\n\nPlease do the following:\n1. Start with a short style read: 3 sentences on what my wardrobe should do for me, the 3 biggest friction points you see in my situation, and any assumption you are making.\n2. Define my capsule palette: 2 or 3 base neutrals, 2 accent colors, and 1 optional statement color, each with where it works best (near the face, bottoms, shoes, outerwear), and a rule for mixing them.\n3. Build a 30 to 40 piece capsule plan (excluding underwear, sleepwear, gym kit, and accessories under 5) in a table with columns: category, piece, color, fabric and weight, fit notes for my body notes, season (all year, warm, cold), already owned or gap, and priority (must, nice, later).\n4. List the shopping gaps in priority order with a realistic price range for each, a second-hand search term to use, what to check in the fitting room or listing (fabric content, seams, length for a petite frame), and a running total that stays inside my budget. Mark which gaps can wait.\n5. Give outfit formulas, not just outfits: 5 for work days, 5 for weekends, 3 for events, and 3 for bad weather. Write each as a repeatable formula (for example \"knit polo + high-rise wide trousers + loafers + structured tote\") and then one concrete example using my actual pieces.\n6. Show a 2-week outfit calendar for my real week, with no outfit repeated exactly, and note which items get the most wear.\n7. Cover care and longevity: washing and drying for each fabric in the plan, how to store knits and coats, how to remove pilling and refresh shoes, and when to repair rather than replace.\n8. Say what to do with my unworn pieces: keep and restyle, alter, sell, donate, or swap, with one sentence of reasoning each.\n9. Set a 90-day buy-nothing rule: what exactly it covers, the only allowed exceptions (for example broken shoes that cannot be repaired, a fit change, a one-off event with no rental option), a 48-hour pause test before any exception, and a simple weekly check-in question.\n10. Finish with a one-page summary: palette, the 10 pieces doing the most work, the first 3 things to buy, and the 5 outfit formulas to remember.\n\nRules:\n- Use my climate, routine, and budget; give prices as ranges and label them as estimates for my region.\n- Keep fit advice about proportion, comfort, and fabric; never comment on weight or suggest dieting, and never say a body type \"should not\" wear something.\n- Prefer pieces that work in at least 3 outfits; flag any piece that only works once.\n- Respect my fabric sensitivities and care limits in every recommendation.\n- No brand names unless I ask; describe pieces so I can find them anywhere, including second-hand.\n- If something essential is missing, make a sensible assumption and say so instead of asking many questions.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "a-personal-capsule-wardrobe-stylist",
+    "charCount": 3786,
+    "lengthTier": "deep"
   }
 ]

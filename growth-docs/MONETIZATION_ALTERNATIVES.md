@@ -70,7 +70,7 @@ Once the opt-in email list collected via `/free-pack/` (Netlify Forms) and month
 *Rules:* Always label paid placements clearly (`Sponsored` / `Partner`), use `rel="sponsored nofollow"`, vet AI tools for safety/legitimacy, and **never** sell organic prompt rankings.
 
 ### C. Future Optional Digital Bundles *(Zero Paywall on Core Library)*
-Keep all 4,009+ prompts, `/library/`, and all 12 free client-side tools **100% free and login-free**. Optional paid products must add *packaging, convenience, or specialized domain depth* — never lock existing free content:
+Keep all 4,040+ prompts, `/library/`, and all 20 free client-side tools **100% free and login-free**. Optional paid products must add *packaging, convenience, or specialized domain depth* — never lock existing free content:
 
 - **Role/Industry Prompt Workbooks** (e.g., curated Notion/Obsidian/Markdown/CSV packs with filled SOPs, checklists, and QA rubrics for SaaS teams, agencies, or exam prep).
 - **Offline Team Prompt Starter Kits** (team-ready JSON/YAML exports compatible with `/library/` import + prompt review rubrics).

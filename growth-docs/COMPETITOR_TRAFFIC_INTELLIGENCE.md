@@ -31,4 +31,4 @@
 - Open-source directories & GitHub awesome-lists (`awesome-ai-prompts`, `awesome-prompt-engineering`)
 - Free software alternatives directories (`AlternativeTo` under PromptBase / FlowGPT / AIPRM)
 - AI tool aggregators (`There's An AI For That`, `Futurepedia`, `Toolify`)
-- Newsletters citing original data (pitch `/report/state-of-ai-prompts-2026/` — 7% grounding stat across 4,040 prompts!)
+- Newsletters citing original data (pitch `/report/state-of-ai-prompts-2026/` — 18.2% grounding stat across 4,040 prompts!)

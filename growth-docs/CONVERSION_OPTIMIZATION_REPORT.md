@@ -1,7 +1,7 @@
 # CONVERSION OPTIMIZATION (CRO) REPORT
 
 ## Implemented Conversion & Engagement Loops
-- **Zero-Friction Value First:** No signup wall, no forced modal, no extension install. Visitors copy or customize any of 4,009+ prompts on second 1.
+- **Zero-Friction Value First:** No signup wall, no forced modal, no extension install. Visitors copy or customize any of 4,040+ prompts on second 1.
 - **High-Intent Internal Cross-Links:**
   - Homepage hero links directly to `/for/*` starter packs + `/report/state-of-ai-prompts-2026/`.
   - Every prompt detail page includes: Live `[placeholder]` filler, Copy Plain / Markdown / `.txt`, **Add to Custom Folder**, direct **Open in ChatGPT/Claude/Perplexity/Gemini**, and a calm **`/free-pack/` Top 50 Cheat Sheet** CTA card in the sidebar.

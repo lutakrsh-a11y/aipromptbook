@@ -1,6 +1,6 @@
 # SEO & Google Ranking Launch Checklist — aipromptbook.store
 
-Your site now has **540 clean, crawlable static URLs**, unique `<title>` + `<meta name="description">`, canonical URLs, JSON-LD schema (`WebSite`, `CreativeWork`, `FAQPage`, `Article`, `BreadcrumbList`), `robots.txt`, `sitemap.xml`, `llms.txt`, and `ads.txt`.
+Your site now has **1,354 clean, crawlable static URLs** (`1,358` total HTML pages), unique `<title>` + `<meta name="description">`, canonical URLs, `hreflang` (`en`, `en-US`, `en-GB`, `en-CA`, `en-AU`, `x-default`), JSON-LD schema (`WebSite`, `CreativeWork`, `FAQPage`, `Article`, `BreadcrumbList`), `robots.txt`, `sitemap.xml`, `llms.txt`, and `ads.txt`.
 
 Follow these steps in order right after Netlify deploys the new build:
 
@@ -14,7 +14,7 @@ Follow these steps in order right after Netlify deploys the new build:
    - **Publish directory:** `dist`
 4. Trigger deploy and confirm:
    - `https://aipromptbook.store/robots.txt` returns 200 OK
-   - `https://aipromptbook.store/sitemap.xml` returns 200 OK (540 URLs)
+   - `https://aipromptbook.store/sitemap.xml` returns 200 OK (1,354 canonical URLs)
    - `https://aipromptbook.store/prompt/the-clear-thinking-coach/` loads instantly
 
 ## Step 2: Google Search Console (MOST IMPORTANT for ranking!)
@@ -42,7 +42,7 @@ Follow these steps in order right after Netlify deploys the new build:
 Submit your site naturally (zero spammy paid link farms!):
 - **GitHub README** (already links to `aipromptbook.store`!) — add GitHub topics: `ai-prompts`, `chatgpt-prompts`, `claude`, `midjourney`, `prompt-engineering`, `prompt-library`
 - **Product Hunt** (launch on a Tuesday–Thursday 12:01 AM PT)
-- **Hacker News** — *Show HN: Promptsbook – Fast static library of 2,350+ AI prompts with live variable filler*
+- **Hacker News** — *Show HN: Promptsbook – Fast static library of 4,040+ AI prompts & 20 free tools with live variable filler*
 - **Indie Hackers** product page
 - **AlternativeTo.net** (list as free alternative to PromptBase / FlowGPT)
 - **Toolify.ai / Futurepedia / There's An AI For That** (free AI directory listings)

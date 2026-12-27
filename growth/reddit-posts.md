@@ -5,7 +5,7 @@
 ---
 
 ## 1. r/PromptEngineering (Best high-intent audience)
-**Title:** I built a free static library of 500+ curated prompts (plus 1,800+ searchable open-source ones) with a live `[placeholder]` filler — here are 3 favorites I use daily
+**Title:** I built a free static library of 1,264+ curated prompts (plus 2,776+ searchable open-source ones) with a live `[placeholder]` filler — here are 3 favorites I use daily
 
 **Body:**
 Most prompt sites bury plain text behind logins, popups, or bloated paywalls, so I rebuilt my side project (`Promptsbook`) as a fast, zero-login static library with proper categories and a live variable filler that replaces `[brackets]` before you copy.
@@ -44,7 +44,7 @@ Text: [paste text]
 Rules: Cut filler phrases ('delve into', 'unlock', 'game-changer', 'in today's fast-paced world'). Vary sentence length. Replace vague nouns with concrete specifics. Keep every fact intact.
 ```
 
-If you want to browse/customize all 2,350+ prompts (including CC0/MIT community prompts from `prompts.chat` & `claude-prompts` with full attribution), it's free here: https://aipromptbook.store
+If you want to browse/customize all 4,040+ prompts (including CC0/MIT community prompts from `prompts.chat` & `claude-prompts` with full attribution), plus 20 free browser-side prompt & SEO tools, it's free here: https://aipromptbook.store
 
 Open to brutal feedback on what categories or tools are missing!
 
@@ -60,7 +60,7 @@ So I rebuilt my tiny prompt site into a fast static library where:
 - Every prompt detects `[bracketed variables]` automatically and shows simple input boxes to fill them live before copying
 - 1-click "Open in ChatGPT / Claude / Perplexity" pre-fills the customized prompt
 - Zero login, dark/light mode, bookmarks saved locally in your browser
-- 500+ curated prompts + 1,800+ extra open-source prompts from CC0/MIT repos
+- 1,264 curated SEO prompts + 2,776 extra open-source Vault prompts from CC0/MIT repos (4,040+ total) + 20 free client-side tools
 
 Free link (no sign-up): https://aipromptbook.store
 
@@ -69,16 +69,16 @@ What's the ONE prompt you find yourself pasting every single week? Happy to add 
 ---
 
 ## 3. r/SideProject (Makers love honest before/after stories!)
-**Title:** Turned my 8-prompt single-page prototype into a 540-page static SEO library (zero npm deps, builds in <1s)
+**Title:** Turned my 8-prompt single-page prototype into a 1,354-URL static SEO library + 20 free browser tools (zero npm deps, builds in <1s)
 
 **Body:**
 Before: `aipromptbook.store` was literally a 44-line JS SPA with 8 seed prompts, hash routing (`#home`), no `robots.txt`, no `sitemap.xml` — completely invisible to Google.
 
 What I rebuilt:
-- Pure Node.js static site generator (zero npm dependencies, builds 542 HTML pages + 30k+ verified internal links in <1 second on Netlify)
-- 216 original structured prompts + curated CC0/MIT open-source prompts (`f/prompts.chat`, `AgriciDaniel/claude-prompts`, `SoraEase/sora-prompt`) with proper attribution
-- 12 category hubs with FAQPage schema, 10 AI tool hubs, 6 prompt engineering guides
-- Live `[variable]` replacer, `⌘K` instant search (148 KB index), dark mode
+- Pure Node.js static site generator (zero npm dependencies, builds 1,358 HTML pages / 1,354 canonical URLs + 85,000+ verified internal links in <1 second)
+- 252 original structured prompts + curated CC0/MIT open-source prompts (`f/prompts.chat`, `AgriciDaniel/claude-prompts`, `SoraEase/sora-prompt`) with proper attribution (4,040+ total prompts)
+- 12 category hubs with FAQPage schema, 10 AI tool hubs, 16 prompt engineering guides, and 20 free client-side tools
+- Live `[variable]` replacer, `⌘K` instant search (<500 KB index), dark mode, localStorage bookmarks & Anki CSV export
 - Open-source GitHub repo so anyone can submit prompts via Issues
 
 Live: https://aipromptbook.store  
@@ -89,7 +89,7 @@ Next step: getting indexed on Google Search Console and improving organic traffi
 ---
 
 ## 4. r/InternetIsBeautiful (Only post after polishing domain & ensuring zero ad clutter)
-**Title:** Promptsbook — A calm, zero-login library of 2,350+ AI prompts with a live `[placeholder]` customizer
+**Title:** Promptsbook — A calm, zero-login library of 4,040+ AI prompts & 20 free tools with a live `[placeholder]` customizer
 
 *(Link post directly to `https://aipromptbook.store` — wait until the new build is live and AdSense ads are NOT aggressive!)*
 

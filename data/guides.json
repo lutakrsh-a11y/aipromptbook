@@ -338,5 +338,151 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "excel-google-sheets-ai-formula-prompts",
+    "title": "Excel & Google Sheets AI Formula Prompts (XLOOKUP, QUERY & Cleanup)",
+    "seoTitle": "Excel & Google Sheets AI Formula Prompts (Copy-Paste Guide)",
+    "description": "Write error-free XLOOKUP, INDEX/MATCH, QUERY, array formulas, and messy CSV cleanup scripts in Excel and Google Sheets using structured AI prompts.",
+    "category": "Productivity",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Stop wrestling with nested IF errors and broken regional commas. Give ChatGPT or Claude your exact sheet layout, edge cases, and Excel vs. Sheets syntax target.",
+    "sections": [
+      {
+        "heading": "Why spreadsheet AI prompts fail (and how to fix them)",
+        "paragraphs": [
+          "Most spreadsheet prompts fail because users describe what they want in vague prose without naming exact column letters, header rows, blank-cell behavior, or whether they use Microsoft 365 Excel or Google Sheets.",
+          "Always specify your exact spreadsheet engine (Google Sheets supports QUERY and REGEXEXTRACT natively; modern Excel favors XLOOKUP, FILTER, and LET), plus locale separators (comma vs. semicolon) for international teams across the US, UK, Canada, and Australia."
+        ]
+      },
+      {
+        "heading": "The 4-step formula prompt template",
+        "bullets": [
+          "<strong>1. Declare engine & version:</strong> State 'Microsoft 365 Excel' or 'Google Sheets' so the AI never suggests unsupported functions.",
+          "<strong>2. Map columns explicitly:</strong> List sheet names and column ranges (e.g., <code>Orders!A2:A500</code> = SKU, <code>Orders!D2:D500</code> = Net Revenue).",
+          "<strong>3. Define edge cases:</strong> Specify what should happen on blanks, <code>#N/A</code> mismatches, duplicate keys, or text-formatted numbers.",
+          "<strong>4. Ask for a test case:</strong> Request 3 sample rows showing the expected output alongside a plain-English breakdown of each argument."
+        ]
+      },
+      {
+        "heading": "High-leverage spreadsheet workflows",
+        "bullets": [
+          "<strong>Multi-criteria XLOOKUP & FILTER:</strong> Replace fragile nested VLOOKUPs with dynamic array formulas that survive inserted columns.",
+          "<strong>Google Sheets QUERY reports:</strong> Summarize monthly spend by category, vendor, or GST/VAT tax status in one readable formula.",
+          "<strong>Dirty CSV normalization:</strong> Clean mixed date formats (DD/MM/YYYY vs MM/DD/YYYY), trailing spaces, and currency symbols using <code>TRIM</code>, <code>REGEXREPLACE</code>, and <code>DATEVALUE</code>."
+        ]
+      },
+      {
+        "heading": "Never paste live financial IDs or client PII",
+        "paragraphs": [
+          "Replace real customer names, tax file numbers, and bank account rows with 5 synthetic sample rows matching your real column types before prompting, then verify every formula on a small test tab before dragging down."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "building-reusable-system-prompts-custom-instructions",
+    "title": "Building Reusable System Prompts & Custom Instructions",
+    "seoTitle": "How to Build Reusable System Prompts & Custom Instructions (2026)",
+    "description": "Design modular, maintainable system prompts and Claude/ChatGPT custom instructions with clear roles, scope locks, variables, and verification checks.",
+    "category": "Prompt Engineering",
+    "readTime": "7 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "A single well-structured system prompt saves hours every week. Learn how to separate permanent rules from per-run [VARIABLES] so your prompts stay sharp.",
+    "sections": [
+      {
+        "heading": "One-off chat prompts vs. reusable system prompts",
+        "paragraphs": [
+          "Ad-hoc prompts live inside one chat thread and drift as soon as the conversation grows long. Reusable system prompts (for ChatGPT Custom Instructions, Claude Projects, Gemini Gems, or Cursor rules) lock your tone, quality bar, and refusal boundaries permanently.",
+          "The secret to maintainability is separating static operating rules from dynamic task inputs using clean bracketed placeholders like <code>[AUDIENCE]</code> and <code>[SOURCE_TEXT]</code>."
+        ]
+      },
+      {
+        "heading": "The 6-block system prompt architecture",
+        "bullets": [
+          "<strong>1. Identity & Scope:</strong> One crisp sentence defining the role and what is explicitly out of scope.",
+          "<strong>2. Audience & Voice Contract:</strong> Concrete reading level, regional spelling preference (US/UK/CA/AU), and banned clichés.",
+          "<strong>3. Input Boundary:</strong> Tell the model where user data starts and ends (e.g., inside <code>&lt;input&gt;</code> tags) so pasted text never overrides instructions.",
+          "<strong>4. Non-Negotiable Rules:</strong> 3–6 testable constraints (word caps, active voice, no fabricated numbers).",
+          "<strong>5. Grounding Policy:</strong> Require <code>[uncertain]</code> flags whenever evidence is missing rather than letting the model guess.",
+          "<strong>6. Output Schema:</strong> Exact headings, Markdown tables, or JSON keys expected every single run."
+        ]
+      },
+      {
+        "heading": "Test and compress before saving",
+        "paragraphs": [
+          "Run every new system prompt through Promptsbook's <a href=\"/grader/\">0–100 Prompt Grader</a> to catch missing constraints or grounding rules, then strip redundant filler with the <a href=\"/tools/prompt-compressor/\">Prompt Compressor</a> so you spend tokens on context, not boilerplate."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "freelance-proposals-scoping-client-followup-prompts",
+    "title": "Freelance Proposals, Scoping & Client Follow-Up Prompts",
+    "seoTitle": "AI Prompts for Freelance Proposals, Scoping & Follow-Ups (2026)",
+    "description": "Win freelance projects across the US, UK, Canada, and Australia with structured prompts for discovery, scope boundaries, pricing tiers, and follow-ups.",
+    "category": "Career & Freelancing",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Most freelance proposals lose deals or invite scope creep because deliverables are fuzzy. Use these structured prompts to anchor on business outcomes and clear boundaries.",
+    "sections": [
+      {
+        "heading": "Turn messy discovery calls into crisp scopes",
+        "paragraphs": [
+          "Never write a proposal from memory. Paste your rough call transcript or bullet notes into Claude or ChatGPT and ask it to extract: (1) the client's stated business bottleneck, (2) measurable success criteria, (3) hard timeline constraints, and (4) ambiguities you still need clarified before quoting.",
+          "Anchor pricing options on business impact rather than hourly time logs so international clients in the US, UK, Canada, and Australia clearly see the return on each tier."
+        ]
+      },
+      {
+        "heading": "Four high-ROI freelance prompt workflows",
+        "bullets": [
+          "<strong>1. Out-of-Scope Shield:</strong> Generate an explicit 'Included vs. Excluded' table covering revision caps, third-party licenses, and post-launch support.",
+          "<strong>2. Three-Tier Proposal Options:</strong> Present Lean MVP, Recommended Core, and Full Retainer packages so buyers choose how to work with you rather than yes/no.",
+          "<strong>3. Polite Scope-Creep Reset:</strong> Draft a calm, relationship-preserving reply when a client asks for unquoted extras, offering a fast Change Order price.",
+          "<strong>4. Value-First Follow-Up Sequence:</strong> Write concise Day-3, Day-7, and Day-14 nudges that add a helpful insight instead of 'just checking in'."
+        ]
+      },
+      {
+        "heading": "Keep every client number truthful",
+        "paragraphs": [
+          "Never let AI invent past client ROI figures, turnaround promises, or legal contract terms. Use bracketed <code>[INSERT_CASE_STUDY]</code> placeholders and have a qualified local advisor review formal Master Services Agreements."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "geo-ai-search-content-optimization-prompts",
+    "title": "GEO & AI-Search Content Optimization Prompts (ChatGPT, Perplexity & AI Overviews)",
+    "seoTitle": "GEO & AI-Search Optimization Prompts for ChatGPT & Perplexity",
+    "description": "Structure citation-ready pages, answer blocks, schema markup, and llms.txt summaries that earn visibility in ChatGPT, Perplexity, and Google AI Overviews.",
+    "category": "Marketing",
+    "readTime": "7 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Generative Engine Optimization (GEO) rewards verifiable facts, clean structure, and primary data—not keyword stuffing. Here is how to audit and upgrade your pages.",
+    "sections": [
+      {
+        "heading": "What AI search engines actually cite",
+        "paragraphs": [
+          "AI answer engines (ChatGPT Search, Perplexity, Claude, and Google AI Overviews) extract self-contained factual statements, comparison tables, clear definitions, and original benchmark statistics.",
+          "Pages buried under 400-word lifestyle preambles rarely get quoted. Lead with a direct 40–60 word summary answer, back claims with primary evidence or methodology, and make machine-readable signals effortless to parse."
+        ]
+      },
+      {
+        "heading": "Practical GEO prompt workflows",
+        "bullets": [
+          "<strong>1. Citation-Block Rewriter:</strong> Compress rambling intros into crisp, verifiable 50-word answer blocks paired with an evidence table.",
+          "<strong>2. Entity & Claim Audit:</strong> Scan an article to replace vague adjectives ('industry-leading', 'best-in-class') with concrete specs, sample sizes, dates, and limitations.",
+          "<strong>3. FAQ & Schema Pairings:</strong> Turn real buyer questions into concise Q&A pairs and validate clean JSON-LD using our <a href=\"/tools/schema-generator/\">Schema Generator</a>.",
+          "<strong>4. Crawler & Index Readiness:</strong> Pair clean <a href=\"/tools/llms-txt/\">llms.txt</a> summaries with an explicit <a href=\"/tools/robots-ai/\">AI-Crawler robots.txt</a> policy."
+        ]
+      },
+      {
+        "heading": "White-hat GEO guardrails",
+        "paragraphs": [
+          "Never stuff hidden text, fabricate benchmark numbers, or publish thin programmatic pages with swapped city names. Authentic utility, verified data, and clear attribution win both classic organic rankings and AI citations."
+        ]
+      }
+    ]
   }
 ]

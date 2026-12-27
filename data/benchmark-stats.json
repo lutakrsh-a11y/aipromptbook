@@ -1,52 +1,55 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "totalAnalyzed": 4040,
   "featuredCount": 1264,
   "vaultCount": 2776,
-  "avgChars": 1740,
-  "medianChars": 1312,
-  "avgTokens": 392,
-  "medianTokens": 303,
+  "avgChars": 1804,
+  "medianChars": 1350,
+  "avgTokens": 406,
+  "medianTokens": 310,
+  "avgScore": 78,
+  "featuredAvgScore": 81,
+  "featuredUnder40": 0,
   "signalStats": [
     {
       "key": "hasRole",
-      "count": 2393,
-      "pct": 59.2
+      "count": 2676,
+      "pct": 66.2
     },
     {
       "key": "hasActionVerb",
-      "count": 2502,
-      "pct": 61.9
+      "count": 2748,
+      "pct": 68
     },
     {
       "key": "hasAudienceOrGoal",
-      "count": 2041,
-      "pct": 50.5
+      "count": 2433,
+      "pct": 60.2
     },
     {
       "key": "hasOutputFormat",
-      "count": 1791,
-      "pct": 44.3
+      "count": 2339,
+      "pct": 57.9
     },
     {
       "key": "hasConstraints",
-      "count": 2242,
-      "pct": 55.5
+      "count": 2683,
+      "pct": 66.4
     },
     {
       "key": "hasGrounding",
-      "count": 283,
-      "pct": 7
+      "count": 734,
+      "pct": 18.2
     },
     {
       "key": "hasPlaceholders",
-      "count": 1648,
-      "pct": 40.8
+      "count": 2326,
+      "pct": 57.6
     },
     {
       "key": "hasDeepLength",
-      "count": 2476,
-      "pct": 61.3
+      "count": 2718,
+      "pct": 67.3
     },
     {
       "key": "avoidsHiddenCot",
@@ -57,127 +60,127 @@
   "modelStats": [
     {
       "model": "Claude",
-      "count": 1565,
-      "pct": 38.7
+      "count": 1407,
+      "pct": 34.8
     },
     {
       "model": "ChatGPT",
-      "count": 991,
-      "pct": 24.5
+      "count": 848,
+      "pct": 21
     },
     {
       "model": "Gemini",
-      "count": 606,
-      "pct": 15
+      "count": 623,
+      "pct": 15.4
     },
     {
-      "model": "Midjourney",
-      "count": 416,
-      "pct": 10.3
+      "model": "DALL·E",
+      "count": 299,
+      "pct": 7.4
+    },
+    {
+      "model": "Sora",
+      "count": 282,
+      "pct": 7
+    },
+    {
+      "model": "Runway",
+      "count": 157,
+      "pct": 3.9
     },
     {
       "model": "Cursor",
+      "count": 137,
+      "pct": 3.4
+    },
+    {
+      "model": "Midjourney",
       "count": 122,
       "pct": 3
     },
     {
       "model": "Copilot",
-      "count": 115,
-      "pct": 2.8
-    },
-    {
-      "model": "DALL·E",
-      "count": 89,
-      "pct": 2.2
-    },
-    {
-      "model": "Sora",
-      "count": 88,
-      "pct": 2.2
+      "count": 118,
+      "pct": 2.9
     },
     {
       "model": "Perplexity",
-      "count": 45,
-      "pct": 1.1
-    },
-    {
-      "model": "Runway",
-      "count": 3,
-      "pct": 0.1
+      "count": 47,
+      "pct": 1.2
     }
   ],
   "catStats": [
     {
-      "slug": "coding-development",
-      "name": "Coding & Development",
-      "count": 832,
-      "pct": 20.6
-    },
-    {
       "slug": "marketing",
       "name": "Marketing",
-      "count": 671,
-      "pct": 16.6
-    },
-    {
-      "slug": "video-audio",
-      "name": "Video & Audio",
-      "count": 590,
-      "pct": 14.6
+      "count": 853,
+      "pct": 21.1
     },
     {
       "slug": "image-generation",
       "name": "Image Generation",
-      "count": 527,
-      "pct": 13
+      "count": 727,
+      "pct": 18
+    },
+    {
+      "slug": "coding-development",
+      "name": "Coding & Development",
+      "count": 639,
+      "pct": 15.8
+    },
+    {
+      "slug": "video-audio",
+      "name": "Video & Audio",
+      "count": 488,
+      "pct": 12.1
     },
     {
       "slug": "productivity",
       "name": "Productivity",
-      "count": 339,
-      "pct": 8.4
+      "count": 310,
+      "pct": 7.7
     },
     {
       "slug": "education-study",
       "name": "Education & Study",
-      "count": 262,
-      "pct": 6.5
-    },
-    {
-      "slug": "research",
-      "name": "Research",
-      "count": 201,
-      "pct": 5
+      "count": 257,
+      "pct": 6.4
     },
     {
       "slug": "business",
       "name": "Business",
-      "count": 192,
-      "pct": 4.8
+      "count": 196,
+      "pct": 4.9
+    },
+    {
+      "slug": "research",
+      "name": "Research",
+      "count": 183,
+      "pct": 4.5
     },
     {
       "slug": "finance",
       "name": "Finance",
-      "count": 132,
-      "pct": 3.3
+      "count": 124,
+      "pct": 3.1
     },
     {
       "slug": "writing-content",
       "name": "Writing & Content",
-      "count": 111,
+      "count": 108,
       "pct": 2.7
-    },
-    {
-      "slug": "social-media",
-      "name": "Social Media",
-      "count": 95,
-      "pct": 2.4
     },
     {
       "slug": "career-freelancing",
       "name": "Career & Freelancing",
-      "count": 88,
+      "count": 89,
       "pct": 2.2
+    },
+    {
+      "slug": "social-media",
+      "name": "Social Media",
+      "count": 66,
+      "pct": 1.6
     }
   ]
 }

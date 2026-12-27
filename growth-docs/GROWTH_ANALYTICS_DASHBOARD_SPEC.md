@@ -10,7 +10,7 @@
 ## Weekly Review Metrics Table
 | Metric | Source | Cadence | Target Action Trigger |
 |---|---|---|---|
-| Indexed pages | GSC / Bing | Weekly | If < 70% of 1,311 → audit internal links & crawl |
+| Indexed pages | GSC / Bing | Weekly | If < 70% of 1,354 → audit internal links & crawl |
 | Impressions (Pos 8–20) | GSC | Weekly | Refresh title/H2/FAQ on top 5 striking-distance pages |
 | Tool page visits | GA4 / GSC | Monthly | Promote highest-CTR free tool on homepage hero |
 | Newsletter signups | Netlify Forms | Weekly | Test lead-magnet copy if conversion < 1.5% |

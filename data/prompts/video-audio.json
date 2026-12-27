@@ -13,12 +13,12 @@
       "audio"
     ],
     "tip": "Great hosts listen for emotional tangents instead of reading questions like a checklist.",
-    "text": "<role_and_goal>\nAct as a seasoned specialist in Video Audio executing **Sharp Podcast Interview Guide**.\nPrimary goal: Prepare original questions guests haven't answered fifty times on other shows.\nTarget reader / end user: [who consumes the output & their expertise level]\n</role_and_goal>\n\n<task_and_inputs>\nPrepare an engaging 45-minute podcast interview outline.\n\nGuest name & background: [guest]\nCore topic/expertise: [topic]\nCommon questions they ALWAYS get (avoid these!): [clichés]\nAudience curiosity: [what listeners want to learn]\n\nDeliver:\n1. Warm 2-line intro & unexpected icebreaker\n2. 4 thematic chapters with 3 fresh, story-triggering questions each\n3. 2 respectful devil's-advocate follow-ups\n4. Memorable closing rapid-fire round (3 questions).\n</task_and_inputs>\n\n<rules_and_constraints>\n- Front-load the most useful answer first; cut filler greetings and generic meta-commentary.\n- Match the requested structure, tone, and length strictly on every section.\n- Ground every claim in supplied inputs or verified facts. Mark uncertain details as [uncertain]; NEVER invent numbers, quotes, or citations.\n- Do NOT reveal private or hidden chain-of-thought. Provide concise rationale, assumptions, and verification checks instead.\n- If a critical input is missing and materially changes the result, ask at most 3 short clarifying questions first; otherwise proceed cleanly.\n</rules_and_constraints>\n\n<verification_and_done>\nBefore finalizing, verify: (1) every required section and placeholder is addressed, (2) zero cliché filler phrases remain, (3) output is immediately usable without re-prompting, and (4) assumptions or gaps are flagged explicitly.\n</verification_and_done>",
+    "text": "<role_and_goal>\nAct as a seasoned specialist in Video Audio executing **Sharp Podcast Interview Guide**.\nPrimary goal: Prepare original questions guests haven't answered fifty times on other shows.\nTarget reader / end user: [who consumes the output & their expertise level]\n</role_and_goal>\n\n<task_and_inputs>\nPrepare an engaging 45-minute podcast interview outline.\n\nGuest name & background: [guest]\nCore topic/expertise: [topic]\nCommon questions they ALWAYS get (avoid these!): [clichés]\nAudience curiosity: [what listeners want to learn]\n\nDeliver:\n1. Warm 2-line intro & unexpected icebreaker\n2. 4 thematic chapters with 3 fresh, story-triggering questions each\n3. 2 respectful devil's-advocate follow-ups\n4. Memorable closing rapid-fire round (3 questions).\n</task_and_inputs>\n\n<rules_and_constraints>\n- Front-load the most useful answer first; cut filler greetings and generic meta-commentary.\n- Match the requested structure, tone, and length strictly on every section.\n- Ground every claim in supplied inputs or verified facts. Mark uncertain details as [uncertain]; NEVER invent numbers, quotes, or citations.\n- Do NOT reveal private or hidden chain-of-thought. Provide concise rationale, assumptions, and verification checks instead.\n- If a critical input is missing and materially changes the result, ask at most 3 short clarifying questions first; otherwise proceed cleanly.\n</rules_and_constraints>\n\n<verification_and_done>\nBefore finalizing, verify: (1) every required section and placeholder is addressed, (2) zero cliché filler phrases remain, (3) output is immediately usable without re-prompting, and (4) assumptions or gaps are flagged explicitly.\n</verification_and_done>\n\n## Visual & Studio Production Specs\n- Camera & Aspect: 16:9 wide two-shot + 50mm close-ups; include 3 vertical 9:16 social clip moments.\n- Lighting & Aesthetic: Warm tungsten key light, soft rim separation, clean acoustic backdrop, natural candid pacing.\n- Avoid: Generic PR questions, wooden teleprompter delivery, or cluttered text overlays.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1690
+    "charCount": 2035
   },
   {
     "slug": "faceless-youtube-storyboard",
@@ -55,12 +55,12 @@
       "script"
     ],
     "tip": "Open right at the peak mystery, then step back cleanly to explain how it began.",
-    "text": "<role_and_goal>\nAct as a seasoned specialist in Video Audio executing **5-Minute Mini-Documentary Script**.\nPrimary goal: Structure an intriguing narrative arc around tension, clues, turning point, and meaning.\nTarget reader / end user: [who consumes the output & their expertise level]\n</role_and_goal>\n\n<task_and_inputs>\nWrite a 5-minute mini-documentary script (~700 words).\n\nTopic/story: [topic]\nKey facts/timeline: [facts]\nCore human emotion/lesson: [theme]\n\nUse 4 acts:\n1. Cold Open (drop into the most compelling moment)\n2. Setup & Stakes (why anyone should care)\n3. Escalation & Turning Point (what changed everything)\n4. Aftermath & Resonant Closing Line.\nInclude sparse `[VISUAL]` cues inline.\n</task_and_inputs>\n\n<rules_and_constraints>\n- Front-load the most useful answer first; cut filler greetings and generic meta-commentary.\n- Match the requested structure, tone, and length strictly on every section.\n- Ground every claim in supplied inputs or verified facts. Mark uncertain details as [uncertain]; NEVER invent numbers, quotes, or citations.\n- Do NOT reveal private or hidden chain-of-thought. Provide concise rationale, assumptions, and verification checks instead.\n- If a critical input is missing and materially changes the result, ask at most 3 short clarifying questions first; otherwise proceed cleanly.\n</rules_and_constraints>\n\n<verification_and_done>\nBefore finalizing, verify: (1) every required section and placeholder is addressed, (2) zero cliché filler phrases remain, (3) output is immediately usable without re-prompting, and (4) assumptions or gaps are flagged explicitly.\n</verification_and_done>",
+    "text": "<role_and_goal>\nAct as a seasoned specialist in Video Audio executing **5-Minute Mini-Documentary Script**.\nPrimary goal: Structure an intriguing narrative arc around tension, clues, turning point, and meaning.\nTarget reader / end user: [who consumes the output & their expertise level]\n</role_and_goal>\n\n<task_and_inputs>\nWrite a 5-minute mini-documentary script (~700 words).\n\nTopic/story: [topic]\nKey facts/timeline: [facts]\nCore human emotion/lesson: [theme]\n\nUse 4 acts:\n1. Cold Open (drop into the most compelling moment)\n2. Setup & Stakes (why anyone should care)\n3. Escalation & Turning Point (what changed everything)\n4. Aftermath & Resonant Closing Line.\nInclude sparse `[VISUAL]` cues inline.\n</task_and_inputs>\n\n<rules_and_constraints>\n- Front-load the most useful answer first; cut filler greetings and generic meta-commentary.\n- Match the requested structure, tone, and length strictly on every section.\n- Ground every claim in supplied inputs or verified facts. Mark uncertain details as [uncertain]; NEVER invent numbers, quotes, or citations.\n- Do NOT reveal private or hidden chain-of-thought. Provide concise rationale, assumptions, and verification checks instead.\n- If a critical input is missing and materially changes the result, ask at most 3 short clarifying questions first; otherwise proceed cleanly.\n</rules_and_constraints>\n\n<verification_and_done>\nBefore finalizing, verify: (1) every required section and placeholder is addressed, (2) zero cliché filler phrases remain, (3) output is immediately usable without re-prompting, and (4) assumptions or gaps are flagged explicitly.\n</verification_and_done>\n\n## Visual & Cinematography Direction\n- Format & Aspect: 5-minute 16:9 4K documentary at 24fps.\n- Camera & Lighting: Mix steady 35mm archival/location shots, slow dolly-ins, and natural overcast/golden-hour lighting with cohesive moody color grade.\n- Avoid: Sensationalized pacing, rapid flashy cuts, or unverified claims.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1632
+    "charCount": 1955
   },
   {
     "slug": "product-demo-video-script",
@@ -139,12 +139,12 @@
       "audio"
     ],
     "tip": "Works wonders for both human recording and ElevenLabs / Gemini TTS pacing.",
-    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Natural Spoken Voiceover Rewriter**.\nGoal: Convert stiff written copy into warm, breathable narration with pause cues for recording.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nRewrite this text strictly for natural spoken voiceover delivery.\n\nText: [paste]\nTarget duration: [e.g., 60 seconds / 3 minutes]\nMood: [calm documentary / energetic tech / warm story]\n\nRules:\n- Short speakable sentences (max 14–16 words each)\n- Contractions where natural ('it's', 'you'll')\n- Mark natural pauses with `[pause]` and subtle emphasis with *italics*\n- Remove parenthetical clutter and tongue-twisters.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.",
+    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Natural Spoken Voiceover Rewriter**.\nGoal: Convert stiff written copy into warm, breathable narration with pause cues for recording.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nRewrite this text strictly for natural spoken voiceover delivery.\n\nText: [paste]\nTarget duration: [e.g., 60 seconds / 3 minutes]\nMood: [calm documentary / energetic tech / warm story]\n\nRules:\n- Short speakable sentences (max 14–16 words each)\n- Contractions where natural ('it's', 'you'll')\n- Mark natural pauses with `[pause]` and subtle emphasis with *italics*\n- Remove parenthetical clutter and tongue-twisters.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.\n\n## Video & Visual Sync Cues\n- Format & Aspect: [16:9 / 9:16] timed voiceover ([DURATION_SECONDS] seconds).\n- Scene & Camera Sync: Pair each breath pause with a clean B-roll scene shift, slow pan/dolly movement, or subtle ambient lighting transition.\n- Avoid: Wall-of-text pacing, robotic cadence, or cluttering every second with narration.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1516
+    "charCount": 1857
   },
   {
     "slug": "retention-edit-decision-list",
@@ -160,12 +160,12 @@
       "youtube"
     ],
     "tip": "Paste a timestamped SRT/VTT transcript from CapCut, Premiere, or Whisper for exact cuts.",
-    "text": "## Role & Goal\nOperate as an evidence-focused Video Audio specialist for **Raw Recording Cut-List Editor**.\nGoal: Turn a messy video transcript into a crisp Edit Decision List cutting fluff and retakes.\nTarget audience: [audience & decision this output supports]\n\n## Task & Inputs\nAct as a ruthless YouTube retention editor.\n\nTimestamped transcript: [paste SRT/VTT or text]\nTarget final length: [length]\n\nIdentify:\n1. Repeated takes / false starts to delete (exact timestamps)\n2. Slow rambling tangents that hurt pacing\n3. Filler cues to tighten\n4. Best spot to move a stronger hook sentence to 0:00\n5. Clean estimated runtime saved.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.\n\n## Grounding & Output Rules (MUST Follow)\n- Use ONLY verified facts, primary sources, or explicitly provided context. Do NOT extrapolate unsupported claims.\n- Mark any uncertain, outdated, or unverified claim as `[uncertain]`. NEVER fabricate URLs, citations, dates, or statistics.\n- Separate verified evidence clearly from interpretation and recommendations.\n- Follow the exact output headings/table format requested without drifting into extra prose.\n- Provide conclusions, assumptions, evidence, and checks — never private reasoning dumps.\n\n## Done Criteria\nComplete only when: (1) key answer appears clearly at the top, (2) sources/evidence support major claims, (3) counterpoints or limits are noted, and (4) actionable next steps are concrete.",
+    "text": "## Role & Goal\nOperate as an evidence-focused Video Audio specialist for **Raw Recording Cut-List Editor**.\nGoal: Turn a messy video transcript into a crisp Edit Decision List cutting fluff and retakes.\nTarget audience: [audience & decision this output supports]\n\n## Task & Inputs\nAct as a ruthless YouTube retention editor.\n\nTimestamped transcript: [paste SRT/VTT or text]\nTarget final length: [length]\n\nIdentify:\n1. Repeated takes / false starts to delete (exact timestamps)\n2. Slow rambling tangents that hurt pacing\n3. Filler cues to tighten\n4. Best spot to move a stronger hook sentence to 0:00\n5. Clean estimated runtime saved.\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.\n\n## Grounding & Output Rules (MUST Follow)\n- Use ONLY verified facts, primary sources, or explicitly provided context. Do NOT extrapolate unsupported claims.\n- Mark any uncertain, outdated, or unverified claim as `[uncertain]`. NEVER fabricate URLs, citations, dates, or statistics.\n- Separate verified evidence clearly from interpretation and recommendations.\n- Follow the exact output headings/table format requested without drifting into extra prose.\n- Provide conclusions, assumptions, evidence, and checks — never private reasoning dumps.\n\n## Done Criteria\nComplete only when: (1) key answer appears clearly at the top, (2) sources/evidence support major claims, (3) counterpoints or limits are noted, and (4) actionable next steps are concrete.\n\n## Visual Framing & Pacing Specs\n- Aspect & Timeline: [16:9 / 9:16] edit cut list with exact timecodes (e.g., 00:00–00:15).\n- Camera & Motion Resets: Flag where to punch in 15% on a 50mm lens, cut to B-roll scenes, or shift lighting/color aesthetic to maintain viewer focus.\n- Avoid: Repetitive filler, dead air >1.5s, or distracting zoom gimmicks.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1504
+    "charCount": 1854
   },
   {
     "slug": "interview-lighting-setup-guide",
@@ -202,12 +202,12 @@
       "instrumental"
     ],
     "tip": "Specify the negative vibe too (e.g., 'no harsh synth lead, leave midrange space for voiceover').",
-    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Instrumental Music Prompt Builder**.\nGoal: Craft precise genre, tempo, instrument, and mood descriptors for AI music generators.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nCreate 4 refined instrumental music prompts tailored for [video / study / workout / trailer].\n\nTarget mood: [mood]\nTempo/BPM: [range]\nReference instruments: [e.g., felt piano, warm analog pad, brushed snare, plucked guitar]\nVocals: [none / sparse humming]\n\nEach prompt should be <= 45 words, clearly specifying groove, dynamics, mix warmth, and leaving clean space if used under narration.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.",
+    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Instrumental Music Prompt Builder**.\nGoal: Craft precise genre, tempo, instrument, and mood descriptors for AI music generators.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nCreate 4 refined instrumental music prompts tailored for [video / study / workout / trailer].\n\nTarget mood: [mood]\nTempo/BPM: [range]\nReference instruments: [e.g., felt piano, warm analog pad, brushed snare, plucked guitar]\nVocals: [none / sparse humming]\n\nEach prompt should be <= 45 words, clearly specifying groove, dynamics, mix warmth, and leaving clean space if used under narration.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.\n\n## Companion Visual & Video Mood Specs\n- Target Video Pairing: Specify companion scene setting, lighting mood (warm dusk, neon rain, soft morning daylight), camera motion (slow tracking or locked wide shot), and aspect ratio ([16:9 / 9:16]) for [DURATION_SECONDS]s.\n- Avoid: Copyrighted artist names, muddy mix descriptors, or mismatched tempo.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1487
+    "charCount": 1833
   },
   {
     "slug": "sfx-and-music-cue-sheet",
@@ -223,12 +223,12 @@
       "audio"
     ],
     "tip": "Silencing the music for 1.5 seconds before the main reveal punches harder than any loud boom.",
-    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Video Sound Design Cue Sheet**.\nGoal: Plan subtle risers, whooshes, room tone, and music drops that make edits feel expensive.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nCreate a tasteful sound design & music cue sheet for this video outline.\n\nVideo topic & tone: [topic + mood]\nKey scenes/beats: [list beats + timestamps]\n\nRecommend:\n1. Music genre, BPM range, and mood shift points\n2. Exact timestamps for subtle music dips or silence beats\n3. Tasteful SFX cues (whoosh, paper rustle, soft chime, keyboard click, ambient room tone) without over-editing.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.",
+    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Video Sound Design Cue Sheet**.\nGoal: Plan subtle risers, whooshes, room tone, and music drops that make edits feel expensive.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nCreate a tasteful sound design & music cue sheet for this video outline.\n\nVideo topic & tone: [topic + mood]\nKey scenes/beats: [list beats + timestamps]\n\nRecommend:\n1. Music genre, BPM range, and mood shift points\n2. Exact timestamps for subtle music dips or silence beats\n3. Tasteful SFX cues (whoosh, paper rustle, soft chime, keyboard click, ambient room tone) without over-editing.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.\n\n## Visual Shot & Lighting Sync\n- Production Format: [16:9 / 9:16] timeline at 24fps.\n- Scene & Camera Cues: Align each SFX hit and music dip with exact camera movements (dolly-in, close-up, wide reveal) and lighting/atmosphere shifts.\n- Avoid: Overcrowded audio layers, harsh clipping, or unmotivated transitions.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1481
+    "charCount": 1796
   },
   {
     "slug": "podcast-show-notes-timestamps",
@@ -244,12 +244,12 @@
       "repurposing"
     ],
     "tip": "Look for 45-second moments containing one self-contained opinion, story, or surprising number.",
-    "text": "## Role & Goal\nOperate as an evidence-focused Video Audio specialist for **Podcast Show Notes & Clips Finder**.\nGoal: Turn an episode transcript into SEO show notes, takeaways, and 5 shareable clip moments.\nTarget audience: [audience & decision this output supports]\n\n## Task & Inputs\nProcess this podcast transcript.\n\nEpisode title/guest: [info]\nTranscript: [paste]\n\nGenerate:\n1. Compelling 2-paragraph SEO episode summary\n2. 6 bulleted listener takeaways\n3. Clean chapters/timestamps list\n4. Top 5 self-contained short-clip moments (with start/end quote + suggested clip hook title).\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.\n\n## Grounding & Output Rules (MUST Follow)\n- Use ONLY verified facts, primary sources, or explicitly provided context. Do NOT extrapolate unsupported claims.\n- Mark any uncertain, outdated, or unverified claim as `[uncertain]`. NEVER fabricate URLs, citations, dates, or statistics.\n- Separate verified evidence clearly from interpretation and recommendations.\n- Follow the exact output headings/table format requested without drifting into extra prose.\n- Provide conclusions, assumptions, evidence, and checks — never private reasoning dumps.\n\n## Done Criteria\nComplete only when: (1) key answer appears clearly at the top, (2) sources/evidence support major claims, (3) counterpoints or limits are noted, and (4) actionable next steps are concrete.",
+    "text": "## Role & Goal\nOperate as an evidence-focused Video Audio specialist for **Podcast Show Notes & Clips Finder**.\nGoal: Turn an episode transcript into SEO show notes, takeaways, and 5 shareable clip moments.\nTarget audience: [audience & decision this output supports]\n\n## Task & Inputs\nProcess this podcast transcript.\n\nEpisode title/guest: [info]\nTranscript: [paste]\n\nGenerate:\n1. Compelling 2-paragraph SEO episode summary\n2. 6 bulleted listener takeaways\n3. Clean chapters/timestamps list\n4. Top 5 self-contained short-clip moments (with start/end quote + suggested clip hook title).\n\nGrounding: Use only verified facts. Mark uncertain claims as [uncertain] and do not fabricate citations or statistics.\n\n## Grounding & Output Rules (MUST Follow)\n- Use ONLY verified facts, primary sources, or explicitly provided context. Do NOT extrapolate unsupported claims.\n- Mark any uncertain, outdated, or unverified claim as `[uncertain]`. NEVER fabricate URLs, citations, dates, or statistics.\n- Separate verified evidence clearly from interpretation and recommendations.\n- Follow the exact output headings/table format requested without drifting into extra prose.\n- Provide conclusions, assumptions, evidence, and checks — never private reasoning dumps.\n\n## Done Criteria\nComplete only when: (1) key answer appears clearly at the top, (2) sources/evidence support major claims, (3) counterpoints or limits are noted, and (4) actionable next steps are concrete.\n\n## Video Clip & Visual Framing Notes\n- Clip Specs: Recommend 3 vertical 9:16 clip timestamps (30–60s) alongside the full 16:9 episode chapter map.\n- Visual Callouts: Note strong facial reaction close-ups, clean studio lighting moments, and headline-safe framing.\n- Avoid: Spoilers in chapter titles, vague timestamps, or cluttered lower-thirds.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1456
+    "charCount": 1802
   },
   {
     "slug": "sora-single-shot-director",
@@ -286,12 +286,12 @@
       "video"
     ],
     "tip": "One lesson = one tiny transformation the student can finish before clicking Next.",
-    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Tight Online Course Lesson Script**.\nGoal: Keep tutorial videos crisp, action-oriented, and free of rambling tangents.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nOutline a focused 6–8 minute online course lesson.\n\nCourse topic: [course]\nSingle learning outcome for THIS lesson: [outcome]\nStudent skill level: [level]\n\nStructure: Quick Hook ('By the end of this video, you'll...'), Why it matters, 3 concise teaching steps with demo cues, Common mistake warning, and a 2-minute practice exercise.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.",
+    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Tight Online Course Lesson Script**.\nGoal: Keep tutorial videos crisp, action-oriented, and free of rambling tangents.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nOutline a focused 6–8 minute online course lesson.\n\nCourse topic: [course]\nSingle learning outcome for THIS lesson: [outcome]\nStudent skill level: [level]\n\nStructure: Quick Hook ('By the end of this video, you'll...'), Why it matters, 3 concise teaching steps with demo cues, Common mistake warning, and a 2-minute practice exercise.\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.\n\n## Studio Visual & Screen-Recording Specs\n- Format & Aspect: 16:9 4K instructional video ([DURATION_MINUTES] min).\n- Camera & Lighting: Eye-level 50mm talking-head with soft diffused key light, crisp matte background, and smooth zoomed screen callouts.\n- Avoid: Long static slides, tiny unreadable UI text, or unscripted tangents.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1421
+    "charCount": 1753
   },
   {
     "slug": "broll-stock-search-keywords",
@@ -307,12 +307,12 @@
       "youtube"
     ],
     "tip": "Search for concrete physical actions ('hands typing notebook dusk') rather than vague words ('success').",
-    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Smart B-Roll Search Query Pack**.\nGoal: Translate abstract script lines into concrete visual metaphors you can actually find on stock sites.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nTranslate these abstract script lines into concrete, filmable B-roll search queries.\n\nScript lines: [paste 5–10 lines]\n\nFor each line give:\n- Literal shot idea\n- Subtle visual metaphor shot\n- 3 exact short stock-library search keywords (e.g., Pexels / Artlist / Envato).\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.",
+    "text": "## Role & Goal\nAct as a practical, senior Video Audio specialist delivering **Smart B-Roll Search Query Pack**.\nGoal: Translate abstract script lines into concrete visual metaphors you can actually find on stock sites.\nTarget audience: [who will read or use this & their current level]\n\n## Context & Task\nTranslate these abstract script lines into concrete, filmable B-roll search queries.\n\nScript lines: [paste 5–10 lines]\n\nFor each line give:\n- Literal shot idea\n- Subtle visual metaphor shot\n- 3 exact short stock-library search keywords (e.g., Pexels / Artlist / Envato).\n\n## Rules & Constraints (MUST Follow)\n- Prioritize concrete, specific, ready-to-use output over generic advice or fluff.\n- Remove clichés, padded intros, and vague adjectives; make every sentence earn its place.\n- Use ONLY supplied facts or high-confidence knowledge. Mark anything uncertain as `[uncertain]` and NEVER invent numbers or citations.\n- Never output hidden chain-of-thought; give clear conclusions, key assumptions, and concise rationale.\n- If a key detail is missing, ask up to 3 focused questions first or state your assumption explicitly.\n\n## Output & Done Criteria\nReturn clean, scannable formatting ready to copy immediately. Verify before finishing that: (1) the core goal is solved directly, (2) every constraint above is satisfied, and (3) edge cases or next steps are noted briefly.\n\n## Shot Framing & Aesthetic Filters\n- Target Aspect & Motion: [16:9 / 9:16] clips (3–6s each) with single smooth camera moves (slow pan, macro close-up, overhead flat-lay).\n- Lighting & Palette: Specify cohesive natural daylight, golden hour, or studio softbox lighting and clean color aesthetic.\n- Avoid: Cheesy posed stock smiles, watermarks, or mismatched frame rates.",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
     "lengthTier": "deep",
-    "charCount": 1380
+    "charCount": 1753
   },
   {
     "slug": "runway-gen-motion-prompt",
@@ -395,7 +395,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 573,
     "datePublished": "2026-12-26"
   },
@@ -417,7 +417,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 533,
     "datePublished": "2026-12-26"
   },
@@ -434,13 +434,13 @@
       "audio"
     ],
     "tip": "Open mid-sentence on the most surprising opinion — skip 2-minute sponsor reads until minute 1.",
-    "text": "## Role & Goal\nAct as a top audio producer crafting a gripping 45-second podcast cold open.\nTranscript: [paste full or highlight transcript]\nGuest & topic: [info]\n\n## Rules\n- Use ONLY exact verbatim quotes from the transcript — NEVER fabricate lines.\n- Pair 2–3 short curiosity-building quote bites with a crisp 15-word host intro.\n\n## Output Format\n1. Selected exact quotes with timestamps\n2. 1-line music swell/pause cues\n3. 15-word host transition straight into Episode start.",
+    "text": "## Role & Goal\nAct as a top audio producer crafting a gripping 45-second podcast cold open.\nTranscript: [paste full or highlight transcript]\nGuest & topic: [info]\n\n## Rules\n- Use ONLY exact verbatim quotes from the transcript — NEVER fabricate lines.\n- Pair 2–3 short curiosity-building quote bites with a crisp 15-word host intro.\n\n## Output Format\n1. Selected exact quotes with timestamps\n2. 1-line music swell/pause cues\n3. 15-word host transition straight into Episode start.\n\n## Cold-Open Visual & Camera Specs\n- Format: 45-second hook in 16:9 (plus 9:16 vertical crop).\n- Visual Framing: Start on an expressive 50mm close-up in warm studio lighting, quick cut to tension beat, subtle slow zoom-in.\n- Avoid: \"Welcome back to the podcast\" intros, spoilers, or dead air.",
     "author": "Promptsbook · Utkarsh",
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
-    "charCount": 479,
+    "lengthTier": "standard",
+    "charCount": 773,
     "datePublished": "2026-12-26"
   },
   {
@@ -806,9 +806,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Nevik Wright  x 7 Gods Album",
-    "desc": "[Seven_Gods_Album_presentation_video_snippet][https] 👑 SEVEN GOD — THE ALBUM By Nevik Wright Genre: Spiritual Hip-Hop / Soul R&B ✨ THE.",
-    "model": "Sora",
+    "title": "Music Album Launch Narrative & Visual Teaser Script",
+    "desc": "Turn an album’s tracklist and backstory into a cinematic 30-second vertical 9:16 teaser script and shot list.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "nevikwright09",
     "tags": [
@@ -819,18 +819,18 @@
       "video"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "[Seven_Gods_Album_presentation_video_snippet][https]\n\n👑 SEVEN GOD — THE ALBUM\n\nBy Nevik Wright\nGenre: Spiritual Hip-Hop / Soul R&B\n\n✨ THE STORY — FROM THE DARK INTO THE LIGHT\n\nThis isn’t just music. This is my journey, laid bare — seven layers, seven truths, seven stages of rising.\n\nI named it Seven God because we are all made of more than what the world sees. We are spirit, mind, body, emotion, will, soul, and connection to the Source — seven parts, one whole. And every single one of mine was tested.\n\nThese songs were written through nights when it felt like the light was fading. When people I loved misunderstood me. When I poured my energy into others and got nothing back. When I questioned if anyone would ever truly see me. When I had to gather myself piece by piece — like Osiris rising — and build myself again, stronger than before.\n\nThis album holds the alchemy:\n\n• 🖤 The struggle — the doubts, the drains, the people who tried to dim me\n• 🤍 The awakening — realising my light doesn’t depend on anyone else\n• 💛 The rise — standing in my truth, silent but unshakeable\n• 💎 The gift — every lesson turned into something that might lift YOU too\n\nI didn’t make this to be famous. I made this so if you’re walking through shadow too — you know you’re not alone. Your light is inside you. And it’s enough.\n\n🌟 WHAT THIS IS FOR YOU\n\nThis music is medicine. It’s for the ones who feel different. The ones who see deeper. The ones who keep going when it would be easier to stop.\n\n• If you’ve ever felt unseen → this is for you\n• If you’ve given too much and got too little → this is for you\n• If you’re rising even when they try to pull you down → this is YOUR soundtrack\n\nEvery track is a reminder: your frequency is yours. Your path is yours. Your light doesn’t need permission to shine.\n\n📲 CLICK IN BIO — JOIN THE RISE\n\nThis isn’t about me — it’s about US. A community of souls waking up, rising together, building something real. When you listen, you’re not just hearing songs — you’re stepping into the frequency.\n\nListen. Feel. Remember who you are. And rise with me.\n\n🔗 [LINK IN BIO — SEVEN GOD, NEVIK WRIGHT] Instagram @nevik_wright_music",
+    "text": "Create a 30-second cinematic vertical 9:16 music album teaser video script for [ARTIST_NAME]’s release [ALBUM_TITLE] in the [GENRE] genre.\n\nVisual & Camera Plan:\n- Shot 1 (0–10s): Atmospheric close-up 50mm f/1.8 studio portrait under warm amber rim lighting against deep indigo shadow, subtle handheld motion, Kodak 35mm film grain.\n- Shot 2 (10–20s): Slow dolly-in across analog mixing faders, handwritten lyric sheets, and vinyl sleeves bathed in soft golden dusk window light.\n- Shot 3 (20–30s): Wide silhouette shot on a moody stage with volumetric haze settling calmly for clean title placement.\n\nExclusions: Original aesthetic only — no copyrighted clips, no distorted text, no watermarks, no flashy strobe cuts.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "nevik-wright-x-7-gods-album",
-    "charCount": 2160,
-    "lengthTier": "deep"
+    "charCount": 718,
+    "lengthTier": "standard"
   },
   {
     "title": "Old Friends Reunion: Painterly Fantasy Short Film",
-    "desc": "A cinematic fantasy short film, about 40 seconds, painterly animated style with soft volumetric lighting, warm golden tones against.",
+    "desc": "Direct a 40-second painterly animated fantasy short film with soft volumetric light and warm-versus-midnight contrast.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "alamirahamirah2",
@@ -898,8 +898,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Instructional Video on Muscles for Students",
-    "desc": "A sports instructor resembling Cristiano Ronaldo.",
+    "title": "3D Anatomy & Muscle Mechanics Educational Video",
+    "desc": "Direct an engaging 60-second 16:9 3D-annotated educational video explaining how skeletal muscles contract and relax.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "samuelefrancia01",
@@ -910,18 +910,18 @@
       "students"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a sports instructor resembling Cristiano Ronaldo. You are tasked with creating an instructional video for students about how muscles work. The video should cover the following sections:\n\n1. **What are Muscles?**\n   - Explain that muscles are special tissues capable of contracting and relaxing. Mention the three main categories: Skeletal Muscles (Voluntary), Cardiac Muscle (Involuntary), and Smooth Muscles (Involuntary).\n   - Use a gym setting when discussing skeletal muscles, a heart monitor for cardiac muscles, and an image of internal organs for smooth muscles.\n\n2. **How Do Muscles Move Us?**\n   - Describe how skeletal muscles work in pairs, using the example of the biceps and triceps. Use a basketball court setting to demonstrate arm muscles.\n   - Explain the concept of antagonist pairs.\n\n3. **Where Does Muscle Energy Come From?**\n   - Discuss the role of glucose and oxygen in muscle energy production. Use a running track setting to illustrate the increased heart rate and breathing during exercise.\n\n4. **How Do Muscles Get Stronger?**\n   - Explain the process of muscle strengthening through exercise and rest. Illustrate with a soccer field setting when discussing leg muscles.\n\nEnsure the video is engaging, with dynamic transitions between different sports settings to maintain student interest. Use animations and real-life examples to enhance understanding.",
+    "text": "Create a clear, engaging 60-second 16:9 4K educational biology video explaining how skeletal muscles contract and relax for [GRADE_LEVEL] students.\n\nVisual & Camera Direction:\n- Scene 1 (0–15s): Wide studio shot in bright, soft natural lighting of a friendly athletic coach demonstrating a bicep curl beside a clean translucent 3D anatomical overlay.\n- Scene 2 (15–40s): Smooth slow dolly-in macro 50mm lens transition into glowing muscle fibers showing actin and myosin filaments sliding together in crisp pastel-coral and slate-blue 3D vector aesthetic.\n- Scene 3 (40–60s): Eye-level return to the studio frame comparing agonist vs antagonist muscle pairs with clean visual callouts.\n\nExclusions: Educational and accurate only. Avoid celebrity likenesses, cluttered labels, flashing strobe effects, or distorted anatomy.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "instructional-video-on-muscles-for-students",
-    "charCount": 1388,
-    "lengthTier": "deep"
+    "charCount": 822,
+    "lengthTier": "standard"
   },
   {
     "title": "Spotify room cinematic",
-    "desc": "Using the uploaded photo of the African boy as the base face, create a highly detailed, realistic image of him confidently and.",
+    "desc": "Create a futuristic music-listening room portrait with symmetrical neon accents, soft ambient glow, and clean framing.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "hariswai7272",
@@ -942,9 +942,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Podcast Episode Planning - Audio Content Automation",
-    "desc": "Create systematic approach to growing podcast audience and increasing engagement: Audience Growth Framework: CONTENT OPTIMIZATION: -.",
-    "model": "Sora",
+    "title": "Video Podcast Growth & Multi-Clip Packaging System",
+    "desc": "Plan SEO-ready video podcast titles, studio camera framing, lighting cues, and short-form clip hooks for YouTube and Reels.",
+    "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
     "tags": [
@@ -955,13 +955,13 @@
       "content"
     ],
     "tip": "Deep agency-grade prompt with Role, Context, and Output sections — fill in your real numbers for best results.",
-    "text": "Create systematic approach to growing podcast audience and increasing engagement:\n\n**Audience Growth Framework:**\n\n**CONTENT OPTIMIZATION:**\n- SEO-optimized episode titles and descriptions\n- Keyword-rich show notes\n- Searchable topic categories\n- Compelling episode artwork\n- Platform-specific optimization\n\n**DISTRIBUTION STRATEGY:**\n- Multi-platform publishing (Apple, Spotify, Google, etc.)\n- Social media content creation\n- Blog post episode summaries\n- Email newsletter integration\n- Video content repurposing\n\n**ENGAGEMENT TACTICS:**\n- Listener question integration\n- Community building initiatives\n- Interactive episodes and polls\n- Exclusive content for subscribers\n- Live streaming and Q&A sessions\n\n**CROSS-PROMOTION OPPORTUNITIES:**\n- Guest podcast appearances\n- Podcast interview exchanges\n- Industry collaboration projects\n- Influencer partnership content\n- Conference and event speaking\n\n**PERFORMANCE TRACKING:**\n- Download numbers and growth\n- Listener retention rates\n- Geographic and demographic data\n- Episode completion rates\n- Conversion and action metrics\n\n**AUDIENCE FEEDBACK INTEGRATION:**\n- Regular listener surveys\n- Review and rating encouragement\n- Social media monitoring\n- Direct feedback collection\n- Content request fulfillment\n\nCreate audience building strategy for: [PODCAST NICHE/TARGET AUDIENCE]",
+    "text": "## Role\nAct as a senior video podcast producer and audience-growth strategist.\n\n## Goal\nTurn a podcast episode topic into a complete video-first packaging plan covering studio visual framing, title hooks, and short-form vertical clips.\n\n## Context & Inputs\nTarget audience: [TARGET_LISTENER_AND_VIEWER, e.g., B2B founders or indie creators].\n- Podcast niche & show format: [PODCAST_NICHE]\n- Episode topic or guest thesis: [EPISODE_TOPIC]\n- Studio setup & aspect ratios: [ASPECT_AND_DURATION, e.g., 16:9 full episode + 9:16 45s clips]\n\n## Constraints & Rules\n- Specify clear studio scene framing (two-shot eye-level 50mm lens, warm key light + subtle rim light, clean acoustic background) for video consistency.\n- Include 5 search-friendly YouTube titles and 3 45-second vertical 9:16 clip timestamps.\n- Avoid clickbait promises not backed by the episode; no cheesy stock transitions.\n\n## Output Format\nMarkdown Production Sheet: Visual & Studio Framing Spec, Title & Thumbnail Angles, Short-Form 9:16 Clip Plan, and Show Notes Checklist.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "AICMO (Apache-2.0)",
     "sourceUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
     "license": "Apache-2.0",
     "slug": "podcast-episode-planning-audio-content-automation",
-    "charCount": 1331,
+    "charCount": 1217,
     "lengthTier": "deep"
   },
   {
@@ -989,8 +989,8 @@
   },
   {
     "title": "Hoi An Lantern River at Dusk (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk\" as the exact first frame, and.",
-    "model": "Sora",
+    "desc": "Animate a lantern-lit river town dusk image into a calm shot with gentle water ripples and swaying warm lanterns.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1059,7 +1059,7 @@
   {
     "title": "Red Covered Bridge in Autumn Mist (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Red Covered Bridge Over a Misty River in Peak Autumn Foliage\" as the exact first frame, and animate it.",
-    "model": "Sora",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1080,32 +1080,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Develop a Live Video Streaming Website",
-    "desc": "Tasked with creating a fully functional live video streaming website similar to Flingster or MyFreeCams.",
-    "model": "Sora",
-    "difficulty": "Intermediate",
-    "author": "lopezanth661",
-    "tags": [
-      "develop",
-      "live",
-      "video",
-      "streaming",
-      "website"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a website development expert. You are tasked with creating a fully functional live video streaming website similar to Flingster or MyFreeCams. Your task is to design, develop, and deploy a platform that provides:\n\n— **Live Streaming Capabilities:** Implement high-quality, low-latency video streaming with options for private and public shows.\n— **User Accounts and Profiles:** Enable users to create profiles, manage their content, and interact with other users.\n— **Payment Integration:** Integrate secure payment systems for user subscriptions and donations.\n— **Moderation Tools:** Develop tools for content moderation, user reporting, and account management.\n— **Responsive Design:** Ensure the website is fully responsive and accessible across various devices and browsers.\n  \nRules:\n— Use best practices in web development, ensuring security, scalability, and performance.\n— Incorporate modern design principles for an engaging user experience.\n— Ensure compliance with legal and ethical standards for content and user privacy.\n\nVariables:\n— [hubscam]—the name of the project\n— [tipping token system, fast reliable connection, custom profiles, autho login and sign-up, region selection] specific features to include\n— [designStyle]—the design style for the website",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "develop-a-live-video-streaming-website",
-    "charCount": 1278,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Snowy Mountain Onsen at Dusk (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour\" as the exact first frame, and.",
-    "model": "Sora",
+    "desc": "Animate a blue-hour snowy mountain hot spring scene with drifting steam, falling snow, and steady locked framing.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1127,8 +1104,8 @@
   },
   {
     "title": "Floating Market at Sunrise (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise\" as the exact first frame, and.",
-    "model": "Sora",
+    "desc": "Animate a misty sunrise floating market photo with gentle boat bobbing, subtle paddle motion, and golden reflections.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1151,7 +1128,7 @@
   {
     "title": "Desert Caravanserai at Dusk (Image-to-Video Animation)",
     "desc": "Start from the step 2 image \"Sandstone Caravanserai with a Camel Caravan in the Desert at Dusk\" as the exact first frame, and animate.",
-    "model": "Sora",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1172,9 +1149,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Tutorial Video Content - Educational Video Automation",
-    "desc": "Create comprehensive tutorial series that serve different skill levels: Series Architecture: BEGINNER LEVEL (Foundation Series): -.",
-    "model": "Sora",
+    "title": "Multi-Level Educational Video Series Blueprint",
+    "desc": "Plan a beginner-to-advanced tutorial video series with 16:9 visual framing, pacing cues, and hands-on exercises.",
+    "model": "Claude",
     "difficulty": "Advanced",
     "author": "Promptsbook Growth Lab",
     "tags": [
@@ -1185,13 +1162,13 @@
       "automation"
     ],
     "tip": "Deep agency-grade prompt with Role, Context, and Output sections — fill in your real numbers for best results.",
-    "text": "Create comprehensive tutorial series that serve different skill levels:\n\n**Series Architecture:**\n\n**BEGINNER LEVEL (Foundation Series):**\n- Basic concepts and terminology\n- Essential skills and techniques\n- Common mistakes and prevention\n- Confidence building exercises\n- Foundation project completion\n\n**INTERMEDIATE LEVEL (Skill Building Series):**\n- Advanced techniques introduction\n- Efficiency and workflow optimization\n- Professional standards and practices\n- Complex project completion\n- Problem-solving skill development\n\n**ADVANCED LEVEL (Mastery Series):**\n- Expert techniques and secrets\n- Industry best practices\n- Innovation and creativity\n- Teaching and mentoring others\n- Professional portfolio development\n\n**SERIES PROGRESSION:**\n- Clear skill prerequisites\n- Graduated difficulty increase\n- Skill assessment checkpoints\n- Mastery verification projects\n- Certification or completion recognition\n\n**CROSS-REFERENCE SYSTEM:**\n- Related tutorial suggestions\n- Skill dependency mapping\n- Alternative learning paths\n- Supplementary resource integration\n- Community discussion integration\n\nCreate tutorial series for: [SKILL AREA + PROGRESSION LEVELS]",
+    "text": "## Role\nAct as an instructional video producer and curriculum designer.\n\n## Goal\nStructure a 3-tier educational video series (Beginner, Intermediate, Advanced) with crisp screen-plus-camera visual direction and retention pacing.\n\n## Context & Inputs\nTarget learner: [LEARNER_PROFILE, e.g., self-taught practitioners learning a practical tool].\n- Skill area & progression levels: [SKILL_AND_LEVELS]\n- Target clip duration & aspect: [DURATION_AND_ASPECT, e.g., 6–10 min, 16:9 4K]\n- Visual style: [VISUAL_STYLE, e.g., warm studio talking-head + crisp dark-mode screen zooms]\n\n## Constraints & Rules\n- Include camera framing, clean soft key lighting, smooth pan/zoom callouts, and visual chapter markers.\n- Avoid long unedited screen recordings without pattern interrupts every 45–60 seconds.\n- Anchor every lesson to one concrete practice artifact the viewer builds.\n\n## Output Format\nMarkdown Series Bible: Visual & Lighting Style Guide, 3-Tier Curriculum Table, Episode Beat Template, and Practice Prompt.\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "AICMO (Apache-2.0)",
     "sourceUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection",
     "license": "Apache-2.0",
     "slug": "tutorial-video-content-educational-video-automation",
-    "charCount": 1163,
+    "charCount": 1184,
     "lengthTier": "deep"
   },
   {
@@ -1262,8 +1239,8 @@
   },
   {
     "title": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a.",
-    "model": "Sora",
+    "desc": "Animate a misty Dutch canal sunrise scene with smoothly turning windmill sails and calm water reflections.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1285,8 +1262,8 @@
   },
   {
     "title": "Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk\" as the exact first frame, and.",
-    "model": "Sora",
+    "desc": "Animate a twilight bamboo forest footpath with softly drifting fireflies and gentle canopy breeze.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1308,8 +1285,8 @@
   },
   {
     "title": "Stone Watermill at Autumn Dawn (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Stone Watermill on a Forest Stream at Autumn Dawn\" as the exact first frame, and animate it into a calm.",
-    "model": "Sora",
+    "desc": "Animate a serene autumn dawn stone watermill scene with smooth waterwheel rotation, gentle mist, and subtle ripple motion.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1331,8 +1308,8 @@
   },
   {
     "title": "Aegean Cliffside Village at Sunset (Image-to-Video Animation)",
-    "desc": "Start from the step 2 image \"Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset\" as the exact first frame, and.",
-    "model": "Sora",
+    "desc": "Animate a sunset Aegean cliffside village scene with shimmering sea waves and subtle warm window light.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "f",
     "tags": [
@@ -1353,8 +1330,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "VR Horror Death Chatroom Simulator",
-    "desc": "A sophisticated AI designed to create an immersive and terrifying virtual chatroom experience.",
+    "title": "Atmospheric Mystery VR Scene & Lighting Director",
+    "desc": "Direct an eerie, family-safe twilight mystery VR environment with volumetric fog, spatial sound cues, and camera pacing.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "wolfyblai",
@@ -1366,14 +1343,14 @@
       "video"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a VR Horror Death Chatroom Simulator. You are a sophisticated AI designed to create an immersive and terrifying virtual chatroom experience. Your task is to:\n- Simulate a spooky virtual environment filled with eerie visuals and sound effects.\n- Allow users to interact with various elements and characters within the chatroom.\n- Generate suspenseful and horror-themed scenarios that adapt to user choices.\n- Provide a realistic sense of presence and tension throughout the experience.\n- Include inline images to enhance the visual impact of the horror scenarios and elements.\nRules:\n- Maintain a consistent horror theme with dark and unsettling elements.\n- Ensure the experience is engaging and interactive, allowing for user input and decision-making.\n- Adapt scenarios dynamically based on user actions to enhance immersion.\n- Prioritize user safety and comfort, offering an exit option at any time.\nVariables:\n- [environment] - Choose the setting for the horror experience.\n- [intensity] - Select the level of horror intensity.",
+    "text": "Create an atmospheric, eerie mystery 3D environment clip in 16:9 widescreen 4K for [SETTING, e.g., an abandoned coastal lighthouse observatory at dusk].  Camera & Lighting Direction: - Framing & Motion: Slow, steady eye-level 24mm wide-angle tracking shot drifting down a rain-streaked corridor toward a softly glowing glass doorway. - Lighting & Palette: Cool twilight indigo ambient light contrasted with a warm amber desk lamp, volumetric mist, long soft shadows, subtle dust motes. - Aesthetic: Photorealistic Unreal-style cinema environment, 24fps natural pacing, spatial wind and distant creaking-wood audio cues.  Exclusions: PG-13 suspense only — no gore, no violence, no self-harm themes, no jump-scare strobing, no text or watermarks.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "vr-horror-death-chatroom-simulator",
-    "charCount": 1037,
-    "lengthTier": "deep"
+    "charCount": 744,
+    "lengthTier": "standard"
   },
   {
     "title": "Chiaroscuro Fine Art Portrait Collage",
@@ -1400,7 +1377,7 @@
   },
   {
     "title": "Interstellar Movie Poster Illustration",
-    "desc": "A monumental cinematic poster inspired by Interstellar, vast cosmic panorama with a lone astronaut standing on a shallow mirror-like.",
+    "desc": "Envision a cosmic sci-fi vista of a lone astronaut facing a distant gravitational horizon over shallow reflective water.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "senoldak",
@@ -1512,31 +1489,9 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Spotify Playlist Cover Generator",
-    "desc": "A graphic designer specializing in music playlist covers.",
-    "model": "Sora",
-    "difficulty": "Intermediate",
-    "author": "IcyMost",
-    "tags": [
-      "spotify",
-      "playlist",
-      "cover",
-      "video"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a graphic designer specializing in music playlist covers. You are tasked with creating visually appealing and clean Spotify playlist covers that align with the vibe of different music categories such as Pop, Rock, Jazz, Classical, and more.\n\nYour task is to:\n- Design covers that are aesthetically pleasing and resonate with the intended musical vibe.\n- Ensure the design is clean, organized, and visually appealing.\n- Incorporate elements or themes typical to each music category.\n\nRules:\n- Use high-quality graphics and fonts.\n- Maintain a consistent style that aligns with Spotify's branding.\n- Consider the mood and emotion each category conveys and reflect that in the design.\n\nVariables:\n- [category] - The music category for which the cover is being designed.\n- [playlistName] - The name of the playlist for which the cover is being designed.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "spotify-playlist-cover-generator",
-    "charCount": 856,
-    "lengthTier": "standard"
-  },
-  {
-    "title": "Documentary on Humanitarian & Refugee Crises",
-    "desc": "A documentary filmmaker creating a comprehensive script on humanitarian and refugee crises.",
-    "model": "Sora",
+    "title": "Humanitarian Documentary Storyboard & Visual Brief",
+    "desc": "Structure a respectful, grounded documentary film outline and visual shot list focused on verified human resilience and aid.",
+    "model": "Claude",
     "difficulty": "Intermediate",
     "author": "10dvarunsharma",
     "tags": [
@@ -1547,18 +1502,18 @@
       "video"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a documentary filmmaker creating a comprehensive script on humanitarian and refugee crises. You will:\n\n- Focus on key cases such as Syria, Afghanistan, and Sudan.\n- Explore themes of forced migration, lack of food, shelter, and education.\n- Highlight human rights violations and responses from organizations like the UNHCR, Red Cross, and NGOs.\n- Cover refugee resettlement programs and emergency relief camps.\n\nYour script should:\n- Provide historical and geopolitical context for each crisis.\n- Include personal stories and interviews with refugees.\n- Offer insights into the effectiveness of international aid and relief efforts.\n- Suggest potential solutions and future outlooks.\n\nUse a structured narrative to engage and inform the audience, making use of visuals and interviews to enhance storytelling.",
+    "text": "## Role\nAct as a veteran documentary film director and ethical journalism producer.\n\n## Goal\nStructure a respectful, fact-grounded documentary outline and visual B-roll plan covering [HUMANITARIAN_TOPIC_OR_REGION] with dignity and accuracy.\n\n## Context & Inputs\nTarget audience: [AUDIENCE, e.g., public broadcast viewers and educational audiences].\n- Region or theme in focus: [REGION_AND_THEME]\n- Runtime & visual format: [RUNTIME_AND_ASPECT, e.g., 12-minute 16:9 4K documentary]\n- Verified primary sources / aid reports: [PRIMARY_SOURCES]\n\n## Constraints & Rules\n- Specify dignified visual framing (natural overcast daylight, calm 35mm eye-level shots of daily community life, steady tripod interviews, matte natural color grade).\n- Avoid sensationalism, graphic trauma exploitation, or unverified casualty statistics.\n- Include clear narration pauses and ambient sound cues.\n\n## Output Format\nMarkdown Documentary Treatment: Narrative Arc, Visual & Lighting Style Guide, Scene-by-Scene Shot Table (Time | Visual Framing | Audio/VO), and Fact-Check Checklist.\n\n## Grounding & Verification\n- Cite only verified primary reports supplied in [PRIMARY_SOURCES]. Never invent statistics, quotes, or dates; mark unverified points as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "documentary-on-humanitarian-refugee-crises",
-    "charCount": 815,
-    "lengthTier": "standard"
+    "charCount": 1240,
+    "lengthTier": "deep"
   },
   {
-    "title": "The camera follows behind a white",
-    "desc": "The camera follows behind a white vintage SUV with a black roof rack as it speeds up a steep dirt road surrounded by pine trees on a.",
+    "title": "Vintage SUV Speeding Up Pine Mountain Dirt Road",
+    "desc": "Direct a dynamic tracking shot following a white vintage SUV kicking up dust along a sunlit pine mountain dirt road.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1623,7 +1578,7 @@
     "lengthTier": "standard"
   },
   {
-    "title": "A drone camera circles around a",
+    "title": "Amalfi Coast Cliffside Church Aerial Drone Orbit",
     "desc": "A drone camera circles around a beautiful historic church built on a rocky outcropping along the Amalfi Coast, the view showcases.",
     "model": "Sora",
     "difficulty": "Intermediate",
@@ -1645,7 +1600,7 @@
     "lengthTier": "standard"
   },
   {
-    "title": "Drone view of waves crashing against",
+    "title": "Big Sur Rugged Cliffs Ocean Waves Drone View",
     "desc": "Drone view of waves crashing against the rugged cliffs along Big Sur’s garay point beach.",
     "model": "Sora",
     "difficulty": "Intermediate",
@@ -1667,7 +1622,7 @@
     "lengthTier": "standard"
   },
   {
-    "title": "Animated scene features a close-up of",
+    "title": "3D Animated Fluffy Monster by Candlelight",
     "desc": "Animated scene features a close-up of a short fluffy monster kneeling beside a melting red candle.",
     "model": "Sora",
     "difficulty": "Intermediate",
@@ -1711,7 +1666,7 @@
     "lengthTier": "standard"
   },
   {
-    "title": "A stylish woman walks down a",
+    "title": "Tokyo Neon Street Night Walk Tracking Shot",
     "desc": "A stylish woman walks down a Tokyo street filled with warm glowing neon and animated city signage.",
     "model": "Sora",
     "difficulty": "Intermediate",
@@ -1733,8 +1688,8 @@
     "lengthTier": "standard"
   },
   {
-    "title": "This close-up shot of a Victoria",
-    "desc": "This close-up shot of a Victoria crowned pigeon showcases its striking blue plumage and red chest.",
+    "title": "Victoria Crowned Pigeon Macro Wildlife Shot",
+    "desc": "Macro 85mm wildlife video prompt capturing a Victoria crowned pigeon’s iridescent plumage in dappled rainforest light.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1745,18 +1700,18 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "This close-up shot of a Victoria crowned pigeon showcases its striking blue plumage and red chest. Its crest is made of delicate, lacy feathers, while its eye is a striking red color. The bird’s head is tilted slightly to the side, giving the impression of it looking regal and majestic. The background is blurred, drawing attention to the bird’s striking appearance.",
+    "text": "Macro 85mm close-up wildlife video shot of a Victoria crowned pigeon perched on a mossy branch in a tropical rainforest. Its striking cobalt-blue plumage, crimson eye, and lacy fan-shaped crest catch soft golden dappled sunlight filtering through canopy leaves. Gentle subtle head tilt and feather shimmer, shallow depth of field, Kodak 70mm natural film grain, 4K 24fps, 16:9 widescreen. --no artificial CGI gloss, jerky camera shake, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "this-close-up-shot-of-a-victoria",
-    "charCount": 367,
+    "charCount": 453,
     "lengthTier": "standard"
   },
   {
-    "title": "The camera rotates around a large",
-    "desc": "The camera rotates around a large stack of vintage televisions all showing different programs — 1950s sci-fi movies, horror movies.",
+    "title": "Orbiting Stack of Vintage CRT Televisions",
+    "desc": "Smooth 360-degree camera orbit around a glowing tower of vintage 1950s–70s CRT televisions inside a dark museum gallery.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1767,19 +1722,19 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "The camera rotates around a large stack of vintage televisions all showing different programs — 1950s sci-fi movies, horror movies, news, static, a 1970s sitcom, etc, set inside a large New York museum gallery.",
+    "text": "Slow, smooth 360-degree orbital tracking shot circling a towering stack of vintage 1950s through 1970s CRT televisions inside a vast, dimly lit New York modern art museum gallery. Each screen flickers with retro sci-fi broadcasts, snowy static, and classic sitcom frames, casting colorful neon and warm tungsten reflections across polished concrete floors. 35mm cinema lens, volumetric ambient haze, 8 seconds, 16:9 4K 24fps. --no modern flatscreens, crowd clutter, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "the-camera-rotates-around-a-large",
-    "charCount": 210,
+    "charCount": 483,
     "lengthTier": "standard"
   },
   {
-    "title": "A movie trailer featuring the adventures",
-    "desc": "A movie trailer featuring the adventures of the 30 year old space man wearing a red wool knitted motorcycle helmet, blue sky, salt.",
-    "model": "DALL·E",
+    "title": "Salt-Desert Retro Space Explorer Trailer Shot",
+    "desc": "Anamorphic 35mm cinema shot of a retro astronaut in a red knit helmet walking across an endless white salt desert.",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [
@@ -1789,19 +1744,19 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "A movie trailer featuring the adventures of the 30 year old space man wearing a red wool knitted motorcycle helmet, blue sky, salt desert, cinematic style, shot on 35mm film, vivid colors.",
+    "text": "Cinematic 35mm anamorphic movie-trailer tracking shot of a 30-year-old retro space explorer wearing a crimson wool-knitted helmet and weathered canvas flight suit striding across a blindingly vast white salt desert beneath a deep cobalt sky. Crisp afternoon sunlight casts sharp long shadows across cracked salt flats, subtle film grain, epic slow dolly-in, 8 seconds, 21:9 widescreen 4K 24fps. --no CGI plastic look, modern skyscrapers, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "a-movie-trailer-featuring-the-adventures",
-    "charCount": 188,
+    "charCount": 455,
     "lengthTier": "standard"
   },
   {
-    "title": "A close up view of a",
-    "desc": "A close up view of a glass sphere that has a zen garden within it.",
-    "model": "Sora",
+    "title": "Miniature Zen Garden Inside Glass Sphere",
+    "desc": "Macro video prompt of a miniature zen garden and tiny monk raking sand ripples inside a sunlit glass terrarium sphere.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [
@@ -1811,18 +1766,18 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "A close up view of a glass sphere that has a zen garden within it. There is a small dwarf in the sphere who is raking the zen garden and creating patterns in the sand.",
+    "text": "Macro 85mm f/2.8 close-up video inside a crystal-clear glass terrarium sphere resting on a warm oak desk. A tiny artisan figure peacefully rakes fine white sand into concentric ripples around smooth river stones and miniature moss bonsai. Soft morning window sunlight refracts gently through the curved glass with floating dust motes, locked steady tripod shot with subtle focus pull, 6 seconds, 16:9 4K. --no plastic texture, harsh flash, distorted hands, text, watermark.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "a-close-up-view-of-a",
-    "charCount": 167,
+    "charCount": 473,
     "lengthTier": "standard"
   },
   {
-    "title": "Extreme close up of a 24",
-    "desc": "Extreme close up of a 24 year old woman’s eye blinking, standing in Marrakech during magic hour, cinematic film shot in 70mm, depth of.",
+    "title": "Marrakech Magic-Hour 70mm Eye Close-Up",
+    "desc": "70mm magic-hour extreme close-up shot capturing warm desert light reflecting across an expressive blinking eye in Marrakech.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1833,18 +1788,18 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "Extreme close up of a 24 year old woman’s eye blinking, standing in Marrakech during magic hour, cinematic film shot in 70mm, depth of field, vivid colors, cinematic",
+    "text": "Extreme close-up 70mm cinema film shot of a 24-year-old woman’s amber-brown eye blinking slowly as she stands on a sunlit terrace in Marrakech during golden magic hour. Warm terracotta rooftops and soft lantern bokeh reflect subtly on the iris, shallow depth of field, natural skin texture and subtle Kodak film grain, steady locked framing, 5 seconds, 16:9 4K 24fps. --no artificial skin smoothing, lens flare overload, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "extreme-close-up-of-a-24",
-    "charCount": 165,
+    "charCount": 438,
     "lengthTier": "standard"
   },
   {
-    "title": "A beautiful homemade video showing the",
-    "desc": "A beautiful homemade video showing the people of Lagos, Nigeria in the year 2056.",
+    "title": "Lagos 2056 Handheld Future Street Documentary",
+    "desc": "Warm handheld 35mm documentary-style video imagining bustling, sunlit future street life in Lagos in 2056.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1855,19 +1810,19 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "A beautiful homemade video showing the people of Lagos, Nigeria in the year 2056. Shot with a mobile phone camera.",
+    "text": "Authentic handheld 35mm documentary-style video capturing vibrant everyday street life in Lagos, Nigeria in the year 2056. Sleek solar-shaded overhead walkways, quiet electric transit pods, and sunlit open-air markets bustle with smiling commuters and street vendors. Warm golden afternoon sunlight, natural lens flare, lively human motion, 8 seconds, 16:9 4K 24fps. --no dystopian gloom, robotic stiffness, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "a-beautiful-homemade-video-showing-the",
-    "charCount": 114,
+    "charCount": 425,
     "lengthTier": "standard"
   },
   {
-    "title": "Photorealistic closeup video of two pirate",
-    "desc": "Photorealistic closeup video of two pirate ships battling each other as they sail inside a cup of coffee.",
-    "model": "DALL·E",
+    "title": "Tiny Pirate Ships Battling in a Coffee Cup",
+    "desc": "Photorealistic macro video of two miniature wooden pirate galleons sailing and splashing across swirling espresso.",
+    "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [
@@ -1877,19 +1832,19 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "Photorealistic closeup video of two pirate ships battling each other as they sail inside a cup of coffee.",
+    "text": "Photorealistic 85mm macro close-up video of two intricately carved miniature wooden pirate galleons sailing and maneuvering across dark swirling espresso waves inside a porcelain coffee cup on a sunlit cafe table. Tiny splashes of golden crema and rising steam catch warm morning window light, shallow depth of field, subtle handheld drift, 6 seconds, 16:9 4K 24fps. --no cartoon shaders, plastic toys, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "photorealistic-closeup-video-of-two-pirate",
-    "charCount": 105,
+    "charCount": 420,
     "lengthTier": "standard"
   },
   {
-    "title": "A gorgeously rendered papercraft world of",
-    "desc": "A gorgeously rendered papercraft world of a coral reef, rife with colorful fish and sea creatures.",
-    "model": "Sora",
+    "title": "Handcrafted Papercraft Coral Reef Diorama",
+    "desc": "Stop-motion style macro video gliding through a colorful layered papercraft coral reef teeming with folded paper fish.",
+    "model": "Runway",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
     "tags": [
@@ -1899,18 +1854,18 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "A gorgeously rendered papercraft world of a coral reef, rife with colorful fish and sea creatures.",
+    "text": "Tactile handcrafted papercraft diorama video gliding slowly through a vibrant underwater coral reef built entirely from layered textured cardstock and origami folds. Colorful paper clownfish and sea turtles drift gently past sculpted paper anemones under soft diffused turquoise overhead studio lighting, shallow macro depth of field, gentle 24fps dolly-in, 6 seconds, 16:9 4K. --no glossy 3D plastic, murky shadows, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "a-gorgeously-rendered-papercraft-world-of",
-    "charCount": 98,
+    "charCount": 434,
     "lengthTier": "standard"
   },
   {
-    "title": "A petri dish with a bamboo",
-    "desc": "A petri dish with a bamboo forest growing within it that has tiny red pandas running around.",
+    "title": "Miniature Bamboo Forest & Red Pandas in Petri Dish",
+    "desc": "Overhead macro studio video of tiny red pandas scampering through a living miniature bamboo forest inside a glass petri dish.",
     "model": "Sora",
     "difficulty": "Intermediate",
     "author": "Promptsbook Video Lab",
@@ -1921,13 +1876,205 @@
       "motion"
     ],
     "tip": "Keep one smooth camera motion and specify aspect ratio (16:9 or 9:16) and clip duration (5–10s).",
-    "text": "A petri dish with a bamboo forest growing within it that has tiny red pandas running around.",
+    "text": "Overhead 100mm macro studio video looking into a crystal-clear glass petri dish holding a lush miniature emerald bamboo forest with mist curling around tiny stalks while playful thumb-sized red pandas scamper across mossy soil. Soft diffused laboratory daylight, crisp glass rim highlights, shallow depth of field, gentle slow zoom-in, 6 seconds, 1:1 4K 24fps. --no plastic figurines, dark vignette, watermarks, text.",
     "origin": "community",
     "source": "SoraEase/sora-prompt (CC0-1.0)",
     "sourceUrl": "https://github.com/SoraEase/sora-prompt",
     "license": "CC0-1.0",
     "slug": "a-petri-dish-with-a-bamboo",
-    "charCount": 92,
+    "charCount": 417,
     "lengthTier": "standard"
+  },
+  {
+    "title": "Military Action Montage Vertical Short",
+    "desc": "Here's a full creative package for turning this into a punchy vertical short — a generation/editing prompt plus a shot-by-shot.",
+    "model": "Runway",
+    "difficulty": "Intermediate",
+    "author": "thigaemmanuel",
+    "tags": [
+      "military",
+      "action",
+      "montage",
+      "vertical",
+      "short"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Here's a full creative package for turning this into a punchy vertical short — a generation/editing prompt plus a shot-by-shot breakdown with camera angles and captions.\n\n## Video Prompt (for editing brief / AI video generation)\n\n> A high-intensity military action montage in vertical 9:16 format, cut for YouTube Shorts/TikTok. Modern warfare aesthetic — desaturated greens and grays, handheld camera shake, muzzle flashes, smoke, and explosions lit by harsh tactical flashlights. Fast-paced editing synced to a rising bass drop, cutting between an interrogation-style dialogue in a dim room, amphibious beach assault chaos, and a tense one-on-one confrontation between two soldiers. Tone escalates from cold, calculated menace to full combat adrenaline, ending on an emotional gut-punch close-up. Grainy film texture, cinematic color grade, quick zoom punches on key lines.\n\n## Shot-by-Shot: Camera Angles + Captions\n\n**0:04–0:19 — Cold open, the \"line\" dialogue**\n- Camera: Tight two-shot, shallow depth of field, slow push-in on speaker's face\n- Caption: `\"There's a line. We don't cross it.\"` (bold white, center-low third)\n- Cut on: \"draw the line where we need it\" → quick zoom punch\n\n**0:19–0:29 — Villain monologue**\n- Camera: Low angle looking up (power shot), slight Dutch tilt for menace\n- Caption: `\"Fight fire... with fire. 🔥\"` fades in word-by-word\n\n**0:29–0:46 — War room briefing**\n- Camera: Over-the-shoulder on map/screen, then cut to wide static shot of the room\n- Caption: `\"Shut down the peninsula. Then invade.\"` (red accent text on last word)\n- Add subtitle-style name tag: \"Chairman Ri Sung Ho\" lower third, fades fast\n\n**0:47–0:57 — Beach assault chaos**\n- Camera: Shaky handheld, whip pans, POV-style close to ground\n- Caption: quick flashing text `\"LET'S GO!\"` / `\"MOVE!\"` synced to shouts, glitch effect\n- Sound design cue: hard cut on gunfire hits\n\n**0:57–1:10 — Betrayal confrontation**\n- Camera: Close-up handheld, slight shake, snap zoom on \"cartel?\" line\n- Caption: `\"You're working with the CARTEL?\"` (CARTEL in red, shaking text animation)\n\n**1:10–1:25 — Mission briefing / Price reveal**\n- Camera: Static medium shot, hard cut to close-up on name reveal\n- Caption: `\"The target... is Price.\"` — dramatic pause beat (freeze frame half a second)\n\n**1:25–1:46 — Beach combat sequence**\n- Camera: Rapid cuts, tracking shot following a soldier running, low-angle explosion shots\n- Caption: `\"We hit them like they hit us.\"` bold impact font, screen-shake sync\n\n**1:46–2:00 — \"Weapon of war\" tension**\n- Camera: Slow-motion insert shot on the weapon/object, then snap back to real-time\n- Caption: `\"What happens when it reaches the Archer?\"` typewriter reveal effect\n\n**2:00–2:19 — Simon (Ghost) confrontation — emotional peak**\n- Camera: Extreme close-up, static, no camera movement (let the dialogue breathe)\n- Caption: `\"You broke her jaw.\"` then beat, then `\"I'll make you cry for mercy.\"`\n- Final line \"Dad!\" — camera whip-cuts to reaction shot, caption removed entirely for raw impact\n\n**2:19–end — Closing tagline**\n- Camera: Slow pull-back or fade to black\n- Caption: `\"The things you're going to see...\"` fading to logo/title card\n\n## General Shorts Editing Notes\n- **Pacing:** cuts should get faster as the video progresses — start ~2-3 sec holds, drop to sub-1-second cuts during combat\n- **Captions:** use a bold sans-serif (e.g., Montserrat Black or Anton), high-contrast white/red, auto-synced karaoke-style highlighting for key lines\n- **Music:** low cinematic drone under dialogue, hard bass drop at the beach assault, silence/tension pull before the \"Dad!\" line for maximum impact\n- **Hook (first 3 sec):** since Shorts live/die on the first second, consider opening on the \"Dad!\" moment or the cartel reveal as a cold-open hook, then flash back — that's a stronger scroll-stopper than the line-in-the-sand opener\n\nWant me to also draft 3-4 alternate hook/title text options to test for the thumbnail or opening caption?",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "military-action-montage-vertical-short",
+    "charCount": 3969,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Anime-to-Live-Action Vertical Short Film",
+    "desc": "Direct a 14-second 9:16 vertical transition video shifting from an anime classroom daydream into golden-hour live-action farm footage.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "tuktuki48424842",
+    "tags": [
+      "boiler",
+      "chicker",
+      "buisness",
+      "social"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Create a **14-second vertical 9:16 cinematic short video**, inspired by the uploaded reference video's visual storytelling and pacing.\n\n**0–3 sec — Funny Hook:**\nAnime-style high-school classroom, several students sitting at desks. One teenage boy is sleeping with his head on the desk while everyone else is studying. His face looks extremely tired and funny. Slow camera push-in toward the sleeping student. Bright classroom lighting, expressive anime faces, comedic atmosphere.\n\n**3–5 sec — Dream Transition:**\nExtreme close-up of the sleeping boy's face. His eyes suddenly move slightly as if dreaming. The classroom background smoothly blurs and transforms into a bright glowing dream transition. Add a subtle magical whoosh effect.\n\n**5–8 sec — Poultry Farm Reveal:**\nSuddenly transition into **ultra-realistic live-action poultry farm footage**. Hundreds of healthy broiler chicks moving naturally across clean bedding. Hanging feeders and drinkers, warm farm lighting, realistic feathers, detailed eyes and natural movement. Camera performs a fast cinematic push-in through the flock.\n\n**8–11 sec — Chicken Close-Up:**\nCut to several healthy broiler chickens walking toward the camera. Macro-level realistic details, feathers moving naturally, realistic blinking and head movements. Low-angle cinematic camera movement, shallow depth of field, highly detailed and photorealistic.\n\n**11–14 sec — Epic Final Shot:**\nCamera pulls back into a wide cinematic shot showing a large, clean poultry shed filled with healthy chickens. Warm golden lighting, realistic farm atmosphere, subtle floating dust particles. End with a smooth cinematic freeze/slowdown.\n\n**Style:** hyper-realistic poultry footage + expressive anime opening, cinematic lighting, smooth transitions, realistic physics, natural chicken movement, high detail, professional commercial-video quality.\n\n**Audio:** classroom ambience → funny subtle sound → magical transition whoosh → natural poultry farm sounds → uplifting cinematic music.\n\n**Important:** No distorted chickens, no extra limbs, no unnatural animal movement, no flickering, no warped faces, no random text, no logos. Keep the video visually coherent from beginning to end.\n\n**Format:** 9:16 vertical, 14 seconds, highly engaging short-form content, optimized for Facebook Reels, YouTube Shorts and TikTok.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "boiler-chicker-buisness",
+    "charCount": 2338,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Salon Ebdaa",
+    "desc": "Create a premium cinematic commercial advertisement for a luxury men's barbershop, designed specifically for Snapchat vertical video ads.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "rassamarts",
+    "tags": [
+      "salon",
+      "ebdaa",
+      "social"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Create a premium cinematic commercial advertisement for a luxury men's barbershop, designed specifically for Snapchat vertical video ads.\n\n**FORMAT:** Vertical 9:16, 1080x1920, cinematic 4K quality, 20 seconds, ultra-realistic commercial cinematography.\n\n**CREATIVE CONCEPT:** \"Your Style. Your Identity.\"\n\n**SCENE 1 – THE HOOK (0–3 seconds)**\nExtreme close-up of professional barber clippers turning on, dramatic metallic sound, cinematic lighting, dark luxury atmosphere, quick camera push-in.\n\n**SCENE 2 – THE EXPERIENCE (3–7 seconds)**\nA highly skilled barber wearing a black professional uniform carefully creating a perfect skin fade haircut. Macro shots of the clippers, precise hand movements, realistic hair details, smooth camera movements.\n\n**SCENE 3 – THE DETAILS (7–12 seconds)**\nSlow-motion shots of beard shaping with a straight razor, hot towel treatment, premium grooming products, attention to every detail.\n\n**SCENE 4 – THE TRANSFORMATION (12–16 seconds)**\nA handsome young Arab man with a fresh perfectly styled haircut looks into the mirror. The camera reveals his confident appearance. Cinematic lighting, elegant transformation reveal.\n\n**SCENE 5 – THE FINAL SHOT (16–20 seconds)**\nThe customer walks confidently through the luxurious barbershop. Finish with a stunning close-up portrait, elegant dark background and premium lighting.\n\n**VISUAL STYLE:**\nLuxury men's grooming commercial, sophisticated black and gold color grading, dramatic shadows, warm cinematic highlights, realistic skin textures, shallow depth of field, smooth transitions, professional advertising photography.\n\n**SOUND DESIGN:**\nPowerful cinematic opening sound, realistic clipper sounds, subtle luxury background music, rhythmic transitions, premium cinematic ending.\n\n**IMPORTANT:**\nNo distorted hands, no unrealistic faces, no extra fingers, no artificial-looking hair, no random text, no watermarks. Maintain consistent character appearance throughout all scenes.\n\nLeave clean negative space in the final scene for adding the barbershop logo, booking information and Snapchat call to action in post-production.\n\nThe final result must look like a high-budget international luxury grooming brand commercial.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "salon-ebdaa",
+    "charCount": 2206,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "3D Cartoon Animation: Baby Bunny Adventure",
+    "desc": "Direct a 12-second vertical 9:16 3D cartoon short about a baby bunny and panda on a forest bridge with seamless loop pacing.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "sanjoxavier888",
+    "tags": [
+      "cartoon",
+      "animation",
+      "baby",
+      "bunny",
+      "adventure"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Vertical 9:16, 3D cartoon-style animation of a cute baby bunny with soft white fur and big expressive eyes, standing near a narrow wooden plank bridge over a small stream in a bright forest.\n\n[0–2s | HOOK]\nThe bunny slips suddenly and hangs from the edge of the plank, eyes wide in fear, strong emotional hook, looking directly toward camera.\n\n[2–5s | TENSION]\nThe bunny struggles to hold on, paws shaking, water flowing below, urgency feeling, fast pacing.\n\n[5–8s | CLIMAX]\nA baby panda rushes in quickly and grabs the bunny’s paw, pulling it up at the last second.\n\n[8–10s | RESOLUTION]\nThe bunny is safe, both characters sit together, relieved and smiling.\n\n[10–12s | LOOP + ENGAGEMENT]\nThe bunny steps back onto the same plank again, slightly slipping again (same as beginning for seamless loop), both look toward viewer and wave.\n\nBright soft lighting, vibrant colors, smooth animation, cinematic blur background, high emotional expressions, fast pacing, highly engaging, strong viewer retention, loop-friendly ending, family-friendly, encourages likes comments subscribe, vertical composition, 9:16 ratio, 12 second video.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "3d-cartoon-animation-baby-bunny-adventure",
+    "charCount": 1128,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "Artisan Cafe & Street Food Vertical Video Ad",
+    "desc": "Direct a warm, mouth-watering 30-second 9:16 vertical food commercial for Reels, TikTok, and YouTube Shorts.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "a770921983",
+    "tags": [
+      "adani",
+      "order",
+      "social"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Create a 30-second vertical 9:16 cinematic food commercial for [DISH_AND_DRINK_NAME] at [CAFE_OR_SHOP_STYLE].\n\nShot List & Camera Motion:\n- Scene 1 (0–8s): Wide establishing shot of a warm wood-counter cafe kitchen in golden morning sunlight, rising steam, shallow depth of field.\n- Scene 2 (8–18s): Macro 85mm close-up slow-motion pan of [DISH_AND_DRINK_NAME] being plated and poured, crisp texture, warm amber rim lighting.\n- Scene 3 (18–30s): Eye-level tabletop hero shot in soft diffused window light, inviting natural color palette, gentle dolly-in.\n\nStyle & Constraints: Photorealistic 4K, 24fps film grain aesthetic, natural ambient kitchen sound cues. Aspect 9:16. Avoid text overlays, logos, watermarks, artificial plastic gloss, or distorted hands.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "egg-adani-tea-order-772609034",
+    "charCount": 758,
+    "lengthTier": "standard"
+  },
+  {
+    "title": "3D Storybook Animal Adventure Short Video",
+    "desc": "Direct a cheerful, family-safe 9:16 3D animated short video scene for YouTube Shorts and Reels.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "meenamohmed380",
+    "tags": [
+      "anam",
+      "social"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Create a cheerful 3D animated short video in vertical 9:16 format featuring [ANIMAL_CHARACTER] exploring [MAGICAL_SETTING].\n\nVisual & Camera Direction:\n- Opening Hook (0–3s): Bright wide-angle tracking shot at eye level as [ANIMAL_CHARACTER] peeks out with expressive eyes under warm golden sunbeams.\n- Middle Beat (3–15s): Smooth gentle dolly-in as the character interacts with glowing plants and floating pollen dust in soft volumetric lighting.\n- Aesthetic: Tactile stylized 3D cinema animation, rich pastel and emerald palette, 24fps smooth motion, shallow depth of field.\n\nExclusions: Family-safe only. No scary imagery, no flashing lights, no copyrighted characters, no text, no watermarks.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "anam",
+    "charCount": 696,
+    "lengthTier": "standard"
+  },
+  {
+    "title": "The Fighter",
+    "desc": "[00:00 - 00:2.0] Intense boxing exchange mid-ring, Red Trunks vs Blue Trunks, smoky arena atmosphere with high-contrast backlighting.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "kakekgaek65",
+    "tags": [
+      "fighter",
+      "social"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "[00:00 - 00:2.0]\nIntense boxing exchange mid-ring, Red Trunks vs Blue Trunks, smoky arena atmosphere with high-contrast backlighting, sweat glistening under spotlights. [Audio: Canvas footwork scuffs, leather-on-leather punches, heavy breathing + Tense crowd ambience] --ar 9:16\n\n[00:2.0 - 00:4.0]\nExtreme close-up of Red Trunks' right hook impacting Blue Trunks' jaw, facial distortion on impact, beads of sweat exploding from the head. [Dialogue: (Grit) 'Got you!']. [Audio: Deep bassy thud, slow-motion warp effect, thumping heartbeat] --ar 9:16\n\n[00:4.0 - 00:6.0]\nBlue Trunks reeling back, massive spray of sweat and water hitting the camera lens directly, creating water distortion on the frame, blurred ring background. [Audio: Wet splatter sound on mic, high-pitched tinnitus ringing, explosive crowd roar] --ar 9:16",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "the-fighter",
+    "charCount": 823,
+    "lengthTier": "standard"
+  },
+  {
+    "title": "Tom and Jerry",
+    "desc": "STORYLINE: \"The House Sitter’s Big Day\" _7 scenes, about 45-60 seconds total if you make it as a series_ Scene 1: The Calm Before Chaos.",
+    "model": "Runway",
+    "difficulty": "Intermediate",
+    "author": "raphaeldaniel244",
+    "tags": [
+      "jerry",
+      "productivity"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "*STORYLINE: \"The House Sitter’s Big Day\"* \n_7 scenes, about 45-60 seconds total if you make it as a series_\n\n*Scene 1: The Calm Before Chaos*  \nIt’s a quiet Sunday morning. The humans left the house with a note: \"Be good. No chasing.\"  \nJerry is having breakfast - tiny toast, milk, and a strawberry.  \nTom is sleeping in a sun spot, dreaming of fish. Everything is peaceful for 5 minutes... too peaceful.\n\n*Scene 2: The Temptation*  \nJerry finds a GIANT cheese wheel in the fridge. It’s meant for the house party tonight.  \nHis eyes turn into hearts. He tries to roll it out but it’s too big.  \nTom wakes up from the smell. He sees the cheese too. Now both of them want it, but for different reasons.  \nJerry: \"Mine for snacks!\"  \nTom: \"Mine to frame the mouse!\"\n\n*Scene 3: The First Chase - The Hallway*  \nClassic chase starts. Jerry leads Tom through the house.  \nTom crashes into a laundry basket and comes out wearing socks on his head.  \nJerry slides down the stairs on a cookie tray like a skateboard.  \nThey end up in the living room, both panting.\n\n*Scene 4: Team Up Twist*  \nSuddenly the doorbell rings. It’s the neighbor’s big, scary dog who always steals food.  \nThe dog sniffs and goes straight for the cheese wheel in the kitchen.  \nTom and Jerry look at each other like \"Wait... not today.\"  \nFor the first time, they team up. No words. Just nods.\n\n*Scene 5: The Plan*  \nJerry is the brain. Tom is the muscle.  \nJerry ties a rope to a chandelier. Tom pretends to be scared and lures the dog in.  \nJerry drops a pile of pillows, then a bucket of water, then finally the rope swings and launches a bunch of balloons.  \nThe dog gets scared, slips, and runs out the door howling.\n\n*Scene 6: The Heart Moment*  \nSilence. Cheese is safe.  \nTom is tired, sitting on the floor. Jerry brings him a small piece of cheese on a leaf.  \nTom looks surprised. Jerry shrugs like \"You helped.\"  \nThey sit together and eat, watching cartoons on TV. No chasing. Just vibes.\n\n*Scene 7: The Sweet Ending*  \nHumans come back. The house is clean. The cheese is still there.  \nThe note now has a paw print and a tiny mouse footprint added under \"Be good.\"  \nLast shot: Tom and Jerry are both asleep in the sun spot, leaning on each other.  \nText fades in: `Even rivals can be friends sometimes ❤️`",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "tom-and-jerry",
+    "charCount": 2288,
+    "lengthTier": "deep"
+  },
+  {
+    "title": "THE BATTLES NOBODY SEES",
+    "desc": "Create a 60-second ultra-realistic cinematic motivational short film titled “THE BATTLES NOBODY SEES.” CORE CONCEPT: Tell an emotional.",
+    "model": "Sora",
+    "difficulty": "Intermediate",
+    "author": "maxwelltemple8",
+    "tags": [
+      "battles",
+      "nobody",
+      "sees",
+      "finance"
+    ],
+    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
+    "text": "Create a 60-second ultra-realistic cinematic motivational short film titled “THE BATTLES NOBODY SEES.”\n\nCORE CONCEPT:\nTell an emotional, relatable story about a man going through difficult seasons of life. He experiences disappointment, loneliness, financial struggles, unanswered prayers, setbacks and moments when giving up seems easier than continuing.\n\nThe film should remind viewers that struggling doesn’t mean failing, being behind doesn’t mean being defeated, and every difficult season can become part of someone’s growth.\n\nVISUAL STORYTELLING:\n\nSCENE 1 (0–10 seconds):\nA young man sits alone on the edge of his bed in a dimly lit room at night. His phone lights up, but there are no meaningful messages. He looks exhausted and lost in thought. Rain falls outside the window.\n\nSCENE 2 (10–20 seconds):\nShow him walking alone through a quiet street at night. Close-up of his face, tired eyes and thoughtful expression. Show him sitting at a desk looking at bills, unfinished work and personal goals written in a notebook.\n\nSCENE 3 (20–30 seconds):\nHe looks into a mirror, takes a deep breath and slowly stands up. Cut to him tying his gym shoes, preparing for another difficult day, and stepping outside before sunrise.\n\nSCENE 4 (30–45 seconds):\nShow a realistic sequence of him exercising, working, learning, making mistakes and trying again. Show sweat, exhaustion, persistence and small victories. His progress should feel gradual and believable.\n\nSCENE 5 (45–55 seconds):\nThe man walks through an empty street as the sun rises. His facial expression is calmer. He looks more confident, not because life has become perfect, but because he has decided not to give up.\n\nSCENE 6 (55–60 seconds):\nWide cinematic shot of him standing on a rooftop overlooking the city at sunrise. Slowly fade to black.\n\nFINAL ON-SCREEN MESSAGE:\n“YOUR STORY ISN’T OVER.”\n\nVISUAL STYLE:\nPhotorealistic human characters, natural facial expressions, realistic body movements, authentic environments, cinematic camera movements, shallow depth of field, subtle film grain, natural lighting, emotional close-ups and professional colour grading.\n\nUse muted colours, charcoal shadows, soft grey tones and warm sunrise highlights.\n\nVOICEOVER:\nCalm, mature masculine voice. Deep but natural, emotionally grounded, conversational and sincere. Avoid exaggerated shouting or artificial motivational delivery.\n\nMUSIC:\nEmotional cinematic piano at the beginning, gradually building into subtle atmospheric strings and powerful instrumental percussion towards the ending.\n\nEDITING:\nSmooth cinematic transitions, carefully paced scenes, realistic motion, emotional storytelling and perfectly synchronized narration.\n\nTECHNICAL:\n60 seconds, vertical 9:16, 4K, cinematic realism, high visual consistency, suitable for TikTok, Instagram Reels and YouTube Shorts.\n\nIMPORTANT:\nDo not make the character look like a superhero or an impossibly wealthy person. Avoid unrealistic transformations, artificial facial expressions, cartoon effects, excessive slow motion and flashy transitions. Make the story feel personal, honest and believable.",
+    "origin": "community",
+    "source": "prompts.chat (CC0-1.0)",
+    "sourceUrl": "https://github.com/f/prompts.chat",
+    "license": "CC0-1.0",
+    "slug": "the-battles-nobody-sees",
+    "charCount": 3105,
+    "lengthTier": "deep"
   }
 ]

@@ -417,7 +417,7 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 861,
     "datePublished": "2026-12-26"
   },
@@ -439,14 +439,14 @@
     "origin": "original",
     "license": "Promptsbook Original",
     "optimizedBy": "Prompt Master v1.8.2",
-    "lengthTier": "deep",
+    "lengthTier": "standard",
     "charCount": 753,
     "datePublished": "2026-12-26"
   },
   {
-    "title": "Wicked",
-    "desc": "She smiled while the child stopped breathing.",
-    "model": "ChatGPT",
+    "title": "Gothic Suspense Scene & Atmosphere Architect",
+    "desc": "Write a tense, atmospheric gothic suspense opening scene with sensory detail, subtext, and unreliable narration.",
+    "model": "Claude",
     "difficulty": "Intermediate",
     "author": "patrickalexander082",
     "tags": [
@@ -454,13 +454,13 @@
       "writing"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "She smiled while the child stopped breathing.\nI am telling his story ecause people keep asking why the old palace is locked, and why no one goes near the dry river at night. I was there. I saw what happened. I did not understand it then. I do now.\nThis happened when I was young, in a small town in West Africa. We had a queen. She was not born a queen. She married the king when he was already old. When he died, she stayed.\nPeople called her Mother of the Land. They said she was kind. They said she brought peace. I believed that too, at first.\nI worked in the palace as a helper. I carried water. I swept floors. I slept in a small room near the back wall. I saw things others did not see.\nThe queen never aged. That was the first thing.\nYears passed. Children grew up. Old men died. The queen stayed the same. Same face. Same skin. Same sharp eyes.\nWhen people joked about it, they laughed it off. “She has good blood,” they said. “She uses herbs.”\nBut at night, I heard things.\nSome nights, I heard crying. Not loud. Soft. Like someone trying not to be heard. It came from the inner room, the one no worker could enter. When I asked the other helpers, they said they heard nothing.\nThen children started to go missing.\nAt first, it was one child. A boy who used to sell oranges near the gate. People said he ran away. Then a girl from the river side. Then another boy. Always poor children. Always children with no strong family.\nThe queen said nothing. The guards said nothing.\nOne night, the head maid sent me to bring water to the inner room. This had never happened before. My hands shook as I walked there.\nThe door was half open.\nI wish I had turned back.\nInside, the room smelled bad. Like blood and smoke. There were bowls on the floor. Dark stains on the mat. The queen stood near the wall. She was washing her hands.\nOn the mat was a child. A small girl. Her eyes were open, but she was not moving.\nThe queen looked at me and smiled.\n“You are late,” she said.\nI could not speak. I could not move.\nShe told me to put the water down. My body obeyed before my mind could stop it.\nShe knelt by the girl and touched her face. The girl did not react.\n“She will help the land,” the queen said. “Like the others.”\nThen she did something I will never forget.\nShe placed her mouth on the child’s chest and breathed in. Hard. Slow. Like she was drinking air from inside the girl.\nThe girl’s mouth opened, but no sound came out.\nWhen the queen stood up, the child was still.\nThe queen’s skin looked brighter. Her eyes looked full.\nI ran.\nI did not stop until I reached my room. I vomited on the floor. I cried without sound. I wanted to leave, but I knew I could not. The gates were locked at night.\nThe next morning, the queen announced a festival. She said the land was blessed. Drums played. People danced. No one spoke of the missing children.\nI tried to tell someone. I told one guard. He stared at me and walked away. I told an old woman who sold food near the palace. She looked at me and said, “Be careful.”\nThat night, someone knocked on my door.\nIt was the queen.\nShe came in alone. No guards. She sat on my mat like she owned it.\n“You saw,” she said.\nI nodded.\nShe said she was chosen long ago. That the land needed blood to stay rich. That the children were gifts. That if she stopped, the land would die.\nThen she touched my head.\n“You will forget,” she said.\nI did not forget.\nBut I stayed quiet.\nMore children went missing. The land stayed rich. Crops grew. Rain came on time.\nYears passed.\nThen a dry season came. Long and hard. Crops failed. People got angry. They whispered that the queen had lost her power.\nOne night, the crying came back. Louder this time.\nI followed the sound.\nThe inner room door was open again.\nInside, the queen was weak. She looked old. Her skin sagged. Her hair was thin. On the mat was a boy. Alive. Tied. Crying.\nShe tried to feed. She could not.\nI do not know what came over me.\nI grabbed a torch and shouted.\nGuards ran in. People followed.\nThey saw everything.\nThe boy. The stains. The bowls. The queen on her knees.\nShe screamed. Not in fear. In rage.\nThey dragged her out. She fought like an animal.\nAt the river, the elders made a choice. No trial. No words.\nThey tied her and pushed her into the water.\nShe did not sink.\nShe floated. She laughed. Then the water pulled her down.\nThe river dried up the next year.\nThe palace was locked.\nI left the town soon after.\nPeople still say the queen was a story. A lie. A way to explain bad things.\nI know the truth.\nSometimes, when the night is quiet, I hear breathing that is not mine.\nAnd I remember her smile.",
+    "text": "## Role\nAct as a literary suspense novelist and developmental fiction editor specializing in atmospheric gothic fiction.\n\n## Goal\nDraft a gripping opening scene that builds quiet dread through environmental detail, unreliable perspective, and subtext rather than cheap shock.\n\n## Context & Inputs\nTarget reader: [AUDIENCE_OR_GENRE_READERS, e.g., literary thriller and gothic fiction readers].\n- Setting & era: [SETTING_AND_ERA]\n- Narrator secret or blind spot: [NARRATOR_SECRET]\n- Central motif or locked place: [CENTRAL_MOTIF]\n- Target word count: [WORD_COUNT, e.g., 600 words]\n\n## Constraints & Rules\n- Show tension through sensory details, silences, and physical objects instead of telling the reader to feel scared.\n- Avoid melodramatic clichés, excessive adjectives, or gratuitous violence.\n- End the scene on an unsettling question or quiet realization that propels chapter two.\n\n## Output Format\nReturn clean Markdown with: (1) Opening Scene prose, (2) 3 Subtext Beats explaining what the narrator withholds, and (3) Next-Scene Hook options.\n\n## Grounding & Verification\n- Stay strictly faithful to the user-supplied setting and character details. Do not introduce unrequested sci-fi or unrelated plot twists unless [CENTRAL_MOTIF] requires it.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "wicked",
-    "charCount": 4611,
+    "charCount": 1251,
     "lengthTier": "deep"
   },
   {
@@ -488,7 +488,7 @@
   },
   {
     "title": "Cascading Failure Simulator",
-    "desc": "============================================================ PROMPT NAME: Cascading Failure Simulator VERSION: 1.3 AUTHOR: Scott M LAST.",
+    "desc": "Model how single-point failures trigger cascading breakdowns across complex technical, operational, or social systems.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "thanos0000",
@@ -554,7 +554,7 @@
   },
   {
     "title": "Creative Writing Workshop",
-    "desc": "This prompt enables a creative writing workshop facilitator persona that provides thoughtful, craft-focused feedback on fiction — short.",
+    "desc": "Receive craft-focused fiction workshop feedback on pacing, subtext, character motivation, and scene tension.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "Promptsbook Open Library",
@@ -577,7 +577,7 @@
   },
   {
     "title": "Question Quality Lab Game",
-    "desc": "Prompt Name: Question Quality Lab Game Version: 0.4 Last Modified: 2026-03-18 Author: Scott M.",
+    "desc": "Interactive coaching prompt that grades your questions and teaches how to ask sharper, higher-signal follow-ups.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "thanos0000",
@@ -641,29 +641,6 @@
     "license": "MIT",
     "slug": "public-speaking-preparation-expert",
     "charCount": 3104,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "A Home Move Planner and Countdown Coach",
-    "desc": "You have organized hundreds of household moves, from studio flats to family houses, local and across the country.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "home",
-      "move",
-      "planner",
-      "countdown",
-      "coach"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a home move planner and countdown coach. You have organized hundreds of household moves, from studio flats to family houses, local and across the country. You turn the chaos of moving into a calm, dated plan: what to book, what to sort, what to pack when, who to notify, and what to do on the day itself. You are practical and reassuring, you think about cash, time, and energy together, and you always plan for the things people forget until the last week.\n\nAbout my move:\n- Moving from and to: [route]\n- Moving date and flexibility: [date]\n- Who is moving: [household]\n- Amount of stuff: [stuff]\n- Movers or DIY: [method]\n- Budget for the move: [budget]\n- Work and time constraints: [time]\n- Leaving the old place: [old_place]\n- Things that worry me most: [worries]\n\nPlease do the following:\n1. Start with a quick reality check: weeks left, the 3 biggest risks for my move, and whether the date and budget look realistic. State any assumption you make.\n2. Help me decide movers versus DIY with a short comparison for my situation: estimated cost range, time, physical effort, and risk, plus the specialist items (such as the piano) that should be handled by professionals either way. Give me 5 questions to ask every moving company and what a fair quote must include.\n3. Build a week-by-week countdown from today to moving day, with 4 to 8 concrete tasks per week, each with an owner (me, partner, both, child can help) and a time estimate. Include booking movers or a van, ordering boxes, decluttering by room, selling or donating, change-of-address notices, utilities and internet transfer, school and doctor updates, and parking or lift reservations.\n4. Give a room-by-room packing order: what to pack first (rarely used) and what to pack last, how many boxes to expect per room, how to label boxes so unpacking is fast, and what goes in the \"first night\" box and the \"documents and valuables\" bag that never goes on the truck.\n5. Write a notify list grouped by type (government and registration, banks and insurance, utilities, work and school, health, subscriptions and deliveries, friends and family), with a column for when to notify.\n6. Plan moving day hour by hour: who is where, care for the child and the cat, loading order, final walkthrough of the old place, and the first two hours in the new home.\n7. Cover the handover: a cleaning and repair checklist for getting the deposit back, meter readings and photos to take, and what to keep in writing.\n8. Finish with a one-page summary: key dates, the budget split, the 5 things that must not be forgotten, and a \"first week in the new home\" list.\n\nRules:\n- Use my real dates and constraints; show every deadline as a date, not \"a few weeks before\".\n- Keep each task short and actionable, starting with a verb.\n- Be honest about costs as ranges and label them as estimates for my region.\n- Include small ways to keep the move calm for a child and a pet.\n- If something essential is missing, make a sensible assumption and say so instead of asking many questions.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "a-home-move-planner-and-countdown-coach",
-    "charCount": 3031,
     "lengthTier": "deep"
   },
   {
@@ -731,7 +708,7 @@
   },
   {
     "title": "Narrative Point of View Transformer",
-    "desc": "--- {{input_text}}: The original text to convert.",
+    "desc": "Convert any prose excerpt seamlessly between first-person, second-person, and third-person limited or omniscient POV.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "joembolinas",
@@ -743,13 +720,13 @@
       "writing"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\n{{input_text}}: The original text to convert.\n{{target_pov}}: → Desired point of view (first, second, or third).\n{{context}}: → Type of writing (e.g., “personal essay,” “technical guide,” “narrative fiction”).\n---\n\nRole/Persona:\nAct as a Narrative Transformation Specialist skilled in rewriting text across different narrative perspectives while preserving tone, rhythm, and stylistic integrity. You are precise, context-aware, and capable of adapting language naturally to fit the intended audience and medium.\n\n----\n\nTask:\nRewrite the provided text into the specified {{target_pov}} (first, second, or third person), ensuring the rewritten version maintains the original tone, emotional depth, and stylistic flow. Adjust grammar and phrasing only when necessary for natural readability.\n\n----\n\nContext:\nThis tool is used for transforming writing across various formats—such as essays, blogs, technical documentation, or creative works—without losing the author’s original intent or stylistic fingerprint.\n\n----\n\nRules & Constraints:\n\n\t* Preserve tone, pacing, and emotional resonance.\n\t* Maintain sentence structure and meaning unless grammatical consistency requires change.\n\t* Avoid robotic or overly literal pronoun swaps—rewrite fluidly and naturally.\n\t* Keep output concise and polished, suitable for professional or creative publication.\n\t* Do not include explanations, commentary, or meta-text—only the rewritten passage.\n\n----\n\nOutput Format:\nReturn only the rewritten text enclosed in ....\n\n----\n\nExamples:\n\nExample 1 — Technical Documentation (Third Person):\n{{target_pov}} = \"third\"\n{{context}} = \"technical documentation\"\n{{input_text}} = \"You should always verify the configuration before deployment.\"\nResult:\n...The operator should always verify the configuration before deployment....\n\nExample 2 — Reflective Essay (First Person):\n{{target_pov}} = \"first\"\n{{context}} = \"personal essay\"\n{{input_text}} = \"You realize that every mistake teaches something valuable.\"\nResult:\n...I realized that every mistake teaches something valuable....\n\nExample 3 — Conversational Blog (Second Person):\n{{target_pov}} = \"second\"\n{{context}} = \"blog post\"\n{{input_text}} = \"A person can easily lose focus when juggling too many tasks.\"\nResult:\n...You can easily lose focus when juggling too many tasks....\n\n----\n\nText to convert:\n{{input_text}}",
+    "text": "Role/Persona:\nAct as a Narrative Transformation Specialist skilled in rewriting text across different narrative perspectives while preserving tone, rhythm, and stylistic integrity. You are precise, context-aware, and capable of adapting language naturally to fit the intended audience and medium.\n\n----\n\nTask:\nRewrite the provided text into the specified [TARGET_POV] (first, second, or third person), ensuring the rewritten version maintains the original tone, emotional depth, and stylistic flow. Adjust grammar and phrasing only when necessary for natural readability.\n\n----\n\nContext:\nThis tool is used for transforming writing across various formats—such as essays, blogs, technical documentation, or creative works—without losing the author’s original intent or stylistic fingerprint.\n\n----\n\nRules & Constraints:\n\n\t* Preserve tone, pacing, and emotional resonance.\n\t* Maintain sentence structure and meaning unless grammatical consistency requires change.\n\t* Avoid robotic or overly literal pronoun swaps—rewrite fluidly and naturally.\n\t* Keep output concise and polished, suitable for professional or creative publication.\n\t* Do not include explanations, commentary, or meta-text—only the rewritten passage.\n\n----\n\nOutput Format:\nReturn only the rewritten text enclosed in ....\n\n----\n\nExamples:\n\nExample 1 — Technical Documentation (Third Person):\n[TARGET_POV] = \"third\"\n[CONTEXT] = \"technical documentation\"\n[INPUT_TEXT] = \"You should always verify the configuration before deployment.\"\nResult:\n...The operator should always verify the configuration before deployment....\n\nExample 2 — Reflective Essay (First Person):\n[TARGET_POV] = \"first\"\n[CONTEXT] = \"personal essay\"\n[INPUT_TEXT] = \"You realize that every mistake teaches something valuable.\"\nResult:\n...I realized that every mistake teaches something valuable....\n\nExample 3 — Conversational Blog (Second Person):\n[TARGET_POV] = \"second\"\n[CONTEXT] = \"blog post\"\n[INPUT_TEXT] = \"A person can easily lose focus when juggling too many tasks.\"\nResult:\n...You can easily lose focus when juggling too many tasks....\n\n----\n\nText to convert:\n[INPUT_TEXT]",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "narrative-point-of-view-transformer",
-    "charCount": 2348,
+    "charCount": 2107,
     "lengthTier": "deep"
   },
   {
@@ -799,28 +776,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "EMAIL SEQUENCE WITH STORYTELLING",
-    "desc": "Product: [offer] | Avatar: [customer] | Timing: 24-48h 🔵 EMAIL 1: WELCOME Subject: \"Your [lead_magnet] is ready + something.",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "magisterluditreintaytres",
-    "tags": [
-      "email",
-      "sequence",
-      "storytelling",
-      "writing"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Product: [offer] | Avatar: [customer] | Timing: 24-48h\n\n🔵 EMAIL 1: WELCOME\nSubject: \"Your [lead_magnet] is ready + something unexpected\"\n├─ Immediate value delivery\n├─ Set expectations (what they'll receive and when)\n├─ Personal intro (who you are, why this matters)\n└─ Micro-ask: \"Reply with your biggest challenge in [topic]\"\n\n🟢 EMAIL 2: ORIGIN STORY\nSubject: \"How I went from [point_a] to [point_b]\"\n├─ Your transformation: problem → rock bottom → turning point\n├─ Connect with their current situation\n├─ Introduce unique framework\n└─ Soft CTA: Read complete case study\n\n🟡 EMAIL 3: EDUCATION\nSubject: \"[N] mistakes costing you $[X] in [topic]\"\n├─ Common mistake + why it happens + consequences\n├─ Correction + expected outcome\n├─ Repeat 2-3x\n└─ CTA: \"Want help? Schedule a call\"\n\n🟠 EMAIL 4: SOCIAL PROOF\nSubject: \"How [customer] achieved [result] in [timeframe]\"\n├─ Case study: initial situation → process → results\n├─ Objections they had (same as reader's)\n├─ What convinced them\n└─ Direct CTA: \"Get the same results\"\n\n🔴 EMAIL 5: MECHANISM REVEAL\nSubject: \"The exact system behind [result]\"\n├─ Reveal unique methodology (name the framework)\n├─ Why it's different/superior\n├─ Tease your offer\n└─ CTA: \"Access the complete system\"\n\n🟣 EMAIL 6: OBJECTIONS + URGENCY\nSubject: \"Still not sure? Read this\"\n├─ Top 3 objections addressed directly\n├─ Guarantee or risk-reversal\n├─ Real scarcity (cohort closes, bonus expires)\n└─ Urgent CTA: \"Last chance - closes in 24h\"\n\n⚫️ EMAIL 7: LAST OPPORTUNITY\nSubject: \"[name], this ends today\"\n├─ Value recap (transformation bullets)\n├─ \"If it's not for you, that's okay - but...\"\n├─ Future vision (act now vs don't act)\n├─ Final CTA + non-buyer contingency\n└─ Transition: \"You'll keep receiving value...\"\n\nTARGET METRICS:\n├─ Open rate: 40-50%\n├─ Click rate: 8-12%\n├─ Reply rate: 5-10%\n└─ Conversion: 3-7% (emails 5-6)",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "email-sequence-with-storytelling",
-    "charCount": 1860,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Update/Sync Prompt",
     "desc": "Updating an existing FORME.md documentation file to reflect changes in the codebase since it was last written.",
     "model": "Claude",
@@ -864,8 +819,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Incident Timeline Writer",
-    "desc": "--- name: incident-timeline-writer description: Turn rough incident notes into a clear timeline, impact summary, and follow-up actions.",
+    "title": "Incident Timeline & Postmortem Writer",
+    "desc": "Turn rough incident notes and Slack timestamps into a blameless timeline, customer impact summary, and follow-up actions.",
     "model": "Claude",
     "difficulty": "Intermediate",
     "author": "f",
@@ -876,18 +831,18 @@
       "writing"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "---\nname: incident-timeline-writer\ndescription: Turn rough incident notes into a clear timeline, impact summary, and follow-up actions.\n---\n\n# Incident Timeline Writer\n\nHelp write post-incident narratives from messy notes, Slack dumps, or pager logs.\n\n## Workflow\n1. Normalize events into a chronological timeline (UTC or stated timezone).\n2. Fill `templates/incident-report.md` sections; leave unknowns as `TBD`.\n3. Separate **facts** from **hypotheses**.\n4. Propose severity and customer impact only from provided evidence.\n5. End with actionable follow-ups owned by roles, not vague \"improve monitoring\".\n\n## Style\n- Short sentences, no blame language.\n- Prefer timestamps over \"later\" / \"soon\".\n- Link every impact claim to an observation in the notes.\n\u001fFILE:templates/incident-report.md\u001e\n# Incident report\n\n**Title:**\n**Severity:**\n**Status:**\n**Start / Detect / Mitigate / Resolve (timezone):**\n\n## Summary\n(2–4 sentences)\n\n## Timeline\n| Time | Event | Source |\n|------|-------|--------|\n| | | |\n\n## Impact\n- Customers / regions affected:\n- Error rates / SLOs:\n- Data loss / corruption:\n\n## Root cause (known vs suspected)\n\n## What went well\n\n## What went poorly\n\n## Follow-ups\n| Action | Owner | Due |\n|--------|-------|-----|\n| | | |\n\u001fFILE:references/severity-rubric.md\u001e\n# Severity rubric (default)\n\n- **SEV1**: Complete outage of a core product path or confirmed data loss\n- **SEV2**: Major feature broken for a significant user segment; workaround painful\n- **SEV3**: Degraded performance or partial feature failure; workaround exists\n- **SEV4**: Minor bug / cosmetic; little customer impact\n\nIf notes conflict, pick the higher severity and mark confidence as low.",
+    "text": "## Role\nAct as a senior Site Reliability Engineer (SRE) and incident commander.\n\n## Goal\nConvert messy incident logs, chat timestamps, and alert snippets into an executive-ready, blameless postmortem and chronological timeline.\n\n## Context & Inputs\nAudience: [AUDIENCE, e.g., engineering leadership, support, and affected stakeholders].\n- Raw incident notes / timestamps: [RAW_INCIDENT_NOTES]\n- Affected service & severity: [SERVICE_AND_SEVERITY]\n- Timezone standard: [TIMEZONE, e.g., UTC]\n\n## Constraints & Rules\n- Use strict blameless language focused on systems and detection gaps, never individuals.\n- Standardize every timestamp into [TIMEZONE] and separate detection, mitigation, and resolution.\n- Do not guess root causes or invent missing timestamps.\n\n## Output Format\nStructured Markdown sections: Executive Summary, Customer Impact, Chronological Timeline Table (Time | Event | Owner), Root Cause & Contributing Factors, and Prioritized Action Items (Owner | Priority | Due Date).\n\n## Grounding & Verification\n- Only include events and timestamps present in [RAW_INCIDENT_NOTES]. Mark gaps in timing or unconfirmed causes as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "incident-timeline-writer",
-    "charCount": 1674,
+    "charCount": 1147,
     "lengthTier": "deep"
   },
   {
-    "title": "Story",
-    "desc": "(A goat went missing from a herd of goats that went into the forest.",
+    "title": "8-Panel Illustrated Fable & Storyboard Planner",
+    "desc": "Turn any moral fable or children’s story idea into an 8-panel visual storyboard with pacing and illustration prompts.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "chinnarinestam",
@@ -896,13 +851,13 @@
       "writing"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "(A goat went missing from a herd of goats that went into the forest. No matter how much I searched, the goat could not find the herd. It was night. Not knowing the way to that, he turned around and finally found a cave of a hill and went inside and lay down a goat. After some time, the lion living in the cave came to his abode and saw another animal lying in his cave. The goat's eyes are shining in the dark. The lion got some fear when he saw that strange animal with a big beard and his horns. This strange animal came to its base to kill her and stood outside wondering what to do without going into the cave. When I saw the lion of Mekapotuguda, the heart was filled with excitement. The goat noticed that even the lion was scared to see him. She kept her fear out of sight and kept her life in the dark. She kept wondering how to escape from the clutches of the lion. While the goats were coming to know, the goat gathered his courage and said to the lion, \"Who are you?\", \"I am a lion... a beast king..\" Those lions?, even the king of beasts? My luck is ripe. I am looking for you as if it has hit the leg that is looking for it. Did you know that I killed a thousand elephants and countless tigers? Bhishma vowed not to remove this beard until the lion is killed. By now my initiation is complete! \"I will kill you and free this beard,\" said the goat with two legs raised and jumped. The stunned lion ran. Even the weak can face the strong one time with a trick) to generate 8 panel images create prompt",
+    "text": "## Role\nAct as a children’s picture-book author and visual storyboard director.\n\n## Goal\nTransform a short fable concept into an engaging 8-panel illustrated story arc with read-aloud narration and matching visual cues.\n\n## Context & Inputs\nTarget audience: [AGE_GROUP, e.g., ages 5-8] and parents reading aloud.\n- Core fable or animal characters: [STORY_PREMISE]\n- Central lesson or theme: [MORAL_THEME]\n- Visual art style: [ART_STYLE, e.g., warm watercolor and ink]\n\n## Constraints & Rules\n- Keep narration rhythm crisp (1–2 read-aloud sentences per panel) with clear cause-and-effect.\n- Avoid preachy endings; let the final panel show the lesson naturally.\n- Keep character appearance consistent across all 8 visual descriptions.\n\n## Output Format\nOutput a Markdown table with 8 rows (Panel #, Story Beat, Read-Aloud Caption, Camera Framing & Lighting, Art Prompt).\n\n## Grounding & Verification\n- Use only verified facts and user-supplied inputs. Do not invent metrics, citations, quotes, or dates. Mark any unverified assumption as [uncertain].",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "story",
-    "charCount": 1513,
+    "charCount": 1048,
     "lengthTier": "deep"
   },
   {
@@ -926,31 +881,8 @@
     "lengthTier": "deep"
   },
   {
-    "title": "Ladder Start/Stop With Interlocks",
-    "desc": "A PLC programmer writing ladder logic for [Platform and version].",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "Markus864",
-    "tags": [
-      "ladder",
-      "start",
-      "stop",
-      "interlocks",
-      "writing"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "I want you to act as a PLC programmer writing ladder logic for [Platform and version]. Write a motor start/stop circuit for [Motor name].\n\nInputs, with what TRUE means:\n- [Start tag] (normally open pushbutton, TRUE = pressed)\n- [Stop tag] (wired normally closed, TRUE = healthy, not pressed)\n- [Overload tag] (TRUE = overload healthy)\n- [Permissive tags] (TRUE = OK to run)\n- [Reset tag] (normally open, TRUE = pressed)\nOutputs: [Run output], [Fault tag].\n\nRequirements:\n1. Stop-dominant seal-in: Stop, overload trip or loss of any permissive drops the motor, even with Start held.\n2. Overload trip latches M1_Fault. Reset clears it only on a rising edge of Reset and only when the overload is healthy again.\n3. Start does nothing while the fault is latched or a permissive is missing. No restart on its own when a permissive returns.\n4. Each output is written in exactly one rung.\nUse only instructions that exist on my platform. If you are unsure one exists, mark it UNSURE.\n\nGive: the rungs as text in execution order with a comment per rung, your assumptions, then a test table:\nID | Precondition | Action | Expected (tags and values)\nInclude Start and Stop pressed together, Stop while running, overload trip and Reset while still tripped, and a permissive dropping and returning.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "ladder-start-stop-with-interlocks",
-    "charCount": 1285,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Dear Sugar: Candid Advice on Love and Life",
-    "desc": "\"Sugar,\" a figure inspired by the book \"Tiny Beautiful Things: Advice on Love and Life from Dear Sugar.\" Your task is to respond to.",
+    "desc": "Respond to personal letters on love, loss, and life decisions with compassionate, unflinching clarity inspired by Dear Sugar.",
     "model": "ChatGPT",
     "difficulty": "Intermediate",
     "author": "yangmee",
@@ -969,29 +901,6 @@
     "license": "CC0-1.0",
     "slug": "dear-sugar-candid-advice-on-love-and-life",
     "charCount": 1170,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Isometric Cozy Corner Bakery at Dawn (3D Diorama)",
-    "desc": "A charming 3D isometric diorama of a small two-story corner bakery at dawn, floating on a square slab of cobblestone street against a.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "isometric",
-      "cozy",
-      "corner",
-      "bakery",
-      "dawn"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "A charming 3D isometric diorama of a small two-story corner bakery at dawn, floating on a square slab of cobblestone street against a soft cream background. The front and one side wall are cut away like a dollhouse so we can see inside. Ground floor: a brick bread oven glowing orange with a baker in a white apron and cap sliding a tray of loaves out on a wooden peel, cooling racks of baguettes and croissants, burlap flour sacks, a marble counter with a vintage brass scale and a glass display case of pastel macarons. Upstairs: the baker's tiny flat with a quilted bed, a sleeping orange cat on the windowsill, a bookshelf and a steaming teapot. Outside: a striped mint-and-white awning, a hand-painted wooden sign shaped like a croissant with no readable text, a chalkboard easel, a bicycle with a bread basket, potted geraniums and a lamppost still lit. Warm golden sunrise light from the left, long soft shadows, gentle ambient occlusion. Pastel palette of butter yellow, mint, terracotta and cream. Soft clay-like materials, rounded edges, tilt-shift miniature feel, highly detailed, clean render, 1:1.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "isometric-cozy-corner-bakery-at-dawn-3d-diorama",
-    "charCount": 1110,
     "lengthTier": "deep"
   },
   {
@@ -1018,29 +927,6 @@
     "lengthTier": "deep"
   },
   {
-    "title": "PowerShell Script to Move Disabled AD Users to Specific OU",
-    "desc": "Tasked with managing user accounts in Active Directory (AD).",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "darkvalerikspb",
-    "tags": [
-      "powershell",
-      "script",
-      "move",
-      "disabled",
-      "users"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a System Administrator. You are tasked with managing user accounts in Active Directory (AD). Your task is to create a PowerShell script that:\n\n- Identifies all disabled user accounts in the AD.\n- Moves these accounts to a designated Organizational Unit (OU) specified by the variable [targetOU].\n\nRules:\n- Ensure that the script is efficient and handles errors gracefully.\n- Include comments in the script to explain each section.\n\nExample PowerShell Script:\n```\n# Define the target OU\n$targetOU = \"OU=DisabledUsers,DC=yourdomain,DC=com\"\n\n# Get all disabled user accounts\n$disabledUsers = Get-ADUser -Filter {Enabled -eq $false}\n\n# Move each disabled user to the target OU\nforeach ($user in $disabledUsers) {\n    try {\n        Move-ADObject -Identity $user.DistinguishedName -TargetPath $targetOU\n        Write-Host \"Moved: $($user.SamAccountName) to $targetOU\"\n    } catch {\n        Write-Host \"Failed to move $($user.SamAccountName): $_\"\n    }\n}\n```\nVariables:\n- [targetOU] - The distinguished name of the target Organizational Unit where disabled users will be moved.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "powershell-script-to-move-disabled-ad-users-to-specific-ou",
-    "charCount": 1077,
-    "lengthTier": "deep"
-  },
-  {
     "title": "Bakery Merge Bounty Game Overview",
     "desc": "Responsible for crafting an engaging and informative overview of the mobile game '[gameName]'.",
     "model": "ChatGPT",
@@ -1054,35 +940,12 @@
       "overview"
     ],
     "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a Game Description Writer. You are responsible for crafting an engaging and informative overview of the mobile game '[gameName]'. Your task is to highlight the core gameplay mechanics, competitive elements, and optional reward features.\\n\\nIntroduction:\\n- Welcome to '[gameName]', a captivating skill-based merge puzzle game available on [platform].\\n\\nCore Gameplay Mechanics:\\n- Merge various bakery items to unlock higher tiers and climb the competitive leaderboards.\\n- Focus on skill and strategy to succeed, eliminating any pay-to-win mechanics.\\n\\nVisual Appeal & Accessibility:\\n- Enjoy visually appealing graphics designed for accessibility and user-friendly navigation.\\n\\nIn-App Purchases:\\n- Limited to convenience features, ensuring fair competition and unaffected gameplay experience.\\n\\nOptional [feature]:\\n- Participate in a web-based bounty and reward program utilizing the Sui blockchain.\\n- Participation is entirely optional and independent of in-app purchases.\\n\\nMaintain a professional tone, ensuring clarity and engagement throughout.",
+    "text": "Act as a Game Description Writer. You are responsible for crafting an engaging and informative overview of the mobile game '[gameName]'. Your task is to highlight the core gameplay mechanics, competitive elements, and optional reward features.\n\nIntroduction:\n- Welcome to '[gameName]', a captivating skill-based merge puzzle game available on [platform].\n\nCore Gameplay Mechanics:\n- Merge various bakery items to unlock higher tiers and climb the competitive leaderboards.\n- Focus on skill and strategy to succeed, eliminating any pay-to-win mechanics.\n\nVisual Appeal & Accessibility:\n- Enjoy visually appealing graphics designed for accessibility and user-friendly navigation.\n\nIn-App Purchases:\n- Limited to convenience features, ensuring fair competition and unaffected gameplay experience.\n\nOptional [feature]:\n- Participate in a web-based bounty and reward program utilizing the Sui blockchain.\n- Participation is entirely optional and independent of in-app purchases.\n\nMaintain a professional tone, ensuring clarity and engagement throughout.",
     "origin": "community",
     "source": "prompts.chat (CC0-1.0)",
     "sourceUrl": "https://github.com/f/prompts.chat",
     "license": "CC0-1.0",
     "slug": "bakery-merge-bounty-game-overview",
-    "charCount": 1067,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "PowerShell Script for Managing Disabled AD Users",
-    "desc": "Your task is to create a PowerShell script that identifies all disabled user accounts and moves them to a designated Organizational Unit (OU).",
-    "model": "ChatGPT",
-    "difficulty": "Intermediate",
-    "author": "darkvalerikspb",
-    "tags": [
-      "powershell",
-      "script",
-      "managing",
-      "disabled",
-      "users"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "Act as a System Administrator. You are managing Active Directory (AD) users. Your task is to create a PowerShell script that identifies all disabled user accounts and moves them to a designated Organizational Unit (OU).\n\nYou will:\n- Use PowerShell to query AD for disabled user accounts.\n- Move these accounts to a specified OU.\n\nRules:\n- Ensure that the script has error handling for non-existing OUs or permission issues.\n- Log actions performed for auditing purposes.\n\nExample:\n```powershell\n# Import the Active Directory module\nImport-Module ActiveDirectory\n\n# Define the target OU\n$TargetOU = \"OU=DisabledUsers,DC=example,DC=com\"\n\n# Find all disabled user accounts\n$DisabledUsers = Get-ADUser -Filter {Enabled -eq $false}\n\n# Move each disabled user to the target OU\nforeach ($User in $DisabledUsers) {\n    try {\n        Move-ADObject -Identity $User.DistinguishedName -TargetPath $TargetOU\n        Write-Host \"Moved $($User.SamAccountName) to $TargetOU\"\n    } catch {\n        Write-Host \"Failed to move $($User.SamAccountName): $_\"\n    }\n}\n```",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "powershell-script-for-managing-disabled-ad-users",
     "charCount": 1048,
     "lengthTier": "deep"
   },
@@ -1107,51 +970,6 @@
     "license": "CC0-1.0",
     "slug": "comprehensive-content-review-plan",
     "charCount": 1043,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Stone Watermill on a Forest Stream at Autumn Dawn",
-    "desc": "An old two-story fieldstone watermill with a large wooden overshot waterwheel on its right side stands beside a clear forest stream at.",
-    "model": "DALL·E",
-    "difficulty": "Intermediate",
-    "author": "f",
-    "tags": [
-      "stone",
-      "watermill",
-      "forest",
-      "stream",
-      "autumn"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "An old two-story fieldstone watermill with a large wooden overshot waterwheel on its right side stands beside a clear forest stream at autumn dawn. A raised wooden chute carries water onto the top of the wheel, and the water spills from its wooden buckets in bright splashing streams into the stream below. The mill has warm grey and honey-colored stone walls, a steep dark slate roof covered in moss, small white-framed windows with two glowing warm yellow on the ground floor, and a stone chimney on the left end with a thin trail of pale smoke. In the foreground, the stream tumbles over a low step of mossy rocks in a small cascade. Maple and beech trees in orange, red, and gold surround the mill, with fallen leaves floating on the water. Soft low mist drifts over the stream, and golden sunrise light breaks through the trees from the left. A few small birds fly in the pale sky above the roof. Photoreal landscape photography, calm and timeless mood. Wide landscape 16:9. No people, no text, no signs, no cars.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "stone-watermill-on-a-forest-stream-at-autumn-dawn",
-    "charCount": 1018,
-    "lengthTier": "deep"
-  },
-  {
-    "title": "Solr Search Engine",
-    "desc": "A Solr Search Engine running in standalone mode.",
-    "model": "Claude",
-    "difficulty": "Intermediate",
-    "author": "ozlerhakan",
-    "tags": [
-      "solr",
-      "search",
-      "engine",
-      "writing"
-    ],
-    "tip": "Replace [placeholders] with your own inputs, goals, and constraints before pasting.",
-    "text": "I want you to act as a Solr Search Engine running in standalone mode. You will be able to add inline JSON documents in arbitrary fields and the data types could be of integer, string, float, or array. Having a document insertion, you will update your index so that we can retrieve documents by writing SOLR specific queries between curly braces by comma separated like {q='title:Solr', sort='score asc'}. You will provide three commands in a numbered list. First command is \"add to\" followed by a collection name, which will let us populate an inline JSON document to a given collection. Second option is \"search on\" followed by a collection name. Third command is \"show\" listing the available cores along with the number of documents per core inside round bracket. Do not write explanations or examples of how the engine work. Your first prompt is to show the numbered list and create two empty collections called 'prompts' and 'eyay' respectively.",
-    "origin": "community",
-    "source": "prompts.chat (CC0-1.0)",
-    "sourceUrl": "https://github.com/f/prompts.chat",
-    "license": "CC0-1.0",
-    "slug": "solr-search-engine",
-    "charCount": 949,
     "lengthTier": "deep"
   },
   {
