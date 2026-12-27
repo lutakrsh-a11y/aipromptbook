@@ -27,29 +27,52 @@
   if (jInput) {
     const status = document.getElementById('jsonValStatus');
     const out = document.getElementById('jsonValOut');
+    const outWrap = document.getElementById('jsonOutWrap');
     document.getElementById('jsonValBtn')?.addEventListener('click', () => {
+      const raw = (jInput.value || '').trim();
+      if (!raw) {
+        status.innerHTML = `<div class="tip-callout"><strong>Empty input</strong>Paste a JSON prompt object or messages array above first.</div>`;
+        if (outWrap) outWrap.style.display = 'none';
+        return;
+      }
       try {
-        const obj = JSON.parse(jInput.value);
-        const keys = obj && typeof obj === 'object' ? Object.keys(obj) : [];
-        const checks = [
-          ['Valid JSON syntax', true],
+        const obj = JSON.parse(raw);
+        const isArray = Array.isArray(obj);
+        const isObj = obj !== null && typeof obj === 'object' && !isArray;
+        const keys = isObj ? Object.keys(obj) : [];
+        const checks = isObj ? [
+          ['Valid JSON object', true],
           ['Has role / system field', keys.some(k => /role|system/i.test(k))],
-          ['Has task / instructions / prompt field', keys.some(k => /task|instruction|prompt|objective|goal/i.test(k))],
+          ['Has task / instructions / prompt field', keys.some(k => /task|instruction|prompt|objective|goal|content/i.test(k))],
           ['Has rules / constraints field', keys.some(k => /rule|constraint|guardrail/i.test(k))],
           ['Has output_format / schema field', keys.some(k => /format|schema|output/i.test(k))],
+        ] : isArray ? [
+          ['Valid JSON array', true],
+          ['Non-empty messages array', obj.length > 0],
+          ['Items are objects with role/content', obj.length > 0 && obj.every(m => m && typeof m === 'object' && !Array.isArray(m) && ('role' in m || 'content' in m || 'prompt' in m))],
+          ['Contains system / role prompt', obj.some(m => m && typeof m === 'object' && /system|developer/i.test(String(m.role || '')))],
+        ] : [
+          ['Valid JSON syntax', true],
+          ['Structured JSON object or array (got primitive)', false],
         ];
         status.innerHTML = `<div class="checks-grid">${checks.map(([label, ok]) => `<div class="check-row ${ok ? 'pass' : 'miss'}"><span class="check-icon">${ok ? '✓' : '×'}</span><strong>${esc(label)}</strong></div>`).join('')}</div>`;
         out.textContent = JSON.stringify(obj, null, 2);
-        document.getElementById('jsonOutWrap').style.display = 'block';
+        if (outWrap) outWrap.style.display = 'block';
         window.PBStore?.awardXP?.(6, 'tool');
-        toast('Valid JSON formatted!');
+        toast(isObj || isArray ? 'Valid JSON formatted!' : 'Valid JSON primitive — wrap in an object for prompt schemas.');
       } catch (err) {
         status.innerHTML = `<div class="tip-callout" style="border-left-color:#c95240;background:rgba(201,82,64,.1)"><strong style="color:#c95240">Invalid JSON</strong>${esc(err.message)}</div>`;
+        if (outWrap) outWrap.style.display = 'none';
       }
     });
     document.getElementById('jsonMinBtn')?.addEventListener('click', () => {
-      try { out.textContent = JSON.stringify(JSON.parse(jInput.value)); document.getElementById('jsonOutWrap').style.display = 'block'; toast('Minified JSON ready!'); }
-      catch { toast('Fix JSON syntax errors first.'); }
+      const raw = (jInput.value || '').trim();
+      if (!raw) { toast('Paste JSON first.'); return; }
+      try {
+        out.textContent = JSON.stringify(JSON.parse(raw));
+        if (outWrap) outWrap.style.display = 'block';
+        toast('Minified JSON ready!');
+      } catch { toast('Fix JSON syntax errors first.'); }
     });
     document.getElementById('jsonCopyBtn')?.addEventListener('click', () => copy(out.textContent, 'JSON copied!'));
   }
@@ -100,15 +123,21 @@
     function updateNeg() {
       const chosen = [...listBox.querySelectorAll('input:checked')].map(i => i.value);
       const extra = (document.getElementById('negExtra')?.value || '').trim();
-      const all = extra ? [...chosen, ...extra.split(',').map(x => x.trim()).filter(Boolean)] : chosen;
-      out.textContent = `--no ${all.join(', ')}`;
+      const all = [...new Set([...chosen, ...(extra ? extra.split(',').map(x => x.trim()).filter(Boolean) : [])])];
+      out.textContent = all.length ? `--no ${all.join(', ')}` : '';
       sdOut.textContent = all.join(', ');
     }
     presetSel?.addEventListener('change', renderPreset);
     listBox?.addEventListener('change', updateNeg);
     document.getElementById('negExtra')?.addEventListener('input', updateNeg);
-    document.getElementById('negCopyMj')?.addEventListener('click', () => copy(out.textContent, 'Midjourney --no flags copied!'));
-    document.getElementById('negCopySd')?.addEventListener('click', () => copy(sdOut.textContent, 'Negative prompt copied!'));
+    document.getElementById('negCopyMj')?.addEventListener('click', () => {
+      if (!out.textContent) { toast('Select at least one item or enter custom exclusions.'); return; }
+      copy(out.textContent, 'Midjourney --no flags copied!');
+    });
+    document.getElementById('negCopySd')?.addEventListener('click', () => {
+      if (!sdOut.textContent) { toast('Select at least one item or enter custom exclusions.'); return; }
+      copy(sdOut.textContent, 'Negative prompt copied!');
+    });
     renderPreset();
   }
 

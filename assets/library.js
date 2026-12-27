@@ -1,15 +1,26 @@
 /* AI Prompt Book 2.0 — Personal Local Library (/library/) — Zero Login, 100% Browser Storage */
 (() => {
-  const root = document.getElementById('libraryApp');
-  if (!root || !window.PBStore) return;
-
   const esc = (s = '') => String(s).replace(/[&<>'"]/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
   }[c]));
+  const safeSlug = s => typeof s === 'string' && /^[a-z0-9-]+$/i.test(s);
+  const hasOwn = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
 
+  let root = null;
+  let initialized = false;
   let indexPromise = null;
   function loadIndex() {
-    if (!indexPromise) indexPromise = fetch('/prompts-index.json').then(r => r.json());
+    if (!indexPromise) {
+      indexPromise = fetch('/prompts-index.json')
+        .then(r => {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .catch(err => {
+          indexPromise = null;
+          throw err;
+        });
+    }
     return indexPromise;
   }
 
@@ -26,6 +37,8 @@
   }
 
   function renderCard(p, removeFolder = '') {
+    const slugOk = safeSlug(p?.s);
+    const href = slugOk ? `/prompt/${esc(p.s)}/` : '/explore/';
     return `<article class="prompt-card">
       <div class="card-art accent-${esc(p.a || 'one')}">
         <span class="art-model">${esc(p.m || 'AI')}</span>
@@ -38,11 +51,11 @@
             ? `<button class="btn-ghost btn-sm" type="button" data-rm-folder="${esc(removeFolder)}" data-rm-slug="${esc(p.s)}" aria-label="Remove from folder">Remove</button>`
             : `<button class="heart-btn saved" type="button" data-save-btn="${esc(p.s)}" aria-label="Remove saved">♥</button>`}
         </div>
-        <h3 class="card-title"><a href="/prompt/${esc(p.s)}/">${esc(p.t)}</a></h3>
+        <h3 class="card-title"><a href="${href}">${esc(p.t)}</a></h3>
         <p class="card-desc">${esc(p.d || '')}</p>
         <div class="card-foot">
           <span class="card-meta">${esc(p.df || 'Ready')}</span>
-          <a class="btn-secondary btn-sm" href="/prompt/${esc(p.s)}/">Open →</a>
+          <a class="btn-secondary btn-sm" href="${href}">Open →</a>
         </div>
       </div>
     </article>`;
@@ -64,11 +77,11 @@
     if (activeTab === 'saved') {
       bodyHtml = saved.length
         ? `<div class="prompt-grid">${saved.map(p => renderCard(p)).join('')}</div>`
-        : `<div class="empty-state"><h3>No saved prompts yet</h3><p>Click the ♥ heart on any prompt to bookmark it here — stored privately in your browser, zero login needed.</p><a class="btn-primary btn-sm" href="/explore/" style="margin-top:12px">Explore 1,233 Curated Prompts →</a></div>`;
+        : `<div class="empty-state"><h3>No saved prompts yet</h3><p>Click the ♥ heart on any prompt to bookmark it here — stored privately in your browser, zero login needed.</p><a class="btn-primary btn-sm" href="/explore/" style="margin-top:12px">Explore Curated Prompts →</a></div>`;
     } else if (activeTab === 'folders') {
       const fNames = Object.keys(folders);
-      if (!folders[activeFolder]) activeFolder = fNames[0] || 'Favorites';
-      const items = (folders[activeFolder] || []).map(s => map[s]).filter(Boolean);
+      if (!hasOwn(folders, activeFolder)) activeFolder = fNames[0] || 'Favorites';
+      const items = (hasOwn(folders, activeFolder) ? folders[activeFolder] : []).map(s => map[s]).filter(Boolean);
       bodyHtml = `
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
           <input id="newFolderName" placeholder="New folder name (e.g., Client Pitch)" maxlength="36" style="height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);min-width:220px" />
@@ -83,8 +96,9 @@
           ? `<div class="prompt-grid">${items.map(p => renderCard(p, activeFolder)).join('')}</div>`
           : `<div class="empty-state"><h3>"${esc(activeFolder)}" is empty</h3><p>Open any prompt page and click <strong>+ Folder</strong> to organize it right here.</p><a class="btn-secondary btn-sm" href="/explore/" style="margin-top:12px">Browse Prompts →</a></div>`}`;
     } else {
-      bodyHtml = recent.length
-        ? `<div class="prompt-grid">${recent.map(r => `<article class="prompt-card"><div class="card-body"><div class="card-top"><span class="pill model">${esc(r.model)}</span><span class="pill">${esc(r.catShort || '')}</span></div><h3 class="card-title"><a href="/prompt/${esc(r.slug)}/">${esc(r.title)}</a></h3><div class="card-foot"><span class="card-meta">Recently viewed</span><a class="btn-secondary btn-sm" href="/prompt/${esc(r.slug)}/">Open →</a></div></div></article>`).join('')}</div>`
+      const safeRecent = recent.filter(r => safeSlug(r?.slug));
+      bodyHtml = safeRecent.length
+        ? `<div class="prompt-grid">${safeRecent.map(r => `<article class="prompt-card"><div class="card-body"><div class="card-top"><span class="pill model">${esc(r.model)}</span><span class="pill">${esc(r.catShort || '')}</span></div><h3 class="card-title"><a href="/prompt/${esc(r.slug)}/">${esc(r.title)}</a></h3><div class="card-foot"><span class="card-meta">Recently viewed</span><a class="btn-secondary btn-sm" href="/prompt/${esc(r.slug)}/">Open →</a></div></div></article>`).join('')}</div>`
         : `<div class="empty-state"><h3>No history yet</h3><p>Prompts you visit will appear here automatically for quick recall.</p></div>`;
     }
 
@@ -134,7 +148,8 @@
       if (PBStore.deleteFolder(activeFolder)) { activeFolder = 'Favorites'; toast('Folder deleted.'); render(); }
     });
     document.getElementById('expFolderMdBtn')?.addEventListener('click', () => {
-      const fItems = (PBStore.getFolders()[activeFolder] || []).map(s => map[s]).filter(Boolean);
+      const curFolders = PBStore.getFolders();
+      const fItems = (hasOwn(curFolders, activeFolder) ? curFolders[activeFolder] : []).map(s => map[s]).filter(Boolean);
       const md = [
         `# ${activeFolder} — Promptsbook Collection`,
         `> Exported from https://aipromptbook.store/library/`,
@@ -150,7 +165,8 @@
       toast(`Exported ${fItems.length} prompts as Markdown!`);
     });
     document.getElementById('expFolderAnkiBtn')?.addEventListener('click', () => {
-      const fItems = (PBStore.getFolders()[activeFolder] || []).map(s => map[s]).filter(Boolean);
+      const curFolders = PBStore.getFolders();
+      const fItems = (hasOwn(curFolders, activeFolder) ? curFolders[activeFolder] : []).map(s => map[s]).filter(Boolean);
       const csvSafe = s => String(s || '').replace(/[\r\n;]+/g, ' ').trim();
       const rows = fItems.map(p => `${csvSafe(p.t)} (${csvSafe(p.m)});${csvSafe(p.d)} — https://aipromptbook.store/prompt/${p.s}/`);
       const blob = new Blob([rows.join('\n') + '\n'], { type: 'text/csv;charset=utf-8' });
@@ -192,8 +208,22 @@
     });
   }
 
-  document.addEventListener('click', e => {
-    if (e.target.closest('[data-save-btn]')) setTimeout(render, 60);
-  });
-  render();
+  function init() {
+    if (initialized) return true;
+    root = document.getElementById('libraryApp');
+    if (!root || !window.PBStore) return false;
+    initialized = true;
+    document.addEventListener('click', e => {
+      if (e.target.closest('[data-save-btn]')) setTimeout(render, 60);
+    });
+    render();
+    return true;
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  } else if (!init()) {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+    window.addEventListener('load', init, { once: true });
+  }
 })();

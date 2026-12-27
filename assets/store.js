@@ -18,6 +18,10 @@
     'Coding & Dev': [],
   };
 
+  const BAD_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
+  const safeSlug = s => typeof s === 'string' && /^[a-z0-9-]+$/i.test(s);
+  const safeUrl = u => typeof u === 'string' && /^https?:\/\//i.test(u.trim());
+
   function read(key, fallback) {
     try {
       const raw = localStorage.getItem(key);
@@ -82,38 +86,49 @@
 
   function getSaved() {
     const arr = read(KEYS.saved, []);
-    return Array.isArray(arr) ? arr : [];
+    return Array.isArray(arr) ? arr.filter(safeSlug) : [];
   }
   function setSaved(list) {
-    write(KEYS.saved, [...new Set(list)]);
+    const clean = Array.isArray(list) ? list.filter(safeSlug) : [];
+    write(KEYS.saved, [...new Set(clean)]);
   }
 
   function getFolders() {
     const f = read(KEYS.folders, null);
-    if (f && typeof f === 'object' && !Array.isArray(f)) return f;
+    if (f && typeof f === 'object' && !Array.isArray(f)) {
+      const clean = {};
+      for (const [k, v] of Object.entries(f)) {
+        if (!BAD_KEYS.has(k) && typeof k === 'string' && Array.isArray(v)) {
+          clean[k.slice(0, 36)] = v.filter(safeSlug);
+        }
+      }
+      if (!Object.prototype.hasOwnProperty.call(clean, 'Favorites')) clean['Favorites'] = [];
+      return clean;
+    }
     const init = JSON.parse(JSON.stringify(DEFAULT_FOLDERS));
     write(KEYS.folders, init);
     return init;
   }
   function createFolder(name) {
     const clean = String(name || '').trim().slice(0, 36);
-    if (!clean) return false;
+    if (!clean || BAD_KEYS.has(clean)) return false;
     const f = getFolders();
-    if (f[clean]) return false;
+    if (Object.prototype.hasOwnProperty.call(f, clean)) return false;
     f[clean] = [];
     write(KEYS.folders, f);
     return true;
   }
   function deleteFolder(name) {
     const f = getFolders();
-    if (!f[name] || name === 'Favorites') return false;
+    if (BAD_KEYS.has(name) || !Object.prototype.hasOwnProperty.call(f, name) || name === 'Favorites') return false;
     delete f[name];
     write(KEYS.folders, f);
     return true;
   }
   function toggleInFolder(folderName, slug) {
+    if (!folderName || BAD_KEYS.has(folderName) || !safeSlug(slug)) return false;
     const f = getFolders();
-    if (!f[folderName]) f[folderName] = [];
+    if (!Object.prototype.hasOwnProperty.call(f, folderName)) f[folderName] = [];
     const exists = f[folderName].includes(slug);
     f[folderName] = exists ? f[folderName].filter(x => x !== slug) : [...f[folderName], slug];
     write(KEYS.folders, f);
@@ -123,12 +138,19 @@
 
   function getRecent() {
     const arr = read(KEYS.recent, []);
-    return Array.isArray(arr) ? arr : [];
+    return Array.isArray(arr) ? arr.filter(x => x && typeof x === 'object' && safeSlug(x.slug)) : [];
   }
   function recordView(item) {
-    if (!item || !item.slug) return;
+    if (!item || !safeSlug(item.slug)) return;
     const rec = getRecent().filter(x => x.slug !== item.slug);
-    rec.unshift({ slug: item.slug, title: item.title, model: item.model, cat: item.cat, catShort: item.catShort, ts: Date.now() });
+    rec.unshift({
+      slug: item.slug,
+      title: String(item.title || '').slice(0, 140),
+      model: String(item.model || '').slice(0, 40),
+      cat: String(item.cat || '').slice(0, 60),
+      catShort: String(item.catShort || '').slice(0, 40),
+      ts: Date.now(),
+    });
     write(KEYS.recent, rec.slice(0, 24));
     awardXP(2, 'view', { cat: item.cat });
   }
@@ -144,17 +166,61 @@
     };
   }
   function importAll(payload) {
-    if (!payload || typeof payload !== 'object') throw new Error('Invalid backup file.');
-    if (Array.isArray(payload.saved)) setSaved(payload.saved.filter(x => typeof x === 'string'));
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+      throw new Error('Invalid backup file.');
+    }
+    if (Array.isArray(payload.saved)) {
+      setSaved(payload.saved.filter(safeSlug));
+    }
     if (payload.folders && typeof payload.folders === 'object' && !Array.isArray(payload.folders)) {
       const clean = {};
       for (const [k, v] of Object.entries(payload.folders)) {
-        if (typeof k === 'string' && Array.isArray(v)) clean[k.slice(0, 36)] = v.filter(x => typeof x === 'string');
+        if (typeof k === 'string' && !BAD_KEYS.has(k) && Array.isArray(v)) {
+          const name = k.trim().slice(0, 36);
+          if (name && !BAD_KEYS.has(name)) {
+            clean[name] = [...new Set(v.filter(safeSlug))];
+          }
+        }
       }
+      if (!Object.prototype.hasOwnProperty.call(clean, 'Favorites')) clean['Favorites'] = [];
       write(KEYS.folders, clean);
     }
-    if (Array.isArray(payload.recent)) write(KEYS.recent, payload.recent.slice(0, 24));
-    if (payload.stats && typeof payload.stats === 'object') write(KEYS.stats, payload.stats);
+    if (Array.isArray(payload.recent)) {
+      const cleanRecent = payload.recent
+        .filter(x => x && typeof x === 'object' && !Array.isArray(x) && safeSlug(x.slug))
+        .slice(0, 24)
+        .map(x => ({
+          slug: x.slug,
+          title: String(x.title || '').slice(0, 140),
+          model: String(x.model || '').slice(0, 40),
+          cat: String(x.cat || '').slice(0, 60),
+          catShort: String(x.catShort || '').slice(0, 40),
+          ts: Number.isFinite(Number(x.ts)) ? Number(x.ts) : Date.now(),
+        }));
+      write(KEYS.recent, cleanRecent);
+    }
+    if (payload.stats && typeof payload.stats === 'object' && !Array.isArray(payload.stats)) {
+      const s = payload.stats;
+      const cleanCats = {};
+      if (s.catCounts && typeof s.catCounts === 'object' && !Array.isArray(s.catCounts)) {
+        for (const [ck, cv] of Object.entries(s.catCounts)) {
+          if (!BAD_KEYS.has(ck) && safeSlug(ck) && Number.isFinite(Number(cv)) && Number(cv) >= 0) {
+            cleanCats[ck] = Math.floor(Number(cv));
+          }
+        }
+      }
+      write(KEYS.stats, {
+        xp: Math.max(0, Math.floor(Number(s.xp) || 0)),
+        streak: Math.max(0, Math.floor(Number(s.streak) || 0)),
+        lastActiveDay: typeof s.lastActiveDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lastActiveDay) ? s.lastActiveDay : '',
+        views: Math.max(0, Math.floor(Number(s.views) || 0)),
+        copies: Math.max(0, Math.floor(Number(s.copies) || 0)),
+        toolsUsed: Math.max(0, Math.floor(Number(s.toolsUsed) || 0)),
+        searches: Math.max(0, Math.floor(Number(s.searches) || 0)),
+        catCounts: cleanCats,
+      });
+      updateStreakUI();
+    }
   }
   function clearAll() {
     Object.values(KEYS).forEach(k => {
@@ -176,6 +242,7 @@
   }
 
   window.PBStore = {
+    safeSlug, safeUrl,
     getStats, awardXP, getLevel,
     getSaved, setSaved,
     getFolders, createFolder, deleteFolder, toggleInFolder,

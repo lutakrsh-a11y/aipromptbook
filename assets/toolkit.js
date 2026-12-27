@@ -50,22 +50,37 @@
     return Math.max(1, Math.round((chars / 4.1) * 0.65 + (words * 1.32) * 0.35 + symbols * 0.12));
   }
 
-  // Same honest 8-rule grader used in /grader/
-  function gradePrompt(raw = '') {
+  // Same category/model-aware visual/video vs text rubric as build.js & /grader/
+  function isVisualPrompt(raw = '', model = '', cat = '') {
+    if (cat === 'image-generation' || cat === 'video-audio') return true;
+    if (/midjourney|dall|sora|runway|imagen|flux/i.test(String(model || ''))) return true;
+    return /(--ar\s+\d+:\d+|--no\b|\bmidjourney\b|\bsora\b|\brunway\b|\bdall[·\s-]?e\b)/i.test(raw);
+  }
+
+  function gradePrompt(raw = '', model = '', cat = '') {
     const low = raw.toLowerCase();
-    const checks = [
+    const visual = isVisualPrompt(raw, model, cat);
+    const checks = visual ? [
+      { name: 'Subject & Framing', pts: 18, pass: /\b(portrait|product|subject|scene|wide shot|close[- ]up|editorial|landscape|interior|logo|icon|bottle|street|character|architecture|still life|macro|aerial|silhouette|composition|foreground|background)\b/i.test(raw) },
+      { name: 'Lighting, Atmosphere & Motion', pts: 18, pass: /\b(light|lighting|sunlight|golden hour|softbox|rim light|backlit|shadow|volumetric|ambient|neon|dusk|overcast|chiaroscuro|diffused|glow|motion|pan|dolly|tracking|handheld|slow[- ]mo|zoom|orbit|timelapse)\b/i.test(raw) },
+      { name: 'Camera, Lens & Angle', pts: 16, pass: /\b(35mm|50mm|85mm|24mm|lens|aperture|f\/[0-9]|bokeh|depth of field|iso|camera|shot on|angle|eye[- ]level|low[- ]angle|overhead|top[- ]down|isometric|macro|cinematic framing|aspect)\b/i.test(raw) },
+      { name: 'Materials, Style & Palette', pts: 16, pass: /\b(film|kodak|grain|matte|glossy|ceramic|linen|wood|brass|minimal|palette|pastel|monochrome|muted|vibrant|texture|editorial|photorealistic|watercolor|vector|3d|octane|unreal|aesthetic|style)\b/i.test(raw) },
+      { name: 'Aspect Ratio & Specs', pts: 14, pass: /(--ar\s+\d+:\d+|--v\s+\d+|--style|--s\s+\d+|--stylize|\b(16:9|9:16|4:5|1:1|3:2|2:3|21:9)\b|\b\d+\s*(s|sec|seconds|fps)\b|\b(4k|8k|hd)\b)/i.test(raw) },
+      { name: 'Negative Exclusions (--no)', pts: 10, pass: /(--no\b|\b(avoid|no text|no watermark|without|exclude|negative|never|no blur|no distortion|no logos?)\b)/i.test(raw) },
+      { name: 'Reusable [Placeholders] / Detail', pts: 8, pass: /\[[^\]\n]{2,50}\]/.test(raw) || raw.trim().length >= 120 },
+    ] : [
       { name: 'Clear Role / Persona', pts: 12, pass: /\b(act as|you are|operate as|role:|<role|<role_and_goal>|# role)\b/i.test(raw) },
-      { name: 'Specific Action Verb', pts: 15, pass: /\b(audit|rewrite|compare|build|extract|design|debug|review|draft|outline|summarize|analyze|generate|create|optimize|rank|convert|evaluate)\b/i.test(raw) },
-      { name: 'Audience / Context', pts: 13, pass: /\b(audience|reader|target|customer|user|context|level|beginner|senior|founder|student|goal:)\b/i.test(raw) },
-      { name: 'Explicit Output Format', pts: 15, pass: /\b(format|table|bullet|json|markdown|checklist|sections|heading|words|sentences|lines|<=|max \d|columns|step-by-step|output)\b/i.test(raw) },
+      { name: 'Specific Action Verb', pts: 15, pass: /\b(audit|rewrite|compare|build|extract|design|debug|review|draft|outline|summarize|analyze|generate|create|optimize|rank|convert|evaluate|fix|refactor)\b/i.test(raw) },
+      { name: 'Audience / Context', pts: 13, pass: /\b(audience|reader|target|customer|user|context|level|beginner|senior|founder|student|goal:|stack|file|repo)\b/i.test(raw) },
+      { name: 'Explicit Output Format', pts: 15, pass: /\b(format|table|bullet|json|markdown|checklist|sections|heading|words|sentences|lines|<=|max \d|columns|step-by-step|output|diff)\b/i.test(raw) },
       { name: 'Constraints / Rules', pts: 15, pass: /\b(must|never|do not|don't|avoid|without|constraint|rules|exclude|no fluff|--no|limit|strictly|ban)\b/i.test(raw) },
-      { name: 'Grounding Anchor', pts: 10, pass: /\b(uncertain|verified|do not invent|don't invent|do not fabricate|primary source|cite only|only supplied|only provided|no hallucinat)\b/i.test(raw) },
+      { name: 'Grounding Anchor', pts: 10, pass: /\b(uncertain|verified|do not invent|don't invent|do not fabricate|primary source|cite only|only supplied|only provided|no hallucinat|assumptions)\b/i.test(raw) },
       { name: 'Reusable [Placeholders]', pts: 10, pass: /\[[^\]\n]{2,50}\]/.test(raw) },
       { name: 'No Hidden-CoT Bloat', pts: 10, pass: !/\b(think step by step|chain[- ]of[- ]thought|private reasoning|<thinking>|scratchpad)\b/i.test(low) },
     ];
     let score = checks.reduce((s, c) => s + (c.pass ? c.pts : 0), 0);
     if (raw.trim().length < 40) score = Math.min(score, 25);
-    return { score, checks, tokens: estimateTokens(raw) };
+    return { score, checks, tokens: estimateTokens(raw), visual };
   }
 
   // ===== 1. TOKEN & API COST ESTIMATOR (/tools/token-estimator/) =====
@@ -146,6 +161,15 @@
       const winner = ga.score === gb.score ? 'Tie!' : (ga.score > gb.score ? 'Prompt A Wins' : 'Prompt B Wins');
       const box = document.getElementById('cmpResult');
       box.style.display = 'block';
+      const maxRows = Math.max(ga.checks.length, gb.checks.length);
+      const rowsHtml = Array.from({ length: maxRows }, (_, i) => {
+        const ca = ga.checks[i];
+        const cb = gb.checks[i];
+        const label = (ca && cb && ca.name === cb.name)
+          ? ca.name
+          : [ca?.name, cb?.name].filter(Boolean).join(' / ');
+        return `<tr><td><strong>${esc(label)}</strong></td><td>${ca ? (ca.pass ? '✓ Pass' : '× Missing') : '—'}</td><td>${cb ? (cb.pass ? '✓ Pass' : '× Missing') : '—'}</td></tr>`;
+      }).join('');
       box.innerHTML = `
         <div class="grader-score-card">
           <div class="score-badge" style="border-color:var(--plum);color:var(--plum)"><strong>${ga.score}</strong><span>Prompt A</span></div>
@@ -158,9 +182,7 @@
         </div>
         <table class="cmp-table">
           <thead><tr><th>Quality Signal</th><th>Prompt A</th><th>Prompt B</th></tr></thead>
-          <tbody>
-            ${ga.checks.map((c, i) => `<tr><td><strong>${esc(c.name)}</strong></td><td>${c.pass ? '✓ Pass' : '× Missing'}</td><td>${gb.checks[i].pass ? '✓ Pass' : '× Missing'}</td></tr>`).join('')}
-          </tbody>
+          <tbody>${rowsHtml}</tbody>
         </table>
       `;
       window.PBStore?.awardXP?.(8, 'tool');
@@ -201,8 +223,29 @@
           output_format: 'structured_markdown',
         }, null, 2);
       } else {
-        const desc = cleaned.replace(/[.!?\n]+/g, ', ').replace(/\s*,\s*,+/g, ', ').replace(/\s+/g, ' ').trim();
-        formatted = `${desc}, natural directional lighting, tactile real materials, clean composition, 50mm lens, restrained harmonious palette --ar 16:9 --no text, watermark, logo, blurry, clutter`;
+        const hasAr = /--ar\s+\S+/i.test(cleaned);
+        const hasNo = /--no\b/i.test(cleaned);
+        const arMatch = cleaned.match(/--ar\s+\S+/i);
+        const noMatch = cleaned.match(/--no\s+[^\n]+?(?=\s--[a-z]+|$)/i);
+        const bodyOnly = cleaned
+          .replace(/--ar\s+\S+/gi, '')
+          .replace(/--no\s+[^\n]+?(?=\s--[a-z]+|$)/gi, '')
+          .replace(/--no\b/gi, '')
+          .replace(/[.!?\n]+/g, ', ')
+          .replace(/\s*,\s*,+/g, ', ')
+          .replace(/^[\s,]+|[\s,]+$/g, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const arFlag = hasAr ? arMatch[0].trim() : '--ar 16:9';
+        const noFlag = (hasNo && noMatch) ? noMatch[0].trim() : '--no text, watermark, logo, blurry, clutter';
+        const enhancers = [];
+        if (!/\blight/i.test(bodyOnly)) enhancers.push('natural directional lighting');
+        if (!/\b(texture|material|grain|editorial|minimal)/i.test(bodyOnly)) enhancers.push('tactile real materials');
+        if (!/\b(composition|framing|shot|angle)/i.test(bodyOnly)) enhancers.push('clean composition');
+        if (!/\b(\d+mm|lens)/i.test(bodyOnly)) enhancers.push('50mm lens');
+        if (!/\bpalette\b/i.test(bodyOnly)) enhancers.push('restrained harmonious palette');
+        const parts = [bodyOnly, ...enhancers].filter(Boolean).join(', ');
+        formatted = `${parts} ${arFlag} ${noFlag}`.replace(/\s+/g, ' ').trim();
       }
       out.textContent = formatted;
       outWrap.style.display = 'block';

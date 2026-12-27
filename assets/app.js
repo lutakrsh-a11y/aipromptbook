@@ -2,21 +2,26 @@
   const SAVED_KEY = 'pb_saved_slugs';
   const THEME_KEY = 'pb_theme';
   let indexCache = null;
-  let vaultCache = null;
 
   const esc = (s = '') => String(s).replace(/[&<>'"]/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
   }[c]));
+  const safeSlug = s => typeof s === 'string' && /^[a-z0-9-]+$/i.test(s);
+  const safeUrl = u => typeof u === 'string' && /^https?:\/\//i.test(u.trim());
 
   function getSaved() {
-    try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); }
-    catch { return []; }
+    try {
+      const arr = JSON.parse(localStorage.getItem(SAVED_KEY) || '[]');
+      return Array.isArray(arr) ? arr.filter(safeSlug) : [];
+    } catch { return []; }
   }
   function setSaved(list) {
-    localStorage.setItem(SAVED_KEY, JSON.stringify([...new Set(list)]));
+    const clean = Array.isArray(list) ? list.filter(safeSlug) : [];
+    localStorage.setItem(SAVED_KEY, JSON.stringify([...new Set(clean)]));
     updateSavedUI();
   }
   function toggleSaved(slug) {
+    if (!safeSlug(slug)) return false;
     const list = getSaved();
     const exists = list.includes(slug);
     const next = exists ? list.filter(x => x !== slug) : [...list, slug];
@@ -159,6 +164,7 @@
     if (folderBtn && window.PBStore) {
       e.preventDefault();
       const slug = folderBtn.dataset.addFolder;
+      if (!safeSlug(slug)) return;
       const sel = document.getElementById('promptFolderSelect');
       const target = sel?.value || 'Favorites';
       const added = window.PBStore.toggleInFolder(target, slug);
@@ -175,6 +181,7 @@
   async function loadIndex() {
     if (indexCache) return indexCache;
     const res = await fetch('/prompts-index.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     indexCache = await res.json();
     return indexCache;
   }
@@ -205,10 +212,10 @@
         }).slice(0, 14)
       : data.slice(0, 10);
     if (!matches.length) {
-      box.innerHTML = `<div style="padding:20px;text-align:center;color:var(--muted);font-size:14px">No featured prompt matched “${esc(q)}”. <a href="/vault/?q=${encodeURIComponent(q)}" style="color:var(--plum);font-weight:600">Search the 1,800+ Prompt Vault →</a></div>`;
+      box.innerHTML = `<div style="padding:20px;text-align:center;color:var(--muted);font-size:14px">No featured prompt matched “${esc(q)}”. <a href="/vault/?q=${encodeURIComponent(q)}" style="color:var(--plum);font-weight:600">Search the 2,700+ Prompt Vault →</a></div>`;
       return;
     }
-    box.innerHTML = matches.map(p => `
+    box.innerHTML = matches.filter(p => safeSlug(p.s)).map(p => `
       <a class="cmd-item" href="/prompt/${esc(p.s)}/">
         <div>
           <strong>${esc(p.t)}</strong>
@@ -269,13 +276,15 @@
           const val = inp.value.trim();
           if (val) {
             const key = inp.dataset.var.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            out = out.replace(new RegExp('\\[' + key + '\\]', 'g'), val);
+            out = out.replace(new RegExp('\\[' + key + '\\]', 'g'), () => val);
           }
         });
         promptDisplay.textContent = out;
         // Also update ChatGPT / Claude / Perplexity deep-link URLs
         document.querySelectorAll('[data-launch-base]').forEach(a => {
-          a.href = a.dataset.launchBase + encodeURIComponent(out.slice(0, 1800));
+          if (safeUrl(a.dataset.launchBase)) {
+            a.href = a.dataset.launchBase + encodeURIComponent(out.slice(0, 1800));
+          }
         });
       });
     } else {
@@ -329,7 +338,7 @@
             ? `Showing ${slice.length} of ${filtered.length} curated prompts`
             : 'No curated prompts matched your filters.';
         }
-        exploreGrid.innerHTML = slice.map(p => `
+        exploreGrid.innerHTML = slice.filter(p => safeSlug(p.s)).map(p => `
           <article class="prompt-card">
             <div class="card-art accent-${esc(p.a)}">
               <span class="art-model">${esc(p.m)}</span>
@@ -365,7 +374,7 @@
     renderExplore(true);
   }
 
-  // Open-Source Prompt Vault (1,800+ instant-search extra prompts)
+  // Open-Source Prompt Vault (Progressive shard loader for fast first paint + full search)
   const vaultGrid = document.getElementById('vaultGrid');
   if (vaultGrid) {
     const vQuery = document.getElementById('vaultQuery');
@@ -376,22 +385,95 @@
     if (params.get('q') && vQuery) vQuery.value = params.get('q');
 
     let vLimit = 36;
-    const shardCache = {};
-    async function loadVaultShard(cat) {
-      const key = cat || 'all';
-      if (shardCache[key]) return shardCache[key];
-      const url = cat ? `/vault-shards/${encodeURIComponent(cat)}.json` : '/vault-index.json';
-      const res = await fetch(url);
-      if (!res.ok) return [];
-      shardCache[key] = await res.json();
-      return shardCache[key];
+    let allShardsLoaded = false;
+    let manifestPromise = null;
+    const shardPromises = {};
+
+    // Inject "Load all categories" button alongside #vaultMoreBtn
+    let vLoadAllBtn = document.getElementById('vaultLoadAllBtn');
+    if (!vLoadAllBtn && vMore && vMore.parentElement) {
+      vLoadAllBtn = document.createElement('button');
+      vLoadAllBtn.id = 'vaultLoadAllBtn';
+      vLoadAllBtn.type = 'button';
+      vLoadAllBtn.className = 'btn-secondary';
+      vLoadAllBtn.style.marginLeft = '10px';
+      vLoadAllBtn.style.display = 'none';
+      vLoadAllBtn.textContent = 'Load all categories';
+      vMore.parentElement.appendChild(vLoadAllBtn);
     }
-    async function renderVault(reset = false) {
+
+    async function loadManifest() {
+      if (!manifestPromise) {
+        manifestPromise = fetch('/vault-shards/manifest.json')
+          .then(r => (r.ok ? r.json() : null))
+          .catch(() => null);
+      }
+      return manifestPromise;
+    }
+
+    async function fetchShard(slug) {
+      if (!safeSlug(slug)) return [];
+      if (!shardPromises[slug]) {
+        shardPromises[slug] = fetch(`/vault-shards/${encodeURIComponent(slug)}.json`)
+          .then(r => (r.ok ? r.json() : []))
+          .catch(() => []);
+      }
+      return shardPromises[slug];
+    }
+
+    function getInitialShardSlugs(manifest) {
+      const entries = Object.entries(manifest?.shards || {})
+        .filter(([slug]) => safeSlug(slug))
+        .sort((a, b) => (a[1]?.bytes || 0) - (b[1]?.bytes || 0));
+      const picked = [];
+      let totalBytes = 0;
+      for (const [slug, info] of entries) {
+        const b = info?.bytes || 0;
+        if (picked.length > 0 && totalBytes + b > 220000) break;
+        picked.push(slug);
+        totalBytes += b;
+        if (picked.length >= 5) break;
+      }
+      return picked.length ? picked : entries.slice(0, 1).map(([slug]) => slug);
+    }
+
+    async function loadVaultData(cat, needAll) {
+      if (cat) {
+        const list = await fetchShard(cat);
+        return { data: list, isPartial: false, totalInManifest: list.length };
+      }
+      const manifest = await loadManifest();
+      if (!manifest || !manifest.shards) {
+        const res = await fetch('/vault-index.json');
+        const full = res.ok ? await res.json() : [];
+        allShardsLoaded = true;
+        return { data: full, isPartial: false, totalInManifest: full.length };
+      }
+      const allSlugs = Object.keys(manifest.shards).filter(safeSlug);
+      const targetSlugs = (needAll || allShardsLoaded) ? allSlugs : getInitialShardSlugs(manifest);
+      if (targetSlugs.length === allSlugs.length) allShardsLoaded = true;
+      const chunks = await Promise.all(targetSlugs.map(fetchShard));
+      return {
+        data: chunks.flat(),
+        isPartial: targetSlugs.length < allSlugs.length,
+        totalInManifest: manifest.total || chunks.flat().length,
+      };
+    }
+
+    let renderSeq = 0;
+    async function renderVault(reset = false, forceAll = false) {
+      const seq = ++renderSeq;
       if (reset) vLimit = 36;
       const q = (vQuery?.value || '').trim().toLowerCase();
       const cat = vCat?.value || '';
       const qTerms = q.split(/\s+/).filter(Boolean);
-      const data = await loadVaultShard(cat);
+      const needAll = forceAll || qTerms.length > 0;
+      if (qTerms.length > 0 && !cat && !allShardsLoaded && vCount) {
+        vCount.textContent = 'Searching across all vault categories…';
+      }
+      const { data, isPartial, totalInManifest } = await loadVaultData(cat, needAll);
+      if (seq !== renderSeq) return;
+
       const filtered = qTerms.length
         ? data.filter(p => {
             const hay = (p.title + ' ' + p.text + ' ' + p.model + ' ' + p.cat).toLowerCase();
@@ -399,7 +481,11 @@
           })
         : data;
       const slice = filtered.slice(0, vLimit);
-      if (vCount) vCount.textContent = `Showing ${slice.length} of ${filtered.length} open-source vault prompts`;
+      if (vCount) {
+        vCount.textContent = isPartial
+          ? `Showing ${slice.length} of ${filtered.length} quick-start prompts (${totalInManifest.toLocaleString()} total across all categories)`
+          : `Showing ${slice.length} of ${filtered.length} open-source vault prompts`;
+      }
       vaultGrid.innerHTML = slice.map((p, idx) => `
         <article class="prompt-card">
           <div class="card-body">
@@ -416,11 +502,23 @@
           </div>
         </article>
       `).join('');
-      if (vMore) vMore.style.display = filtered.length > vLimit ? 'inline-flex' : 'none';
+      if (vMore) vMore.style.display = (filtered.length > vLimit || (isPartial && !cat)) ? 'inline-flex' : 'none';
+      if (vLoadAllBtn) {
+        vLoadAllBtn.style.display = (isPartial && !cat) ? 'inline-flex' : 'none';
+        vLoadAllBtn.textContent = `Load all categories (${totalInManifest.toLocaleString()})`;
+      }
     }
     vQuery?.addEventListener('input', () => renderVault(true));
     vCat?.addEventListener('change', () => renderVault(true));
-    vMore?.addEventListener('click', () => { vLimit += 36; renderVault(false); });
+    vMore?.addEventListener('click', () => {
+      vLimit += 36;
+      const shouldLoadAll = !vCat?.value && !allShardsLoaded;
+      renderVault(false, shouldLoadAll);
+    });
+    vLoadAllBtn?.addEventListener('click', () => {
+      allShardsLoaded = true;
+      renderVault(false, true);
+    });
     renderVault(true);
   }
 
@@ -431,6 +529,10 @@
       e.preventDefault();
       const fd = new FormData(submitForm);
       const repo = submitForm.dataset.repo || '';
+      if (!safeUrl(repo)) {
+        toast('Repository URL is not configured.');
+        return;
+      }
       const title = `[Prompt Submission] ${fd.get('title')} (${fd.get('model')})`;
       const body = [
         `### Title\n${fd.get('title')}`,
@@ -440,9 +542,9 @@
         `### Prompt Text\n\`\`\`text\n${fd.get('text')}\n\`\`\``,
         `### Attribution / Creator\n${fd.get('author') || 'Anonymous'}`,
       ].join('\n\n');
-      const issueUrl = `${repo}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+      const issueUrl = `${repo.replace(/\/+$/, '')}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
       const result = document.getElementById('submitResult');
-      if (result) {
+      if (result && safeUrl(issueUrl)) {
         result.innerHTML = `<div class="tip-callout"><strong>Ready to submit!</strong> Your prompt draft is formatted cleanly. <a href="${esc(issueUrl)}" target="_blank" rel="noopener" style="color:var(--plum);font-weight:700">Open on GitHub to publish →</a></div>`;
       }
       toast('Submission ready — open GitHub link to send!');
