@@ -484,5 +484,145 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "how-to-reduce-llm-api-costs-prompt-compression",
+    "title": "How to Reduce LLM API Costs by 40–60% with Prompt Compression",
+    "seoTitle": "Reduce LLM API Costs: Prompt Compression & Token Guide (2026)",
+    "description": "Cut OpenAI, Claude, and Gemini API bills without losing output quality using prompt compression, output caps, caching, and model routing.",
+    "category": "Coding & Development",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Every redundant sentence in a system prompt gets billed on every API call. Learn practical ways to cut tokens safely before scaling.",
+    "sections": [
+      {
+        "heading": "Where wasted LLM tokens actually hide",
+        "paragraphs": [
+          "Teams shipping AI features rarely overpay because of one complex question. They overpay because verbose polite boilerplate, repeated instructions, and uncapped responses multiply across thousands of daily requests.",
+          "Input tokens add up linearly with traffic, while output tokens typically cost several times more per million across OpenAI, Anthropic, and Google models."
+        ]
+      },
+      {
+        "heading": "Four zero-code ways to cut token spend today",
+        "bullets": [
+          "<strong>1. Compress static system prompts:</strong> Replace wordy prose with crisp imperative bullets using our free <a href=\"/tools/prompt-compressor/\">Prompt Compressor</a>.",
+          "<strong>2. Cap output length explicitly:</strong> Ask for strict JSON schemas or max word/bullet limits instead of open-ended essays.",
+          "<strong>3. Measure before shipping:</strong> Estimate monthly spend across model tiers with the <a href=\"/tools/token-estimator/\">Token &amp; API Cost Estimator</a>.",
+          "<strong>4. Route easy tasks down-tier:</strong> Use smaller fast models for classification, extraction, and formatting, reserving flagship models for complex synthesis."
+        ]
+      },
+      {
+        "heading": "Never compress away grounding rules",
+        "paragraphs": [
+          "When trimming tokens, keep your constraints, output schema, and anti-hallucination rule (\"mark uncertain claims as [uncertain]\"). Cutting safety or accuracy rules creates expensive retries that erase token savings."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-ai-prompts-for-youtube-x-linkedin-threads",
+    "title": "Best AI Prompts for YouTube Scripts, X Threads & LinkedIn Posts",
+    "seoTitle": "AI Prompts for X Threads, LinkedIn & YouTube Scripts (2026)",
+    "description": "Write crisp, human-sounding social content without robotic AI clichés. Includes hook formulas, thread pacing, and UTM tracking workflows.",
+    "category": "Social Media",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Great social prompts enforce short sentences, real specifics, and zero fluff—so posts sound like a practitioner, not a generic marketing bot.",
+    "sections": [
+      {
+        "heading": "Why most AI social posts flop",
+        "paragraphs": [
+          "Default AI drafts start with weak throat-clearing hooks (\"In today's fast-paced world...\") and wrap up with hollow moral summaries. Readers scroll past both in under a second.",
+          "Fix this by feeding your raw observation, exact metric, or story first—and explicitly banning cliché buzzwords and filler intros."
+        ]
+      },
+      {
+        "heading": "Channel-specific prompt workflow",
+        "bullets": [
+          "<strong>X (Twitter) Threads:</strong> Keep every post under 260 characters, put one concrete idea per tweet, and split drafts cleanly with our <a href=\"/tools/thread-splitter/\">Thread Splitter</a>.",
+          "<strong>LinkedIn Posts:</strong> Lead with a specific lesson or trade-off in the first 2 lines, use short scannable paragraphs, and end with one honest question.",
+          "<strong>YouTube Scripts:</strong> Script the first 15 seconds around the viewer's exact payoff—cut long logo intros and throat-clearing.",
+          "<strong>Measure what actually converts:</strong> Tag every shared link cleanly using the free <a href=\"/tools/utm-builder/\">UTM Builder</a> so you see which platform drives real visits."
+        ]
+      },
+      {
+        "heading": "Polish readability before hitting publish",
+        "paragraphs": [
+          "Run long LinkedIn essays or video descriptions through the <a href=\"/tools/readability/\">Readability Checker</a> to catch bloated sentences and tighten clarity in under 30 seconds."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ai-prompt-engineering-checklist-2026",
+    "title": "The 2026 AI Prompt Engineering Checklist (8 Signals Before You Run)",
+    "seoTitle": "AI Prompt Engineering Checklist 2026 (8-Point Quality Audit)",
+    "description": "Audit any ChatGPT, Claude, or Gemini prompt in 30 seconds using our 8-signal engineering checklist backed by a 4,040-prompt benchmark.",
+    "category": "Prompt Engineering",
+    "readTime": "5 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Stop guessing whether a prompt is ready. Run through these 8 concrete checks backed by our 2026 analysis of 4,040 vetted prompts.",
+    "sections": [
+      {
+        "heading": "What our 4,040-prompt study revealed",
+        "paragraphs": [
+          "Across 4,040 vetted public prompts in our <a href=\"/report/state-of-ai-prompts-2026/\">2026 State of AI Prompts Report</a>, 66.2% defined an expert role and 66.4% included constraints—yet only 18.2% included an explicit anti-hallucination grounding rule.",
+          "Running a 30-second structural audit before pasting into production catches the missing rule that causes most invented facts and formatting drift."
+        ]
+      },
+      {
+        "heading": "The 8-point pre-flight checklist",
+        "bullets": [
+          "<strong>1. Specific Action Verb:</strong> Start with <em>audit, debug, draft, extract, compare,</em> or <em>rewrite</em>.",
+          "<strong>2. Clear Role / Perspective:</strong> Anchor domain depth and review standards.",
+          "<strong>3. Audience &amp; Context:</strong> Specify who reads the answer and what they already know.",
+          "<strong>4. Locked Output Format:</strong> Table, JSON schema, numbered list, or word cap.",
+          "<strong>5. Explicit Constraints:</strong> Name banned clichés, scope limits, and hard rules.",
+          "<strong>6. Grounding Rule:</strong> Tell the model to use only verified facts/provided text and write <code>[uncertain]</code> instead of guessing.",
+          "<strong>7. Reusable [Placeholders]:</strong> Separate template instructions from per-run inputs.",
+          "<strong>8. No Hidden-CoT Bloat:</strong> Ask for conclusions, assumptions, and checks instead of bloated fake scratchpads."
+        ]
+      },
+      {
+        "heading": "Score any prompt automatically (zero login)",
+        "paragraphs": [
+          "Paste your draft into the <a href=\"/grader/\">0–100 Prompt Quality Grader</a> or tick through the interactive <a href=\"/tools/checklist/\">Pre-Flight Checklist</a>—everything runs 100% locally in your browser."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt-vs-gemini-for-coding-2026",
+    "title": "ChatGPT vs Gemini for Coding Prompts (2026 Practical Guide)",
+    "seoTitle": "ChatGPT vs Gemini for Coding Prompts: Side-by-Side Guide (2026)",
+    "description": "Compare how ChatGPT and Gemini respond to debugging, architecture, refactoring, and repo-scale coding prompts—with copy-paste prompt patterns.",
+    "category": "Coding & Development",
+    "readTime": "6 min read",
+    "datePublished": "2026-12-27",
+    "excerpt": "Same debugging prompt, different strengths. Lock file scope, test criteria, and output format so both models ship clean, minimal diffs.",
+    "sections": [
+      {
+        "heading": "Where each model shines in real coding workflows",
+        "paragraphs": [
+          "Both ChatGPT and Gemini handle everyday code generation well, so the biggest quality jump comes from prompt structure—specifically declaring exact file paths, constraints, and verification commands.",
+          "Gemini's large context windows excel when reviewing big logs, schemas, or multi-file repos together, while ChatGPT shines at tight iterative debugging, structured JSON/Markdown specs, and rapid utility scripting."
+        ]
+      },
+      {
+        "heading": "A copy-paste coding prompt that works on both",
+        "bullets": [
+          "<strong>Target file &amp; symbol:</strong> Name the exact path and function to change.",
+          "<strong>Do-not-touch list:</strong> Explicitly forbid refactoring unrelated files or changing public APIs.",
+          "<strong>Constraints:</strong> State language/runtime version, zero new dependencies unless requested, and minimal diff.",
+          "<strong>Done check:</strong> Provide the exact build or test command that must pass after the edit."
+        ]
+      },
+      {
+        "heading": "Compare prompts side-by-side",
+        "paragraphs": [
+          "Read our companion breakdown <a href=\"/compare/chatgpt-vs-claude/\">ChatGPT vs Claude</a>, browse <a href=\"/tool/cursor/\">Cursor coding prompts</a>, or test two prompt drafts head-to-head with the free <a href=\"/tools/compare/\">A/B Prompt Comparator</a>."
+        ]
+      }
+    ]
   }
 ]

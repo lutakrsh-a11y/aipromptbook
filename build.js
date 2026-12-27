@@ -2463,8 +2463,35 @@ fs.writeFileSync(path.join(DIST, '_headers'), netlifyHeaders, 'utf8');
 
 const netlifyRedirects = `http://www.aipromptbook.store/*  https://aipromptbook.store/:splat  301!
 https://www.aipromptbook.store/* https://aipromptbook.store/:splat  301!
+/feed.xml                        /rss.xml                           301!
+/site.webmanifest                /assets/site.webmanifest           301!
 `;
 fs.writeFileSync(path.join(DIST, '_redirects'), netlifyRedirects, 'utf8');
+
+// 19) Discovery & Trust files (.well-known/security.txt & humans.txt)
+fs.mkdirSync(path.join(DIST, '.well-known'), { recursive: true });
+fs.writeFileSync(path.join(DIST, '.well-known', 'security.txt'), [
+  'Contact: mailto:hello@aipromptbook.store',
+  `Canonical: ${cfg.baseUrl}/.well-known/security.txt`,
+  'Preferred-Languages: en',
+  'Expires: 2027-12-31T23:59:59.000Z',
+  `Policy: ${cfg.baseUrl}/privacy-policy/`,
+  ''
+].join('\n'), 'utf8');
+fs.writeFileSync(path.join(DIST, 'humans.txt'), [
+  '/* TEAM */',
+  `Site: ${cfg.siteName} (${cfg.baseUrl})`,
+  'Maker: Utkarsh',
+  'Contact: hello@aipromptbook.store',
+  'Repository: https://github.com/lutakrsh-a11y/aipromptbook',
+  '',
+  '/* SITE */',
+  `Prompts: ${grandTotal} (${prompts.length} featured + ${vault.length} vault)`,
+  'Tools: 20 free, zero-login client-side utilities',
+  `Guides: ${guides.length}`,
+  'Stack: Pure static HTML, CSS, Vanilla JS (zero runtime npm dependencies)',
+  ''
+].join('\n'), 'utf8');
 
 console.log(`✅ Build complete!`);
 console.log(`   Featured SEO prompts: ${prompts.length} (${origCount} originals + ${commCount} community)`);
